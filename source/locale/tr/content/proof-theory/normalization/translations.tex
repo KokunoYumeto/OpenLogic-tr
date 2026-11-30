@@ -135,9 +135,9 @@ $\delta$ bir çıkarım kuralında bitiyorsa durumları ayırırız:
   \item Dolayısıyla $x: !C \Sequent !C$, ana daldaki en üst sekant
   $S_1$ ise $x:!C \in \Gamma$ olur.
   \end{enumerate}
-  Şimdi $!C$'nin biçimine göre durumları ayırırız. Ana daldaki her
-  $S_i$, !!a{elimination} kuralının büyük öncülü olduğundan bu,
-  $x:!C \Sequent !C$ için de geçerlidir.
+  Şimdi $!C$'nin biçimine göre durumları ayırırız. Ana dalın son sekantı
+  dışındaki her $S_i$, !!a{elimination} kuralının büyük öncülü olduğundan
+  bu, özellikle dalın ilk sekantı $x:!C \Sequent !C$ için geçerlidir.
 
   \item $!C \ident !D \land !E$ olsun. O zaman $\delta$ şu biçimdedir:
   \[
@@ -150,8 +150,7 @@ $\delta$ bir çıkarım kuralında bitiyorsa durumları ayırırız:
   $x:!D \land !E \Sequent !D$'yi içeren ana dal, \Intro{\lif} ya da
   \Intro{\lnot} çıkarımının hiçbir büyük öncülünü ve \Elim{\lor} ya da
   \Elim{\lexists} çıkarımının hiçbir küçük öncülünü içermediğinden,
-  $x:!D \land !E$ içindeki bağlamın !!{formula} biçimleri ana dal boyunca
-  değişmeden kalır. Bu, son sekantın bağlamının neden $x:!D \land
+  bağlamdaki !!{formula}~$x:!D \land !E$ ana dal boyunca değişmeden kalır. Bu, son sekantın bağlamının neden $x:!D \land
   !E$'yi içermesi gerektiğini açıklar. Ayrıca \Elim{\land} ile biten
   alt-!!{proof} yerine $x:!D \Sequent !D$ koyup ana dal boyunca her
   sekantın bağlamındaki $x:!D \land !E$ yerine $x:!D$ koyarak

@@ -35,3 +35,26 @@ Bu güncelleme bütün bu değişiklikleri Türkçe metne taşır; başka hiçbi
 notu içerir (on iki metin için ortak).
 
 Özgün metin Open Logic Project ve katkıda bulunanlarına aittir (CC BY 4.0); bölümlerin yazarları kitapta belirtilir.
+
+## 30 Kasım 2026, ikinci yayın: İngilizce metnin eski hataları
+
+[`ENGLISH_ERRATA_NEW.tsv`](ENGLISH_ERRATA_NEW.tsv) içindeki on nottan altısı (EN-002, EN-003, EN-007, EN-008, EN-009,
+EN-010), İngilizce metinde bizim düzeltmelerimizden önce de bulunan hatalardır; kaynak projede [456](https://github.com/OpenLogicProject/OpenLogic/pull/456) ve
+[460](https://github.com/OpenLogicProject/OpenLogic/pull/460) numaralı çekme isteklerinde düzeltildi. Türkçe metin bunlardan beşinde İngilizceyi izliyordu; bu
+yayında Türkçede de İngilizcedeki gibi düzeltildi:
+
+- “İspat Örnekleri”: G3c'nin özdeşlik aksiyomları A, Γ ⇒ Δ, A biçimindeki sekantlardır; diğer aksiyomlar ⊥, Γ ⇒ Δ
+  biçimindedir (EN-002);
+- “Maehara Lemması ve Craig Aradeğerleme Teoremi”: ispatın vardığı sonuç Γ₂ hakkındadır: Γ₂ ⊭ ¬A (EN-003);
+- “Normal N2i-İspat ile G2i Arasında Çeviri”: ana dalın son sekantı hiçbir kuralın büyük öncülü değildir; kanıt bunu
+  yalnızca ilk sekant için kullanır (EN-007); aynı kesimde, tümel evetleme durumunda bağlamdaki formül x : D ∧ E ana
+  dal boyunca değişmeden kalır (EN-008);
+- “Tam Σ-Tutarlı Kümeler”: A ↔ B durumunda A ile B'nin ikisinin birden Γ dışında olamayacağını gösteren adım, tamlık
+  ve ¬(A ↔ B) → (¬A → B) totoloji örneğiyle eklendi (EN-009).
+
+EN-010 Türkçede zaten doğruydu. Dört dosya değişti; her hata, İngilizce düzeltmesi ve Türkçe dosya
+[`ENGLISH_ERRATA_CARRIED.tsv`](ENGLISH_ERRATA_CARRIED.tsv) içindedir. Ayrıca `source/locale/tr/TRANSLATION_MANIFEST.csv`
+(hedef bayt ve SHA-256 sütunları), `source/locale/tr/TARGET_SHA256SUMS.txt` ve depodaki `evidence/` kopyaları
+(`CLOSURE_0722.csv`, `TARGET_SHA256SUMS_0722.txt`) ilk 30 Kasım yayınında, güncellemeden önceki 405 dosyayı
+anlatıyordu; artık dosyaları oldukları gibi anlatırlar. Düzeltmeler: Claude Opus 5.5 (Anthropic), effort max,
+30 Kasım 2026.

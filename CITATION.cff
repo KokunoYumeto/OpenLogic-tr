@@ -4,7 +4,7 @@ title: "Open Logic Project — Türkçe"
 type: software
 authors: [{"name": "Open Logic Project"}]
 repository-code: "https://github.com/KokunoYumeto/OpenLogic-tr"
-version: "OLP-0722-SYNC-20261130"
+version: "OLP-0722-ENGLISH-ERRATA-20261130"
 date-released: 2026-11-30
 abstract: "Open Logic Project metninin 722 kaynak birimini içeren Türkçe baskı. 1.223 sayfalık tek PDF; tanımlar, teoremler, kanıtlar, örnekler, alıştırmalar ve ek malzemeyi kapsar. Modüler LaTeX kaynakları ve derleme girdileri ayrı ZIP dosyalarındadır. Türkçe baskı Inter-Turkic araştırma dilinden ayrıdır. Çeviri kaydı: OpenAI 5.6 Sol, Ultra mode; yapay zekâ çevirisi. 30 Kasım 2026 güncellemesi (İngilizce değişiklikler 2e19d095'e kadar ve kaynak projeye önerilen düzeltmeler): GPT-6.0 Astra (OpenAI), ChatGPT Pro kipi; birleştirme ve derleme: Claude Opus 5.5 (Anthropic), effort max. Katalog ve tanıtım metni: OpenAI Codex — GPT-6 Astra, Ultra. İnsan çevirisi veya insan uzman onayı iddia edilmez."
 preferred-citation:
@@ -13,5 +13,5 @@ preferred-citation:
   authors: [{"name": "Open Logic Project"}]
   translators: [{"name": "OpenAI 5.6 Sol, Ultra mode"}]
   languages: ["tur"]
-  version: "OLP-0722-SYNC-20261130"
+  version: "OLP-0722-ENGLISH-ERRATA-20261130"
   url: "https://github.com/KokunoYumeto/OpenLogic-tr"

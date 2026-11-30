@@ -8,10 +8,10 @@ The 80 modules omitted from the previous PDF now appear with their actual
 bodies and navigable OLP identifiers/bookmarks. This is a reader correction,
 not a claim of 80 new translations.
 
-Version: OLP-0722-SYNC-20261130
+Version: OLP-0722-ENGLISH-ERRATA-20261130
 Pages: 1,223
-Bytes: 6,288,161
-SHA-256: 071f47e4a42694a7ad1b2e6b6a2f3c4f1715c43e4dedde6668474900f20b669b
+Bytes: 6,288,290
+SHA-256: 4d4ec4690ffe6dcf3cf8716da663d844624b4c855b582846b9f89196bd26bd35
 Bookmarks: 904
 Internal links: 3,213; broken internal links: 0.
 
@@ -20,6 +20,11 @@ Update of 30 November 2026: the English changes to commit 2e19d095 and the 154 c
 build: Claude Opus 5.5, effort max). Record: evidence/sync-20261130/. Build: no errors, no undefined references or
 citations; the title page and generated all-722 overlay come from evidence/reader722/generate_all722.py, run on
 the updated sources (04 archive).
+
+Second release of the same day (tr-olp-0722-english-errata-20261130): five older errors of the English (EN-002, EN-003, EN-007,
+EN-008, EN-009) corrected in four Turkish files (evidence/sync-20261130/ENGLISH_ERRATA_CARRIED.tsv); the
+target hash lists brought current; same pages, bookmarks and links; no new overfull box. Claude Opus 5.5,
+effort max.
 
 The PDF of 2026-09-04 passed the checks recorded in evidence/reader722/FINAL_QA.json.
 All 722 original translated target hashes and source-body round trips were
