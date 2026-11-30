@@ -11,7 +11,7 @@
 \olsection{İspat Örnekleri}
 
 Sekantların !!{proof}s{}ını vermek için genellikle son sekanttan yukarı doğru
-ilerlemek elverişlidir: içindeki bir !!a{formula} etkin !!{formula} olarak
+ilerlemek elverişlidir: içindeki bir !!a{formula} başlıca !!{formula} olarak
 seçilir, karşılık gelen kuralın öncülleri sekantın üstüne yazılır ve
 aksiyomlara ulaşılıncaya dek işlem yinelenir. Örneğin şu sekantı ispatlamak
 istediğimizi varsayalım:
@@ -30,7 +30,7 @@ $!A \ident !C$ ve $!B \ident !D \lif !E$ almamız gerektiğini düşündürür.
 \RightLabel{\RightR{\lif}}
 \UnaryInf$(!C \land !D) \lif !E \fCenter !C \lif (!D \lif !E)$
 \DisplayProof\]
-$!D \lif !E$'yi etkin formül seçerek aynı düşünceyi yinelersek şunu
+$!D \lif !E$'yi başlıca formül seçerek aynı düşünceyi yinelersek şunu
 üretiriz:
 \[\Axiom$ !D, !C, (!C \land !D) \lif !E \fCenter !E$
 \RightLabel{\RightR{\lif}}
@@ -87,6 +87,7 @@ yapılır. Örneğin en soldaki $!D, !C \Sequent !E, !C$ üst sekantı şöyle
 \UnaryInf$!D, !C \fCenter !C$
 \RightLabel{\RightR{\Weakening}}
 \UnaryInf$!D, !C \fCenter !E, !C$
+\DisplayProof
 \]
 Genel olarak \Log{G1c}'de şu görünüme sahip bir !!a{proof}{}ımız vardır:
 \[
@@ -123,12 +124,12 @@ simgeleri gelişigüzel !!{formula}s ile değiştirebiliriz ve sonuç yine
 \Log{G3c}'de aksiyomlar, $!A$ atomik olmak koşuluyla $!A, \Gamma \Sequent
 \Delta, !A$ biçimindeki sekantlardır. Dolayısıyla $!D, !C \Sequent !E, !C$
 bir \Log{G3c} aksiyomu gibi görünse de ($\Gamma = \{!D\}$; $\Delta =
-\{!E\}$) ancak $!C$ gerçekten atomikse bir aksiyomdur. İspat parçamız
-yalnız $!C$, $!D$ ve $!E$ atomik !!{formula}s olduğunda \Log{G3c}'de tam
+\{!E\}$) $!C$ atomikse kesinlikle bir aksiyomdur. İspat parçamız
+$!C$, $!D$ ve $!E$ atomik !!{formula}s olduğunda \Log{G3c}'de tam
 bir ispattır.
 
 Tam anlamıyla
-\[\Log{G1c} \Proves (!C \land !D) \lif !E \fCenter !C \lif (!D \lif
+\[\Log{G3c} \Proves (!C \land !D) \lif !E \fCenter !C \lif (!D \lif
 !E)\]
 olduğunu göstermemiş olsak da uygulamada yapmamız gereken (ve
 yapabileceğimiz) bundan ibarettir. Çünkü $!A$ atomik olmasa bile $!A,
@@ -149,8 +150,9 @@ Bir !!a{formula}{}ün \emph{derinliği}~$\depth{!A}$ şöyle tanımlanır:
 \end{defn}
 
 Her $t$ terimi için $\depth{A(x)} = \depth{A(t)}$ olduğunu ispatlamak zor
-değildir. Bizim için önemli olgu şudur: her kuralda başlıca !!{formula}{}ün
-derinliği, etkin !!{formula}{}ün derinliğinden her zaman büyüktür. Örneğin:
+değildir. Bizim için önemli olgu şudur: her mantıksal kuralda başlıca
+!!{formula}{}ün derinliği, başlıca formülün korunan kopyaları dışındaki etkin
+!!{formula}s{}in derinliğinden büyüktür. Örneğin:
 \begin{align*}
 \depth{P(x)} = \depth{P(a)} & = 0,\\
 \depth{\lforall[x][P(x)]} & = 1,\\
@@ -169,7 +171,7 @@ olan bir !!a{proof}{}ı vardır.
   ve $!A \Sequent !A$ zaten \Log{G1c}'de istenen biçimde bir !!a{proof}{}tır.
   $\depth{!A} > 0$ ise $!A$, daha düşük derinlikteki !!{formula}s{}den
   kurulmuştur; örneğin $!A \ident \lnot !B$, $!A \ident (!B \land !C)$
-  ya da $!A \ident \lforall[x][A(x)]$ olabilir. Tümevarım varsayımı,
+  ya da $!A \ident \lforall[x][!B(x)]$ olabilir. Tümevarım varsayımı,
   $\depth{!D} < \depth{!A}$ olan bütün $!D$ için $\Log{G1c} \Proves !D
   \Sequent !D$ eşitliğinin atomik aksiyomlardan elde edildiğidir.
 
@@ -196,18 +198,18 @@ olan bir !!a{proof}{}ı vardır.
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$!B, \fCenter !B$
+  \Deduce$!B \fCenter !B$
   \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!B, !C, \fCenter !B$
+  \UnaryInf$!B, !C \fCenter !B$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !C\fCenter !B$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !B \land !C \fCenter !B$
   \AxiomC{}
   \RightLabel{$\pi_2$}
-  \Deduce$!C, \fCenter !C$
+  \Deduce$!C \fCenter !C$
   \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!B, !C, \fCenter !C$
+  \UnaryInf$!B, !C \fCenter !C$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !C \fCenter !C$
   \RightLabel{\LeftR{\land}}
@@ -259,12 +261,14 @@ kullanabilirdik:
 \]
 Ancak bunun işlemediği sekant sistemleri vardır. Sezgici sekant hesabı
 \Log{G1i}, her sekantın sağ yanında en fazla bir !!{formula} bulunmasını
-gerektirmesi dışında \Log{G1c} gibidir. $\Delta = \emptyset$ ise ilk
+gerektirir. Ayrıca $\LeftR{\lif}$ kuralının ilk öncülünü, yan artbileşen
+olmadan $\Gamma\Sequent !A$ olarak değiştirir. $\pi_1$ alt-ispatının her
+artbileşeninde en fazla bir !!{formula} varsa ilk
 !!{proof} \Log{G1i}'de de bir !!a{proof} olur; ikincisi olmaz, çünkü bir
 sekant sağda hem $!B$ hem de $\lnot !B$'yi içerir.
 
 \Log{G1c}'de bile $!A \ident \lforall[x][!B(x)]$ durumunda kuralların
-başka bir sırasını kullanamazdık. Aşağıdaki bir !!a{proof} \emph{değildir}:
+başka bir sırasını kullanamazdık. Aşağıdaki, $x$ değişkeni $!B(x)$ içinde serbest geçtiğinde bir !!a{proof} \emph{değildir}:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1$}
@@ -275,7 +279,7 @@ başka bir sırasını kullanamazdık. Aşağıdaki bir !!a{proof} \emph{değild
 \UnaryInf$\lforall[x][!B(x)] \fCenter \lforall[x][!B(x)]$
 \DisplayProof
 \]
-Çünkü $\RightR{\lforall}$ üzerindeki özdeğişken koşulu ihlal edilir.
+Çünkü bu durumda $\RightR{\lforall}$ üzerindeki özdeğişken koşulu ihlal edilir.
 
 \begin{prop}\ollabel{prop:G3c-axioms}
 $!A$'nın atomik olması \emph{gerekmeksizin}, $!A, \Gamma \Sequent \Delta,

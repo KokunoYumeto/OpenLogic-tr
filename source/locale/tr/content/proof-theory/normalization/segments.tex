@@ -1,6 +1,6 @@
 % Part: proof-theory
 % Chapter: normalization
-% Section: introduction
+% Section: segments
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -96,8 +96,8 @@ kesittir.
 Bir kesme kesitinin !!a{introduction} kuralının sonucuyla başlaması
 gerekmediğine dikkat edin. Yalnızca !!a{elimination} kuralının büyük
 öncülüyle bitmesi gerekir. Bununla birlikte uzunluğu~$1$ olan bir kesitin,
-kesme sayılabilmesi için !!{introduction} kurallarından birinin sonucu
-olması gerekir.
+kesme sayılabilmesi için bir !!{introduction} kuralının ya da \FalseInt'in
+sonucu olması gerekir.
 
 \begin{defn}
 Bir kesmenin \emph{derecesi}~$\depth{!A}$'dır. !!a{proof}~$\delta$'nın
@@ -105,7 +105,8 @@ Bir kesmenin \emph{derecesi}~$\depth{!A}$'dır. !!a{proof}~$\delta$'nın
 büyük derecesidir. Bir kesmenin derecesi~$\cutrank{\delta}$ ise, yani
 derecesi en büyükse, kesme~$\delta$ içinde \emph{maksimal}dir.
 $\delta$'nın \emph{kesme uzunluğu}, bütün maksimal kesmelerinin
-uzunlukları toplamıdır.
+uzunlukları toplamıdır. Kesme yoksa hem kesme derecesi hem de kesme
+uzunluğu~$0$ olarak tanımlanır.
 \end{defn}
 
 \end{document}

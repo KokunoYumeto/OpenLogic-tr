@@ -14,10 +14,10 @@ Ele alınan indirgeme ve yer değiştirme dönüşümleri \Log{tN2i} ile
 \Log{tN3i} sistemleri için de doğrudan tanımlanabilir. \Log{tN3i} sistemi,
 bir lambda terimi~$N$'nin $\Gamma$ bağlamına göre tipini, $\Gamma \Sequent
 N : !A$'nın \Log{tN3i}'de bir !!a{proof}{}ı bulunacak biçimdeki
-!!{formula}~$!A$ olarak tanımlar. Lambda terimleri için $\beta$-indirgeme
-kurallarının, !!{proof}s{}ın indirgeme ve yer değiştirme dönüşümlerini tam
-olarak yansıtması önemli bir sonuç doğurur: bir lambda teriminin $\Gamma$
-bağlamına göre tipi $\beta$-dönüşümünden sonra aynı kalır. Bu özelliğe
+!!{formula}~$!A$ olarak tanımlar. Tanımlanan terim-dönüşüm bağıntısı karşılık
+gelen ispat dönüşümlerini yansıtır. Dolayısıyla terimin $\Gamma$'ya göre
+tipi bu dönüşümler altında ve özellikle beta-indirgeme alt-bağıntısı
+altında korunur. Bu özelliğe
 \emph{tip korunumu} denir.
 
 \begin{prop}
@@ -85,9 +85,12 @@ $\Gamma$'ya göre~$!A$ tipindedir.
   \DisplayProof
   \end{multline*}
   Yine sağdaki !!{proof}{}ın ispat terimi, soldaki !!{proof}{}ın ispat
-  teriminin $\beta$-indirgenmesinin tam sonucudur. Elbette $\delta_2$
-  içindeki $\Gamma' \Sequent x:!B_1$ biçimindeki bütün aksiyomların,
-  $\Gamma \Sequent M:!B_1$'nin !!{proof}{}ı~$\delta_3$ ile değiştirilmesinin
+  teriminin $\beta$-indirgenmesinin tam sonucudur. Önce soyutlamanın bağlı
+  değişkeni~$x$ ile aradaki bağlayıcıları $\Gamma$ ve~$M$ için yeni olacak
+  biçimde yeniden adlandırın. $\delta_2$ içindeki her
+  $\Gamma'\Sequent x:!B_1$ aksiyomunu, $\Gamma$'dan
+  $\Gamma'\setminus\{x:!B_1\}$'e zayıflatılmış bir $\delta_3$ kopyasıyla
+  değiştirin ve etkilenen her bağlamdan $x:!B_1$'i silin. Bunun
   gerçekten $\Gamma \Sequent \Subst{N}{M}{x} : !B_2$'nin bir
   !!a{proof}{}ı $\Subst{\delta_2}{\delta_3}{x:!B_1}$ ile sonuçlandığını
   ($\delta_2$'nin yüksekliği üzerinde tümevarımla) dikkatle doğrulamak
@@ -103,9 +106,9 @@ ispatı~$\delta$, kendisine bir dönüşüm uygulanabilen bir alt-!!{proof}
 indirgenmişiyle değiştirilmesi sonucunda $N \redone N'$ ise indirgeme
 $\delta$'ya uygulandığında karşılık gelen sonuç $\Gamma \Sequent N' : !A$'nın
 bir !!a{proof}{}ıdır. Dolayısıyla normal biçimde olmayan her lambda terimi
-başka bir terime $\beta$-indirgenir. Bu özelliğe \emph{ilerleme} denir.
+başka bir terime bir terim-dönüşüm adımı atabilir. Bu özelliğe \emph{ilerleme} denir.
 
-İlerleme ile tip korunumu birlikte, lambda terimlerinin $\beta$-indirgemesinin
+İlerleme ile tip korunumu birlikte, lambda terimlerinin tanımlanan dönüşümlerinin
 hiçbir zaman ``takılıp kalmamasını'' sağlar: iyi tiplenmiş bir terim normal
 biçimde değilse başka bir iyi tiplenmiş terime indirgenir (ve bu terim aynı
 tiptedir).

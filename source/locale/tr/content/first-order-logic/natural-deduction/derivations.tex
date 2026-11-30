@@ -15,7 +15,8 @@
 \begin{explain}
 Varsayımın ne olduğunu açıkladık ve çıkarım kurallarını verdik. Doğal
 tümdengelimde !!^{derivation}s bunlardan tümevarımsal olarak oluşturulur: her
-!!{derivation}, ya tek başına bir varsayımdır ya da ardından doğru bir
+!!{derivation}, ya tek başına bir varsayımdır, ya öncülsüz doğru bir
+çıkarımın sonucudur ya da ardından doğru bir
 çıkarım gelen bir, iki veya üç !!{derivation}s içerir.
 \end{explain}
 
@@ -24,15 +25,16 @@ tümdengelimde !!^{derivation}s bunlardan tümevarımsal olarak oluşturulur: he
 !!a{sentence}~$!A$'ya ulaşan, aşağıdaki koşulları sağlayan ve !!{sentence}s
 içeren sonlu bir ağaçtır:
 \begin{enumerate}
-\item Ağacın en üstündeki !!{sentence}s ya $\Gamma$'dadır ya da ağaçtaki bir
-  çıkarım tarafından !!{discharged} olarak işaretlenmiştir.
+\item En üstteki her !!{sentence}, ya öncülsüz doğru bir çıkarımın sonucudur
+  ya da bir varsayımdır. Her varsayım $\Gamma$'dadır veya kendi dalındaki
+  bir çıkarım tarafından !!{discharged} olarak işaretlenmiştir.
 \item Ağacın en altındaki !!{sentence}, $!A$'dır.
-\item Ağacın en altındaki tümce~$!A$ dışında ağaçtaki her !!{sentence},
-  o !!{sentence} için sonucu doğrudan altında duran doğru bir çıkarım kuralı
-  uygulamasının öncülüdür.
+\item Öncülleri olan her düğümde, doğrudan önceki düğümlerin tam listesi
+  ile bu düğüm, varsayım kapatma ve özdeğişken koşulları da sağlanarak,
+  bir çıkarım kuralının doğru bir uygulamasını oluşturur.
 \end{enumerate}
-Bu durumda !!{derivation} bakımından $!A$'ya \emph{sonuç}, $\Gamma$'ya da
-!!{undischarged} varsayımlar deriz.
+Bu durumda $!A$'ya !!{derivation} bakımından \emph{sonuç} deriz;
+!!{undischarged} varsayımları $\Gamma$'ya aittir.
 
 $\Gamma$'dan $!A$ için !!a{derivation} varsa $!A$'nın $\Gamma$'dan
 \emph{!!{derivable}} olduğunu söyleriz; simgesel olarak $\Gamma \Proves

@@ -124,6 +124,8 @@ birçoğu geçerlidir.
 klasik $!A$ !!{formula}{}ünün ``sezgici'' çevirisi olarak düşünün):
 \begin{align*}
 !A^N & \ident \lnot\lnot !A \quad \text{atomik $!A$ !!{formula}{}ü için} \\
+(\lnot !A)^N & \ident \lnot !A^N \\
+(!A \liff !B)^N & \ident ((!A^N \lif !B^N) \land (!B^N \lif !A^N)) \\
 (!A \land !B)^N & \ident (!A^N \land !B^N) \\
 (!A \lor !B)^N & \ident  \lnot\lnot (!A^N \lor !B^N) \\
 (!A \lif !B)^N & \ident (!A^N \lif !B^N) \\
@@ -186,7 +188,9 @@ oluşur. Buradaki sezgi
 şudur: $W$'nin !!{element}s{}ı ``dünyaları'' ya da ``bilgi durumlarını'' temsil
 eder; $v \geq u$ elemanı $u$'nun ``olası bir gelecek durumunu'' temsil eder;
 $u$'ya atanan önermesel değişkenler ise $u$ durumunda doğru olduğu bilinen
-önermelerdir. Zorlama bağıntısı $\mSat{M}{!A}[w]$, daha sonra bu ilişkiyi
+önermelerdir. Aşağıdaki zorlama maddelerinde $\lnot !A$ ifadesini $!A\lif\lfalse$,
+$!A\liff !B$ ifadesini $(!A\lif !B)\land(!B\lif !A)$ ve $\ltrue$ ifadesini
+$\lfalse\lif\lfalse$ olarak okuyun. Zorlama bağıntısı $\mSat{M}{!A}[w]$, daha sonra bu ilişkiyi
 dildeki keyfî !!{formula}s için genişletir; $\mSat{M}{!A}[w]$ ifadesini
 ``$!A$, $w$ durumunda doğrudur'' diye okuyun. İlişki tümevarımlı olarak şöyle
 tanımlanır:

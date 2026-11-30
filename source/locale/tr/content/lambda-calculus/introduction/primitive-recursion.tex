@@ -9,25 +9,24 @@
 \olfileid[tr]{lam}{int}{pr}
 \olsection{\usetoken{S}{lambda definable} Fonksiyonlar İlkel Özyineleme Altında Kapalıdır}
 
-İlkel özyinelemeye gelince artık biraz çalışmamız gerekir. Aşamalar hâlinde
-ilerleyeceğiz. Önceki gibi, sırasıyla $g$ ve $h$ fonksiyonlarını
-!!{lambda define} eden $G$ ve $H$ terimlerine zaten sahip olduğumuzu
-varsayarak, şu denklemlerle tanımlanan $f$ fonksiyonunu !!{lambda define}s
-bir terim isteriz:
+İlkel özyinelemeye gelince artık biraz çalışmamız gerekir. Önce doğrudan
+yapıyı toplam bileşen fonksiyonlar için kanıtlarız; genel kısmi durum
+\olref[min]{sec} sonunda elde edilir. Aşamalar hâlinde ilerleyeceğiz.
+Sırasıyla $g$ ve~$h$ fonksiyonlarını !!{lambda define} eden $G'$ ve~$H'$
+terimleri verildiğinde, şu denklemlerle tanımlanan~$f$ fonksiyonunu
+!!{lambda define}s bir~$F'$ terimi ararız:
 \begin{align*}
 f(0, \vec z) & = g(\vec z) \\
-f(x+1, \vec z) & = h(z, f(x,\vec z), \vec z).
+f(x+1, \vec z) & = h(x, f(x,\vec z), \vec z).
 \end{align*}
-Dolayısıyla genel olarak $G'$ ve $H'$ lambda terimleri verildiğinde, her $n$
-doğal sayısı için
+Bu $G'$ ve~$H'$ lambda terimleri için her doğal sayı~$n$ bakımından
 \begin{align*}
-F(\num{0}, \vec z) & \equiv G(\vec z) \\
-F(\overline{n+1}, \vec z) & \equiv H(\num{n}, F(\num{n}, \vec z), \vec z)
+F'(\num{0}, \vec z) & \equiv G'(\vec z) \\
+F'(\overline{n+1}, \vec z) & \equiv H'(\num{n}, F'(\num{n}, \vec z), \vec z)
 \end{align*}
-olacak biçimde bir $F$ terimi bulmak yeterlidir. $G'$ ile $H'$'nin $g$ ile
-$h$'yi !!{lambda define} etmesi, $\vec z$ yerine $\num{\vec m}$ sayıları
-koyduğumuzda $F(\num{n+1},\num{\vec m})$'nin doğru yanıta normalleşeceği
-anlamına gelir.
+olacak biçimde~$F'$ ararız. $g$ ve~$h$ toplam olduğunda, $n$ üzerinde
+tümevarım, $\vec z$ yerine $\num{\vec m}$ sayıları konulunca
+$F'(\num{n},\num{\vec m})$ teriminin doğru yanıta normalleştiğini gösterir.
 
 Bunun içinse
 \begin{align*}
@@ -35,9 +34,9 @@ F(\num 0) & \equiv G \\
 F(\overline {n+1}) & \equiv H(\num{n},F(\num{n}))
 \intertext{koşullarını her $n$ doğal sayısı için sağlayan bir $F$ bulmak yeterlidir; burada}
 G & = \lambd[\vec z][G'(\vec z)] \text{ ve}\\
-H(u,v) & = \lambd[\vec z][H'(u,v(u,\vec z),\vec z)].
+H(u,v) & = \lambd[\vec z][H'(u,v(\vec z),\vec z)].
 \end{align*}
-Başka bir deyişle lambda oyunuyla ek $\vec z$ parametrelerini dert etmekten
+$F'(u,\vec z)=F(u)(\vec z)$ olarak tanımlayalım. Başka bir deyişle lambda oyunuyla ek $\vec z$ parametrelerini dert etmekten
 kaçınabiliriz; bunlar lambda gösteriminin içinde soğurulur.
 
 $F$ terimini tanımlamadan önce sıralı ikilileri işleyecek bir düzeneğe
@@ -77,7 +76,10 @@ gösterimleri kullanacağız.
 \end{lem}
 
 \begin{proof}
-Herhangi $G$ ve $H$ terimleri verildiğinde, her $n$ doğal sayısı için
+Ele alınan toplam bileşen fonksiyonlar için şu yineleyiciyi kurmak
+yeterlidir. Denklemleri her~$G$ ve~$H$ terimi için geçerlidir, fakat tek
+başlarına sıkı tanımsızlığı sağlamazlar: önceki değerini kullanmayan bir
+adım, tanımsız bir başlangıcı silebilir. Her doğal sayı~$n$ için
 \begin{align*}
 F(\num{0}) & \equiv G \\
 F(\num{n+1}) & \equiv H(\num{n}, F(\num{n}))
@@ -95,7 +97,7 @@ geçişi yapan bir $T$ lambda terimi tasarlayacağız.
 
 Ayrıntılar şöyledir. $T(u)$'yu
 \[
-T(u) = \tuple{S((u)_0), H((u)_0,(u)_1)}
+T(u) = \tuple{\fn{Succ}((u)_0), H((u)_0,(u)_1)}
 \]
 ile tanımlayın. Her $n$ sayısı için
 \[
@@ -126,7 +128,7 @@ F(\num{n+1}) & \red (\num{n+1}(T, \tuple{\num 0, G}))_1 \\
 & \equiv (\tuple{\num{n+1}, H(\num{n}, F(\num{n}))})_1 \\
 & \equiv H(\num{n}, F(\num{n})).
 \end{align*}
-Sondan bir önceki satırda tümevarım varsayımını kullandık. İlk koşul için
+Üçüncü satıra geçişte tümevarım varsayımını kullandık. İlk koşul için
 \begin{align*}
 \num{n+1} (T, \tuple{\num 0, G}) &
 \equiv T(\num{n} (T, \tuple{\num 0, G})) \\

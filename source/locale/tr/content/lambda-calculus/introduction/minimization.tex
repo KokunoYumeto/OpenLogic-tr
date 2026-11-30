@@ -18,6 +18,10 @@ ile tanımlansın. O zaman $g$ !!{lambda definable}.
 \end{lem}
 
 \begin{proof}
+Önce $f$'nin toplam olduğunu varsayalım; genel kısmi durum sonda
+kanıtlanacaktır. Varsa serbest değişkenlerini kapalı terimlerle değiştirip
+temsilcisini kapalı seçelim. Her sayısal girdi kapalı bir sayıya
+indirgendiğinden bu işlem gerekli bütün değerleri korur.
 Düşünce kabaca şöyledir. $x$ verildiğinde, $n$'den başlayarak bir $y$ arayan
 $h_x(n)$ fonksiyonunu tanımlamak için sabit nokta lambda terimi $Y$'yi
 kullanacağız; o zaman $g(x)$ yalnızca $h_x(0)$'dır. $h_x$ fonksiyonu bir
@@ -30,17 +34,17 @@ h_x(n+1) & \text{değilse.}
 \end{cases}
 \]
 
-Ayrıntılar şöyledir. $f$ ilkel özyinelemeli olduğundan bir $F$ terimi
+Ayrıntılar şöyledir. Varsayım gereği $f$, bir $F$ terimi
 tarafından !!{lambda defined}. Ayrıca $D(M,N,\bar{0})\red M$ ve
 $D(M,N,\bar{1})\red N$ olacak biçimde bir $D$ lambda terimimiz olduğunu
 anımsayın. Şimdilik $x$'i sabitleyerek $h_x$'i !!{lambda define} etmek için
 $x$'e bağlı, şu koşulu taşıyan bir $H$ terimi bulmak isteriz:
 \[
-H(\num{n}) \equiv D(\num{n}, H(S(\num{n})), F(x, \num{n})).
+H(\num{n}) \equiv D(\num{n}, H(\fn{Succ}(\num{n})), F(x, \num{n})).
 \]
-Bunu sabit nokta terimi $Y$ ile yapabiliriz. Önce $U$,
+\olref[fix]{sec} içindeki Turing sabit nokta terimi~$Y$'yi kullanalım; böylece $YU\red U(YU)$. Önce $U$,
 \[
-\lambd[h][\lambd[z][D(z,(h(Sz)),F(x,z))]]
+\lambd[h][\lambd[z][D(z,(h(\fn{Succ}(z))),F(x,z))]]
 \]
 terimi olsun, ardından $H$, $YU$ terimi olsun. $H$ içindeki tek serbest
 değişkenin $x$ olduğuna dikkat edin. $H$'nin yukarıdaki denklemi sağladığını
@@ -53,15 +57,46 @@ H = YU \equiv U(YU) = U(H).
 Özellikle her $n$ doğal sayısı için
 \begin{align*}
 H(\num{n}) & \equiv U(H, \num{n}) \\
-& \red D(\num{n}, H(S(\num{n})), F(x, \num{n})),
+& \red D(\num{n}, H(\fn{Succ}(\num{n})), F(x, \num{n})),
 \end{align*}
 istendiği gibi. Son satırda $x$ yerine $\num{m}$ koyarsanız, ifade
 $F(\num{m},\num{n})$, $\num{0}$'a indirgeniyorsa $\num{n}$'ye; başka
-herhangi bir sayıya indirgeniyorsa $H(S(\num{n}))$'ye indirgenir.
+herhangi bir sayıya indirgeniyorsa $H(\fn{Succ}(\num{n}))$'ye indirgenir.
 
-İspatı bitirmek için $G$, $\lambd[x][H(\num 0)]$ olsun. O zaman $G$, $g$'yi
-!!{lambda define}s; başka bir deyişle her $m$ için $G(\num m)$, $g(m)$
-tanımlıysa $\overline{g(m)}$'ye indirgenir, değilse normal biçimi yoktur.
+Toplam test durumunu tamamlamak için $G$, $\lambd[x][H(\num 0)]$ olsun.
+Arama ilk kez~$n$'de başarılı olursa sonlu sayıda açılım
+$G(\num m)\red\num n$ verir. Hiçbir aday başarılı olmazsa, en soldaki en
+dış redexi indirgeyen strateji sürekli sonraki testi hesaplayıp baş
+konumundaki özyinelemeli çağrıya döner; hiçbir normal biçime ulaşmaz.
+Burada normalleştirme teoremini kullanıyoruz: bu strateji, varsa bir
+$\beta$-normal biçime ulaşır.\footnote{İspat için bkz. Andrew D. Ker,
+\emph{Lambda Calculus and Types} (2009), Teorem 3.2.3, ss.~35--36.}
+Dolayısıyla başarısız aramanın normal biçimi yoktur. Yalnızca herhangi bir
+sonsuz indirgeme dizisi sergilemek yeterli olmazdı.
+
+Artık keyfî kısmi bileşim altında kapalılığı kullanmadan
+\olref[lrp]{thm:computable-lambda} ispatını tamamlayabiliriz. $r$ ve~$u$,
+ispat taslağındaki toplam ilkel özyinelemeli fonksiyonlar, $R$ ve~$U_0$
+onları temsil eden kapalı terimler olsun. Taze değişkenlerle
+\[
+ Q=\lambd[h][\lambd[n][\lambd[\vec x][
+ D(U_0(n),h(\fn{Succ}(n),\vec x),R(\vec x,n))]]],
+ \qquad L=YQ
+\]
+olarak tanımlayalım. O zaman $\lambd[\vec x][L(\num 0,\vec x)]$,
+$f$'yi temsil eder. İlk başarılı test~$n$ ise arama, $u(n)$ sayısına
+indirgenen $U_0(\num n)$ terimini seçer. Hiçbir test başarılı olmazsa
+aynı en soldaki en dış indirgeme argümanı normal biçim olmadığını gösterir.
+Kod çözücü başarılı dalın içindedir; bu yüzden başarısız aramayı silemez.
+
+Son olarak, keyfî kısmi lambda-tanımlanabilir bileşen fonksiyonlar
+\olref[cmp]{thm:lambda-computable} gereği kısmi hesaplanabilirdir.
+Sıkı bileşim, dış fonksiyonu uygulamadan önce bütün iç değerleri hesaplar;
+sıkı ilkel özyineleme, başlangıç değerini ve önceki bütün değerleri
+hesaplar; sıkı minimizasyon adayları sırayla sınar ve gerekli bir test
+tanımsızsa tanımsızdır. Bunlar kısmi hesaplanabilir yordamlardır; dolayısıyla
+az önce tamamlanan teorem bunlar için lambda temsilcileri verir. Böylece
+üç kapalılık önermesinin genel kısmi sürümleri kanıtlanmış olur.
 \end{proof}
 
 \end{document}

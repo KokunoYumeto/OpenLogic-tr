@@ -19,7 +19,8 @@ içeren bir $\pi'$ !!a{proof}{}ı bulunduğunu söyler. (Bir $!A$ !!^a{formula}{
 \[
 \mathsf{Q}_1x_1\dots\mathsf{Q}_nx_n\,!B(x_1,\dots,x_n)
 \]
-biçimindeyse ve her $\mathsf{Q}_i$, $\lforall$ ya da~$\lexists$ ise
+biçimindeyse, her $\mathsf{Q}_i$, $\lforall$ ya da~$\lexists$ ise ve
+$!B$ niceleyicisizse
 \emph{önekli} (ya da \emph{önek biçiminde})dir.) Orta sekant teoreminin
 önemli bir sonucu da Herbrand teoremidir. Genel durumu betimlemek biraz
 güçtür; fakat çok genel olarak şu biçimi alır: birinci dereceden mantığın her
@@ -45,10 +46,13 @@ $\lexists[x][!B(x)]$ !!{formula}{}ü için bir Herbrand ayrışımının var old
 göstermektir. Tersi, yani $\lexists[x][!B(x)]$ bir Herbrand ayrışımına sahipse
 ispatlanabilir olduğu kolaydır. Gerçekten Herbrand ayrışımı
 $\lexists[x][!B(x)]$'i gerektirir. Örneğin $n=2$ durumu için~\Log{G3c}'de bir
-!!a{proof} şöyledir:
+!!a{proof} şöyledir; üstteki iki alt-ispat için
+\olref[seq][ex]{prop:G3c-axioms} kullanılır:
 \[
-\Axiom$!B(t_1) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
-\Axiom$!B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
+\AxiomC{}
+\Deduce$!B(t_1) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
+\AxiomC{}
+\Deduce$!B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$!B(t_1) \lor !B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
 \RightLabel{\RightR{\lexists}}
@@ -71,7 +75,7 @@ $\RightR{\lexists}$ çıkarımlarının sonda bulunduğu durumu ele alın:
 \Deduce$ \fCenter \lexists[x][!B(x)]$
 \DisplayProof
 \]
-Bunlar $\pi$ içinde $\lexists[x][!B(x)]$'in etkin olduğu bütün
+Bunlar $\pi$ içinde $\lexists[x][!B(x)]$'in ana formül olduğu bütün
 $\RightR{\lexists}$ çıkarımlarıysa $\pi_1$ içinde başka niceleyici çıkarımı
 yoktur. Çünkü $!B(x)$ başka niceleyici içermez ve son sekantın solunda hiçbir
 !!{formula} bulunmaz. Başka bir deyişle $ \fCenter \lexists[x][!B(x)],
@@ -148,7 +152,7 @@ geçmez. Şimdi şu $\pi_1'$ ispatını ele alın:
 \RightLabel{$\pi_2'$}
 \Deduce$\Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c), !B$
 \AxiomC{}
-\RightLabel{$\pi_3$}
+\RightLabel{$\pi_3'$}
 \Deduce$!C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c)$
 \RightLabel{\LeftR{\lif}}
 \BinaryInf$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c)$
@@ -156,8 +160,9 @@ geçmez. Şimdi şu $\pi_1'$ ispatını ele alın:
 \UnaryInf$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], \lforall[x][!A(x)]$
 \DisplayProof
 \]
-burada $\pi_2'$, $\pi_2$'nin sağına $!A(c)$ ile zayıflatma uygulanarak elde
-edilmiştir. (Bu, hiçbir çıkarım, özellikle dereceyi etkileyebilecek bir
+burada $\pi_2'$, $\pi_2$'nin sağına $!A(c)$ ile zayıflatma uygulanarak,
+$\pi_3'$ ise $\pi_3$'ün sağına $\lforall[x][!A(x)]$ ile zayıflatma
+uygulanarak elde edilmiştir. (Bu, hiçbir çıkarım, özellikle dereceyi etkileyebilecek bir
 niceleyici çıkarımı eklemez. $!A(c)$ içindeki hiçbir sabit $\pi_2$'de
 özdeğişken olarak kullanılmadığından $\pi_2$'deki herhangi bir özdeğişken
 koşulunu da bozmaz.) $c$, $!B \lif !C$ içinde geçmediğinden
@@ -167,11 +172,11 @@ $!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)]$ sekantının bir
 $\pi_1''$ !!a{proof}{}ını elde etmek için büzülmenin kabul edilebilirliğine
 başvururuz. $\lforall[x][!A(x)]$ için $\RightR{\Contraction}$'ın kabul
 edilebilirliğinin ispatı ve bu ispatta kullanılan $\RightR{\lforall}$'ın
-tersinirliğinin ispatı hiçbir çıkarımın derecesini değiştirmemiştir: en fazla
+tersinirliğinin ispatı hiçbir çıkarımın derecesini artırmamıştır: en fazla
 bazı çıkarımları silmiştir. Dolayısıyla $\pi_1''$ içinde $\pi_1$'dekinden daha
 fazla niceleyici çıkarımı yoktur ve $\pi_1''$ içindeki her niceleyici
-çıkarımının altında, $\pi_1$'de ona karşılık gelen çıkarımın altındakiyle aynı
-sayıda önermesel çıkarım vardır---son $\RightR{\lforall}$ dışında: $\pi$
+çıkarımının altında, $\pi_1$'de ona karşılık gelen çıkarımın altındakinden
+daha fazla önermesel çıkarım yoktur---son $\RightR{\lforall}$ dışında: $\pi$
 içinde altında bir $\LeftR{\lif}$ vardı; bunu $\pi_1''$ içinde onun üstüne
 taşıdık. $\pi$ içindeki $\pi_1$'i $\pi_1''$ ile değiştirin. Ortaya çıkan
 !!{proof}{}ın derecesi daha düşüktür; çünkü en azından $\RightR{\lforall}$

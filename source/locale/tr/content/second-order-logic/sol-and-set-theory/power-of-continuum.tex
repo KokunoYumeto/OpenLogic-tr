@@ -1,5 +1,5 @@
 % Part: second-order-logic
-% Chapter: sol-and-sets
+% Chapter: sol-and-set-theory
 % Section: power-of-continuum
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -26,8 +26,8 @@ gerektirirdi. Sorun $P(Y)$ ifadesindedir: bu, ikinci dereceden mantığın
 argümanları yalnızca terimler olabilir.
 
 Bununla birlikte tanım kümesi yeterince büyükse, kümelerden oluşan kümeler
-üzerinde nicelemeyi \emph{benzetebiliriz}. Düşünce, iki konumlu $R$
-bağıntılarının bazı !!{element}s{}ı (bunlar !!{domain} içindedir) başka
+üzerinde nicelemeyi \emph{benzetebiliriz}. Düşünce, iki konumlu bir $R$
+bağıntısının bazı !!{element}s{}ı (bunlar !!{domain} içindedir) başka
 !!{element}s ile (onlar da !!{domain} içindedir) ilişkilendirmesi olgusundan
 yararlanmaktır. Böyle bir $R$ verildiğinde bir $x$'in $R$-bağıntılı olduğu
 bütün !!{element}s{}ı toplayabiliriz:
@@ -62,7 +62,7 @@ $s(x)$'in $s(Z)$'yi $s(R)$ ile kodladığını ifade eder. Şu
   \fn{Pow}(Y, R, X) \ident \\
   \lforall[Z][(Z \subseteq X \lif \lexists[x][(Y(x) \land
     \fn{Codes}(x, R, Z))])] \land {} \\ \lforall[x][(Y(x) \lif
-  \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)]])
+  \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)])]
 \end{multline*}
 $s(Y)$'nin $s(X)$'in kuvvet kümesini $s(R)$ ile kodladığını, yani $s(Y)$'nin
 elemanlarının $s(X)$'in tam olarak bütün alt kümelerini $s(R)$ ile
@@ -94,7 +94,7 @@ büyüktür. $\Pow{\Nat}$'ın büyüklüğüne ``kontinuumun kuvveti'' denir; ç
 bu, gerçel sayı doğrusu $\Real$ üzerindeki noktaların büyüklüğüyle aynıdır.
 !!{domain}, !!a{denumerable} kümenin kuvvet kümesini kodlayacak kadar
 büyükse, bir kümenin kontinuum büyüklüğünde olduğunu, $\aleph_0$
-büyüklüğündeki bir $X$ kümesinin kuvvet kümesini kodlayan herhangi bir $Y$
+büyüklüğündeki bir $X$ kümesinin her alt kümesini tam bir kez kodlayan herhangi bir $Y$
 kümesiyle eş güçlü olduğunu söyleyerek ifade edebiliriz. (Tanım kümesi yeterince
 büyük değilse, yani $\Real$ ile eş güçlü hiçbir alt küme içermiyorsa,
 $\Pow{X}$'i kodlayan bir bağıntı da olamaz.)
@@ -107,7 +107,7 @@ $\cardle{\Real}{\Domain{M}}$ ise şu !!{formula}
 \lexists[X][\lexists[R][((\fn{Aleph}_0(X) \land
       \fn{Pow}(Y, R, X)) \land \\ 
       \lforall[x][\lforall[y][((Y(x) \land {} 
-      Y(y) \land \lforall[z][R(x,z) \liff R(y,z)]) \lif \eq[x][y])]])]]
+      Y(y) \land \lforall[z][(R(x,z) \liff R(y,z))]) \lif \eq[x][y])]])]]
 \end{multline*}
 $\cardeq{s(Y)}{\Real}$ olduğunu ifade eder.
 \end{prop}
@@ -125,8 +125,8 @@ $\cardeq{s(Y)}{\Real}$ olduğunu ifade eder.
 \begin{prop}
 $\cardeq{\Domain{M}}{\Real}$ ancak ve ancak
 \begin{multline*}
-  \Sat{M}{\lexists[X][\lexists[Y][\lexists[R][(\fn{Aleph}_0(X) \land \fn{Pow}(Y, R, X) \land \\
-          \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land {} \\\\lforall[y][(Y(y) \lif \lexists[x][\eq[y][u(x)]])])])]]]}.
+  \Sat{M}{\lexists[Y][(\fn{Cont}(Y) \land {} \\
+          \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land \lforall[x][Y(u(x))])])]}.
         \end{multline*}
   \end{prop}
 

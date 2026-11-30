@@ -13,6 +13,8 @@
 \begin{ex}
 $(\lforall[x][!A(x)] \land \lforall[y][!B(y)]) \lif
 \lforall[x][(!A(x) \land !B(x))]$ ifadesi için bir !!a{derivation} verelim.
+$!A(x)$ ve $!B(y)$'nin olası tek serbest değişkenlerinin sırasıyla $x$ ve $y$
+olduğunu varsayın ve iki matriste de geçmeyen bir $a$ seçin.
 
 Önce,
 \begin{align*}
@@ -27,7 +29,7 @@ $(\lforall[x][!A(x)] \land \lforall[y][!B(y)]) \lif
     \lforall[y][!B(y)] & \lif !B(a)\\
     \intertext{ifadeleri sırasıyla \olref[prp]{ax:land2} ile \olref[qua]{ax:q1}'in örnekleri olduğundan,}
     (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif !B(a)\\
-    \intertext{ifadesi \olref[pro]{prop:chain} ile türetilebilir. \olref[prp]{ax:land3}'ün uygun bir örneğini ve \MP'nin iki uygulamasını kullanarak}
+    \intertext{ifadesi \olref[pro]{prop:chain} ile türetilebilir. \olref[prp]{ax:land3} ve \olref[pro]{prop:chain} ile yukarıdaki ilk koşullu ifade, aynı öncülden $!B(a) \lif (!A(a) \land !B(a))$ sonucuna bir koşullu ifade verir. \olref[prp]{ax:lif2}'nin uygun örneği ve ardından iki \MP{} uygulaması bunu ikinci koşullu ifadeyle birleştirir ve}
     (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif (!A(a) \land !B(a))\\
     \intertext{ifadesinin türetilebilir olduğunu görürüz. Şimdi \QR{} uygulayarak}
 (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif \lforall[x][(!A(x) \land !B(x))]

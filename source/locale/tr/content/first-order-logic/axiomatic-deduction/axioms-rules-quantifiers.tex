@@ -20,12 +20,16 @@ aşağıdakilerin bütün örnekleridir:
 \end{defn}
 
 \begin{defn}[Niceleyici kuralları]
+Burada $a$ bir sabittir ve $\Gamma$, türetilebilirliğe tanıklık etmek üzere
+seçilen sonlu öncüller kümesidir.
+\begin{enumerate}
 \item $!B \lif !A(a)$, !!{derivation} içinde daha önce geçiyorsa ve $a$,
   $\Gamma$, $!B$ ya da~$!A(x)$ içinde geçmiyorsa $!B \lif
   \lforall[x][!A(x)]$ doğru bir çıkarım adımıdır.
 \item $!A(a) \lif !B$, !!{derivation} içinde daha önce geçiyorsa ve $a$,
   $\Gamma$, $!B$ ya da~$!A(x)$ içinde geçmiyorsa $\lexists[x][!A(x)] \lif
   !B$ doğru bir çıkarım adımıdır.
+\end{enumerate}
 \end{defn}
 
 Bu iki kuraldan herhangi birini ``\QR'' ile kısaltacağız.

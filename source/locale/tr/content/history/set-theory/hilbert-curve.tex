@@ -95,30 +95,66 @@ son olarak karenin sınırına bağlanır (!!{colorC} çizgilerle).
 	\end{scope}
 	\end{tikzpicture}
 \end{center}
-Böylece $h_{n+1}$'i $h_n$'den tanımlamanın genel örüntüsünü görürüz.
-Nihayet $h$ eğrisinin \emph{kendisini}, birbirini izleyen $h_1$, $h_2$,
-\dots\@ fonksiyonlarının noktasal limitini ele alarak tanımlarız. Yani her
-$x \in \unitline$ için:
+Parametrelemeyi kesinleştirelim. $4^n$ kapalı ızgara gözünü resimde
+ziyaret edilme sırasına göre $C_{n,0},\ldots,C_{n,4^n-1}$ diye numaralandırın.
+Bu sıra özyinelemeyle tanımlanabilir: $0$. düzeyde birim kareyle başlayın
+ve her düzeyde önceki sıralı listenin şu eşlemeler altındaki dört görüntüsünü
+bu sırayla art arda ekleyin:
 \begin{align*}
-	h(x) &= \lim_{n \rightarrow \infty} h_n(x)
-\end{align*} 
+ S_0(u,v)&=(v/2,u/2), & S_1(u,v)&=(u/2,(v+1)/2),\\
+ S_2(u,v)&=((u+1)/2,(v+1)/2), & S_3(u,v)&=(1-v/2,(1-u)/2).
+\end{align*}
+Böylece her gözün dört alt gözü art arda gelir ve ardışık gözler bir kenarı
+paylaşır.
+
+$C_{n,j}$ gözüne $I_{n,j}=[j/4^n,(j+1)/4^n]$ kapalı parametre aralığını
+atayın ve $h_n((j+1/2)/4^n)$ değerini o gözün merkezi olarak belirleyin.
+$0$ parametresinde, $n$ tekse $(2^{-(n+1)},0)$, çiftse $(0,2^{-(n+1)})$
+kullanın; $1$ parametresinde bunun karenin düşey orta doğrusuna göre
+yansımasını kullanın. Bunlar resimdeki iki !!{colorC} doğru parçasının dış
+uçlarıdır. Art arda belirlenen bu değerler arasında doğrusal interpolasyon
+yapın. Bu seçimler, izleri tam olarak resimdekiler olan sürekli çokgensel
+$h_n$ eşlemelerini tanımlar.
+
+Her $m\geq n$ için $h_m(I_{n,j})\subseteq C_{n,j}$ olur. Gerçekten de bu
+aralığa ait daha ince gözlerin bütün merkezleri $C_{n,j}$ içindedir.
+Sonraki aralıkla ortak bir uçta, ardışık ince gözlerin merkezlerini
+birleştiren doğru parçası ortak kenarı orta noktasında keser; bu nokta
+$C_{n,j}$'nin sınırındadır. $0$ ve $1$'de !!{colorC} uçlar ilk ve son gözün
+içindedir. Kapalı gözlerin dışbükeyliği, ileri sürülen kapsamayı verir.
+Bu, göz sınırlarındaki parametreleri de ele alır.
+
+Dolayısıyla bütün $x\in\unitline$ ve $m\geq n$ için
+\[
+ \|h_m(x)-h_n(x)\|\leq\sqrt{2}\,2^{-n}.
+\]
+Dizi düzgün bir Cauchy dizisidir; bu nedenle $\Real^2$'nin tamlığı
+$h(x)=\lim_n h_n(x)$ limitini verir ve
+$\sup_x\|h(x)-h_n(x)\|\leq\sqrt{2}\,2^{-n}$ olur.
+Böylece limit vardır ve yakınsama düzgündür.
+
 Şimdi bu eğrinin uzayı doldurduğunu gösterelim. $h_n$ eğrisini çizerken
 $2^n \times 2^n$'lik bir ızgarayı $\unitsquare$ üzerine yerleştiririz.
 Pisagor Teoremi gereği her ızgara gözünün köşegeni şu uzunluktadır:
 \[
 \sqrt{\left(\nicefrac{1}{2^{n}}\right)^2+\left(\nicefrac{1}{2^{n}}\right)^2} = 2^{(\frac{1}{2}-n)}
 \]
-ve $h_n$'nin her ızgara gözünden geçtiği açıktır. Öyleyse $\unitsquare$
-içindeki her nokta, \emph{en çok} $2^{(\frac{1}{2}-n)}$ uzaklıkta bulunan
-$h_n$ üzerindeki bir noktaya sahiptir. Şimdi, $h$ fonksiyonu $h_1$, $h_2$, $h_3$,
-\dots\@ fonksiyonlarının limiti olarak tanımlanmıştır. Buna göre herhangi bir
-noktanın $h$'ye en büyük uzaklığı şöyledir:
+ve $h_n$ her ızgara gözünün merkezinden geçer.
+Bir $p\in\unitsquare$ hedef noktası için onu içeren bir göz seçin ve
+$x_n$, bu gözün merkezinin parametresi olsun. O zaman
+$\|h_n(x_n)-p\|\leq\sqrt{2}\,2^{-n}$ olur.
+Aşağıdaki süreklilik argümanı $h$'nin sürekli olduğunu gösterir.
+$\unitline$'ın tıkızlığı gereği bir $x_{n_k}$ alt dizisi bir
+$x\in\unitline$ noktasına yakınsar. Dolayısıyla
 \[
-\lim_{n \rightarrow \infty} 2^{(\frac{1}{2}-n)} = 0.
+ \|h(x)-p\|\leq
+ \|h(x)-h(x_{n_k})\|+
+ \|h(x_{n_k})-h_{n_k}(x_{n_k})\|+
+ \|h_{n_k}(x_{n_k})-p\|\longrightarrow0.
 \]
-Yani $\unitsquare$ içindeki her nokta $0$ uzaklıkla~$h$ üzerindedir. Başka bir
-deyişle $\unitsquare$'in her noktası eğrinin \emph{üzerindedir}. Demek ki $h$
-uzayı doldurur!{}
+İlk terim süreklilikten, diğer ikisi ise düzgün yakınsama ve ızgara
+sınırlarından dolayı sıfıra gider. Öyleyse $h(x)=p$ olur; karenin her
+noktasının bir ön görüntüsü vardır: $h$ uzayı doldurur.
 
 Geriye $h$'nin gerçekten bir \emph{eğri} olduğunu göstermek kalır. Bunu
 göstermek için kavramı tanımlamalıyız. Modern tanım, Jordan'ın 1887'de verdiği
@@ -129,37 +165,28 @@ tanıma dayanır:
 Bir eğri, $\unitline$'dan $\Real^2$'ye sürekli bir eşlemedir.
 \end{defn}
 
-Bu oldukça sezgiseldir: bir eğri, sezgisel olarak, standart bir doğru
-parçasını $\Real^2$ düzlemine götüren ``pürüzsüz'' bir eşlemedir. $h$
-fonksiyonumuz gerçekten $\unitline$'dan $\Real^2$'ye bir eşlemedir. Öyleyse
-yalnızca $h$'nin sürekli olduğunu göstermemiz gerekir. Sürekliliği
-\olref[limits]{sec}'te $\epsilon$/$\delta$ gösterimini kullanarak tanımladık.
-Gündelik dille şunu ortaya koymak istiyoruz: \emph{Bir $p$ noktasını
-$\unitsquare$ içinde, istenen herhangi bir $\epsilon$ kesinlik düzeyiyle
-belirtirseniz $\unitline$'ın öyle bir açık parçasını bulabiliriz ki bu açık
-parçadaki herhangi bir $x$ verildiğinde $h(x)$, $\epsilon$'dan daha kısa bir
-uzaklıkla $p$'ye yakın olsun.
-}
+Bu oldukça sezgiseldir: bir eğri, birim aralıktan $\Real^2$ düzlemine
+giden sürekli bir eşlemedir. $h$ fonksiyonumuz gerçekten $\unitline$'dan
+$\Real^2$'ye bir eşlemedir. Öyleyse yalnızca $h$'nin sürekli olduğunu
+göstermemiz gerekir. Sürekliliği \olref[limits]{sec}'te
+$\epsilon$/$\delta$ gösterimini kullanarak tanımladık. Gündelik dille,
+herhangi bir $x_0\in\unitline$ sabitleyip $p=h(x_0)$ koyun.
+Her $\epsilon>0$ için öyle bir $\delta>0$ bulmalıyız ki
+$|x-x_0|<\delta$ olan her $x\in\unitline$, $\|h(x)-p\|<\epsilon$
+koşulunu sağlasın.
 
-Öyleyse $p$ ile $\epsilon$'u belirttiğinizi varsayalım. Bu aslında merkezi
-$p$, yarıçapı $\epsilon$ olan bir çemberi $\unitsquare$ üzerine çizmektir.
-(Çember $\unitsquare$'in kenarından taşabilir, ama bunun önemi yoktur.) Şimdi
-$h_n$ fonksiyonunu betimlerken $2^n \times 2^n$'lik bir ızgarayı
-$\unitsquare$ üzerine çizdiğimizi anımsayın. $\epsilon$ ne kadar küçük olursa
-olsun, öyle bir $n$ vardır ki $2^n \times 2^n$ ızgaranın $\unitsquare$
-üzerindeki tek bir gözü, merkezi $p$ ve yarıçapı $\epsilon$ olan çemberin
-bütünüyle içinde kalır.
-
-O $n$'yi alın ve $I$, $\unitline$'ın $h_n$ tarafından bütünüyle ilgili ızgara
-gözünün içine eşlenen en büyük açık parçası olsun. ($I$'nın var olduğu
-açıktır; çünkü $h_n$'nin $2^n\times 2^n$ ızgaradaki her gözden geçtiğini daha
-önce belirtmiştik.) Şimdi $x \in I$ olduğunda $h(x)$ noktasının aynı ızgara
-gözünde kaldığını göstermek yeterlidir. \emph{Bunu} göstermek için de herhangi bir
-$h_m(x)$'in aynı ızgara gözünde bulunduğunu, herhangi bir $m > n$ için
-göstermek yeterlidir. Ama bu açıktır. $h_m$'de ne olduğunu $m > n$ için ele
-alırsak birim aralığın
-tam olarak ``aynı parçasının'' aynı ızgara gözü içine eşlendiğini görürüz;
-yalnızca onu o bölgeye gittikçe daha uzatılmış ve kıvrımlı bir biçimde
-eşleriz.
+$\sqrt{2}\,2^{-n}<\epsilon/3$ olacak kadar büyük bir $n$ seçin.
+Çokgensel $h_n$ eşlemesi sürekli olduğundan, $|x-x_0|<\delta$ iken
+$\|h_n(x)-h_n(x_0)\|<\epsilon/3$ olacak biçimde $\delta>0$ seçin.
+Düzgün sınır şimdi şunu verir:
+\[
+ \|h(x)-h(x_0)\|
+ \leq\|h(x)-h_n(x)\|+\|h_n(x)-h_n(x_0)\|
+       +\|h_n(x_0)-h(x_0)\|<\epsilon.
+\]
+Komşuluk $\unitline$'a göredir; dolayısıyla aynı ispat $x_0=0$ ve
+$x_0=1$ durumlarını da kapsar. Geometrik olarak, iki düzgün hata küçük
+ızgara gözlerinden gelir; tek bir çokgensel yaklaşımın sürekliliği ise
+ortadaki hatayı denetler. Böylece $h$ sürekli bir eğridir.
 
 \end{document}

@@ -57,7 +57,7 @@ kullanılmış olduğu her $n$ için ayrıca \iftag{prvBox}
 \end{explain}
 
 \begin{prop}\ollabel{prop:complete-tableau}
-  Her sonlu $\Gamma$, her dalı tam olan !!a{tableau}{}ya sahiptir.
+  Her sonlu $\Gamma$, her dalı kapalı ya da tam olan !!a{tableau}{}ya sahiptir.
 \end{prop}
 
 \begin{proof}
@@ -69,8 +69,13 @@ kullanılmış olduğu her $n$ için ayrıca \iftag{prvBox}
   ucunda, kalan bütün önekli !!{formula}s için kuralı uygulayın. Önekli
   !!{formula}s{}in sayısı ve dalda kullanılan öneklerin sayısı sonlu olduğundan,
   bu yordam sonunda özgün dalı genişleten (belki birçok) dal verir. Yordamı
-  bunların her birine uygulayıp yineleyin. Kuruluş gereğince her dal tamdır.
+  bunların her birine uygulayıp yineleyin. Kuruluş gereğince açık kalan her dal tamdır.
 \end{proof}
+
+\olref[rul]{sec} bölümündeki gibi bütün başlangıç varsayımlarının öneki
+$1$'dir. Bu varsayımların gelişigüzel bir $\Gamma$ kümesi için kapalı
+tablo, $\Gamma$'nın sonlu bir alt kümesinden elde edilen kapalı sonlu
+tablo demektir; yenilik koşulu, gerçekten bulunan sonlu dal üzerinde sınanır.
 
 \begin{thm}[Tamlık]
   \ollabel{thm:tableau-completeness}
@@ -78,9 +83,10 @@ kullanılmış olduğu her $n$ için ayrıca \iftag{prvBox}
 \end{thm}
 
 \begin{proof}
-Önerme gereğince $\Gamma$, her dalı tam olan !!a{tableau}{}ya sahiptir. Kapalı
-bir !!{tableau}{}ya sahip olmadığından, en az bir dalı açık ve tam olan
-!!a{tableau}{}ya sahiptir. $\Delta$ daldaki önekli !!{formula}s kümesi,
+Önce $\Gamma$ sonlu olsun. Boşsa, boş önek yorumuyla birlikte herhangi
+bir tek dünyalı model onu sağlar. Değilse, önerme gereğince $\Gamma$,
+her dalı kapalı ya da tam olan !!a{tableau}{}ya sahiptir. Kapalı bir
+!!{tableau}{}ya sahip olmadığından en az bir dal açık ve tamdır. $\Delta$ daldaki önekli !!{formula}s kümesi,
 $P(\Delta)$ da onda geçen önekler kümesi olsun.
 
 Dünyaları $\Delta$'da geçen önekler olan
@@ -192,6 +198,16 @@ ise $\mSat/{M(\Delta)}{!A}[\sigma]$ olduğunu gösterelim.
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
 \end{enumerate}
 $\Gamma \subseteq \Delta$ olduğundan $\mSat{M(\Delta)}{\Gamma}$.
+
+Gelişigüzel $\Gamma$ için her sonlu alt küme, sonlu durum gereğince
+sağlanabilirdir. Doğru işaretli her başlangıç formülünü kendi formülüyle,
+yanlış işaretli olanı da değillemesiyle değiştirelim. Ortaya çıkan sıradan
+teori, sağlamlık ve türetilebilirliğin sonlu öncüllü tanımı gereğince
+$\Log{K}$-tutarlıdır. \olref[com][lin]{thm:lindenbaum} ve
+\olref[com][tru]{prop:truthlemma} gereğince bir kanonik dünyada sağlanır;
+ortak başlangıç öneki $1$'i bu dünya olarak yorumlamak bütün $\Gamma$'yı
+sağlar.
+
 \end{proof}
 
 \begin{prob}

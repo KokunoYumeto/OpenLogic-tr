@@ -84,12 +84,13 @@ $t_{i+1}$, \dots,~$t_n$ terimleri için geçerlidir.
 
 \begin{defn}
 $\Gamma^*$, bir~$\Lang L$ dilindeki tutarlı ve !!{complete} bir küme;
-$t$ kapalı bir terim ve $\approx$ önceki tanımdaki gibi olsun. O zaman:
+$t$ kapalı bir terim ve $\approx$ önceki tanımdaki gibi olsun. $T_0$,
+$\Lang L$ dilinin kapalı terimler kümesi olsun. O zaman:
 \[
-\equivrep{t}{\approx} = \Setabs{t'}{t'\in \Trm[L], t \approx t'}
+\equivrep{t}{\approx} = \Setabs{t'}{t'\in T_0, t \approx t'}
 \]
 ve
-$\equivclass{\Trm[L]}{\approx}=\Setabs{\equivrep{t}{\approx}}{t\in\Trm[L]}$.
+$\equivclass{T_0}{\approx}=\Setabs{\equivrep{t}{\approx}}{t\in T_0}$.
 \end{defn}
 
 \begin{defn}
@@ -98,7 +99,7 @@ $\Struct M=\Struct M(\Gamma^*)$,~\olref[mod]{defn:termmodel}
 tanımındaki~$\Gamma^*$ için terim modeli olsun. O zaman
 $\Struct{\equivclass{M}{\approx}}$ aşağıdaki !!{structure} ifadesidir:
 \begin{enumerate}
-\item $\Domain{\equivclass{M}{\approx}}=\equivclass{\Trm[L]}{\approx}$.
+\item $\Domain{\equivclass{M}{\approx}}=\equivclass{T_0}{\approx}$.
 \item $\Assign{c}{\equivclass{M}{\approx}}=\equivrep{c}{\approx}$.
 \item $\Assign{f}{\equivclass{M}{\approx}}(\equivrep{t_1}{\approx},\dots,
   \equivrep{t_n}{\approx})=\equivrep{\Atom{f}{t_1,\dots,t_n}}{\approx}$.
@@ -110,7 +111,7 @@ $\Struct{\equivclass{M}{\approx}}$ aşağıdaki !!{structure} ifadesidir:
 \end{defn}
 
 \begin{explain}
-$\equivclass{\Trm[L]}{\approx}$ kümesinin elemanları için
+$\equivclass{T_0}{\approx}$ kümesinin elemanları için
 $\Assign{f}{\equivclass{M}{\approx}}$ ve
 $\Assign{R}{\equivclass{M}{\approx}}$ ifadelerini, bu elemanlardan
 $\equivrep{t}{\approx}$ diye söz ederek; yani

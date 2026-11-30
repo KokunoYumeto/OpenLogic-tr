@@ -22,14 +22,14 @@ Fakat dikkat çekici olgu, \emph{!!{nonenumerable}} kümelerin, yani
 !!{enumerable} olmayan kümelerin varlığıdır
 (bkz. \olref[sfr][siz][enm-alt]{defn:enumerable}).
 
-Bu şaşırtıcı olabilir. Sonuçta $A$'nın !!{nonenumerable} olduğunu söylemek,
+Bu şaşırtıcı olabilir. Sonuçta sonsuz bir $A$ kümesinin !!{nonenumerable} olduğunu söylemek,
 bir !!{bijection} $f\colon\Nat\to A$'nın \emph{bulunmadığını}; yani
 $\Nat$'ın sonsuz sayıdaki !!{element}{}ını $A$'ya eşleyen hiçbir fonksiyonun
 $A$'nın tamamını tüketmediğini söylemektir. Dolayısıyla $A$
 !!{nonenumerable} ise $A$'nın doğal sayılardan ``daha çok'' !!{element}{}ı
 vardır.
 
-Bir kümenin !!{nonenumerable} olduğunu ispatlamak için uygun bir
+Sonsuz bir kümenin !!{nonenumerable} olduğunu ispatlamak için uygun bir
 !!{bijection}{}un var olamayacağını göstermelisiniz. Bunu yapmanın en iyi yolu,
 $A$'nın !!{element}s{}ını numaralandırmaya yönelik her girişimin en az bir
 !!{element}{}ı dışarıda bırakması gerektiğini göstermektir; bu da hiçbir
@@ -42,12 +42,12 @@ biçiminde bir liste verildiğinde, kuruluşu gereği bu listede bulunamayacak b
 Fakat bütün bunlar en iyi bir örnekle anlaşılır. İlk örneğimiz, bütün sonsuz
 $0$ ve $1$ dizgilerinin kümesi $\Bin^\omega$'dır. (`$\Bin$', ikili anlamına
 gelir ve onu yalnızca iki elemanlı $\{0,1\}$ kümesi olarak düşünebiliriz.)
-\oliflabeldef{sfr:card-arithmetic:card-opps:sec}{\footnote{Daha kesin olarak
+\oliflabeldef{sth:card-arithmetic:opps:sec}{\footnote{Daha kesin olarak
 $\Bin^\omega$'nın bütün $0$ ve $1$ $\omega$-dizilerinden oluşan, yani
 $\funfromto{\omega}{\{0,1\}}$ ile gösterilen küme olduğunu belirtmeliyiz. Fakat
-bunun anlamı ancak \olref[sfr][card-arithmetic][card-opps]{sec}'te açıklığa
-kavuşacaktır.}{} Şimdilik bu biraz gevşek ifade kafa karışıklığına neden
-olmamalıdır.}
+bunun anlamı ancak \olref[sth][card-arithmetic][opps]{sec}'te açıklığa
+kavuşacaktır. Şimdilik bu biraz gevşek ifade kafa karışıklığına neden
+olmamalıdır.}}{}
 \end{explain}
 
 \begin{thm}
@@ -56,6 +56,8 @@ $\Bin^\omega$ !!{nonenumerable}{}dır.
 \end{thm}
 
 \begin{proof}
+$\Bin^\omega$ sonsuzdur: yalnızca bir tane $1$ içeren ve bu $1$'in konumu
+farklı olan dizgiler birbirinden farklıdır.
 $\Bin^\omega$'nın !!{element}s{}ından oluşan herhangi bir sonsuz listeyi düşünün.
 Her $s_n$'nin sonsuz bir $0$ ve $1$ dizgisi olduğu $s_0$, $s_1$, $s_2$,
 \dots{} listemiz olsun. $s_n(m)$, bu listedeki $n$'inci dizginin $m$'inci
@@ -131,10 +133,10 @@ ilk dört kümenin $\{0,1,2,\dots\}$, $\{1,3,5,\dots\}$, $\{0,1,4\}$ ve
 $\{2,3,4,\dots\}$ olduğunu varsayın; o zaman dizimiz şöyle başlar:
 \[
 \begin{array}{r@{}rrrrrrr}
-  N_0 = \{ & \mathbf{0}, & 1, & 2, & & & & \dots\}\\
+  N_0 = \{ & \mathbf{0}, & 1, & 2, & 3, & 4, & 5, & \dots\}\\
   N_1 = \{ &  & \mathbf{1}, &  & 3, &  & 5, & \dots\}\\
   N_2 = \{ & 0, & 1, &  &  & 4\phantom{,} &  & \}\\
-  N_3 = \{ &  &  & 2, & \mathbf{3}, & 4, & & \dots\}\\
+  N_3 = \{ &  &  & 2, & \mathbf{3}, & 4, & 5, & \dots\}\\
   &\vdots & & & & & & \ddots\phantom{\}}
   \end{array}
 \]

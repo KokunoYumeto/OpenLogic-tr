@@ -105,8 +105,9 @@ ileri yönünü gösteririz; çünkü ters yönün ispatı simetriktir.
     öyleyse $\Sat{M}{\eq[t_1][t_2]}[s_2]$.}
 \end{enumerate}
 
-Şimdi~$!A$'dan daha az karmaşık bütün !!{formula}s~$!B$ için
-$\Sat{M}{!B}[s_1]$ ancak ve ancak $\Sat{M}{!B}[s_2]$ olduğunu
+Şimdi~$!A$'dan daha az karmaşık bütün !!{formula}s~$!B$ ve $!B$'nin
+serbest değişkenleri üzerinde uyuşan bütün $s_1$, $s_2$ değişken atamaları
+için $\Sat{M}{!B}[s_1]$ ancak ve ancak $\Sat{M}{!B}[s_2]$ olduğunu
 varsayalım. Tümevarım adımı,~$!A$'nın ana işlecinin belirlediği
 durumlara göre ilerler. Her durumda !!{biconditional} ifadesinin yalnızca
 ileri yönünü gösteririz; ters yönün ispatı simetriktir. Niceleyici
@@ -285,11 +286,12 @@ Alıştırma.
 
 \begin{prob}
 \DeclareRobustCommand{\VDash}{\mathrel{||}\joinrel\Relbar}
-$\Lang L$'nin !!{function}s içermeyen bir dil olduğunu varsayın.
+$\Lang L$'nin !!{function}s içermeyen bir dil olduğunu varsayın. Gerekirse
+dili yeni sabitlerle genişletin.
 !!{structure}~$\Struct M$, !!a{constant}~$c$ ve $a \in \Domain M$
 verildiğinde $\Struct M[a/c]$ ifadesini,~$\Struct M$ ile aynı olup
 yalnızca $\Assign{c}{M[a/c]} = a$ olacak biçimde ayrılan !!{structure}
-olarak tanımlayın. !!{sentence}s~$!A$ için $\Struct M \VDash !A$
+olarak tanımlayın ($c$ yeniyse dili genişleterek). !!{sentence}s~$!A$ için $\Struct M \VDash !A$
 bağıntısını şöyle tanımlayın:
 \begin{enumerate}
 \tagitem{prvFalse}{%
@@ -342,7 +344,7 @@ bağıntısını şöyle tanımlayın:
   $a \in \Domain M$ vardır.}}{}
 \end{enumerate}
 $x_1$, \dots, $x_n$,~$!A$'daki bütün serbest !!{variable}s;
-$c_1$, \dots, $c_n$,~$!A$ içinde bulunmayan sabit simgeleri;
+$c_1$, \dots, $c_n$,~$!A$ içinde bulunmayan ikişer ikişer farklı sabit simgeleri;
 $a_1$, \dots, $a_n \in \Domain M$ ve $s(x_i) = a_i$ olsun.
 
 $\Sat{M}{!A}[s]$ ancak ve ancak
@@ -362,7 +364,7 @@ eşdeğer olduğunu gösterin.
 
 (Bu problem, Skolem Teoremi diye bilinen sonucun özel bir durumudur;
 $\lforall[x][!A(x,f(x))]$,~$\lforall[x][\lexists[y][!A(x,y)]]$ ifadesinin
-\emph{Skolem normal biçimi} diye adlandırılır.)
+\emph{Skolemleştirmesi} diye adlandırılır.)
 \end{prob}
 
 \end{document}

@@ -12,7 +12,7 @@
 
 Bir sekantın yorumunu anımsayalım: $\Gamma \Sequent \Delta$ sekantı,
 ya en az bir $!A \in \Gamma$ yanlışsa ya da en az bir $!A \in \Delta$
-doğruysa bir !!a{structure}~$\Struct{M}$ içinde doğrudur. \Log{G3c}'nin
+doğruysa bir !!a{structure}~$\Struct{M}$ içinde sabit bir değişken ataması altında doğrudur. \Log{G3c}'nin
 mantıksal kurallarını, ana !!{formula}{}ünün doğruluk koşullarını
 kodluyor gibi okuyabiliriz. \RightR{\lif}'i ele alalım. Ana
 !!{formula}{}ü $!A \lif !B$'dir. $!A$ yanlışsa ya da $!B$ doğruysa bu
@@ -24,8 +24,10 @@ tam olarak \RightR{\lif} kuralının sonucu ile öncülünü elde ederiz.
 yanlışsa yanlıştır. Öyleyse $!A \lif !B \Sequent \ $ ancak ve ancak hem
 $\ \Sequent !A$ hem de $!B \Sequent \ $ doğruysa doğrudur.
 \LeftR{\lif}'in sonucu, öncüllerinin ve bağlacıyla kurulan bileşimine denktir. Bu
-örüntü, \Log{G3c}'nin kurallarının sağlam olmasını sağlar (bütün öncüller
-doğruysa sonuç da doğrudur). Kurallar aynı zamanda tamlığı da sağlar.
+örüntü, \Log{G3c}'nin önermesel kurallarının her sabit yorumda doğruluğu
+korumasını, dolayısıyla sağlamlığını sağlar. Niceleyici kuralları özdeğişken
+koşulları sayesinde geçerliliği korur. Doğruluk koşullarının ayrıştırılması
+tamlığı ispatlamak için de kullanılır.
 
 Aslında doğruluk fonksiyonlu herhangi bir bağlacın doğruluk koşulları,
 bir sekant kümesi olarak bu biçimde betimlenebilir. Bunun nedeni, klasik
@@ -41,16 +43,17 @@ yanlıştır. Dolayısıyla $\oplus$ için sekant hesabı kurallarını şöyle
 tanıtabilirdik:
 \begin{align*}
 &
+\Axiom$!A, \Gamma \fCenter \Delta, !B$
+\Axiom$!B, \Gamma \fCenter \Delta, !A$
+\RightLabel{\LeftR{\oplus}}
+\BinaryInf$!A \oplus !B, \Gamma \fCenter \Delta$
+\DisplayProof
+\\
+&
 \Axiom$\Gamma \fCenter \Delta, !A, !B$
 \Axiom$!A, !B, \Gamma \fCenter \Delta$
 \RightLabel{\RightR{\oplus}}
 \BinaryInf$\Gamma \fCenter \Delta, !A \oplus !B$
-\DisplayProof
-\\
-& \Axiom$!A, \Gamma \fCenter \Delta, !B$
-\Axiom$!B, \Gamma \fCenter \Delta, !A$
-\RightLabel{\LeftR{\oplus}}
-\BinaryInf$!A \oplus !B, \Gamma \fCenter \Delta$
 \DisplayProof
 \end{align*}
 Bu kurallar da sağlam ve tam olurdu. Sonuçları ancak ve ancak bütün
@@ -65,8 +68,8 @@ iki sekant bulun. Bunlar \RightR{\downarrow} kuralını verir. Ardından $!A
 bulun. Bu da \LeftR{\downarrow} kuralını verir.)
 \end{prob}
 
-\Log{G3c}'de her bağlaç ve niceleyicinin tam iki kuralı vardır: bir sol
-kural ve bir sağ kural. Buna karşılık \Log{G1c}'de iki \LeftR{\land} ve
+\Log{G3c}'de sabit olmayan her ilkel bağlacın ve her niceleyicinin tam iki
+kuralı vardır: bir sol kural ve bir sağ kural. Yanlışlık ise aksiyomuyla yönetilir. Buna karşılık \Log{G1c}'de iki \LeftR{\land} ve
 iki \RightR{\lor} kuralı vardır. Bunun nedeni, \Log{G1c}'nin örnek aldığı
 Gentzen'in özgün sistemi~\Log{LK}'nin önemli bir klasik olmayan mantık,
 yani sezgici mantık için bir \Log{LJ} çeşitlemesinin bulunmasıdır. Sezgici
@@ -76,8 +79,9 @@ sınırlandırılmıştır. Bu, öncülünün artbileşeninde hem $!A$ hem de $!
 bulunan \Log{G3c}'nin \RightR{\lor} kuralını kullanmayı olanaksız kılar.
 Bu nedenle Gentzen \Log{LJ} için bir çift \RightR{\lor} kuralı kullandı ve
 aynısını \Log{LK} için de kullandı. Benzer biçimde sezgici sürüm~\Log{G1i},
-bütün artbileşenleri en fazla bir !!{formula} ile sınırlandırılmış
-\Log{G1c}'den ibarettir. (\Log{G3c}'nin de bir sezgici sürümü vardır; ancak
+bütün artbileşenleri en fazla bir !!{formula} ile sınırlandırır ve
+$\LeftR{\lif}$ kuralının ilk öncülünü yan artbileşen olmadan
+$\Gamma\Sequent !A$ olarak değiştirir. (\Log{G3c}'nin de bir sezgici sürümü vardır; ancak
 bazı kuralları \Log{G3c}'deki karşılıklarından ayrılır. Örneğin o da bir
 çift \RightR{\lor} kuralı kullanır.)
 
@@ -89,7 +93,7 @@ doğru ya da yanlış olması önemsizdir. Dolayısıyla \RightR{\Weakening}'in
 dikkat edin. Sonuç $!A$ doğru olduğu için doğru olabilir; bu durumda
 öncülün doğru olması güvence altında değildir.
 
-Peki yapısal kurallara neden gerek vardır? Örneğin $\ \Sequent !A \lor
+Peki yapısal kurallara neden gerek vardır? $!A$ bir yüklem atomu olsun. Örneğin $\ \Sequent !A \lor
 \lnot !A$'yı !!{prove}{}mak için büzülme (\RightR{\Contraction},
 \LeftR{\Contraction}) gerekir. $!A \Sequent !A$ ile başlarsanız önce
 \RightR{\lnot} ile $\Sequent !A, \lnot !A$ elde edilir. Sonra
@@ -111,11 +115,11 @@ içindeki aynı !!{formula}{}ün iki geçişini ``büzebilmek'' gerekir:
 \DisplayProof
 \]
 Gerçekte zayıflatma ya da büzülme olmadan \Log{G1c}'de !!{prove}{}yamayacağınız
-geçerli sekantlar vardır. Örneğin \Log{G1c}'de $!A \Sequent
-!B \lif !A$ sekantının bir !!a{proof}{}ı \RightR{\lif} ile bitmelidir
-(çünkü yalnız $!B \lif !A$ ana formül olabilir) ve bunun öncül olarak
-$!B, !A \Sequent !A$'ya gereksinimi vardır. Bu da $!A \Sequent !A$
-aksiyomundan \LeftR{\Weakening} ile elde edilir:
+geçerli sekantlar vardır. Örneğin $!A$ ve $!B$ farklı atomik !!{formula}s olsun.
+Yalnız aksiyom ve mantıksal kuralları kullanan bir $!A\Sequent !B\lif !A$
+ispatı, $!B,!A\Sequent !A$ öncülüyle \RightR{\lif} kuralında bitmelidir.
+Bu öncül ne aksiyomdur ne de bir mantıksal kuralın sonucudur.
+\LeftR{\Weakening} ile şu ispatı elde ederiz:
 \[
 \Axiom$!A \fCenter !A$
 \RightLabel{\LeftR{\Weakening}}

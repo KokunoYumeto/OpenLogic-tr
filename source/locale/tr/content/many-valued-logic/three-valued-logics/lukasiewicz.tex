@@ -11,7 +11,7 @@
 \olsection{\L ukasiewicz Mantığı}
 
 Çok değerli mantığa ilişkin yayımlanmış ve ayrıntılı biçimde geliştirilmiş
-ilk önerilerden biri, 1921'de Polonyalı filozof Jan \L ukasiewicz tarafından
+ilk önerilerden biri, 1920'de Polonyalı filozof Jan \L ukasiewicz tarafından
 ortaya konmuştur. \L ukasiewicz'i Aristoteles'in deniz savaşı problemi
 güdülemişti: \emph{Bugün}, “Yarın bir deniz savaşı olacak” tümcesi ne doğru
 ne de yanlış görünür; doğruluk değeri henüz belirlenmemiştir. \L ukasiewicz
@@ -72,8 +72,8 @@ $\tf{\lif}(\Undef, \Undef) = \True$ koşulunu koymuştur.
 \begin{defn}\ollabel{def:lukasiewicz}
 Üç değerli \L ukasiewicz mantığı şu matrisle tanımlanır:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$ bağlaçlarını içeren standart
-  önerme dili $\Lang L_0$.
+  \item $\Lang L_0$ dilinin yalnızca $\lnot$, $\land$, $\lor$, $\lif$
+  bağlaçlarını içeren alt dili.
   \item Doğruluk değerleri kümesi $V = \{\True, \Undef, \False\}$.
   \item Tek belirlenmiş değer $\True$'dur; yani $V^+ = \{\True\}$.
   \item Doğruluk fonksiyonları aşağıdaki tablolarla verilir:
@@ -233,7 +233,8 @@ $\lnot \Diamond(p \land \lnot p)$ bir totoloji olmalıdır. Oysa
 $\pAssign v(p) = \Undef$ ise
 $\pValue v(\lnot \Diamond(p \land \lnot p)) = \False$ olur.
 \L ukasiewicz, olanaklılık ve zorunluluk gibi kiplik ayrımlarını barındırmak
-için iki doğruluk değerinin yetmeyeceği konusunda haklı olsa da üçüncü bir
+için doğruluk fonksiyonlu kiplik işleçleriyle iki doğruluk değerinin
+yetmeyeceği konusunda haklı olsa da üçüncü bir
 doğruluk değeri getirmek de yeterli değildir.
 
 \end{document}

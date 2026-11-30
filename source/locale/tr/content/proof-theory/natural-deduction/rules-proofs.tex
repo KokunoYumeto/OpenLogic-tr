@@ -59,7 +59,7 @@ boşaltmak \emph{zorunda değildir}. Örneğin birinci \Intro{\lif} hiçbir
 varsayımı boşaltmadığı hâlde aşağıdaki doğrudur:
 \[
 \AxiomC{$\Discharge{!A}{y}$}
-\DischargeRule{\Intro{\lif}}{x}
+\RightLabel{\Intro{\lif}}
 \UnaryInfC{$!B \lif !A$}
 \DischargeRule{\Intro{\lif}}{y}
 \UnaryInfC{$!A \lif (!B \lif !A)$}
@@ -119,7 +119,7 @@ boşaltılan $!A(c)$ dışındaki bir açık varsayımda, $!B$ içinde ve $!A$ i
 geçmiyorsa doğrudur. Buna \emph{özdeğişken koşulu} denir.
 
 \Log{N1c} ve~\Log{N1i}'deki !!^{proof}s, çıkarım kuralları kullanılarak
-aksiyomlardan tümevarımsal biçimde üretilen sonlu formül ağaçlarıdır. Her
+varsayımlardan tümevarımsal biçimde üretilen sonlu formül-geçişi ağaçlarıdır. Her
 yaprak, bir boşaltma etiketiyle etiketlenmiş olabilen bir varsayımdır; diğer
 her !!{formula}, sistemin çıkarım kurallarından biri aracılığıyla hemen
 üstündeki !!{formula}s{}den çıkar. Bir çıkarımın üstündeki ağaçta varsayım olarak
@@ -175,7 +175,7 @@ biçimde oluşturulan sonlu !!{formula} ağaçlarıdır:
   \item En üst !!{formula} geçişleri, yeni !!{proof} içinde $\delta_1$,
   $\delta_2$ ya da~$\delta_3$'ün açık varsayımlarıysa, kural tarafından
   boşaltılan geçişler dışında, bu !!{proof}{}ın \emph{açık varsayımları} sayılır.
-  Kural $x$ (ya da $x\, y$) ile etiketlenmişse \Intro{\lif} ve~\Intro{\lnot}
+  Kural $x$ (ya da $x\, y$) ile etiketlenmişse \Intro{\lif}, \Intro{\lnot} ve (\Log{N1c}'de) \FalseCl
   için bunlar $\delta_1$ içinde $x$ ile etiketlenmiş bütün açık varsayımlardır;
   \Elim{\lexists} için $\delta_2$ içinde $x$ ile etiketlenmiş bütün açık
   varsayımlardır; \Elim{\lor} için $\delta_2$ içinde $x$ ile ve $\delta_3$
@@ -204,7 +204,7 @@ tümevarımsal olarak şöyle tanımlanır.
   $\delta_3$ olan \Elim{\lor} ile bitiyorsa $\pheight{\delta} =
   \max(\pheight{\delta_1}, \pheight{\delta_2}, \pheight{\delta_3}) + 1$.
 \end{enumerate}
-Bir $S$ sekantının yüksekliği $\le n$ olan bir !!a{proof}{}ı varsa
+Bir $S$ !!{formula}{}ünün yüksekliği $\le n$ olan bir !!a{proof}{}ı varsa
 $\Proves[n] S$ yazarız.
 \end{defn}
 

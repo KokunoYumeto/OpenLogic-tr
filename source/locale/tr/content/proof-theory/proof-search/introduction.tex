@@ -10,6 +10,11 @@
 
 \olsection{Giriş}
 
+İspat aramasında algoritmayı veya karmaşıklık ölçülerini uygulamadan önce
+$\ltrue$ ifadesini $\lnot\lfalse$, $!A\liff!B$ ifadesini
+$(!A\lif!B)\land(!B\lif!A)$ olarak özyinelemeli biçimde açın. Bu açılımlar
+doğruluğu korur; dolayısıyla karşı modeller ilk girdiyi de yanlışlar.
+
 $\Log{G3c}$ ya da $\Log{N1i}$ gibi !!{proof} sistemlerinin aksiyomları ve
 çıkarım kuralları, hangi sekant ya da !!{formula} ağaçlarının doğru
 !!{proof}s sayılacağını tanımlar. Böyle bir sekant ya da !!{formula} ağacı
@@ -90,7 +95,8 @@ algoritmasının verimli olması ve olabildiğince az çaba harcaması beklenir.
 İspat arama algoritmasının şaşmaz olduğunu göstermenin temel fikri şudur:
 Algoritma başarısızsa, başarısızlık biçiminden sekantın hiçbir !!a{proof}{}ının
 var olamayacağını göstermeliyiz. Bunu da sekantın geçerli olmadığını göstererek
-yaparız. Klasik birinci dereceden mantıkta geçerli sekantlar
+yaparız. Bu bölümde özdeşlik içermeyen birinci dereceden tümcelerden oluşan
+sonlu sekantlarla çalışırız. Bunlar arasında geçerli sekantlar
 $\Gamma \Sequent \Delta$, her !!{structure}{}nın $\Gamma$ içindeki en az bir
 !!{formula}{}yı yanlış ya da $\Delta$ içindeki en az bir !!{formula}{}yı doğru
 yaptığı sekantlardır. $\Log{G3c}$ \emph{sağlam}dır; yani yalnızca geçerli

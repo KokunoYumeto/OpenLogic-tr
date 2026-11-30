@@ -48,7 +48,7 @@ olan paralel $\beta\eta$-indirgemenin Church--Rosser özelliğini ispatlıyoruz.
   tanımlanır:
   \begin{align}
     \becd{x} &= x \ollabel{defn:becd1} \\
-    \becd{(\lambd[x][N])} &= \lambd[x][\becd{N}] \ollabel{defn:becd2}\\
+    \becd{(\lambd[x][N])} &= \lambd[x][\becd{N}] &&\text{$\lambd[x][N]$ bir $\eta$-redexi değilse}\ollabel{defn:becd2}\\
     \becd{(PQ)} &= \becd{P}\becd{Q} && \text{$P$ bir $\lambd$-soyutlaması değilse}
     \ollabel{defn:becd3} \\
     \becd{((\lambd[x][N])Q)} &= \Subst{\becd{N}}{\becd{Q}}{x}
@@ -81,14 +81,49 @@ olan paralel $\beta\eta$-indirgemenin Church--Rosser özelliğini ispatlıyoruz.
 \end{lem}
 
 \begin{proof}
-  $M \beredpar M'$ !!{derivation} üzerinde tümevarımla.
+$M$'nin büyüklüğü üzerinde güçlü tümevarım kullanalım; gerektiğinde taze
+temsilciler seçelim. Önce paralel indirgeme türetimleri üzerinde tümevarım,
+$A\beredpar A'$ olduğunda $\FV{A'}\subseteq\FV{A}$ olduğunu verir.
+Ayrıca geliştirme koşullarından yapısal tümevarımla $A\beredpar\becd{A}$
+çıkar. Bu olgular aşağıdaki bütün tazelik koşullarını korur.
 
-  İlk dört durum \olref[pb]{lem:cont} içindeki durumlara benzer. Son kural
-  \olref{defn:beredpar5} ise bazı $x,N,N'$ için
-  $M=\lambd[x][Nx]$, $M'=N'$, $x\notin\FV{N}$ ve $N\beredpar N'$ olur.
-  Göstermek istediğimiz $N'\beredpar\becd{(\lambd[x][Nx])}$, yani
-  $N'\beredpar\becd{N}$ bağıntısıdır; bu da tümevarım varsayımından doğrudan
-  çıkar.
+Değişken durumu açıktır. $M=\lambd[x][N]$ bir $\eta$-redexi olmasın.
+Paralel indirgenmişi, $N\beredpar N'$ olmak üzere $\lambd[x][N']$ olur.
+Tümevarım varsayımı ve soyutlama kuralı
+$\lambd[x][N']\beredpar\lambd[x][\becd{N}]=\becd{M}$ verir.
+
+Şimdi $M=\lambd[x][Px]$ ve $x\notin\FV{P}$ olsun; dolayısıyla
+$\becd{M}=\becd{P}$. Dıştaki $\eta$ adımı $P$'nin bir~$P'$ indirgenmişini
+verir; tümevarım $P'\beredpar\becd{P}$ verir. Bir soyutlama adımı ise
+$Px\beredpar N'$ olmak üzere $\lambd[x][N']$ verir. Bu gövde adımı
+uygulama kuralını kullanıyorsa $N'=P'x$ olur; tümevarımın ardından $\eta$
+kuralı $\lambd[x][P'x]\beredpar\becd{P}$ verir. $\beta$ kuralını
+kullanıyorsa $P=\lambd[y][T]$ ve $N'=\Subst{T'}{x}{y}$ yazalım; burada
+$T\beredpar T'$. $x$ taze olduğundan
+$\lambd[x][\Subst{T'}{x}{y}]\aeq\lambd[y][T']$.
+Son terim daha küçük olan~$P$'nin bir paralel indirgenmişidir; tümevarım
+yine $\becd{P}$'ye bir paralel indirgeme verir.
+
+Sonra $M=PQ$ olsun ve $P$ bir soyutlama olmasın. Son kural ancak uygulama
+olabilir; tümevarım $P'Q'\beredpar\becd{P}\becd{Q}=\becd{M}$ verir.
+
+Son olarak $M=(\lambd[x][N])Q$ olsun. Son kural $\beta$ kuralıysa,
+tümevarım ve \olref{lem:comp} ile
+$\Subst{N'}{Q'}{x}\beredpar\Subst{\becd{N}}{\becd{Q}}{x}=\becd{M}$
+elde edilir. Son kural uygulamaysa indirgenmiş terim $P'Q'$ olur; burada
+$\lambd[x][N]\beredpar P'$ ve $Q\beredpar Q'$. Fonksiyon indirgemesi
+soyutlamayı kullanıyorsa $P'=\lambd[x][N']$ olur; tümevarım ve $\beta$
+kuralı aynı hedefi verir.
+
+Geriye kalan fonksiyon indirgemesi $\eta$ kullanır: bu durumda $N=Sx$,
+$x\notin\FV{S}$ ve $S\beredpar P'$ olur. $S$ bir soyutlama değilse
+hedef $\becd{S}\becd{Q}$ olur ve $P'Q'$'den tümevarım ve uygulama ile
+ulaşılır. $S=\lambd[y][T]$ ise, yakalamasız yerine koyma özdeşliği ve
+$x$'in tazeliği gereği hedef $\Subst{\becd{T}}{\becd{Q}}{y}$ olur.
+Fakat $P'Q'$, özgün $(\lambd[x][Sx])Q$ teriminden kesinlikle küçük
+olan~$SQ$'nun paralel indirgenmişidir. $SQ$ için güçlü tümevarım
+varsayımı tam olarak bu hedefi verir. Böylece $\beta$ ile $\eta$
+arasındaki iki örtüşme de ele alınmış olur.
 \end{proof}
 
 \begin{thm}\ollabel{thm:cr}

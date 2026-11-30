@@ -102,13 +102,13 @@ $!B \in \Gamma$:
 
 Soldan sağa yön için $(!A \land !B) \in \Gamma$ olsun. O zaman
 $\Gamma \Proves !A \land !B$. Şu sonuç uyarınca
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-land-left},prfND/{fol:ntd:prv:prop:provability-land-left}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-land-left},prfND/{fol:ntd:ppr:prop:provability-land-left}},
 $\Gamma \Proves !A$ ve $\Gamma \Proves !B$. \olref{prop:mcs-prov-in}
 uyarınca istendiği gibi $!A \in \Gamma$ ve $!B \in \Gamma$.
 
 Sağdan sola yön için $!A \in \Gamma$ ve $!B \in \Gamma$ olsun. O zaman
 $\Gamma \Proves !A$ ve $\Gamma \Proves !B$. Şu sonuç uyarınca
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-land-right},prfND/{fol:ntd:prv:prop:provability-land-right}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-land-right},prfND/{fol:ntd:ppr:prop:provability-land-right}},
 $\Gamma \Proves !A \land !B$. \olref{prop:mcs-prov-in} uyarınca
 $(!A \land !B) \in \Gamma$.}}
 
@@ -121,14 +121,15 @@ Soldan sağa yönün karşıt-tersi için $!A \notin \Gamma$ ve
 $!B \notin \Gamma$ olduğunu varsayın. $(!A \lor !B) \notin \Gamma$
 olduğunu göstermek istiyoruz. $\Gamma$ maksimal tutarlı olduğundan
 $\Gamma \cup \{!A\} \Proves \lfalse$ ve
-$\Gamma \cup \{!B\} \Proves \lfalse$. Şu sonuç uyarınca
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-left},prfND/{fol:ntd:prv:prop:provability-lor-left}},
+$\Gamma \cup \{!B\} \Proves \lfalse$. Ayrıca \olref{prop:mcs-either-or}
+ile $\lnot !A,\lnot !B\in\Gamma$. Geçişlilik ve şu sonuç uyarınca
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},prfND/{fol:ntd:ppr:prop:provability-lor}},
 $\Gamma \cup \{(!A \lor !B)\}$ tutarsızdır. Dolayısıyla istendiği gibi
 $(!A \lor !B) \notin \Gamma$.
 
 Sağdan sola yön için $!A \in \Gamma$ veya $!B \in \Gamma$ olsun. O zaman
 $\Gamma \Proves !A$ veya $\Gamma \Proves !B$. Şu sonuç uyarınca
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-right},prfND/{fol:ntd:prv:prop:provability-lor-right}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},prfND/{fol:ntd:ppr:prop:provability-lor}},
 $\Gamma \Proves !A \lor !B$. \olref{prop:mcs-prov-in} uyarınca
 $(!A \lor !B) \in \Gamma$.}}
 
@@ -141,20 +142,20 @@ Soldan sağa yön için $(!A \lif !B) \in \Gamma$ olsun ve tersine
 $!A \in \Gamma$ ile $!B \notin \Gamma$ olduğunu varsayın. Bu varsayımlar
 altında $\Gamma \Proves !A \lif !B$ ve $\Gamma \Proves !A$. Şu sonuç
 uyarınca
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-mp},prfND/{fol:ntd:prv:prop:provability-mp}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-left},prfND/{fol:ntd:ppr:prop:provability-lif-left}},
 $\Gamma \Proves !B$. Fakat \olref{prop:mcs-prov-in} uyarınca o zaman
 $!B \in \Gamma$ olur ve bu $!B \notin \Gamma$ varsayımıyla çelişir.
 
 Sağdan sola yön için önce $!A \notin \Gamma$ durumunu ele alın.
 \olref{prop:mcs-either-or} uyarınca $\lnot !A \in \Gamma$ ve dolayısıyla
 $\Gamma \Proves \lnot !A$. Şu sonuç uyarınca
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lif},prfND/{fol:ntd:prv:prop:provability-lif}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-right},prfND/{fol:ntd:ppr:prop:provability-lif-right}},
 $\Gamma \Proves !A \lif !B$. Yine \olref{prop:mcs-prov-in} uyarınca
 istendiği gibi $(!A \lif !B) \in \Gamma$ elde ederiz.
 
 Şimdi $!B \in \Gamma$ durumunu ele alın. O zaman $\Gamma \Proves !B$ ve
 şu sonuç uyarınca
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lif},prfND/{fol:ntd:prv:prop:provability-lif}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-right},prfND/{fol:ntd:ppr:prop:provability-lif-right}},
 $\Gamma \Proves !A \lif !B$. \olref{prop:mcs-prov-in} uyarınca
 $(!A \lif !B) \in \Gamma$.}}
 \end{enumerate}

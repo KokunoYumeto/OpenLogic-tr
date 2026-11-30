@@ -20,9 +20,11 @@ ikilidir:
 \sFmla{\True}{!A} \text{ veya } \sFmla{\False}{!A}.
 \]
 Bir !!^a{tableau}, aşağı doğru dallanan bir ağaçta düzenlenmiş !!{signed formula}s
-içerir. Birkaç \emph{varsayımla} başlar ve üstteki !!{signed formula}s
-içinden birine bir çıkarım kuralı uygulanmasıyla elde edilen !!{signed
-formula}s ile devam eder. Her kural, !!{signed formula}s arasından birini
+içerir. Birkaç \emph{varsayımla} başlar ve bir dalda zaten bulunan gerekli
+!!{signed formula}s kullanılarak çıkarım kurallarının o dala tam olarak
+uygulanmasıyla devam eder (\Cut{} için hiçbiri\iftag{FOL}{; özdeşliğin
+yansımalılığı için de hiçbiri, özdeşlikte yerine koyma için ise iki tanesi
+gereklidir}{}). Her kural, !!{signed formula}s arasından birini
 veya birkaçını bir dalın ucuna eklememize ya da !!{signed formula}s arasından
 ikisini yan yana yerleştirmemize izin verir. İkinci durumda dal ikiye ayrılır
 ve eklenen !!{signed formula}s iki yeni dalın ucunu oluşturur.

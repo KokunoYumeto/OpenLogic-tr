@@ -34,7 +34,7 @@ uygulanarak kurulur.
 
 Önerme mantığının bu dilini $\Lang L_0$ ile gösteririz.
 
-\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}{%
+\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}{%
 Yukarıda sunulan ilkel bağlaçlara ek olarak aşağıdaki 
 \emph{tanımlı} simgeleri de kullanırız:
 \startycommalist
@@ -44,9 +44,9 @@ Yukarıda sunulan ilkel bağlaçlara ek olarak aşağıdaki
   \iftag{defIf}{\ycomma $\lif$ (!!{conditional})}{}%
   \iftag{defIff}{\ycomma $\liff$ (!!{biconditional})}{}%
   \iftag{defFalse}{\ycomma $\lfalse$ (!!{falsity})}{}%
-  \iftag{defTrue}{\ycomma $\ltrue$ (!!{truth})}}{}.
+  \iftag{defTrue}{\ycomma $\ltrue$ (!!{truth})}{}.}{}
 
-\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
 \begin{explain}
 Tanımlı bir simge resmî olarak dilin parçası değildir; biçimsel olmayan bir
 kısaltma olarak sunulur. Böylece yalnızca ilkel simgeler kullanıldığında epey
@@ -127,11 +127,11 @@ bu şeyler !!{formula} kapsamındadır.
 $(!B \ast !C)$ formülünü yazarken en dıştaki parantez çiftini çoğu zaman
 atar ve yalnızca~$!B \ast !C$ yazarız.
 
-\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
 \begin{defn}
 Tanımlı işleçler kullanılarak kurulan formüller şöyle anlaşılmalıdır:
 
-\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff,defEx,defAll}
+\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff}
 
 \tagitem{defTrue}{$\ltrue$,
   \iftag{prvFalse}{$\lnot\lfalse$'ın kısaltmasıdır.}{burada $!A$

@@ -27,9 +27,10 @@ yapısını ve şu yorumları alabiliriz:
 \begin{align*}
   \Assign{\Obj{0}}{M} & = \emptyset\\
   \Assign{\prime}{M}(s) & = s \concat a\\
-  \Assign{+}{M}(n, m) & = a^{n + m}\\
-  \Assign{\times}{M}(n, m) & = a^{nm}.
+  \Assign{+}{M}(a^n, a^m) & = a^{n + m}\\
+  \Assign{\times}{M}(a^n, a^m) & = a^{nm}.
 \end{align*}
+Ayrıca $\Assign{<}{M} = \Setabs{\tuple{a^n,a^m}}{n<m}$ olsun.
 Bu iki yapı ``özünde aynıdır'': Tek fark !!{domain}s içindeki
 !!{element}s ifadeleridir; yorum fonksiyonlarının !!{domain}s
 içindeki !!{element}s arasında kurduğu ilişkiler farklı değildir.
@@ -44,8 +45,8 @@ $\num n$ değerleriyle tükenir; yani
 \[
 \Domain N=\Setabs{\Value{\num n}{N}}{n\in\Nat}.
 \]
-Fakat standart olmayan modellerde durum böyle değildir: $\Struct M$
-standart değilse bütün $n$ değerleri için
+Fakat $\Th Q$'nun standart olmayan modellerinde durum böyle değildir:
+$\Struct M$, $\Th Q$'nun standart olmayan bir modeliyse bütün $n$ değerleri için
 $x\neq\Value{\num n}{M}$ olan en az bir $x\in\Domain M$ vardır.
 
 Bu standart olmayan elemanlar oldukça ilginçtir: ``sonsuz doğal

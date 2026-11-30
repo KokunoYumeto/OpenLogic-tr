@@ -1,14 +1,16 @@
 # Open Logic Project — Türkçe: *Open Logic Text* matematiksel mantık kitabının Türkçe çevirisi
 
-[Open Logic Project](https://openlogicproject.org/) tarafından hazırlanan matematiksel mantık ders kitabı *Open Logic Text*'in Türkiye Türkçesine, Latin harfleriyle yapılmış eksiksiz çevirisi: sabitlenmiş kaynak sürümündeki 722 içerik biriminin tamamı, 1.198 sayfalık tek PDF ve düzenlenebilir LaTeX kaynakları.
+[Open Logic Project](https://openlogicproject.org/) tarafından hazırlanan matematiksel mantık ders kitabı *Open Logic Text*'in Türkiye Türkçesine, Latin harfleriyle yapılmış eksiksiz çevirisi: sabitlenmiş kaynak sürümündeki 722 içerik biriminin tamamı, 1.223 sayfalık tek PDF ve düzenlenebilir LaTeX kaynakları.
 
-[**Türkçe kitabı oku veya indir — PDF, 1.198 sayfa**](https://github.com/KokunoYumeto/OpenLogic-tr/releases/download/tr-olp-0722-reader-frontmatter-correction-20260905/00_OPENLOGIC_tr_COMPLETE_LINKED_READER_OLP-0722.pdf)
+[**Türkçe kitabı oku veya indir — PDF, 1.223 sayfa**](https://github.com/KokunoYumeto/OpenLogic-tr/releases/download/tr-olp-0722-sync-20261130/00_OPENLOGIC_tr_COMPLETE_LINKED_READER_OLP-0722.pdf)
 
-[Türkçe LaTeX kaynakları — ZIP](https://github.com/KokunoYumeto/OpenLogic-tr/releases/download/tr-olp-0722-reader-frontmatter-correction-20260905/01_OPENLOGIC_tr_EDITABLE_SOURCES_OLP-0722.zip) · [Bu PDF'nin derleme girdileri — ZIP](https://github.com/KokunoYumeto/OpenLogic-tr/releases/download/tr-olp-0722-reader-frontmatter-correction-20260905/04_OPENLOGIC_tr_READER_CORRECTION_OLP-0722.zip) · [Bütün indirmeler](https://github.com/KokunoYumeto/OpenLogic-tr/releases/tag/tr-olp-0722-reader-frontmatter-correction-20260905)
+[Türkçe LaTeX kaynakları — ZIP](https://github.com/KokunoYumeto/OpenLogic-tr/releases/download/tr-olp-0722-sync-20261130/01_OPENLOGIC_tr_EDITABLE_SOURCES_OLP-0722.zip) · [Bu PDF'nin derleme girdileri — ZIP](https://github.com/KokunoYumeto/OpenLogic-tr/releases/download/tr-olp-0722-sync-20261130/04_OPENLOGIC_tr_READER_CORRECTION_OLP-0722.zip) · [Bütün indirmeler](https://github.com/KokunoYumeto/OpenLogic-tr/releases/tag/tr-olp-0722-sync-20261130)
 
 ## Nasıl yapıldı
 
 Türkçe metin yapay zekâ tarafından çevrilmiştir; çeviri kaydındaki model ve çalışma düzeyi **OpenAI Codex — GPT-5.6 Sol, Ultra** olarak belirtilir. Bu tanıtım sayfasının ve katalog metninin düzenlenmesi: **OpenAI Codex — GPT-6 Astra, Ultra**. [Terim ve çeviri tercihleri dizini](evidence/reviewer-index/TRANSLATION_DECISIONS_FULL.md) 194 kayıtlı terim kararını ve 6.944 metin konumunu kapsar; [öncelikli inceleme konuları](evidence/reviewer-index/PRIORITY_REVIEW.md) ayrıca erişilebilirdir.
+
+**30 Kasım 2026 güncellemesi:** İngilizce kaynağın 24 Kasım 2026 tarihli [2e19d095](https://github.com/OpenLogicProject/OpenLogic/tree/2e19d0957dca5effe1e739efb13018573bbc41ce) sürümüne kadarki değişiklikleri ve 29 Kasım 2026'da kaynak projeye önerilen 154 İngilizce düzeltme Türkçe metne taşındı; 405 dosya değişti. Bu taşımayı da yapay zekâ yaptı: **GPT-6.0 Astra (OpenAI), ChatGPT Pro kipi**; birleştirme, derleme ve denetim: **Claude Opus 5.5 (Anthropic), effort max**. Bütün kayıt: [`evidence/sync-20261130/`](evidence/sync-20261130/README.md). Terim dizinindeki sayfa ve konumlar önceki PDF'ye aittir.
 
 ## Durum
 

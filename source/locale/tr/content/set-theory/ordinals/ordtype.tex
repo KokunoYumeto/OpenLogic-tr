@@ -56,8 +56,10 @@ Ayrıca bu tanım iki güzel ilkeye izin verir:
 \begin{cor}\ollabel{ordtypesworklikeyouwant}
 $\tuple{A,<}$ ve $\tuple{B,\lessdot}$ iyi sıralamalarsa:
 \begin{align*}
-	\ordtype{A, <} = \ordtype{B, \lessdot}&\text{ ancak ve ancak }\ordeq{\tuple{A, <}}{\tuple{B, \lessdot}}\\
-	\ordtype{A, <} \in \ordtype{B, \lessdot}&\text{ ancak ve ancak bir }b \in B\text{ için }\ordeq{\tuple{A, <}}{\tuple{B_b, \lessdot_b}}.
+\alpha\in\beta &\text{ ancak ve ancak bir $b\in B$ için }
+  \ordeq{\alpha}{\tuple{B_b,\lessdot_b}}\\
+&\text{ ancak ve ancak bir $b\in B$ için }
+  \ordeq{\tuple{A,<}}{\tuple{B_b,\lessdot_b}}
 \end{align*}
 \end{cor}
 
@@ -73,7 +75,11 @@ $f\colon\beta\to\tuple {B,\lessdot}$ olsun. O zaman:
 \end{align*}
 olur; burada \olref[iso]{ordisounique},
 \olref[iso]{wellordinitialsegment} ve
-\olref[basic]{ordissetofsmallerord} kullanılmıştır.
+\olref[basic]{ordissetofsmallerord} kullanılmıştır. İlk ileri yön için $f$'yi $\alpha$'ya
+kısıtlayıp $b=f(\alpha)$ alın. Tersine, $b\in B$ verildiğinde
+$\gamma=f^{-1}(b)\in\beta$ olsun. $f$'nin $\gamma$'ya kısıtlanması,
+$\gamma$'nın $B_b$ ile aynı sıra tipine sahip olduğunu gösterir;
+bu nedenle teklikten $\alpha=\gamma\in\beta$ elde edilir.
 \end{proof}
 
 \end{document}

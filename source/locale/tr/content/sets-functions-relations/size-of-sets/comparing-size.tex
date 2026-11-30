@@ -42,7 +42,7 @@ Bu bağıntının yansımasız ve geçişli olduğu açıktır. (Bu bir alışt�
 bırakılmıştır.) Bu gösterimle $A$ kümesinin !!{enumerable} olmasını
 $\cardle{A}{\Nat}$ ile ifade edebiliriz. $A$'nın !!{nonenumerable} olmasıyla
 $\cardless{\Nat}{A}$ eşdeğerliği ise kümelerin ilgili büyüklüklerinin
-karşılaştırılabilirliği ve kullanılan küme teorisindeki seçim ilkeleri
+karşılaştırılabilirliğini sağlayan Seçim Aksiyomu
 altında okunmalıdır. Bu gösterim,
 \oliflabeldef{sfr:siz:nen-alt:thm:nonenum-pownat}{%
 \olref[sfr][siz][nen-alt]{thm:nonenum-pownat}'ı
@@ -81,9 +81,9 @@ $f\colon A\to\Pow{A}$'dır. Öyleyse $\cardle{A}{\Pow{A}}$.
   tanımlı bir $A$ alt kümesidir. Ancak $g$'nin görüntü kümesinde bulunamaz.
   $x\in A$ gelişigüzel olsun; $\overline{A}\neq g(x)$ olduğunu göstereceğiz.
   $x\in g(x)$ ise $x\notin g(x)$ koşulunu sağlamaz ve $\overline{A}$'nın
-  tanımı gereği $x\notin\overline{A}$ olur. $x\in\overline{A}$ ise
-  $\overline{A}$'nın tanımlayıcı özelliğini sağlamalıdır; yani $x\in A$ ve
-  $x\notin g(x)$ olur. $x$ gelişigüzel olduğundan her $x\in A$ için
+  tanımı gereği $x\notin\overline{A}$ olur. $x\notin g(x)$ ise
+  $\overline{A}$'nın tanımlayıcı özelliğini sağlar; yani $x\in A$ ve
+  $x\notin g(x)$ olur; dolayısıyla $x\in\overline{A}$. $x$ gelişigüzel olduğundan her $x\in A$ için
   $x\in g(x)$ ancak ve ancak $x\notin\overline{A}$ olur ve dolayısıyla
   $g(x)\neq\overline{A}$. Başka bir deyişle $\overline{A}$, $g$'nin
   görüntü kümesinde bulunamaz; bu da $g$'nin örten olduğu varsayımıyla

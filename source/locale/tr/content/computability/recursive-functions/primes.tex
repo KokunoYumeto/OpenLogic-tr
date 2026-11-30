@@ -12,11 +12,11 @@
 Sınırlı niceleme ve sınırlı en küçükleme, doğal fonksiyon ve bağıntıların
 ilkel özyinelemeli olduğunu göstermek için bize geniş bir araç takımı sağlar.
 Örneğin ``$x$, $y$'yi böler'' bağıntısını ele alalım; bunu $x\mid y$ diye
-yazarız. $y$'nin $x$'e bölümü kalansızsa, yani $y$, $x$'in bir tam sayı
-katıysa $x\mid y$ geçerlidir. Geçerli değilse, yani $y$'nin $x$'e bölümünden
-kalan $>0$ ise $x\nmid y$ yazarız. Başka bir deyişle $x\mid y$ ancak ve
+yazarız. $y$, $x$'in bir tam sayı katıysa $x\mid y$ geçerlidir.
+$x>0$ olduğunda bu, $y$'nin $x$'e kalansız bölünebilmesi demektir.
+$x\mid y$ geçerli değilse $x\nmid y$ yazarız. Başka bir deyişle $x\mid y$ ancak ve
 ancak bazı $z$ için $x\cdot z=y$ ise geçerlidir. Böyle bir $z$ varsa açıkça
-$z\leq y$ olmalıdır. Dolayısıyla $x\mid y$ ancak ve ancak bazı $z\leq y$
+$z\leq y$ olacak biçimde biri seçilebilir. Dolayısıyla $x\mid y$ ancak ve ancak bazı $z\leq y$
 için $x\cdot z=y$ olduğunda geçerlidir. $x\mid y$ bağıntısını eşitlik ve
 çarpmadan sınırlı varlıksal nicelemeyle
 \[
@@ -60,7 +60,8 @@ her zaman bir asal sayı vardır.
 Bu, $\fn{nextPrime}(x)$ ve dolayısıyla $p(x)$ fonksiyonlarının yalnızca
 hesaplanabilir değil, ilkel özyinelemeli olduğunu gösterir.
 
-(Merak edenler için Öklid teoreminin kısa bir ispatı şöyledir. $p_n$,
+(Merak edenler için Öklid teoreminin kısa bir ispatı şöyledir. $x=0$ veya
+$x=1$ için $2$ asalı istenen özelliği taşır. Diğer durumlarda $p_n$,
 $x$'ten küçük veya ona eşit en büyük asal olsun ve $x$'ten küçük veya ona
 eşit bütün asalların çarpımını
 $p=p_0\cdot p_1\cdots p_n$ olarak ele alalım. Ya $p+1$ asaldır ya da $x$ ile

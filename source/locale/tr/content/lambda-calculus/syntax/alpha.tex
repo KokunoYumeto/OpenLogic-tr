@@ -16,7 +16,7 @@ diğerindeki bağlı değişkenin ``yeniden adlandırılmasıyla'' elde edilir. 
 \emph{$\alpha$-dönüşümü} denir.
 
 \begin{defn}[Bağlı değişkeni değiştirme, $\aconvone$]
-  Bir $M$ terimi $\lambd[x][N]$ geçişini içeriyor, $y\notin\FV{N}$ ve
+  Bir $M$ terimi $\lambd[x][N]$ geçişini içeriyor, $x\ne y$, $y\notin\FV{N}$ ve
   $\Subst{N}{y}{x}$ tanımlıysa, bu geçişin
   \begin{equation*}
     \lambd[y][\Subst{N}{y}{x}]
@@ -74,7 +74,7 @@ tümevarımlı tanımı kullanacağız.
   terimler üzerindeki en küçük yansımalı ve geçişli bağıntıdır.
 \end{defn}
 
-Yukarıdaki gibi ``en küçük'', bağıntının yalnızca geçişliliğin ve
+Yukarıdaki gibi ``en küçük'', bağıntının yalnızca yansımalılığın, geçişliliğin ve
 $\aconvone$ bağıntısının gerektirdiği çiftleri içerdiği anlamına gelir. Bu da
 aşağıdaki eşdeğer tanıma götürür:
 
@@ -160,7 +160,7 @@ aşağıdaki eşdeğer tanıma götürür:
     $\lambd[y][\Subst{N}{y}{x}]$ biçimindedir; burada $x\neq y$,
     $y\notin\FV{N}$ ve $\Subst{N}{y}{x}$ tanımlıdır. Önce
     \olref[sub]{thm:clr} gereği
-    $y\notin\FV{\Subst{N}{y}{x}}$ olur. \olref[sub]{thm:inv} gereği
+    $x\notin\FV{\Subst{N}{y}{x}}$ olur. \olref[sub]{thm:inv} gereği
     $\Subst{\Subst{N}{y}{x}}{x}{y}$ yalnızca tanımlı değil, aynı zamanda
     $N$'ye eşittir. Dolayısıyla \olref{defn:aconvone4} gereği
     $\lambd[y][\Subst{N}{y}{x}]
@@ -230,36 +230,36 @@ gösterir:
 \end{thm}
 
 \begin{proof}
-  $M$'nin kuruluşu üzerinde tümevarımla:
-  \begin{enumerate}
-  \item $M$, bir $z$ değişkenidir: alıştırma.
-  \item $M$'nin $\lambd[x][N]$ biçiminde olduğunu varsayın. $x$ ve $y$'den
-    farklı, ayrıca $z\notin\FV{N}$ ve $z\notin\FV{R}$ olacak biçimde bir
-    $z$ değişkeni seçin. Tümevarım varsayımına göre $N'\aeq N$ ve
-    $\Subst{N'}{z}{x}$ tanımlı olacak biçimde bir $N'$ vardır.
-    \olref{defn:aconvone}\olref{defn:aconvone1} gereği
-    $\lambd[x][N]\aeq\lambd[x][N']$ olur. Ayrıca
-    \olref{defn:aconvone}\olref{defn:aconvone4} gereği
-    $\lambd[x][N']\aeq\lambd[z][\Subst{N'}{z}{x}]$ olur. Bunu yapabiliriz;
-    çünkü $z\neq x$, $N'\aeq N$ olduğundan $z\notin\FV{N'}$ ve
-    $\Subst{N'}{z}{x}$ tanımlıdır. Son olarak
-    $\Subst{\lambd[z][\Subst{N'}{z}{x}]}{R}{y}$ tanımlıdır; çünkü
-    $z\neq y$ ve $z\notin\FV{R}$.
+Bir terimi bağlanmayı gösteren bir ağaçla temsil edelim: uygulama ve
+soyutlama düğümleri konumlarını korur; her değişken yaprağı ya serbest
+olduğundaki adıyla ya da onu bağlayan en yakın soyutlamayı gösteren bir
+okla etiketlenir. İzin verilen her bağlı değişken değişikliği bu ağacı
+korur; bu, tazelik ve tanımlılık koşullarından doğrudan çıkar.
 
-    Aynı koşulları sağlayan başka bir $N''$ ve $R''$ varsa
-    \begin{multline*}
-      \Subst{(\lambd[z][\Subst{N''}{z}{x}])}{R''}{y} \aeq\\
-    \begin{aligned}
-      &\lambd[z][\Subst{\Subst{N''}{z}{x}}{R''}{y}] \\
-      &\aeq \lambd[z][\Subst{\Subst{N''}{z}{x}}{R}{y}] && \text{
-        \olref{lem:sub:R} gereği}\\
-      &\aeq\lambd[z][\Subst{\Subst{N'}{z}{x}}{R}{y}]
-      && \text{tümevarım varsayımı gereği}\\
-      &\aeq\Subst{(\lambd[z][\Subst{N'}{z}{x}])}{R}{y}.
-    \end{aligned}
-    \end{multline*}
-    \item $M$, $(PQ)$ biçimindedir: alıştırma.
-  \end{enumerate}
+Tersine, aynı ağaca sahip terimler $\alpha$-eşdeğerdir. Bütün soyutlama
+konumları için, iki özgün terimdeki bütün adlardan kaçınarak, birbirinden
+farklı taze adlar seçelim. Her terimde bağlayıcıları en içtekinden en
+dıştakine doğru, karşılık gelen konumlarda aynı taze adı kullanarak
+yeniden adlandıralım. Her değişiklik izinlidir: iç bağlayıcıların adları
+artık farklı ve tazedir; böylece gerekli kısmi yerine koyma tanımlıdır ve
+yeni ad gövdenin hiçbir yerinde geçmez. Elde edilen terimler harfi harfine
+aynıdır. $\alpha$-dönüşümünün tersine çevrilebilirliği ve geçişliliği
+iddiamızı verir.
+
+Varlık için bu tazeleme işlemini~$M$'ye uygulayalım; ayrıca~$y$'den ve
+$R$ içindeki bütün adlardan kaçınalım. Elde edilen~$M'$ teriminin her
+bağlayıcısı~$y$'den farklıdır ve~$\FV{R}$ içinde bulunmaz. Yerine koyma
+koşullarıyla~$M'$ üzerinde tümevarım, $\Subst{M'}{R}{y}$ ifadesinin
+tanımlı olduğunu gösterir.
+
+Teklik için, tanımlı yerine koyma, bu ağacın tam olarak serbest~$y$
+yapraklarını yerine konulan terimin ağacının kopyalarıyla değiştirir.
+İç bağlanma okları içte kalır; tanımlılık koşulları, yerine konulan
+terimin serbest adlarının yakalanmasını önler. $M''\aeq M$ ve
+$R''\aeq R$ ise bunların ilgili ağaçları aynıdır. Dolayısıyla teoremdeki
+iki tanımlı yerine koyma aynı ağaca sahiptir. Az önce kanıtlanan ters
+yöndeki niteleme
+$\Subst{M'}{R}{y}\aeq\Subst{M''}{R''}{y}$ sonucunu verir.
 \end{proof}
 
 \begin{prob}

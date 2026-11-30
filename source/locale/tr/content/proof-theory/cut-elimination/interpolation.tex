@@ -11,7 +11,7 @@
 \olsection{Maehara Lemması ve Craig Aradeğerleme Teoremi}
 
 William Craig'e ait aradeğerleme teoremi, $!A \Entails !B$ ise $!A
-\Entails !C$ ve $!C \Entails !B$ olacak biçimde !!a{sentence}~$!C$ (bir
+\Entails !C$ ve $!C \Entails !B$ olacak biçimde !!a{formula}~$!C$ (bir
 \emph{aradeğerleme}) bulunduğunu söyler. Önemli olarak,
 aradeğerleme~$!C$,~$!C$ içinde oluşan !!{constant}s ile !!{predicate}s{}in
 hepsi hem~$!A$ hem~$!B$ içinde oluşacak biçimde seçilebilir. (Hiçbir
@@ -69,8 +69,8 @@ vardır; bunun !!{language}{}i $\Lang L(!C) \subseteq \Lang L(\Gamma_1,
   $n=\pheight{\pi}$ üzerine tümevarımla ispatlarız.
 
   $n=0$ ise $\maeh{\Gamma_1}{\Gamma_2} \Sequent
-  \maeh{\Delta_1}{\Delta_2}$ bir aksiyomdur ve atomik bir
-  !!{formula}~$!A$, hem $\Gamma_1, \Gamma_2$ hem $\Delta_1, \Delta_2$ içinde
+  \maeh{\Delta_1}{\Delta_2}$ bir aksiyomdur. Önce bunun atomik bir
+  özdeşlik aksiyomu olduğunu varsayalım; dolayısıyla atomik bir !!{formula}~$!A$, hem $\Gamma_1, \Gamma_2$ hem $\Delta_1, \Delta_2$ içinde
   oluşur. ~$!A$'nın solda birinci ya da ikinci parçaya ve sağda birinci ya
   da ikinci parçaya ait olmasına göre dört durum vardır.
   \begin{enumerate}
@@ -79,14 +79,14 @@ vardır; bunun !!{language}{}i $\Lang L(!C) \subseteq \Lang L(\Gamma_1,
     biçimde bir~$!C$ isteriz. ~$!A$ hem solda hem sağda oluştuğu için
     birincisi~$!C$'yi nasıl seçersek seçelim zaten bir aksiyomdur. $!C,
     \Gamma_2 \Sequent \Delta_2$'nın !!{provable} olmasını güvenceye almak
-    için tek seçeneğimiz $!C \ident \lfalse$ almaktır.
+    için bir seçenek $!C \ident \lfalse$ almaktır.
     \item $!A \in \Gamma_1$ ve $!A \in \Delta_2$. O zaman $\Gamma_1
     \Sequent \Delta_1, !A$ ile $!A, \Gamma_2 \Sequent \Delta_2$ ikisi de
     aksiyomdur; dolayısıyla $!C \ident !A$ seçebiliriz.
     \item $!A \in \Gamma_2$ ve $!A \in \Delta_1$. O zaman $!A, \Gamma_1
     \Sequent \Delta_1$ ile $\Gamma_2 \Sequent \Delta_2, !A$ aksiyom
-    olurdu; fakat~$!A$ yanlış taraflardadır. Bu nedenle $!A$ aradeğerleme
-    değildir. Bununla birlikte, \RightR{\lnot} ve \LeftR{\lnot} kullanarak
+    olurdu; fakat~$!A$ yanlış taraflardadır. Bu aksiyomlar, $!A$
+    aradeğerleme olsun diye gereken iki sekantı doğrudan vermez. Bunun yerine, \RightR{\lnot} ve \LeftR{\lnot} kullanarak
     $\Gamma_1 \Sequent \Delta_1, \lnot!A$ ile $\lnot !A, \Gamma_2 \Sequent
     \Delta_2$'yı !!{prove}{}yabiliriz.
     \item $!A \in \Gamma_2$ ve $!A \in \Delta_2$. Alıştırma.
@@ -129,8 +129,8 @@ vardır; bunun !!{language}{}i $\Lang L(!C) \subseteq \Lang L(\Gamma_1,
     Esas !!{formula}~$\lnot !A$ birinci parçaya aitse öncüldeki etkin
     !!{formula}~$!A$'yı da birinci parçaya atadığımıza dikkat edin. Bu,
     yapabildiğimiz bir seçimdir. Etkin formülü öteki parçaya atasaydık da
-    tümevarım varsayımı uygulanırdı; fakat o zaman bir aradeğerleme
-    bulamazdık (alıştırma: deneyin).
+    tümevarım varsayımı uygulanırdı; fakat onun verdiği aradeğerleme aşağıda
+    gereken iki sekantı doğrudan sağlamazdı (alıştırma: bu kuruluşu deneyin).
 
     Önce $\lnot !A$'nın birinci parçaya ait olduğu ilk durumu ele alın.
     Tümevarım varsayımı gereğince~$\pi_1$'in son-sekantının bir
@@ -344,8 +344,9 @@ vardır; bunun !!{language}{}i $\Lang L(!C) \subseteq \Lang L(\Gamma_1,
     !A(c), !C_1$ ile $!C_1, \Gamma_2 \Sequent \Delta_2$'nın !!{proof}s{}ını
     verir. Birincisine $\RightR{\lforall}$ uygulayarak $\Gamma_1 \Sequent
     \Delta_1, \lforall[x][!A(x)], !C_1$'i elde edebiliriz. (Özdeğişken
-    koşulu sağlanır; çünkü~$\pi$'nin sonundaki \RightR{\lforall} kuralında
-    zaten sağlanmıştır.) Dolayısıyla $\Lang L(!C_1) \subseteq \Lang
+    koşulu sağlanır: özgün kural $c$'yi kendi sonucunun dışında tutar;
+    aşağıdaki dil-kesişimi argümanı da $c$'yi eklenen $!C_1$ bağlamının
+    dışında tutar.) Dolayısıyla $\Lang L(!C_1) \subseteq \Lang
     L(\Gamma_1, \Delta_1, \lforall[x][!A(x)]) \cap \Lang L(\Gamma_2,
     \Delta_2)$ koşulu sağlanıyorsa $!C_1$ bir aradeğerleme olur. Tümevarım
     varsayımı gereğince $\Lang L(!C_1) \subseteq \Lang L(\Gamma_1,
@@ -392,7 +393,7 @@ vardır; bunun !!{language}{}i $\Lang L(!C) \subseteq \Lang L(\Gamma_1,
     alabiliriz. Peki $b \in \Lang L(!C_1)$ ve $b \notin \Lang L(\Gamma_1,
     \Delta_1, \lexists[x][!A(x)]) \cap \Lang L(\Gamma_2, \Delta_2)$ ise ne
     olur? Öncelikle,~$!C_1$ içindeki bütün~$b$ oluşumlarını
-    !!a{variable}~$y$ ile değiştirerek $!C_1 \ident \Subst{!C_1'}{b}{y}$
+    $!C_1$ içinde ne serbest ne bağlı geçen bir !!a{variable}~$y$ ile değiştirerek $!C_1 \ident \Subst{!C_1'}{b}{y}$
     yazabiliriz; burada $!C_1'$~$b$ içermez. Ayrıca ya $b \notin \Lang
     L(\Gamma_1, \Delta_1, \lexists[x][!A(x)])$ ya da $b \notin \Lang
     L(\Gamma_2, \Delta_2)$'dır. Sırasıyla $!C \ident
@@ -506,30 +507,34 @@ tanımlar. Tersi açık değildir, ancak yine de geçerlidir:
 
 \begin{proof}
   $\Gamma$'nın~$R$'yi örtük olarak tanımladığını varsayın. $R'$, $\Gamma'$
-  yukarıdaki gibi ve $\Lang L' = \Lang L(\Gamma') = \Lang L \setminus
-  \{R\} \cup \{R'\}$ olsun. Varsayım gereğince şunu elde ederiz:
+  yukarıdaki gibi olsun. Yeniden adlandırılmış ortam dili
+  $\Lang L' = (\Lang L \setminus \{R\}) \cup \{R'\}$ olsun; böylece
+  $\Lang L(\Gamma')\subseteq\Lang L'$ olur. Varsayım gereğince şunu elde ederiz:
   \begin{align*}
     \Gamma, \Gamma' & 
     \Sequent \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) 
     \liff R'(x_1, \dots, x_n))]]
-  \intertext{$c_1$, \dots,~$c_n$,~$\Gamma$ içinde oluşmayan !!{constant}s
-  olsun. Tersinirlik lemması gereğince şunu elde ederiz:}
+  \intertext{$c_1$, \dots,~$c_n$,~$\Gamma$ içinde oluşmayan, birbirinden farklı
+  !!{constant}s olsun. Tersinirlik lemması gereğince şunu elde ederiz:}
     \Gamma, \Gamma', R(c_1,\dots,c_n) & \Sequent  R'(c_1, \dots, c_n)
   \intertext{Şuna Maehara Lemması'nı uygulayın:}
     \maeh{\Gamma, R(c_1,\dots,c_n)}{\Gamma'} & \Sequent
       \maeh{\ }{R'(c_1, \dots, c_n)}
-  \intertext{Böylece aşağıdaki koşulları sağlayan bir
-  ~$!A \ident !A(x_1, \dots, x_n)$ bulun:}
+  \intertext{Böylece $!A(c_1,\dots,c_n)$ diye yazacağımız bir aradeğerleme bulun.
+  $!A(x_1,\dots,x_n)$, önce yakalamayı önlemek için bağlı değişkenler
+  yeniden adlandırılıp sonra ayırt edilen $c_i$ sabitleri aynı anda $x_i$
+  değişkenleriyle değiştirilerek elde edilir. O zaman}
     \Gamma, R(c_1,\dots,c_n) & \Sequent !A(c_1, \dots, c_n) \\
     !A(c_1, \dots, c_n), \Gamma' & \Sequent R'(c_1, \dots, c_n)
-  \intertext{bunların !!{proof}s{}ı vardır. $\Lang L(!A) = \Lang L_1 \cap
-  \Lang L_2 = \Lang L(\Gamma) \setminus \{R\}$ olduğundan, $!A$~$R$
-  içermez. İkinci sekantın !!{proof}{}ı içinde her yerde $R'$'yi~$R$ ile
+  \intertext{bunların !!{proof}s{}ı vardır. $!A(c_1,\dots,c_n)$ aradeğerlemesinin
+  dili $(\Lang L(\Gamma)\setminus\{R\})\cup\{c_1,\dots,c_n\}$ içinde
+  bulunur. Özellikle $!A$ ne $R$ ne de $R'$ içerir. İkinci sekantın !!{proof}{}ı içinde her yerde $R'$'yi~$R$ ile
   değiştirip şunun !!a{proof}{}ını elde edin:}
     !A(c_1, \dots, c_n), \Gamma & \Sequent R(c_1, \dots, c_n)
   \end{align*}
-  Şunun !!a{proof}{}ını elde etmek için \RightR{\lif} ve
-  \RightR{\lforall} uygulayın:
+  Her yöne \RightR{\lif} uygulayın, iki koşulu $\liff$'in alışılmış
+  tanımıyla \RightR{\land} kullanarak birleştirin ve sonra art arda
+  \RightR{\lforall} uygulayarak şunun !!a{proof}{}ını elde edin:
   \[
     \Gamma \Sequent \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) \liff !A(x_1, \dots, x_n))]].
   \]
@@ -539,9 +544,9 @@ tanımlar. Tersi açık değildir, ancak yine de geçerlidir:
 
 Aradeğerlemeye denk olan (ve onun gibi Maehara Lemması kullanılarak
 ispatlanabilen) üçüncü bir sonuç şu teoremdir: İki tutarlı kuram~$\Gamma_1$,
-$\Gamma_2$, $\Lang L(\Gamma) \subseteq \Lang L(\Gamma_1) \cap \Lang
-L(\Gamma_2)$ dili içinde tam bir $\Gamma$ kuramı içeriyorsa, $\Gamma_1 \cup
-\Gamma_2$ tutarlıdır.
+$\Gamma_2$, tam ortak dil $\Lang L(\Gamma_1)\cap\Lang L(\Gamma_2)$
+içindeki her !!{sentence} bakımından tam olan bir $\Gamma$ kuramı
+içeriyorsa, $\Gamma_1\cup\Gamma_2$ tutarlıdır.
 
 Tam bir kuramın, kendi dilindeki her !!{sentence}~$!A$ için ya $\Gamma
 \Proves !A$ ya da $\Gamma \Proves \lnot !A$ olan bir kuram olduğunu

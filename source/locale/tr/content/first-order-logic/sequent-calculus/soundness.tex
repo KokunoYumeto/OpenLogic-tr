@@ -95,7 +95,7 @@ $n$'den küçüktür.
   için $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$.
 
   Bir $!C\in\Gamma$ için $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ ise
-  $\Theta=!A,\Gamma$ olduğundan $!C\in\Theta$ da olur; dolayısıyla bir
+  sol zayıflatmada $\Theta=!A,\Gamma$, sağ zayıflatmada ise $\Theta=\Gamma$ olduğundan $!C\in\Theta$ da olur; dolayısıyla bir
   $!C\in\Theta$ için $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$. Benzer
   biçimde bir $!C\in\Delta$ için
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ ise $!C\in\Xi$ olduğundan bir
@@ -153,8 +153,8 @@ $n$'den küçüktür.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ ve $\Xi=\Delta$ olduğundan ayrıca
   $!C\in\Xi$ olur. Böylece her durumda
   \iftag{FOL}{$\Struct M$}{$\pAssign{v}$}, $!A\land !B,\Gamma\Sequent
-  \Delta$ sekantını sağlar. \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}
-  keyfî olduğundan $!A\land !B,\Gamma\Sequent\Delta$ geçerlidir. $!A\land
+  \Delta$, yani $\Theta \Sequent \Xi$ sekantını sağlar. \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}
+  keyfî olduğundan $\Theta \Sequent \Xi$ geçerlidir. $!A\land
   !B$'nin $!B$'den çıkarıldığı durum da $!A$ yerine $!B$ konularak aynı
   biçimde ele alınır.
 \item Son çıkarım \RightR{\lor} olsun. İki biçim vardır: sağdaki
@@ -201,9 +201,9 @@ $n$'den küçüktür.
   $!C\in\Gamma$ için $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$. (d)
   durumunda bir $!C\in\Delta$ için $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$.
   Her durumda \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$},
-  $\Gamma\Sequent\Delta,!A\lif !B$ sekantını sağlar.
+  $\Gamma\Sequent\Delta,!A\lif !B$, yani $\Theta \Sequent \Xi$ sekantını sağlar.
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} keyfî olduğundan
-  $\Gamma\Sequent\Delta,!A\lif !B$ geçerlidir. \iftag{FOL}{%
+  $\Theta \Sequent \Xi$ geçerlidir. \iftag{FOL}{%
 \item Son çıkarım \LeftR{\lforall} olsun. O zaman bir !!a{formula}~$!A(x)$
   ve kapalı bir $t$ terimi vardır ve $\pi$ şöyle biter:
   \begin{prooftree}
@@ -221,8 +221,8 @@ $n$'den küçüktür.
   $\Sat{M}{\lforall[x][!A(x)]}$ ise $\Sat{M}{!A(t)}$. $\Sat/{M}{!A(t)}$
   olduğundan $\Sat/{M}{\lforall[x][!A(x)]}$. (b) ve (c) durumlarında da
   $\Struct M$, $\lforall[x][!A(x)],\Gamma\Sequent\Delta$ sekantını sağlar.
-  $\Struct M$ keyfî olduğundan $\lforall[x][!A(x)],\Gamma\Sequent\Delta$
-  geçerlidir.
+  $\Struct M$ keyfî olduğundan $\lforall[x][!A(x)],\Gamma\Sequent\Delta$,
+  yani $\Theta \Sequent \Xi$, geçerlidir.
 \item Son çıkarım \RightR{\lexists} olsun: Alıştırma.
 \item Son çıkarım \RightR{\lforall} olsun. O zaman bir !!a{formula}~$!A(x)$
   ve bir !!a{constant}~$a$ vardır ve $\pi$ şöyle biter:
@@ -295,7 +295,7 @@ $n$'den küçüktür.
   Bir \iftag{FOL}{!!a{structure}~$\Struct M$}{!!a{valuation}~$\pAssign{v}$}
   ele alalım. \iftag{FOL}{$\Struct M$}{$\pAssign{v}$},
   $\Gamma\Sequent\Delta$ sekantını sağlıyorsa işimiz bitmiştir. Sağlamadığını
-  varsayalım. Tümevarım hipotezine göre $\Gamma\fCenter\Delta,!A$ geçerli
+  varsayalım. Tümevarım hipotezine göre $\Gamma\Sequent\Delta,!A$ geçerli
   olduğundan $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. Benzer biçimde
   $\Gamma\Sequent\Delta,!B$ geçerli olduğundan
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$. O zaman

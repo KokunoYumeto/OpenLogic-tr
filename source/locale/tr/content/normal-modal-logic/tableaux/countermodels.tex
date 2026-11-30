@@ -22,8 +22,8 @@
   bir kez uygulanması gerekir. Yeni önekleri yalnızca
   \iftag{prvBox}{$\TRule{\False}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     ve }\iftag{prvDiamond}{$\TRule{\True}{\Diamond}$}{}
-  \iftag{notprvBox,notprvDiamond}{kuralı}{kuralları} üretir; bunların da
-  yalnızca bir kez uygulanması gerekir (ve tek bir yeni önek üretirler).
+  \iftag{notprvBox,notprvDiamond}{kuralı}{kuralları} üretir. Uygulanabilen
+  her kuralın yalnızca bir kez uygulanması gerekir (ve tek bir yeni önek üretir).
   \iftag{prvBox}{$\TRule{\True}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     ve }\iftag{prvDiamond}{$\TRule{\False}{\Diamond}$}{}
   \iftag{notprvBox,notprvDiamond}{kuralının}{kurallarının} birden çok kez
@@ -35,8 +35,8 @@
   \olref[cpl]{thm:tableau-completeness} teoreminin ispatı özgün önekli
   !!{formula}s kümesini sağlayan açık bir model verir. Dolayısıyla
   $\Gamma \Entails !A$ ise kapalı bir !!{tableau} bulunması ve
-  $\Gamma \Proves !A$ olması bir yana, kapalı !!{tableau}{}yu doğru biçimde
-  arayıp ``tam'' bir !!{tableau} elde edersek yalnızca
+  $\Gamma \Proves !A$ olması bir yana, sonlu $\Gamma$ için kapalı !!{tableau}{}yu doğru biçimde
+  arayıp açık ve tam bir dal elde edersek yalnızca
   $\Gamma \Entails/ !A$ olduğunu bilmekle kalmaz, gerçekten bir karşı-model de
   kurabiliriz.
 \end{explain}
@@ -70,7 +70,7 @@
   \end{oltableau}
   !!{tableau} elbette henüz tamamlanmamıştır. Sonraki adımda, onay işareti
   olmayan tek satırı, yani $2$.~satırdaki önekli !!{formula}
-  $\sFmla{\True}{\Box(p \lor q)}[1]$'i ele alırız. Kapalı tablonun kuruluşu,
+  $\sFmla{\True}{\Box(p \lor q)}[1]$'i ele alırız. Tam tablonun kuruluşu,
   dalda kullanılan her önek, yani hem $1.1$ hem $1.2$ için
   $\TRule{\True}{\Box}$ kuralını uygulamamızı söyler:
   \begin{oltableau}
@@ -198,7 +198,7 @@
   \end{oltableau}
   !!{tableau} elbette henüz tamamlanmamıştır. Sonraki adımda, onay işareti
   olmayan tek satırı, yani $3$.~satırdaki önekli !!{formula}
-  $\sFmla{\False}{\Diamond(p \land q)}[1]$'i ele alırız. Kapalı tablonun
+  $\sFmla{\False}{\Diamond(p \land q)}[1]$'i ele alırız. Tam tablonun
   kuruluşu, dalda kullanılan her önek, yani hem $1.1$ hem $1.2$ için
   $\TRule{\False}{\Diamond}$ kuralını uygulamamızı söyler:
   \begin{oltableau}

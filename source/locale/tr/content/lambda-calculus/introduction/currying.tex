@@ -38,7 +38,9 @@ bir fonksiyon tanımlamak için $\lambd[x][\lambd[y][x]]$ yazabiliriz. Bu,
 kelimesi kelimesine bir $x$ argümanı kabul edip $\lambd[y][x]$ fonksiyonunu
 döndüren bir fonksiyondur. $\lambd[y][x]$ başka bir $y$ argümanı kabul eder,
 fakat onu atıp her zaman $x$'i döndürür. Şimdi
-$\lambd[x][\lambd[y][x]]$'i iki argümana uygulayınca ne olduğuna bakalım:
+$\lambd[x][\lambd[y][x]]$'i iki argümana uygulayınca ne olduğuna bakalım;
+gerekirse önce bağlı değişkeni yeniden adlandırarak~$y$'nin~$M$ içinde
+serbest olmamasını sağlayalım:
 \begin{align*}
   (\lambd[x][\lambd[y][x]])MN 
   \bredone & (\lambd[y][M])N \\
@@ -48,9 +50,11 @@ $\lambd[x][\lambd[y][x]]$'i iki argümana uygulayınca ne olduğuna bakalım:
 Genel olarak $x_1$, \dots, $x_n$ parametreli ve bir $N$ terimiyle tanımlanan
 bir fonksiyon yazmak için
 $\lambd[x_1][\lambd[x_2][\ldots\lambd[x_n][N]]]$ kullanabiliriz. Buna $n$
-argüman uygularsak şunu elde ederiz:
+argüman uygularken gerekirse bağlı değişkenleri yeniden adlandırıp~$x_i$
+değişkenlerini birbirinden farklı ve hiçbir~$M_j$ içinde serbest olmayacak
+biçimde seçelim. O zaman şunu elde ederiz:
 \begin{multline*}
-  (\lambd[x_1][\lambd[x_2][\ldots\lambd[x_n][N]]]) M_1 \dots M_n \bredone\\
+  (\lambd[x_1][\lambd[x_2][\ldots\lambd[x_n][N]]]) M_1 \dots M_n\\
   \begin{aligned}
   \bredone {} & (\Subst{(\lambd[x_2][\ldots\lambd[x_n][N]])}{M_1}{x_1}) M_2
   \dots M_n\\

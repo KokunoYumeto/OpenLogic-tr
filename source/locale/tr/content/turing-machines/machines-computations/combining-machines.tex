@@ -149,14 +149,16 @@ yeniden adlandırmalıyız; böylece iki başlangıç durumumuz olmaz. Son diyag
 \begin{prop}
     $M$ ve $M'$ disiplinli olup sırasıyla $f\colon\Nat^k\to\Nat$ ve
     $f'\colon\Nat\to\Nat$ fonksiyonlarını hesaplıyorsa $M\frown M'$ de
-    disiplinlidir ve $\comp{f}{f'}$ fonksiyonunu hesaplar.
+    $\comp{f}{f'}$ fonksiyonunu hesaplar. $M$ ile $M'$ aynı şerit
+    alfabesine sahipse $M\frown M'$ ayrıca disiplinlidir.
 \end{prop}
 
 \begin{proof}
     $M$ disiplinli olduğundan $f(n_1,\dots,n_k)=m$ çıktısıyla durduğunda kafa
     $1$. kareyi tarar. Şimdi $M'$'nin başlangıç durumuna girersek makine yine
     $1$. kareyi tararken $f'(m)$ çıktısıyla durur.
-    \olref[dis]{defn:disciplined} tanımındaki öteki koşullar da sağlanır.
+    Şerit alfabeleri aynıysa \olref[dis]{defn:disciplined} tanımındaki
+    öteki koşullar da sağlanır.
 \end{proof}
 
 \begin{prob}

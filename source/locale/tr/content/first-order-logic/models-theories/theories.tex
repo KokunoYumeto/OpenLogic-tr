@@ -20,10 +20,11 @@ $\Lang L_<$ dilindeki katı doğrusal sıralamalar kuramı
       \land y < z) \lif x < z)]]] \quad \}
 \end{align*}
 kümesiyle aksiyomlaştırılır. Bu küme amaçlanan !!{structure}s
-ifadelerini tam olarak yakalar: Her katı doğrusal sıralama bu aksiyom
-sisteminin bir modelidir; tersine, $R$, $X$ kümesi üzerinde bir
-doğrusal sıralamaysa $\Domain M=X$ ve $\Assign{<}{M}=R$ olan
-$\Struct M$ yapısı bu kuramın bir modelidir.
+ifadelerini tam olarak yakalar: $R$, boş olmayan bir $X$ kümesi üzerinde
+katı bir doğrusal sıralamaysa $\Domain M=X$ ve $\Assign{<}{M}=R$ olan
+$\Struct M$ yapısı bu kuramın bir modelidir. Tersine, $\Struct M$ bu
+kuramın bir modeliyse $\Assign{<}{M}$, $\Domain M$ üzerinde katı bir
+doğrusal sıralamadır.
 \end{ex}
 
 \begin{ex}
@@ -56,7 +57,7 @@ Son biçimde sonsuz sayıda tümce bulunduğu için bu aksiyom sistemi
 sonsuzdur. Son biçime \emph{tümevarım şeması} denir. (Aslında tümevarım
 şeması burada gösterdiğimizden biraz daha karmaşıktır.)
 
-Son aksiyom,~$<$ bağıntısının \emph{açık bir tanımıdır}.
+Tümevarım şemasından önceki son aksiyom,~$<$ bağıntısının \emph{açık bir tanımıdır}.
 \end{ex}
 
 \begin{ex}
@@ -77,7 +78,7 @@ düşünülebilir:
 (\eq[u][x] \lor \eq[u][y]))]]]]\\
 & \lforall[x][\lexists[y][\lforall[z][(z \in y \liff \lexists[u][(z \in
         u \land u \in x)])]]]\\
-\intertext{ve ayrıca aşağıdaki biçimdeki bütün tümceler:} &
+\intertext{ve ayrıca $x$ değişkeninin $!A(y)$ içinde geçmediği aşağıdaki biçimdeki bütün formüllerin evrensel kapanışları:} &
 \lexists[x][\lforall[y][(y \in x \liff !A(y))]].
 \end{align*}
 Birinci aksiyom hiç !!{element}s bulunmayan bir kümenin var olduğunu

@@ -27,9 +27,9 @@ bir mantıksal kural~$R$'nin sonucunu !!{prove}{}makta ve bunun için
 !!{proof}~$\pi'$ ile (ya da kuralın bir veya iki öncülü olmasına göre
 !!{proof}s~$\pi'$, $\pi''$ ile) yapar.
 Ayrıca (a)~$\pheight{\pi'}\le\pheight{\pi}$ (ve
-$\pheight{\pi''}\le\pheight{\pi}$) ve (b)~\CutCS{} çıkarımlarının sayısı
-ile dereceleri,~$\pi'$ içinde (ve $\pi''$ içinde)~$\pi$ içindekilerle
-aynıdır.
+$\pheight{\pi''}\le\pheight{\pi}$) ve (b)~her derece için, o derecedeki
+\CutCS{} çıkarımlarının $\pi'$ içindeki (ve ayrı ayrı $\pi''$ içindeki)
+sayısı, $\pi$ içindeki sayısından fazla değildir.
 \end{lem}
 
 \begin{proof}
@@ -40,8 +40,8 @@ Dolayısıyla (a) ve~(b) koşulları önemsiz biçimde sağlanır. Eğer~$\pi$'n
 son kuralı~$R$ ise, onun dolaysız alt-!!{proof}s{}ı istediğimiz
 !!{proof}s~$\pi_i$'dir ve hem (a) hem~(b) sağlanır. Öteki bütün durumlarda,
 tümevarım varsayımını~$\pi$'nin dolaysız alt-!!{proof}s{}ına, yani son
-çıkarım~$R$'nin öncülüne (öncüllerine) götürenlere uyguladık ve ardından
-sonuçlara aynı $R$ kuralını uyguladık. Yeni ispatın dolaysız
+çıkarım~$S$'nin öncülüne (öncüllerine) götürenlere uyguladık ve ardından
+sonuçlara aynı $S$ kuralını uyguladık. Yeni ispatın dolaysız
 alt-!!{proof}s{}ı için (a) ve~(b) koşulları geçerlidir; dolayısıyla tüm ispat
 için de (a) ve~(b) geçerlidir. Son çıkarımın~\CutCS{} olduğu durumu
 doğrulamak kalır. Bunu yine yalnızca tek bir örnek için yapıyoruz: $\pi$'nin
@@ -116,14 +116,20 @@ kullanan !!a{proof} ise, aynı son-sekantın~$\Log{G3c} + \CutCS$ içinde bütü
 \]
 ~$!A$'nın biçimine göre durumları ayırırız.
 
-$!A$'nın atomik olduğunu varsayalım. $\pi_1$ ile $\pi_2$ içindeki bütün
+Önce $!A\ident\lfalse$ olsun. Bu durumda $\pi_1$ ve $\pi_2$ kesmesizdir.
+$\pi_1$ içinde son-sekantın sağındaki $\lfalse$'a yol açan oluşumları
+silebiliriz: $\lfalse$ sağda hiçbir zaman esas değildir. Böylece
+$\Gamma\Sequent\Delta$'nın kesmesiz bir ispatı elde edilir.
+
+Şimdi $!A$'nın atomik olduğunu varsayalım. $\pi_1$ ile $\pi_2$ içindeki bütün
 \CutCS{} çıkarımlarının derecesinin $< \depth{!A} = 0$ olması koşulu
 gereğince, $\pi_1$ ya da~$\pi_2$ içinde hiçbir \CutCS{} çıkarımı
 bulunamayacağına dikkat edin. $\Gamma \Sequent \Delta$'nın kesmesiz bir
-ispatı olduğunu $\pheight{\pi_2}$ üzerine tümevarımla gösteririz.
+ispatı olduğunu, böyle bütün ilk-öncül ispatları ve bağlamlar için
+birlikte, $\pheight{\pi_2}$ üzerine tümevarımla gösteririz.
 $\pheight{\pi_2} = 0$ ise $!A, \Gamma \Sequent \Delta$ bir aksiyomdur.
-$!A$ esas değilse, hem~$\Gamma$'nın hem $\Delta$'nın !!a{element}{}ı olan
-atomik bir $!C$ vardır ve $\Gamma \Sequent \Delta$'nın kendisi bir
+$!A$ esas değilse, ya $\lfalse$ zaten $\Gamma$ içindedir ya da hem
+$\Gamma$'nın hem $\Delta$'nın !!a{element}{}ı olan atomik bir $!C$ vardır ve $\Gamma \Sequent \Delta$'nın kendisi bir
 aksiyomdur. $!A$ esas ise $\Delta = \Delta', !A$'dır. Bu durumda $\pi_1$,
 $\Gamma \Sequent \Delta', !A, !A$ ile biter. Büzülmenin kabul
 edilebilirliğini veren \olref[seq][inv]{prop:G3c-cont-adm}'i uygulayarak
@@ -221,8 +227,15 @@ sol ve sağ kuralların öncüllerinin !!{proof}s{}ını elde ederiz. Ardından
   \item $!A \ident \lforall[x][!B(x)]$. !!{proof}s $\pi_1$ ile
   $\pi_2$, $\Gamma \Sequent \Delta, \lforall[x][!B(x)]$ ve
   $\lforall[x][!B(x)], \Gamma \Sequent \Delta$ ile biter.
+  $c$'yi hem $\pi_1$ hem $\pi_2$ için taze seçin.
   \olref{lem:inv-G3c-cut} gereğince $\Gamma \Sequent \Delta, !B(c)$'nin
   !!a{proof}{}ı~$\pi_1'$ vardır.
+  $\pi_1'$'nün bir kopyasını bir örnekleme terimi~$t$ ile kullanmadan önce,
+  özdeğişkenlerini $t$ ve zayıflatmayla eklenecek bağlamlar dışında kalacak
+  biçimde yeniden adlandırın. $t$ kapalıdır. Tekbiçimli yerine koyma ve
+  zayıflatma, \CutCS{} çıkarımlarını korur ve kesme formüllerinin derinliğini
+  artırmaz; dolayısıyla bu işlemlerin ispatları daha düşük dereceli kesmeler
+  içeren ispatlara da uygulanır.
 
   Şimdi !!{proof}~$\pi_2$'yi ele alın. Bu ispat
   $\lforall[x][!B(x)], \Gamma \Sequent \Delta$ ile biter. ~$\pi_2$'nin
@@ -240,9 +253,7 @@ sol ve sağ kuralların öncüllerinin !!{proof}s{}ını elde ederiz. Ardından
   Bunların hiçbiri \LeftR{\lforall} dışında bir kuralda etkin değildir
   (yalnızca \LeftR{\lforall}'ın etkin !!{formula}{}ü işaretlenir).
   $\pi_2$ içindeki bütün işaretli $\lforall[x][!B(x)]$ oluşumlarını silin.
-  Bu doğru bir !!{proof} ise, işaretli $\lforall[x][!B(x)]$ oluşumları hiçbir
-  zaman etkin olmamıştır; hepsi doğrudan aksiyomlardan gelmiştir.
-  !!{proof},~$\Gamma \Sequent \Delta$ ile biter ve $\pi$'yi onunla
+  Bu doğru bir !!{proof} ise,~$\Gamma \Sequent \Delta$ ile biter ve $\pi$'yi onunla
   değiştirebiliriz. Maksimal dereceli bir kesmeyi kaldırmış oluruz.
 
   Aksi durumda elimizdeki doğru bir ispat değildir; çünkü bazı
@@ -270,16 +281,25 @@ sol ve sağ kuralların öncüllerinin !!{proof}s{}ını elde ederiz. Ardından
   \DisplayProof
   \]
   ve onun altındaki her sekantın soluna $\Gamma$'yı, sağına $\Delta$'yı
-  ekleyin. Öncülünde işaretli bir $!B(t)$ bulunan bütün \LeftR{\lforall}
+  ekleyin. Her iki-öncüllü kuralda, ortak bağlamların eşit kalması için
+  diğer öncülün ispatını da aynı bağlamlarla zayıflatın; önce özdeğişkenleri
+  eklenen bağlamların dışında kalacak biçimde yeniden adlandırın.
+  Öncülünde işaretli bir $!B(t)$ bulunan bütün \LeftR{\lforall}
   ``çıkarımları'', bir $!B(t)$ üzerindeki \CutCS{} çıkarımıyla değiştirilene
   dek tekrarlayın. Ortaya çıkan !!{proof}{}ın (artık doğru bir !!{proof}{}tır)
   son-sekantı $\Gamma, \dots, \Gamma \Sequent \Delta, \dots, \Delta$
-  biçimindedir. Büzülmenin kabul edilebilirliğini uygulayıp bunu $\Gamma
+  biçimindedir. Büzülmenin kabul edilebilirliğini (ispatı, daha yüksek dereceli kesmeler
+  getirmeden $\Log{G3c}+\CutCS$ içindeki ispatlara da taşınır) uygulayıp bunu $\Gamma
   \Sequent \Delta$'nın !!a{proof}{}ına dönüştürün ve $\pi$'yi onunla
   değiştirin. $\lforall[x][!B(x)]$ üzerindeki bir kesmeyi $!B(t)$ üzerindeki
   (muhtemelen çok sayıda) kesmeyle değiştirmiş oluruz; ancak bunların hepsi
-  daha düşük derecelidir. $\pi_1$ ya da $\pi_2$ içinde zaten bulunan bütün
-  kesmeler korunur; fakat onların da hepsi daha düşük derecelidir.
+  daha düşük derecelidir. $\pi_1$ ya da $\pi_2$ içinde zaten bulunan kesmelerin geriye kalan
+  kopyalarının da hepsi daha düşük derecelidir.
+  \item $!A\ident\lexists[x][!B(x)]$. Önceki durumun dualidir:
+  \olref{lem:inv-G3c-cut}'ı $\pi_2$'ye uygulayın; $\pi_1$ içinde kesme
+  formülüne yol açan $\lexists[x][!B(x)]$ oluşumlarını işaretleyin.
+  Öncülünde işaretli bir $!B(t)$ bulunan \RightR{\lexists} çıkarımlarını,
+  daha düşük dereceli olan $!B(t)$ üzerindeki kesmelerle değiştirin.
 \end{enumerate}
 \end{proof}
 

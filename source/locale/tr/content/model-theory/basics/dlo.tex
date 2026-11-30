@@ -1,6 +1,6 @@
-% Part: first-order-logic
-% Chapter: model-theory
-% Section: partial-iso
+% Part: model-theory
+% Chapter: basics
+% Section: dlo
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -43,8 +43,10 @@
   $\PIso I$ kümesinin ileri özelliğini sağladığını göstermek için
   $p\in\PIso I$ ve $i=1,\dots,n$ için $p(a_i)=b_i$ olsun; genelliği
   bozmadan $a_1<_1a_2<_1\cdots<_1a_n$ varsayalım. Verilen
-  $a\in\Domain{M_1}$ için $b\in\Domain{M_2}$ elemanını şöyle bulun:
+  $a\in\Domain{M_1}$ için, bir~$i$ bakımından $a=a_i$ ise $q=p$ yeterlidir.
+  Aksi durumda $b\in\Domain{M_2}$ elemanını şöyle bulun:
   \begin{enumerate}
+  \item $p=\emptyset$ ise herhangi bir $b\in\Domain{M_2}$ alın;
   \item $a<_1a_1$ ise $b<_2b_1$ olacak bir $b\in\Domain{M_2}$ alın;
   \item $a_n<_1a$ ise $b_n<_2b$ olacak bir $b\in\Domain{M_2}$ alın;
   \item bazı $i$ için $a_i<_1a<_1a_{i+1}$ ise

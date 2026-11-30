@@ -11,12 +11,14 @@
 
 \begin{explain}
 Bir fonksiyonu, belirli bir $P$ özelliğini ya da bağıntısını sağlayan en küçük
-sayı olarak tanımlamak çoğu kez yararlıdır. $P$ karar verilebilirse bu
-fonksiyonu, $P$'yi sağlayan ilk sayıyı buluncaya kadar $0,1,2,\dots$
-sayılarının tümünü deneyerek hesaplayabiliriz. Bu tür sınırsız bir arama bizi
-ilkel özyinelemeli fonksiyonların dışına çıkarır. Fakat yalnızca
+sayı olarak tanımlamak çoğu kez yararlıdır. $P$ karar verilebilirse
+$0,1,2,\dots$ sayılarını sırayla deneyerek böyle bir sayıyı arayabilir,
+varsa $P$'yi sağlayan en küçüğünü döndürebiliriz; yoksa arama sonlanmaz.
+Bu tür sınırsız arama bizi ilkel özyinelemeli fonksiyonların dışına
+çıkarabilir. $P$ ilkel özyinelemeliyse ve yalnızca
 \emph{bağımsız olarak verilmiş bir sınırdan küçük} en küçük sayıyla
-ilgileniyorsak ilkel özyinelemeli alanda kalırız. Biraz daha genel söylersek,
+ilgilenip tanık yokken döndürülecek bir değer belirlersek, elde edilen
+fonksiyon ilkel özyinelemelidir. Biraz daha genel söylersek,
 ilkel özyinelemeli bir $R(x,z)$ bağıntımız olsun. $x$ ile $y$'yi,
 $R(x,z)$ koşulunu sağlayan en küçük $z<y$ sayısına götüren fonksiyonu ele
 alalım. Bu da $R(x,0),R(x,1),\dots,R(x,y-1)$ koşullarını sınayarak

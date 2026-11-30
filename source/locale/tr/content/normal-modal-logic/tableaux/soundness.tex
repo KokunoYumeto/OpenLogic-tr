@@ -108,8 +108,8 @@ olsun. Kural dalı ayırmıyorsa genişletilmiş dalın, yani $\Gamma$ ile kural
 sonuçlarının birlikte hâlâ sağlanabilir olduğunu göstermeliyiz. Kural dalı
 ayırıyorsa ortaya çıkan iki daldan en az birinin sağlanabilir olduğunu
 göstermeliyiz.
-\tagfalse{prvDiamond}
-Önce tek öncüllü olası çıkarımları ele alalım.
+
+Önce dallanmayan kuralları ele alalım.
 \begin{enumerate}
 \item Dal, $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$'ya
   $\TRule{\True}{\lnot}$ uygulanarak genişletilsin. Genişletilmiş dal
@@ -128,7 +128,7 @@ göstermeliyiz.
   $\mSat{M}{!B}[f(\sigma)]$ ve $\mSat{M}{!C}[f(\sigma)]$. Bu,
   $\mModel{M}$'nin hem $\sFmla{\True}{!B}[\sigma]$'yı hem
   $\sFmla{\True}{!C}[\sigma]$'yı $f$'ye göre sağladığı anlamına gelir.
-\item Dal, $\sFmla{\False}{!B \lor !C} \in \Gamma$'ya
+\item Dal, $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$'ya
   $\TRule{\False}{\lor}$ uygulanarak genişletilsin: Alıştırma.
 \item Dal, $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$'ya
   $\TRule{\False}{\lif}$ uygulanarak genişletilsin. Bu, dala iki yeni
@@ -156,8 +156,8 @@ göstermeliyiz.
   \iftag{probBox}{Alıştırma.}{Bunun sonucunda dala yeni bir !!{signed
       formula} $\sFmla{\False}{!B}[\sigma.n]$ eklenir; burada $\sigma.n$
     dalda yeni bir önektir, yani $\sigma.n \notin P(\Gamma)$. $\Gamma$
-    sağlanabilir olduğundan, $\Sat{M}{\Gamma}[f]$ olacak biçimde bir
-    $\Struct{M}$ ile $P(\Gamma)$'nın bir $f$ yorumu vardır; özellikle
+    sağlanabilir olduğundan, $\mSat{M}{\Gamma}[f]$ olacak biçimde bir
+    $\mModel{M}$ ile $P(\Gamma)$'nın bir $f$ yorumu vardır; özellikle
     $\mSat/{M}{\Box !B}[f(\sigma)]$. $\Gamma \cup
     \{\sFmla{\False}{!B}[\sigma.n]\}$ kümesinin sağlanabilir olduğunu
     göstermeliyiz. Bunun için $P(\Gamma) \cup \{\sigma.n\}$'nin bir yorumunu
@@ -180,8 +180,8 @@ göstermeliyiz.
   \iftag{probDiamond}{Alıştırma.}{Bunun sonucunda dala yeni bir !!{signed
       formula} $\sFmla{\True}{!B}[\sigma.n]$ eklenir; burada $\sigma.n$
     dalda yeni bir önektir, yani $\sigma.n \notin P(\Gamma)$. $\Gamma$
-    sağlanabilir olduğundan, $\Sat{M}{\Gamma}[f]$ olacak biçimde bir
-    $\Struct{M}$ ile $P(\Gamma)$'nın bir $f$ yorumu vardır; özellikle
+    sağlanabilir olduğundan, $\mSat{M}{\Gamma}[f]$ olacak biçimde bir
+    $\mModel{M}$ ile $P(\Gamma)$'nın bir $f$ yorumu vardır; özellikle
     $\mSat{M}{\Diamond !B}[f(\sigma)]$. $\Gamma \cup
     \{\sFmla{\True}{!B}[\sigma.n]\}$ kümesinin sağlanabilir olduğunu
     göstermeliyiz. Bunun için $P(\Gamma) \cup \{\sigma.n\}$'nin bir yorumunu

@@ -53,10 +53,19 @@ göstermek son derece önemlidir.
 
 \begin{thm}[Sağlamlık]
 \ollabel{thm:soundness}
+\iftag{FOL}{$\Gamma$ bir tümceler kümesi, $!A$ da bir tümce olsun. }{}
 $\Gamma \Proves !A$ ise $\Gamma \Entails !A$.
 \end{thm}
 
 \begin{proof}
+\iftag{FOL}{Sonlu bir öncül desteği seçin. Sonlu !!{derivation} içindeki her
+serbest değişkeni farklı bir yeni sabitle, bütün serbest geçişlerde aynı
+şekilde değiştirin. Tümce olan öncüller ve sonuç değişmez; bütün ara formüller
+tümce olur. Değiştirmeler aksiyom örneklerini, modus ponensi ve niceleyici
+kurallarını korur: yeni sabitler, !!{derivation} içindeki bütün özdeğişken
+sabitlerinden farklıdır. İlk dilin her yapısı, sonlu sayıda yeni sabiti
+yorumlayan bir genişlemeye sahiptir. Bu yüzden yine $\Gamma$ diyeceğimiz
+sonlu destekten bu tümce !!{derivation} için sağlamlığı ispatlamak yeterlidir.}{}
 $\Gamma$'dan $!A$ için verilen !!{derivation} içinde çıkarımla
 gerekçelendirilen adımların sayısına göre tümevarım yaparız. Çıkarımla
 gerekçelendirilen adım yoksa bütün !!{formula}s, söz konusu !!{derivation}
@@ -65,6 +74,8 @@ aksiyom örnekleridir ya da $\Gamma$'dadır. Önceki önerme uyarınca bütün
 aksiyomlar \iftag{FOL}{geçerlidir}{totolojidir}; dolayısıyla $!A$ bir
 aksiyomsa $\Gamma \Entails !A$. $!A \in \Gamma$ ise de açıkça
 $\Gamma \Entails !A$.
+Son satır bir aksiyom veya öncül olduğunda, daha önce çıkarım adımları bulunup
+bulunmamasından bağımsız olarak aynı doğrudan akıl yürütme geçerlidir.
 
 $!A$ için bir !!{derivation} ele alalım. Bunun son adımı modus ponens ile
 gerekçelendirilmişse $!B$ ile $!B \lif !A$ biçiminde !!{formula}s vardır;
@@ -91,7 +102,7 @@ olduğunu göstermeliyiz. $\lforall[x][!B(x)]$ bir !!a{sentence} olduğundan,
 bu her değişken ataması~$s$ için $\Sat{M}{!B(x)}[s]$ göstermemiz gerektiği
 anlamına gelir (\olref[syn][ass]{prop:sat-quant}).
 $\Gamma \cup \{!C\}$ yalnızca tümcelerden oluştuğu için
-\olref[syn][sat]{defn:satisfaction} uyarınca her
+\olref[syn][ass]{defn:sat} ve \olref[syn][ass]{defn:satisfaction} uyarınca her
 $!D \in \Gamma \cup \{!C\}$ için
 $\Sat{M}{!D}[s]$. $\Struct{M'}$, $\Assign{c}{M'}=s(x)$ olması dışında
 $\Struct{M}$ gibi olsun. $c$, $\Gamma$ veya $!C$ içinde geçmediğinden
@@ -122,12 +133,12 @@ bırakılmıştır.}{}
 
 \begin{cor}
 \ollabel{cor:weak-soundness}
-$\Proves !A$ ise $!A$ \iftag{FOL}{geçerlidir}{bir totolojidir}.
+$\Proves !A$\iftag{FOL}{ ve $!A$ bir tümce}{} ise $!A$ \iftag{FOL}{geçerlidir}{bir totolojidir}.
 \end{cor}
 
 \begin{cor}
 \ollabel{cor:consistency-soundness}
-$\Gamma$ sağlanabilir ise tutarlıdır.
+$\Gamma$ \iftag{FOL}{sağlanabilir bir tümceler kümesi}{sağlanabilir} ise tutarlıdır.
 \end{cor}
 
 \begin{proof}

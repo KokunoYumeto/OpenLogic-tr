@@ -1,4 +1,4 @@
-% Part: first-order-logic
+% Part: model-theory
 % Chapter: lindstrom
 % Section: ls-property
 
@@ -21,7 +21,7 @@ sağlanabilir oluyorsa \emph{Tıkızlık Özelliği}ne sahiptir.
 \end{defn}
 
 \begin{defn}
-Her sağlanabilir $\Gamma$ kümesinin !!a{enumerable} modeli varsa
+!!a{enumerable} !!{language} dilindeki her sağlanabilir !!{sentence}s kümesi~$\Gamma$ için !!a{enumerable} model varsa
 $\tuple{L,\models_L}$ \emph{Aşağı L\"owenheim--Skolem özelliği}ne sahiptir.
 \end{defn}
 
@@ -48,6 +48,11 @@ $\Struct{M}\models_L !E$ ve $\Struct{N}\not\models_L !E$ olduğunu varsayalım.
 İzomorfizm Özelliği sayesinde $\Domain{M}$ ile $\Domain{N}$ evrenlerinin
 ayrık olduğunu; Genişleme Özelliği sayesinde de $!E\in L(\Lang{L})$ olacak
 biçimde !!{language}~$\Lang{L}$ dilinin sonlu olduğunu varsayabiliriz.
+İki bileşen için bu dilin birbirinden ayrık, yeniden adlandırılmış
+kopyalarını kullanın; eleman ve dizi evrenlerini de ayrı etiketler
+verilmiş, birbirinden ayrık kopyalarla temsil edin. Aşağıdaki bileşen
+yapılar, ilgili dil kopyalarına indirgenmiş yapılar olarak anlaşılmalı,
+karşılaştırılırken adlandırmaları geri alınmalıdır.
 $\mathcal I$, $\Struct{M}$ ile $\Struct{N}$ arasındaki kısmi izomorfizmlerden
 oluşan bir küme olsun. Ayrıca genelliği kaybetmeden, $p\in\mathcal I$ ve
 $q\subseteq p$ ise $q\in\mathcal I$ olduğunu varsayalım.
@@ -71,11 +76,13 @@ $\Domain{N}^{<\omega}$, $S'$, $T'$, $P'$, $Q'$ ve $\Struct{N}^*$ benzer
 biçimde tanımlansın. Varsayıma göre $\Struct{M}\simeq_p\Struct{N}$ olduğundan,
 $\Domain{M}^{<\omega}$ ile $\Domain{N}^{<\omega}$ arasında şöyle bir $I$
 bağıntısı vardır: $I(\mathbf a,\mathbf b)$ ancak ve ancak $\mathbf a$ ile
-$\mathbf b$ izomorfsa ve \olref[bas][pis]{defn:partialisom} bölümündeki
-ileri-geri koşulunu sağlıyorsa geçerlidir. Şimdi bir $\Struct{K}$
+$\mathbf b$ dizilerinin eşleşen girdilerinin belirlediği dönüşüm
+$\mathcal I$ ailesine aitse geçerlidir. \olref[bas][pis]{defn:partialisom}
+bölümündeki ileri-geri koşulunu sağlayan, bu dönüşümler ailesidir.
+Şimdi bir $\Struct{K}$
 !!{structure} kuralım. Bu yapının !!{domain}, $\Struct{M}^*$ ile
 $\Struct{N}^*$ yapılarının !!{domain}s birleşimi olsun ve bu iki yapıyı
-alt!!{structure}s olarak içersin. !!{language} diline, $I$ bağıntısını
+ilgili dillere indirgenmiş yapıların alt!!{structure}s ifadeleri olarak içersin. !!{language} diline, $I$ bağıntısını
 yorumlayan yeni bir ikili !!{predicate}~$R$ ile ayrıca !!{predicate}s
 ekleyelim; bu son yüklemler $\Domain{M}^*$ ve $\Domain{N}^*$ !!{domain}s
 öğelerini belirlesin.
@@ -102,14 +109,14 @@ ekleyelim; bu son yüklemler $\Domain{M}^*$ ve $\Domain{N}^*$ !!{domain}s
 
 Temel gözlem şudur: !!{language} dili içinde, !!{structure}~$\Struct{K}$
 yapısında $\Struct{M}\models_L !E$ ve $\Struct{N}\not\models_L !E$
-olduğunu söyleyen ve $\Struct{K}$ içinde doğru olan bir birinci dereceden
-!!{sentence} $!D_1$ vardır; bunun için Göreleleştirme Özelliği kullanılır.
+olduğunu söyleyen ve $\Struct{K}$ içinde doğru olan, $L$'nin bir
+!!{sentence} ifadesi $!D_1$ vardır; bunun için Göreleleştirme Özelliği kullanılır.
 Ayrıca $\Struct{M}\simeq_p\Struct{N}$ bağıntısının kısmi izomorfizm $I$
 aracılığıyla geçerli olduğunu söyleyen, $\Struct{K}$ içinde doğru bir
 birinci dereceden !!{sentence} $!D_2$ vardır. L\"owenheim--Skolem Özelliği
 uyarınca $!D_1$ ile $!D_2$, !!a{enumerable} model $\Struct{K}_0$ içinde
 birlikte doğrudur. Bu model, $\Struct{M}_0\models_L !E$ ve
-$\Struct{N}_0\not\models_L !E$ olacak biçimde kısmen izomorf alt yapılar
+$\Struct{N}_0\not\models_L !E$ olacak biçimde kısmen izomorf bileşen indirgenmiş yapılar
 $\Struct{M}_0$ ile $\Struct{N}_0$ içerir. Oysa !!{enumerable} ve kısmen
 izomorf !!{structure}s, \olref[bas][pis]{thm:p-isom1} uyarınca gerçekten
 izomorftur. Bu, normal soyut mantıkların İzomorfizm Özelliğiyle çelişir.

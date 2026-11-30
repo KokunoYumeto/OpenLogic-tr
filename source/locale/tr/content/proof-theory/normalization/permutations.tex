@@ -66,25 +66,25 @@ değiştiririz:
 \]
 Önceden \Elim{\lor} altındaki \Elim{\land} öncülünde biten kesmeler,
 şimdi \Elim{\lor} çıkarımının küçük öncülleri üzerindeki \Elim{\land}
-çıkarımlarından birinin öncülünde biter; yani her birinin uzunluğu
-$1$ azalmıştır.
+çıkarımlarından birinin öncülünde biter; yani karşılık gelen her kesit
+$1$ kısalmıştır. Tek bir varsayıma dönüşen kesit artık kesme olmayabilir.
 
 Ayrıca, bütünüyle $\delta_2$, $\delta_3$ ya da $\delta_4$ içinde veya
 $\delta$ içindeki $\delta_1$'in bütünüyle dışında kalan her kesme
 değişmeden kalır: Yine aynı !!{formula} biçimlerini içerir ve aynı çıkarımlardan
 geçer; dolayısıyla özellikle, $\delta$ içindeki karşılık gelen kesmeyle
-aynı dereceye ve uzunluğa sahiptir. Böylece yeni !!{proof} için kesme
-derecesi artmamış, yeni !!{proof} için kesme uzunluğu ise eski
-!!{proof} için kesme
-uzunluğundan daha küçük olmuştur.
+aynı dereceye ve uzunluğa sahiptir. Böylece kesme derecesi artmaz.
+Dönüştürülen kesme maksimal ise ya kesme derecesi azalır ya da aynı
+kalır ve kesme uzunluğu azalır.
 
 \begin{prob}
-Bir permütasyon dönüştürmesinden sonra en az bir kesmenin uzunluğu
-$1$ azalır. \Elim{\land} çıkarımını bir \Elim{\lor} üzerinden permüte
-edersek aslında uzunluğu azalan iki kesme kesiti vardır; dolayısıyla bu
-durumda !!{proof} için kesme uzunluğu en az $2$ azalır. !!a{proof} için
-kesme uzunluğu bu tür tek bir permütasyonla $2$'den fazla azalabilir
-mi? Kesme \emph{derecesi} azalabilir mi?
+Bir permütasyon dönüştürmesinden sonra en az bir kesit $1$ kısalır ve
+artık kesme olmayabilir. Maksimal bir kesmede \Elim{\land} çıkarımını
+\Elim{\lor} üzerinden permüte ettiğimizi ve kesme derecesinin aynı
+kaldığını varsayalım. En az iki maksimal kesit kısalır veya kaybolur;
+dolayısıyla kesme uzunluğu en az $2$ azalır. Bu durumda $2$'den fazla
+azalabilir mi? Böyle bir permütasyon bunun yerine kesme \emph{derecesini}
+azaltabilir mi?
 \end{prob}
 
 !!a{elimination} kuralını bir \Elim{\lor} ya da \Elim{\lexists}
@@ -318,7 +318,7 @@ permütasyon dönüştürmelerini verin.
 
 \begin{prob}
 Ardından \Elim{\lexists} gelen \Elim{\lexists} için permütasyon
-dönüştürmelerini verin. İkinci durumda hiçbir özdeğişken koşulunun
+dönüştürmelerini verin. Bu durumda hiçbir özdeğişken koşulunun
 neden ihlal edilmediğini açıklayın.
 \end{prob}
 
@@ -343,6 +343,8 @@ koşulunu ihlal etmediğimizden emin olmalıyız. Şunu ele alalım:
 \BinaryInfC{$!C$}
 \DisplayProof
 \]
+Taşımadan önce, boşaltılmış varsayım etiketlerini, kapsamlarına taşınacak
+bütün açık etiketlerden farklı olacak biçimde yeniden adlandırın.
 Bunu aşağıdakiyle değiştirirsek
 \[
 \AxiomC{}
@@ -351,23 +353,28 @@ Bunu aşağıdakiyle değiştirirsek
 \AxiomC{$\Discharge{!D}{x}$}
 \RightLabel{$\delta_3$}
 \DeduceC{$\lexists[x][!B(x)]$}
-\AxiomC{$\Discharge{!B(c)}{z}$}
-\RightLabel{$\delta_5$}
+\AxiomC{$\Discharge{!B(c_1)}{z_1}$}
+\RightLabel{$\delta_5^{(1)}$}
 \DeduceC{$!C$}
-\DischargeRule{\Elim{\lexists}}{z}
+\DischargeRule{\Elim{\lexists}}{z_1}
 \BinaryInfC{$!C$}
 \AxiomC{$\Discharge{!E}{y}$}
 \RightLabel{$\delta_4$}
 \DeduceC{$\lexists[x][!B(x)]$}
-\AxiomC{$\Discharge{!B(c)}{z}$}
-\RightLabel{$\delta_5$}
+\AxiomC{$\Discharge{!B(c_2)}{z_2}$}
+\RightLabel{$\delta_5^{(2)}$}
 \DeduceC{$!C$}
-\DischargeRule{\Elim{\lexists}}{z}
+\DischargeRule{\Elim{\lexists}}{z_2}
 \BinaryInfC{$!C$}
 \DischargeRule{\Elim{\lor}}{x\,y}
 \TrinaryInfC{$!C$}
 \DisplayProof
 \]
+burada $\delta_5^{(1)}$ ve $\delta_5^{(2)}$ bağımsız olarak yeniden
+adlandırılmış kopyalardır: $c$ yerine farklı yeni sabitler $c_1,c_2$
+konur; bütün iç boşaltılmış etiketler ve özdeğişkenler tutarlı biçimde
+yeniden adlandırılır, açık varsayımların etiketleri ise korunur.
+Yeniden adlandırma yapılmasaydı, özgün
 özdeğişken $c$'nin, örneğin $!D$ içinde geçebileceğinden kaygılanabiliriz.
 Nitekim $!D$ varsayımı özgün $\Elim{\lexists}$ çıkarımının üzerinde
 boşa çıkarılır; dolayısıyla özgün !!{proof} içinde, \Elim{\lexists}
@@ -380,16 +387,27 @@ bir çıkarımın özdeğişkenidir ve !!{proof} içinde yalnızca
 \Elim{\lexists} çıkarımının küçük öncülü üzerinde geçer. Özellikle $c$,
 $\delta_3$ ya da $\delta_4$ içinde geçemez.
 
-Bu örnek başka bir şeyi daha gösterir: Yeni !!{proof} içinde
-$\delta_5$'in iki kopyası olduğuna dikkat edin. Bu, $\delta_5$ bir
-maksimal kesme içeriyorsa kesme uzunluğunu \emph{azaltmamış} olduğumuz
-anlamına gelir! Bu nedenle bir permütasyon dönüştürmesini yalnızca
-$\delta_5$ içinde maksimal kesme bulunmadığını bildiğimizde uygulamaya
-dikkat etmeliyiz. Bunu her zaman \emph{en üstteki} maksimal kesmeyi
-seçerek sağlarız; yani alt-!!{proof} (bu durumda $\delta_1$), alt
-!!{proof} içindeki son çıkarımın üzerinde biten hiçbir maksimal kesme
-içermeyecek biçimde bir maksimal kesme seçeriz. Bu, $\delta_5$ içinde
-(hatta $\delta_2$, $\delta_3$ ya da $\delta_4$ içinde) başka maksimal
-kesmeler bulunması olasılığını dışlar.
+Yeni !!{proof}, $\delta_5$'in iki kopyasını içerir. Maksimal bir kesme
+bu alt-ispatta başlayıp altında bitse bile, çoğaltma kesme uzunluğunun
+azalmasını engelleyebilir. Bu nedenle kesmeleri yalnız son uçlarına göre
+değil, ilk oluşumlarına göre seçeriz.
+
+Formül oluşumlarını ispat ağacının şu postorder dolaşmasına göre
+sıralayın: her dolaysız alt-ispatı sonucundan önce ziyaret edin; bir
+giderim çıkarımında bütün küçük öncüllerin alt-ispatlarını büyük
+öncülünkinden önce ziyaret edin; diğer öncüller için sabit bir sıra
+kullanın. Maksimal kesmeler arasından ilk oluşumu bu sırada en erken
+olanı seçin.
+
+Permütasyonda kopyalanan her yan alt-ispat, seçilen ilk oluşumdan önce
+ziyaret edilir. Dolayısıyla, bu alt-ispatın dışında devam edenler de
+dahil olmak üzere, hiçbir maksimal kesmenin ilk oluşumunu içermez.
+Seçilen kesitler kısalır veya kaybolur. Taşınan giderimin sonucundan
+geçen yeni bir kesit ya daha düşük derecelidir (giderilen formülün bir
+bileşeni veya matrisinin yerine koyma örneğidir) ya da \Elim{\lor} ve
+\Elim{\lexists} için kopyalanmış bir küçük alt-ispatta başlar ve bu
+yüzden maksimal dereceli olamaz. Böylece kesme derecesi azalır veya
+aynı kalırken kesme uzunluğu azalır. İndirgeme dönüştürmelerinde de
+aynı seçim sırası kullanılacaktır.
 
 \end{document}

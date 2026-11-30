@@ -35,8 +35,8 @@
 \begin{defn}
   $P$ bir önekler kümesi, yani $P \subseteq (\PosInt)^*
   \setminus \{\emptyseq\}$ ve $\mModel{M}$ bir model olsun. $\sigma$ ile
-  $\sigma.n$'nin ikisi de $P$ içinde olduğunda $Rf(\sigma)f(\sigma.n)$
-  geçerli oluyorsa, $f\colon P \to W$ fonksiyonuna $P$'nin $\mModel{M}$
+  $\sigma'$'nin ikisi de $P$ içinde ve $\sigma'$, $\sigma$'nın bir uzantısı
+  olduğunda $Rf(\sigma)f(\sigma')$ geçerli oluyorsa, $f\colon P \to W$ fonksiyonuna $P$'nin $\mModel{M}$
   içindeki bir \emph{yorumu} denir.
 
   $P$ öneklerinin bir yorumuna göre şunları tanımlarız:
@@ -48,9 +48,9 @@
   \end{enumerate}
 \end{defn}
 
-$R$ yansımalı ve geçişli olduğundan ve $\sigma.{*}$ gösterimi $\sigma$,
-$\sigma.n_1$, $\sigma.n_1.n_2$, \dots{} öneklerinden herhangi birini
-belirttiğinden, ayrıca $Rf(\sigma)f(\sigma.{*})$ elde ederiz.
+Böylece $\sigma$ ile $\sigma.{*}$, $P$ içinde olduğunda
+$Rf(\sigma)f(\sigma.{*})$ elde ederiz; boş uzantı durumu ayrıca
+$R$'nin yansımalılığından da çıkar.
 
 \begin{defn}
   $\Gamma$ bir önekli !!{formula}s kümesi ve $P(\Gamma)$, onda geçen önekler
@@ -152,8 +152,11 @@ göstermeliyiz.
   $\mSat{M}{!B}[w]$ ve $\mSat/{M}{!C}[w]$ olacak biçimde bir $w \in W$
   vardır. $f'$, $f'(\sigma.n)=w$ olması dışında $f$ gibi olsun.
   $f'(\sigma)=f(\sigma)$ ve $Rf(\sigma)w$ olduğundan
-  $Rf'(\sigma)f'(\sigma.n)$; dolayısıyla $f'$,
-  $P(\Gamma) \cup \{\sigma.n\}$'nin bir yorumudur. Açıkça
+  $Rf'(\sigma)f'(\sigma.n)$ olur. Ortak başlangıç önekinden üretilen
+  bir dalda bütün ara önekler bulunur. $\sigma.n$ yeni olduğundan, hiçbir
+  uzantısı $P(\Gamma)$ içinde bulunmaz; eski öncülleri de $\sigma$'nın
+  öncülleridir. Bu nedenle $R$'nin geçişliliği, $f'$'nin
+  $P(\Gamma) \cup \{\sigma.n\}$'nin bir yorumu olduğunu gösterir. Açıkça
   $\mSat{M}{!B}[f'(\sigma.n)]$ ve $\mSat/{M}{!C}[f'(\sigma.n)]$.
   Her $\sigma' \in P(\Gamma)$ için $f(\sigma')=f'(\sigma')$ olduğundan
   $\mSat{M}{\Gamma}[f']$. Böylece $\mModel{M},f'$,

@@ -23,8 +23,9 @@ $\Gamma'$ içinde $x : !A$ biçimindeki !!{element} sayısı, $!A$'nın
 $\Gamma$ içindeki katlılığından küçük ya da ona eşittir.
 
 \begin{cor}
-$\Log{G2i} \Proves \Gamma \Sequent !C$ ise $\Gamma' \Sequent !C$
-için normal bir \Log{N2i}-!!{proof}~$\delta$ vardır; burada etiketli
+$\Log{G2i} \Proves \Gamma \Sequent \Delta$ ise $\Gamma' \Sequent !C$
+için normal bir \Log{N2i}-!!{proof}~$\delta$ vardır; burada $\Delta$ boşsa
+$!C\ident\lfalse$, değilse $!C$, $\Delta$'nın tek formülüdür. Etiketli
 !!{formula} biçimlerinden oluşan $\Gamma'$ kümesi $\Gamma$ çoklu kümesine
 karşılık gelir. Başka bir deyişle, her $!A$ !!{formula} için,
 $\Gamma'$ içinde $x : !A$ biçimindeki !!{element} sayısı $!A$'nın
@@ -34,14 +35,17 @@ küçük ya da ona eşittir.
 
 \begin{proof}
 \olref[nat][tgi]{prop:G2i-to-N2i} ispatını inceleyelim:
-!!{introduction} kurallarını !!{proof} sonlarına, !!{elimination}
-kurallarını ise yalnızca !!{proof} başlarına ekleriz; dolayısıyla hiçbir
-!!{introduction} kuralını !!a{elimination} kuralının üzerine getirmeyiz.
+Tanıtım kuralları çevrilmiş ispatların sonlarına eklenir. Sol kuralların
+çevirilerinde eklenen giderimlerin büyük öncülleri yeni varsayımlardır;
+onlarla birleştirilen çevrilmiş ispatlar küçük öncül konumlarında bulunur.
+Dolayısıyla hiçbir tanıtım ya da \FalseInt sonucu bir giderimin büyük
+öncül zincirine yerleştirilmez ve durum ayıran bir giderim kesiti kesmeye
+dönüşmez. Elde edilen ispat normaldir.
 \end{proof}
 
 Ancak \olref[nat][tgi]{prop:G2i-to-N2i}'de verilen \Cut{} kuralı
 çevirisi, \Log{N2i}-!!{proof}~$\delta$ içinde kesmeler ortaya
-çıkarabilir. Bir \Log{G2i} !!{proof}, sırasıyla $\Gamma_1 \Sequent !A$
+çıkarabilir. Bir $\Log{G2i}+\Cut$ !!{proof}, sırasıyla $\Gamma_1 \Sequent !A$
 ve $!A, \Gamma_2 \Sequent \Delta_2$ için doğrudan alt-!!{proof} örnekleri
 $\pi_1$ ve $\pi_2$ ile \Cut{} çıkarımında bitiyorsa $\pi_1$'in
 $\delta_1$ çevirisini, $\pi_2$'nin $\delta_2$ çevirisinde geçen $x:!A
@@ -54,13 +58,13 @@ oluşur.
 \Log{N2i} içindeki !!{proof} örnekleri, \Log{G2i} içindeki !!{proof} biçimine
 de çevrilebilir. \olref[nat][tni]{prop:N2-to-G2} ispatında
 \Elim{\land}, \Elim{\lif}, \Elim{\lnot}, \Elim{\lforall} çevirisi,
-elde edilen \Log{G2i} !!{proof} içinde \Cut{} çıkarımlarına yol açar.
+elde edilen $\Log{G2i}+\Cut$ !!{proof} içinde \Cut{} çıkarımlarına yol açar.
 Ancak başladığımız \Log{N2i}-!!{proof} normal ise bundan kaçınılabilir.
 
-Bir \Log{N2i}-!!{proof}~$\delta$ içindeki sekant oluşumlarından
-oluşan $S_1$, \dots,~$S_n$ listesine, $S_1$ bir aksiyomsa ve $S_i$ bir
-çıkarımın büyük öncülü olduğunda $S_{i+1}$ o çıkarımın sonucuysa
-\emph{dal} diyelim. Başka bir deyişle dal, $\delta$ içinde sekantları
+Bir \Log{N2i}-!!{proof}~$\delta$ içindeki sekant oluşumlarından oluşan
+maksimal $S_1$, \dots,~$S_n$ listesine, $S_1$ bir aksiyomsa ve her $i<n$
+için $S_i$, sonucu $S_{i+1}$ olan bir çıkarımın büyük öncülüyse \emph{dal}
+diyelim. Böylece $S_n$ son sekant veya bir giderim çıkarımının küçük öncülüdür. Başka bir deyişle dal, $\delta$ içinde sekantları
 aksiyomlardan aşağı doğru izler, ancak !!{elimination}
 kurallarının küçük öncüllerinde durur. $\delta$ için bir \emph{ana dal},
 $S_n$'nin son sekant olduğu bir daldır. Her kuralın en az bir büyük
@@ -68,10 +72,16 @@ $S_n$'nin son sekant olduğu bir daldır. Her kuralın en az bir büyük
 her !!{proof}~$\delta$ en az bir ana dala sahip olmalıdır.
 
 
+Klasik \Log{N2c} için normal olma varsayımı olmadan da kesmesiz bir
+\Log{G2c} ispatı vardır: \olref[nat][tni]{prop:N2-to-G2} ile klasik
+kesme-giderimini kullanın. \Log{G2c} ile \Log{G3c} arasındaki yapısal
+benzetimler bu teoremin burada kullanılmasını sağlar; bunlar zayıflatma
+ve büzülme ekler, kesme eklemez. Şimdi sezgici normal ispatlar için
+doğrudan kuruluşu veriyoruz.
+
 \begin{prop}\ollabel{prop:normal-N2i-to-G2i} $\delta$, $\Gamma \Sequent
-!A$ için normal bir $\Log{N2c}$- ya da $\Log{N2i}$-!!{proof} ise
-$\Gamma' \Sequent \Delta$ için (kesmesiz) bir $\Log{G2c}$-!!{proof}
-($\Log{G2i}$-!!{proof})~$\pi$ vardır; burada $\Gamma'$, $\Gamma$
+!A$ için normal bir $\Log{N2i}$-!!{proof} ise
+$\Gamma' \Sequent \Delta$ için (kesmesiz) bir $\Log{G2i}$-!!{proof}~$\pi$ vardır; burada $\Gamma'$, $\Gamma$
 içindeki etiketlerin kaldırılmasıyla elde edilen !!{formula} çoklu
 kümesidir ve $!A$, $\lfalse$ değilse $\Delta = \{!A\}$, öyleyse
 $\Delta = \emptyset$ olur.
@@ -79,7 +89,14 @@ $\Delta = \emptyset$ olur.
 
 \begin{proof}
 Bu kez tümevarım, $\Gamma \Sequent !A$ için !!{proof}~$\delta$ içindeki
-çıkarımların sayısı üzerindendir. $\delta$ içinde çıkarım yoksa
+çıkarımların sayısı üzerindendir. Bir ana dalı değiştirmeden önce, $\delta$ içinde küresel olarak açık
+olan ayrı varsayım oluşumlarına farklı yeni etiketler verin ve bağlamları
+kural öncüllerinden yeniden hesaplayın. Boşaltılmış oluşumları ve onların
+bağlayıcılarını değiştirmeyin. Bu işlem formülleri ve çıkarım sayısını
+değiştirmez, normal olmayı korur. Sonunda, başlangıçta aynı etiketi
+paylaşan oluşumlardan gelen fazladan etiketsiz kopyaları büzerek tam
+olarak~$\Gamma'$ bağlamını geri elde edin.
+$\delta$ içinde çıkarım yoksa
 $x:!A \Sequent !A$ bir aksiyomdur ve $\pi$, karşılık gelen $!A \Sequent
 !A$ aksiyomudur; $!A \ident \lfalse$ ise $\lfalse \Sequent \ $ olur.
 
@@ -89,7 +106,7 @@ $\delta$ bir çıkarım kuralında bitiyorsa durumları ayırırız:
   tam olarak \olref[nat][tni]{prop:N2-to-G2} ispatındaki gibi ilerler
   ve \Cut{} gerektirmez.
 
-  $\delta$'nın son kuralı $R$, !!a{elimination} kuralıysa şunlara
+  \item $\delta$'nın son kuralı $R$, !!a{elimination} kuralıysa şunlara
   dikkat edin:
   \begin{enumerate}
     \item $\delta$'nın bir ana dalı hiçbir !!{introduction} kuralından
@@ -107,8 +124,9 @@ $\delta$ bir çıkarım kuralında bitiyorsa durumları ayırırız:
     kuralı içerirdi ve permütasyon dönüştürmesi uygulayabildiğimiz için
     ispat normal olmazdı.)
   \item \Elim{\lor} ve \Elim{\lexists} dışındaki hiçbir
-  !!{elimination} kuralı varsayımları boşa çıkarmaz, yani sekantların
-  sol bağlamını değiştirmez. \Elim{\lor} ve \Elim{\lexists}
+  !!{elimination} kuralı varsayımları boşa çıkarmaz, yani sol bağlamdan
+  formül çıkarmaz. Diğer giderimler küçük öncüllerinin açık varsayımlarını
+  ekleyebilir. \Elim{\lor} ve \Elim{\lexists}
   yalnızca küçük bir öncülün üzerindeki varsayımları boşa çıkarır; yani
   yalnızca küçük öncüllerinin sol bağlamını değiştirir. Başka bir
   deyişle, $\delta$'nın ana dalındaki bir $S_i$ sekantı
@@ -156,15 +174,15 @@ $\delta$ bir çıkarım kuralında bitiyorsa durumları ayırırız:
   sayısından $1$ fazla olduğundan tümevarım varsayımı $\delta_1$ için
   geçerlidir.
 
-  Tümevarım varsayımına göre $x:!D, \Gamma_1 \Sequent !A$ için bir
+  Tümevarım varsayımına göre $!D, \Gamma_1' \Sequent \Delta$ için bir
   \Log{G2i}-!!{proof} $\pi_1$ vardır. \LeftR{\land} uygulayarak
   !!{proof}~$\pi$'yi elde ederiz:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$!D, \Gamma_1' \fCenter !A$
+  \Deduce$!D, \Gamma_1' \fCenter \Delta$
   \RightLabel{\LeftR{\land}}
-  \UnaryInf$!D \land !E, \Gamma_1' \fCenter !A$
+  \UnaryInf$!D \land !E, \Gamma_1' \fCenter \Delta$
   \DisplayProof
   \]
   $!A \ident \lfalse$ ise tümevarım varsayımının verdiği $\pi_1$'in
@@ -185,18 +203,18 @@ $\delta$ bir çıkarım kuralında bitiyorsa durumları ayırırız:
   \DisplayProof
   \]
   Tümevarım varsayımı !!{proof} örnekleri $\delta_1$ ve $\delta_2$ için
-  geçerlidir; $!D, \Gamma_1' \Sequent !A$ ve $!E, \Gamma_2' \Sequent
-  !A$ için \Log{G2i}-!!{proof} örnekleri $\pi_1$ ve $\pi_2$ elde ederiz.
-  $\pi$'yi elde etmek için $\LeftR{\lor}$ uygularız:
+  geçerlidir; $!D, \Gamma_1' \Sequent \Delta$ ve $!E, \Gamma_2' \Sequent
+  \Delta$ için \Log{G2i}-!!{proof} örnekleri $\pi_1$ ve $\pi_2$ elde ederiz.
+  $\pi$'yi elde etmek için ortak artbileşenli $\LeftR{\lor}$ kuralını uygularız:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$!D, \Gamma_1' \fCenter !A$
+  \Deduce$!D, \Gamma_1' \fCenter \Delta$
   \AxiomC{}
   \RightLabel{$\pi_2$}
-  \Deduce$!E, \Gamma_2' \fCenter !A$
+  \Deduce$!E, \Gamma_2' \fCenter \Delta$
   \RightLabel{\LeftR{\lor}}
-  \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter !A$
+  \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter \Delta$
   \DisplayProof
   \]
   $\Elim{\lor}$, $y: !D$ ya da $z: !E$'yi boşa çıkarmıyorsa (yani
@@ -219,7 +237,8 @@ $\delta$ bir çıkarım kuralında bitiyorsa durumları ayırırız:
   \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter $
   \DisplayProof
   \]
-  
+  Yukarıda açıklandığı gibi fazladan önbileşen kopyalarını büzün.
+
   \item $!C \ident !D \lif !E$ olsun. O zaman $\delta$ şu biçimdedir:
   \[
   \Axiom$x:!D \lif !E \fCenter !D \lif !E$
@@ -260,10 +279,10 @@ $\delta$ bir çıkarım kuralında bitiyorsa durumları ayırırız:
   çıkarım sayılarının toplamına ana dalın başlangıcındaki \Elim{\lif}
   çıkarımı için $1$ eklenmesiyle elde edildiğinden, tümevarım varsayımı
   $\delta_1$ ve $\delta_2'$ için geçerlidir. (Bu çıkarım aynı zamanda
-  $\delta$ içindeki son çıkarım $R$ ise $\delta_1$ sıfır çıkarım içerir.)
+  $\delta$ içindeki son çıkarım $R$ ise $\delta_2'$ sıfır çıkarım içerir.)
 
-  Tümevarım varsayımına göre $\Gamma_1 \Sequent !D$ ve $!E, \Gamma_2'
-  \Sequent !A$ için \Log{G2i}-!!{proof} örnekleri $\pi_1$ ve $\pi_2$ vardır.
+  Tümevarım varsayımına göre $\Gamma_1' \Sequent !D$ ($!D\ident\lfalse$ ise boş artbileşenli) ve $!E, \Gamma_2'
+  \Sequent \Delta$ için \Log{G2i}-!!{proof} örnekleri $\pi_1$ ve $\pi_2$ vardır.
   \LeftR{\lif} uygulayarak !!{proof}~$\pi$'yi elde ederiz:
   \[
   \AxiomC{}
@@ -271,9 +290,9 @@ $\delta$ bir çıkarım kuralında bitiyorsa durumları ayırırız:
   \Deduce$\Gamma_1' \fCenter !D$
   \AxiomC{}
   \RightLabel{$\pi_2$}
-  \Deduce$!E, \Gamma_2' \fCenter !A$
+  \Deduce$!E, \Gamma_2' \fCenter \Delta$
   \RightLabel{\LeftR{\lif}}
-  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter !A$
+  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter \Delta$
   \DisplayProof
   \]
   $!D \ident \lfalse$ ise $\pi_1$'i \LeftR{\lif} kuralının öncülüne
@@ -293,25 +312,28 @@ $\delta$ bir çıkarım kuralında bitiyorsa durumları ayırırız:
   \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter $
   \DisplayProof
   \]
+  Yukarıda açıklandığı gibi fazladan önbileşen kopyalarını büzün.
 
 \end{enumerate}
 Kalan durumlar benzer biçimde ele alınır ve alıştırma olarak bırakılır.
 \end{proof}
 
 \begin{cor}
-Her !!{formula}, normal bir \Log{N1i}- ya da \Log{N2i}-!!{proof}
-içinde geçiyorsa son-!!{formula} ya da son sekantın bir alt
-!!{formula} biçimidir.
+Normal bir \Log{N1i}-!!{proof} içinde geçen her formül, son formülün
+veya açık bir varsayımın alt-formülüdür; nicelenmiş alt-formüllerin
+matrislerinin örneklerine, mevcut serbest parametreler değiştirilmeden,
+ve mantıksal sabit~$\lfalse$'a izin verilir. Normal bir \Log{N2i}-!!{proof}
+için son sekant açık varsayımları zaten içerir ve aynı kayıtlar geçerlidir.
 \end{cor}
 
 \begin{proof}
   \olref{prop:normal-N2i-to-G2i} uyarınca her normal
   \Log{N2i}-!!{proof}, bir \Log{G2i}-!!{proof} biçimine çevrilebilir.
-  İspat incelendiğinde her !!{formula} biçiminin,
-  \Log{N2i}-!!{proof} içinde geçiyorsa \Log{G2i}-!!{proof} içinde de
-  geçtiği görülür.
-  \Cut{} kuralını içermeyen \Log{G2i}, alt-!!{formula} özelliğine
-  sahiptir.
+  İspat incelendiğinde, \Log{N2i}-!!{proof} içinde geçen $\lfalse$ dışındaki
+  her formülün \Log{G2i}-!!{proof} içinde de geçtiği görülür. Bir çelişki
+  sonucu orada boş artbileşenle gösterilebilir. Kesmesiz \Log{G2i},
+  nicelenmiş matrislerin alışılmış örnekleriyle alt-formül özelliğine
+  sahiptir. Böylece belirtilen kayıtlı sınır elde edilir.
 \end{proof}
 
 \end{document}

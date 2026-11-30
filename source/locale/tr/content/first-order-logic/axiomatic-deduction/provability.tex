@@ -15,6 +15,22 @@
 
 \olsection{\usetoken{S}{derivability} Özellikleri}
 
+\begin{editorial}
+Bu bölüm ayrı bir klasik aksiyom sunumu kullanır. Ax0, bütün önermesel
+totoloji örneklerinden oluşur. Ax1, $t$ teriminin $x$ için !!{free for}
+olduğu $\lforall[x][!A] \lif \Subst{!A}{t}{x}$ örneklerinden oluşur;
+Ax2, $\lforall[x][(!A \lif !B)] \lif
+(\lforall[x][!A] \lif \lforall[x][!B])$ ifadesidir; Ax3 ise $x$'in $!A$
+içinde serbest olmadığı $!A \lif \lforall[x][!A]$ ifadesidir.
+Bu aksiyomların bütün sonlu tümel kapanışları da aksiyomdur.
+Varlık niceleyicisi ilkel ise $\lexists[x][!A] \liff \lnot\lforall[x][\lnot !A]$
+ifadesinin bütün sonlu tümel kapanışlarını da ekleyin. Tek çıkarım kuralı
+modus ponens'tir. Burada $\mathsf{Thm}_\Gamma$, aksiyomlarla $\Gamma$'dan
+bu kuralla elde edilen kümedir; dolayısıyla her !!{derivation} yalnızca
+sonlu sayıda öncül kullanır. Ax0--Ax3 adları ve aşağıdaki ispatlar,
+\olref[qua]{sec} içindeki niceleyici kurallarına değil bu sunuma ilişkindir.
+\end{editorial}
+
 \begin{prop}[Tekdüzelik] $\Gamma \subseteq \Delta$ ve
 $\Gamma \Proves !A$ ise $\Delta \Proves !A$ da olur. \end{prop}
 
@@ -25,7 +41,7 @@ $\Delta \Proves !A$ olduğunu da gösterir. \end{proof}
 \begin{prop}\ollabel{prop:provability} $\Gamma \Proves !A$ ancak ve ancak
 $\Gamma\cup \{\lnot!A \}$ tutarsızdır. \end{prop}
 
-\begin{prop} \begin{enumerate}
+\begin{prop}\ollabel{prop:provability-properties} \begin{enumerate}
 \item \ollabel{prop:provability-contr} $\Gamma \Proves !A$ ve
 $\Gamma \cup \{ !A\} \Proves \lfalse$ ise $\Gamma$ tutarsızdır.
 
@@ -138,7 +154,8 @@ $\Gamma \Proves !B$ olduğunu gösterir.}}
 
 % prop:provability-mp
 \tagitem{defIf}{}{ \iftag{probIf}{Alıştırma.}{
-$\Gamma_0 \Proves !A$ ve $\Gamma_1 \Proves !A \lif !B$ olsun.
+$\Gamma_0 \Proves !A$ ve $\Gamma_1 \Proves !A \lif !B$ olacak biçimde
+sonlu $\Gamma_0,\Gamma_1\subseteq\Gamma$ kümelerini seçelim.
 
 \begin{derivation}
 1. & $\Gamma_0 \Proves !A$ & varsayım \\
@@ -171,7 +188,7 @@ $\Gamma \Proves !B$ durumunun ispatı benzerdir:
 \end{proof}
 
 \begin{probtag}{probOr,probAnd,probIf}
-\olref[fol][axd][prv]{prop:provability} önermesinin ispatını tamamlayın.
+\olref[fol][axd][prv]{prop:provability-properties} önermesinin ispatını tamamlayın.
 \end{probtag}
 
 \begin{thm}[Genelleme] \ollabel{thm:Generalization}
@@ -257,7 +274,7 @@ $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 Varsayımlara göre $y$, $!A$ içinde $c$ için !!{free for} ve $x$, $!A$
 içinde serbest değildir. Önceki \olref{lem:free-for} uyarınca $y$,
 $\Subst{!A}{x}{c}$ içinde $x$ için !!{free for}{}dir. Dolayısıyla
-$\lforall[x][\Subst{!A}{x}{c} \lif \Subst{!A}{x}{c} \Subst{}{y}{x}]$
+$\lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{x}{c} \Subst{}{y}{x}$
 bir aksiyomdur (\textbf{Ax1}). $x$, $!A$ içinde serbest olmadığından
 $\Subst{!A}{x}{c} \Subst{}{y}{x} = \Subst{!A}{y}{c}$ ve dolayısıyla
 \[

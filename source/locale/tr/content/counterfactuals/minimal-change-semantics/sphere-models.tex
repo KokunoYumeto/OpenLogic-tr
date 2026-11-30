@@ -1,4 +1,4 @@
-% Part: conditional-logics
+% Part: counterfactuals
 % Chapter: minimal-change-semantics
 % Section: sphere-models
 
@@ -34,7 +34,7 @@ olarak sıralanması gerekir.
 \end{defn}
 
 $O_w$'nin ardındaki sezgi, $w$'nin ``çevresindeki'' dünyaların $w$'den ne
-kadar uzakta olduklarına göre katmanlara ayrılmasıdır. En içteki küre yalnızca
+kadar uzakta olduklarına göre katmanlara ayrılmasıdır. En içteki boş olmayan küre yalnızca
 $w$'nin kendisi, yani $\{w\}$ kümesidir: $w$, başka her küredeki dünyalardan
 $w$'ye daha yakındır. $S\subsetneq S'$ ise $S'\setminus S$ içindeki dünyalar
 $w$'den, $S$ içindeki dünyalara göre daha uzaktır: $S'\setminus S$, $S$ ile
@@ -73,7 +73,7 @@ dünyalar $w_5$ ile~$w_6$'dır; dolayısıyla $p$'yi kabul eden en küçük kür
 $S_3$'tür.
 
 Bir küre modeli~$\mModel M$ içinde $w$ dünyasında bir $!A$ !!{formula}{}ünün
-sağlanmasını, $\mSat{M}{!A}[w]$'yi tanımlamak için modal !!{formula}s{}in
+sağlanmasını, $\mSat{M}{!A}[w]$'yi tanımlamak için önermesel !!{formula}s{}in
 tanımını $!B\cif !C$ için bir koşul ekleyerek genişletiriz:
 
 \begin{defn}
@@ -97,14 +97,14 @@ dünyalarda doğru olduğu bir $S$ küresi varsa geçerlidir. Sezgisel açıklam
 beklenebileceğinin tersine tanımda $S$'nin $!B$'yi kabul eden \emph{en iç}
 küre olmasını istemediğimize dikkat edin. Fakat
 \olref{sphere-nonvac}'deki koşul bir $S$ küresi için sağlanıyorsa $S$
-içindeki bütün küreler için de sağlanır; dolayısıyla özellikle en içteki küre
-için sağlanır.
+içindeki $!B$'yi kabul eden her küre için de sağlanır; dolayısıyla varsa
+$!B$'yi kabul eden en içteki küre için sağlanır.
 
 Ayrıca küre modellerinin tanımı, $!B$'yi kabul eden en içte bir kürenin
 \emph{var olmasını} gerektirmez: $!B$'yi kabul eden
 $S_1\supsetneq S_2\supsetneq\dots\supsetneq\{w\}$ biçiminde sonsuz bir
-küre dizisi bulunabilir ve bu nedenle en içteki $!B$-kabul eden küre
-bulunmayabilir. Bu durumda $\mSat{M}{!B\cif !C}[w]$, ancak ve ancak bazı~$i$
+küre dizisi bulunabilir; bu dizinin kesişimi $\{w\}$ ve $!B$, $w$'de
+  yanlış olsun. O zaman $!B$'yi kabul eden en içte bir küre yoktur. Bu durumda $\mSat{M}{!B\cif !C}[w]$, ancak ve ancak bazı~$i$
 için $!B\lif !C$, $S_i,S_{i+1},\dots$ kürelerinin tamamında geçerlidir.
 
 \end{document}

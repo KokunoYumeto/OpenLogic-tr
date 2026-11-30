@@ -50,15 +50,17 @@ $\Subst{\delta_1}{\delta_2}{!B^x}$, $\delta_1$ içindeki boşaltılmamış her
 $!B^x$ geçişinin $\delta_2$ ile değiştirilmesinin sonucudur.
 \end{defn}
 
-$\delta_1$ ile $\delta_2$ aynı etiketle etiketlenmiş farklı varsayım
-!!{formula}s{}ine sahip değilse ve $\delta_2$'nin hiçbir açık varsayımı
-$\delta_1$'in bir özdeğişkenini içermiyorsa ortaya çıkan
-$\Subst{\delta_1}{\delta_2}{!B^x}$ doğru bir !!{proof}{}tır; açık varsayımları
-da $\delta_1$'in açık varsayımlarıyla $\delta_2$'ninkilerin birlikte
-alınmasıdır. !!{proof}s aşılanırken bu koşullar genellikle sağlanır. Birinci
-koşul, $\delta_1$ ile $\delta_2$ daha büyük bir !!{proof}{}ın alt ispatları
-olduğunda sağlanır. İkinci koşul sağlanmıyorsa $\delta_1$'in özdeğişkenlerini
-sağlanacak biçimde yeniden adlandırabiliriz.
+$\delta_1$ ile $\delta_2$ aynı etiketi taşıyan farklı varsayım
+!!{formula}s{}ine sahip değilse, $\delta_2$'nin hiçbir açık varsayım etiketi
+$\delta_1$ içinde boşaltılmıyorsa ve $\delta_2$'nin hiçbir açık varsayımı
+$\delta_1$'in bir özdeğişkenini içermiyorsa, elde edilen
+$\Subst{\delta_1}{\delta_2}{!B^x}$ doğru bir !!{proof}{}tır. Açık varsayımları,
+$\delta_1$'in değiştirilen $!B^x$ geçişleri dışındaki açık varsayımlarıyla
+$\delta_2$'nin açık varsayımlarının birleşimidir. İki ispat daha büyük bir
+ispatın alt-ispatlarıysa etiket uyumluluğu sağlanır. Diğer koşullar,
+$\delta_1$'in boşaltılan varsayım etiketleri ve özdeğişkenleri tutarlı biçimde
+yeniden adlandırılarak sağlanabilir. Eklenen kopyaların iç boşaltma
+etiketlerini de gerektiğinde tazeleyin; açık etiketlerini koruyun.
 
 Karşılık gelen bir tanım \Log{N2c} ve~\Log{N2i} için de geçerlidir.
 
@@ -66,22 +68,30 @@ Karşılık gelen bir tanım \Log{N2c} ve~\Log{N2i} için de geçerlidir.
 $\delta_1$, $x:!B, \Gamma_1 \Sequent !A$'nın bir \Log{N2c}-!!{proof}{}ı
 (ya da \Log{N2i}-!!{proof}{}ı), $\delta_2$ de $\Gamma_2 \Sequent !B$'nin bir
 \Log{N2c}-!!{proof}{}ı (\Log{N2i}-!!{proof}{}ı) ise
-$\Subst{\delta_1}{\delta_2}{x:!B}$, $\delta_1$ içindeki her
-$x:!B \Sequent !B$ aksiyomunun $\delta_2$ ile değiştirilmesinin ve
-$\Gamma_2$'nin bu aksiyomların altındaki her sekantın bağlamına eklenmesinin
-sonucudur.
+$\Subst{\delta_1}{\delta_2}{x:!B}$, yalnızca belirlenen açık varsayıma
+karşılık gelen $x:!B\Sequent !B$ aksiyomlarının $\delta_2$ ile
+değiştirilmesiyle elde edilir. Değiştirilen aksiyomların altındaki her
+sekantın bağlamında $x:!B$ yerine $\Gamma_2$ konur. Önceden boşaltılmış
+bir geçişin belirlenen açık varsayımla karıştırılmaması için boşaltma
+etiketleri gerektiğinde önce yeniden adlandırılır.
 \end{defn}
 
 \begin{prop}
 $\delta_1 \Proves x:!B, \Gamma_1 \Sequent !A$ ve
-$\delta_2 \Proves \Gamma_2 \Sequent !B$ ise ve $\delta_1$'in hiçbir
-özdeğişkeni $\Gamma_2$ içinde geçmiyorsa
+$\delta_2 \Proves \Gamma_2 \Sequent !B$ ise, etiketler uyumluysa,
+$\Gamma_2$'nin hiçbir etiketi $\delta_1$ içinde boşaltılmıyorsa ve
+$\delta_1$'in hiçbir özdeğişkeni $\Gamma_2$ içinde geçmiyorsa
 $\Subst{\delta_1}{\delta_2}{x:!B} \Proves \Gamma_1, \Gamma_2 \Sequent !A$.
 \end{prop}
 
 
 \begin{proof}
-  $\pheight{\delta_1}$ üzerinde tümevarımla.
+  $\pheight{\delta_1}$ üzerinde tümevarımla. Belirlenen aksiyomda
+  $\delta_2$ kullanılır; diğer aksiyomlar değişmez. Bir çıkarımda,
+  tümevarım varsayımı doğrudan alt-ispatlara uygulanır ve aynı çıkarım
+  güncellenen bağlamlarla tekrarlanır. Etiket koşulları boşaltmayla
+  yakalamayı önler; yeni açık varsayımlar $\delta_1$'in hiçbir
+  özdeğişkenini içermediğinden özdeğişken koşulu da korunur.
 \end{proof}
 
 \end{document}

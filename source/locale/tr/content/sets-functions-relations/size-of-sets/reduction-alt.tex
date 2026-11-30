@@ -34,7 +34,7 @@ Bir $B$ kümesini numaralandırma problemini bir $A$ kümesini numaralandırma
 problemine indirgemek için $A$'nın bir numaralandırmasını $B$'nin bir
 numaralandırmasına dönüştürmenin yolunu sağlarız. Bunu yapmanın en kolay yolu
 bir !!{surjection} $f\colon A\to B$ tanımlamaktır. $x_1$, $x_2$, \dots{}
-$A$'yı numaralandırıyorsa $f(x_1)$, $f(x_2)$, \dots{} da $B$'yi
+$A$'yı numaralandırıyorsa $f(x_1)$, $f(x_2)$, \dots{}, tekrarlar çıkarılınca $B$'yi
 numaralandırır. Bizim durumumuzda bir !!{surjection}
 $f\colon\Pow{\Nat}\to\Bin^\omega$ arıyoruz.
 
@@ -88,11 +88,11 @@ Dolayısıyla $\Pow{\Nat}$ !!{enumerable} olsaydı $\Bin^\omega$ da
 %İndirgemenin hangi yönde yapıldığı konusunda kafa karışıklığı yaşamak
 %kolaydır. Örneğin bir !!{surjective} $g\colon\Bin^\omega\to X$ fonksiyonu
 %$X$'in !!{nonenumerable} olduğunu \emph{göstermez}. (Bir $0$ ve $1$
-%dizgisini ilk !!{element}{}ına götüren $g(s)=s(1)$ ile tanımlı
-%$g\colon\Bin^\omega\to\Bin$ fonksiyonunu düşünün. Bazı dizgiler $0$,
-%bazıları $1$ ile başladığı için örten olsa da $\Bin$ sonludur.) Ayrıca $f$
+%dizgisini ikinci !!{element}{}ına götüren $g(s)=s(1)$ ile tanımlı
+%$g\colon\Bin^\omega\to\Bin$ fonksiyonunu düşünün. Bazı dizgilerin ikinci girdisi $0$,
+%bazılarınınki $1$ olduğu için örten olsa da $\Bin$ sonludur.) Ayrıca $f$
 %örten olmalıdır; aksi hâlde argüman işlemez: $f(x_1)$, $f(x_2)$, \dots{}
-%listesinin $Y$'nin bütün !!{element}s{}ını içereceği güvence altında olmaz.
+%listesinin $B$'nin bütün !!{element}s{}ını içereceği güvence altında olmaz.
 %Örneğin $h\colon\Nat\to\Bin^\omega$,
 %\[
 %h(n)=\underbrace{00\dots0}_{\text{$n$ tane $0$}}111\dots

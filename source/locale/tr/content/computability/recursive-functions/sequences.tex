@@ -108,6 +108,15 @@ $\tuple{s_0,\dots,s_k}$ ile
 ifadesini kısaltacağız. $s$ dizisinin uzunluğu $k$ ise elemanlarının
 $(s)_0,\dots,(s)_{k-1}$ olduğuna dikkat edin.
 
+Her doğal sayı bir dizinin kodu değildir. İlkel özyinelemeli
+$\fn{Seq}(s)$ yüklemi bunu sınar:
+\[
+\fn{Seq}(s) \defiff s=0 \lor
+  s=\prod_{i<\len{s}} p_i^{(s)_i+1}.
+\]
+Boş çarpım $1$ olduğundan boş dizinin iki kodu da kapsanır. Eşitlik,
+fazladan asal çarpanları ve asalların başlangıç dizisindeki boşlukları dışlar.
+
 \begin{prop}
 İki diziyi art arda birleştiren $\fn{concat}(s,t)$ fonksiyonu ilkel
 özyinelemelidir.
@@ -140,7 +149,11 @@ en çok $k$ asal çarpanı vardır; bunların her biri en çok $p_{k-1}$ ve
 $s$'nin asal çarpanlara ayrılışındaki üsleri en çok $x+1$'dir. Başka bir
 deyişle
 \[
-  \fn{sequenceBound}(x,k)=p_{k-1}^{k\cdot(x+1)}
+  \fn{sequenceBound}(x,k)=
+  \begin{cases}
+  1 & \text{$k=0$ ise},\\
+  p_{k-1}^{k\cdot(x+1)} & \text{$k>0$ ise}.
+  \end{cases}
 \]
 diye tanımlarsak yukarıdaki $s$ dizisinin sayısal kodu en çok
 $\fn{sequenceBound}(x,k)$ olur.
@@ -149,12 +162,14 @@ Diziler için böyle bir sınıra sahip olmak, sınırlı aramayla yeni fonksiyo
 tanımlamamızı sağlar. Örneğin $\fn{concat}$ fonksiyonunu sınırlı aramayla
 tanımlayabiliriz. Aradığımız nesnenin, yani birleştirilmiş dizinin sayısının
 ilkel özyinelemeli bir \emph{belirtimini} ve ne kadar arayacağımıza ilişkin
-bir sınırı yazmamız yeterlidir. Aşağıdaki tanım işe yarar:
+bir sınırı yazmamız yeterlidir. $\len{t}=0$ ise $\fn{concat}(s,t)=s$
+olsun. $\len{t}>0$ için aşağıdaki tanım işe yarar:
 \begin{align*}
   \fn{concat}(s,t) = {} & \bmin{v<\fn{sequenceBound}(s+t,\len{s}+\len{t})}{}\\
   & \quad(\len{v}=\len{s}+\len{t}\land{}\\
-  & \qquad\bforall{i<\len{s}}{((v)_i=(s)_i)\land{}\\
-  & \qquad\bforall{j<\len{t}}{((v)_{\len{s}+j}=(t)_j)})}.
+  & \qquad\bforall{i<\len{v}}{(p_i\mid v)}\land{}\\
+  & \qquad\bforall{i<\len{s}}{((v)_i=(s)_i)}\land{}\\
+  & \qquad\bforall{j<\len{t}}{((v)_{\len{s}+j}=(t)_j)}).
 \end{align*}
 
 \begin{prob}
@@ -176,8 +191,8 @@ bulunduğunu gösterin.
 
 \begin{prop}
   \ollabel{prop:subseq}
-  $s$ dizisinin $i$. elemanından başlayan ve uzunluğu $n$ olan alt dizisini
-  döndüren $\fn{subseq}(s,i,n)$ fonksiyonu ilkel özyinelemelidir.
+  $i+n\leq\len{s}$ olduğunda $s$ dizisinin $i$. elemanından başlayan ve
+  uzunluğu $n$ olan alt dizisini, diğer durumlarda $0$ döndüren $\fn{subseq}(s,i,n)$ fonksiyonu ilkel özyinelemelidir.
 \end{prop}
 
 \begin{proof}

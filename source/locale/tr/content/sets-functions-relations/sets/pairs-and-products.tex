@@ -126,11 +126,13 @@ elemanlarından oluşan herhangi bir \emph{sonlu} dizidir. Böyle bir sonlu dizi
 $A$ kümesinin elemanlarından oluşan bir $n$-li olarak düşünülebilir. Örneğin
 $A = \{a, b, c\}$ ise ``$bac$'' dizisi $\tuple{b, a, c}$ üçlüsü olarak
 düşünülebilir. Sözcükler, yani simge dizileri, bilgisayar biliminde temel bir
-öneme sahiptir. Uzlaşım gereği $A$ kümesinin elemanlarını uzunluğu
-$1$ olan diziler, $\emptyset$ kümesini de uzunluğu $0$ olan dizi sayarız.
-Böylece $A$ üzerindeki \emph{bütün} sözcüklerin kümesi şöyledir:
+öneme sahiptir. Farklı uzunluktaki sözcükleri ayırt etmek için uzunluğu
+$n$ olan bir sözcüğü, $w\in A^n$ olmak üzere $\tuple{n,w}$ ile temsil eder
+ve $A^0=\{\emptyset\}$ alırız. Böylece $\tuple{0,\emptyset}$ boş sözcüğü,
+$\tuple{1,a}$ ise tek harfli $a$ sözcüğünü temsil eder.
+$A$ üzerindeki \emph{bütün} sözcüklerin kümesi şöyledir:
 \[
-A^* = \{\emptyset\} \cup A \cup A^2 \cup A^3 \cup \dots
+A^* = \bigcup_{n\in\Nat}(\{n\}\times A^n)
 \]
 \end{ex}
 

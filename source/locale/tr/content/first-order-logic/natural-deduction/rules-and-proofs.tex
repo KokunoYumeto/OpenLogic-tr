@@ -12,23 +12,28 @@
 
 \olsection{Kurallar ve \usetoken{P}{derivation}}
 
+Bu bölümde $\ltrue$, $(\lfalse \lif \lfalse)$ ifadesini; $(!A \liff !B)$ ise
+$((!A \lif !B) \land (!B \lif !A))$ ifadesini kısaltır.
+Kuralları uygulamadan önce bu kısaltmaları özyinelemeli olarak açın.
+
 \begin{explain}
 Doğal tümdengelim sistemleri, matematiksel ispatlarda kullanılan biçimsel
 olmayan akıl yürütmeye yakından koşut olacak şekilde tasarlanmıştır (bu
 nedenle bir ölçüde ``doğal''dır). Doğal tümdengelim ispatları varsayımlarla
 başlar. Ardından çıkarım kuralları uygulanır. Varsayımlar, \Intro{\lnot},
-\Intro{\lif}, \iftag{FOL}{\Elim{\lor} ve \Elim{\lexists}}{ ve
+\Intro{\lif}, \FalseCl, \iftag{FOL}{\Elim{\lor} ve \Elim{\lexists}}{ ve
 \Elim{\lor}} çıkarım kurallarıyla ``!!{discharged}'' sayılır; açıklık sağlamak için
 !!{discharged} varsayımın etiketi çıkarımın yanına yazılır.
 \end{explain}
 
 \begin{defn}[Varsayım]
-Bir \emph{varsayım}, herhangi bir dalın en üst konumundaki herhangi bir
-!!{sentence} olarak alınır.
+Bir \emph{varsayım}, bir dalın en üst konumunda bulunan ve öncülsüz bir
+çıkarımla gerekçelendirilmemiş bir !!{sentence} olarak alınır.
 \end{defn}
 
 Doğal tümdengelimde !!^{derivation}s, !!{sentence}s içeren belirli ağaçlardır;
-en üstteki !!{sentence}s varsayımlardır ve !!a{sentence}, bir, iki veya üç
+en üstteki her !!{sentence} bir varsayım ya da öncülsüz bir çıkarımın
+sonucudur ve !!a{sentence}, bir, iki veya üç
 başka tümcenin altında duruyorsa bir çıkarım kuralına doğru biçimde dayanmalıdır.
 Çıkarımın üstündeki !!{sentence}s \emph{öncüller}, altındaki !!{sentence} ise
 çıkarımın \emph{sonucu} diye adlandırılır. Kurallar çiftler hâlinde gelir: her
@@ -40,11 +45,11 @@ kaldırır. Bazı kurallar, belirli türden bir varsayımın
 veririz. Bu, varsayımın ``$\Discharge{!A}{n}$'' biçiminde yazılmasıyla
 gösterilir.
 
-% Only include this sentence is on of \land, lor, lif or lnot is defined.
+% Only include this sentence if one of \land, lor, lif or lnot is defined.
 
-\iftag{notprvNot,notprvAnd,notprvOr,notprvIf}{}%
+\iftag{defNot,defAnd,defOr,defIf}%
 	{Bazıları tanımlı olsa bile bütün !!{operator}s, yani $\land$, $\lor$,
-  $\lif$, $\lnot$ ve $\lfalse$ için kuralların ele alınması gelenekseldir.}
+  $\lif$, $\lnot$ ve $\lfalse$ için kuralların ele alınması gelenekseldir.}{}
 
 
 

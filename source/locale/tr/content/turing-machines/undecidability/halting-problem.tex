@@ -1,5 +1,5 @@
-% Part: computability
-% Chapter: machines-computations
+% Part: turing-machines
+% Chapter: undecidability
 % Section: halting-problem
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -64,8 +64,8 @@ $s$ fonksiyonu Turing hesaplanabilir değildir.
 \begin{proof}
 Çelişki elde etmek üzere $s$ fonksiyonunun Turing hesaplanabilir olduğunu
 varsayalım. O zaman $s$'yi hesaplayan bir $S$ Turing makinesi bulunurdu.
-Genelliği yitirmeden $S$ durduğunda bunu ilk kareyi tararken yaptığını (yani
-disiplinli olduğunu) varsayabiliriz. Bu makine, $0$ girdisinde
+Genelliği yitirmeden $S$'nin disiplinli olduğunu varsayabiliriz. Özellikle,
+durduğunda $1$. kareyi tarar. Bu makine, $0$ girdisinde
 başlatıldığında duran (yani ilk durumda şerit sonu simgesinin sağındaki kareyi
 tararken $\TMblank$ okursa duran), aksi durumda sağa doğru uzaklaşıp hiç
 durmayan başka bir $J$ makinesine ``bağlanabilir''. $S$ ile $J$'nin

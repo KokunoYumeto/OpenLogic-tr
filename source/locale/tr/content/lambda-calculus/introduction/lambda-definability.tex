@@ -15,8 +15,8 @@ hesaplanabilirlikten söz etmek için bu sayılara uygun bir temsil bulmalıyız
 Şaşırtıcı derecede iyi çalışan bir temsil aşağıdadır.
 
 \begin{defn}
-Her $n$ doğal sayısı için \emph{Church sayısı} $\num{n}$, toplam $n$ tane
-$x$ bulunan $\lambd[x][\lambd[y][(x(x(x(\dots x(y))))]]$ lambda terimi
+Her $n$ doğal sayısı için \emph{Church sayısı} $\num{n}$, gövdesinde $n$ tane
+$x$ geçişi bulunan $\lambd[x][\lambd[y][(x(x(x(\dots x(y)))))]]$ lambda terimi
 olarak tanımlansın.
 \end{defn}
 
@@ -26,7 +26,7 @@ edin. Artık bir lambda teriminin doğal sayılar üzerindeki bir fonksiyonu
 ``hesaplamasının'' ne demek olduğunu söyleyebiliriz.
 
 \begin{defn}
-$f(x_0,\dots,x_{k-1})$, $\Nat$'tan $\Nat$'a giden $n$-li kısmi bir fonksiyon
+$f(x_0,\dots,x_{k-1})$, $\Nat^k$'dan $\Nat$'a giden $k$-li kısmi bir fonksiyon
 olsun. Bir $F$ $\lambd$-terimi her $n_0$, \dots, $n_{k-1}$ doğal sayı dizisi
 için, $f(n_0,\dots,n_{k-1})$ tanımlı olduğunda
 \[

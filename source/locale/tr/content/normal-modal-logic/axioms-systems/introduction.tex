@@ -31,9 +31,9 @@ Hilbert tipi !!{derivation} sistemlerinde !!a{derivation}, bir
 !!a{formula} için belirli aksiyomlardan başlayıp birkaç çıkarım kuralı
 aracılığıyla söz konusu !!{formula} ile biten bir !!{formula}s dizisidir.
 !!{derivation} sisteminin
-semantik ile uyuşmasını istediğimizden, !!{derivable} formüller kümesinin
-bütün modellerde (ya da bütün aksiyomların doğru olduğu bütün modellerde)
-doğru olduğunu güvence altına almalıyız. Önce bunun işlemesi için gerekli
+semantik ile uyuşmasını istediğimizden, bütün !!{derivable} formüllerin
+bütün modellerde (ya da her aksiyomun her yerine koyma örneğinin doğru
+olduğu bütün modellerde) doğru olduğunu güvence altına almalıyız. Önce bunun işlemesi için gerekli
 olan bazı modal mantık özelliklerini, yani ``normal'' modal mantıkları
 ayıracağız. Normal modal mantıklar için yalnızca iki çıkarım kuralını
 varsaymak gerekir: modus ponens ve zorunlulaştırma. Aksiyom olarak bütün
@@ -82,9 +82,10 @@ $!B_n\ident !A$ olan böyle !!a{derivation} varsa, $!A$'nın
 yazarız.
 \end{defn}
 
-Bu tanımla !!{derivable} formüller kümesinin normal bir modal mantık
-oluşturduğu ve her !!{derivable} !!{formula} için, her aksiyomun doğru olduğu
-her modelde doğruluk elde edildiği ortaya çıkacaktır. !!{derivation}s için bu özelliğe
+Bu tanımla, $\Sigma$, $\Ax{K}$'yi\iftag{prvDiamond}{ ve $\Dual$'ı}{}
+içeriyorsa !!{derivable} formüller kümesi normal bir modal mantık oluşturur.
+Her !!{derivable} !!{formula}, her aksiyomun her yerine koyma örneğinin
+doğru olduğu her modelde doğrudur. !!{derivation}s için bu özelliğe
 \emph{sağlamlık} denir. Tersi olan \emph{tamlığı} ispatlamak daha zordur.
 
 \end{document}

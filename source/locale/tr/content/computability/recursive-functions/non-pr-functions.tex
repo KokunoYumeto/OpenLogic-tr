@@ -46,15 +46,15 @@ hızlı büyüdüğü gösterilebilir.
 gösterimleri numaralandırmamız yeterlidir. Her $F$ gösterimine bir doğal sayı
 $\#(F)$'yi özyinelemeli olarak şöyle atayabiliriz:
 \begin{eqnarray*}
-  \#(0) & = & \langle0\rangle\\
-  \#(S) & = & \langle1\rangle\\
+  \#(\Zero) & = & \langle0\rangle\\
+  \#(\Succ) & = & \langle1\rangle\\
   \#(\Proj{n}{i}) & = & \langle2,n,i\rangle\\
   \#(\fn{Comp}_{k,l}[H,G_0,\dots,G_{k-1}]) & = &
     \langle3,k,l,\#(H),\#(G_0),\dots,\#(G_{k-1})\rangle\\
   \#(\fn{Rec}_l[G,H]) & = & \langle4,l,\#(G),\#(H)\rangle.
 \end{eqnarray*}
 Burada önceki bölümde verilen kodlar aracılığıyla her sayı dizisinin doğal
-bir sayı olarak görülebilmesini kullanıyoruz. Sonuçta her koda bir doğal sayı
+bir sayı olarak görülebilmesini kullanıyoruz. Sonuçta her gösterime bir doğal sayı kodu
 atanır. Elbette bazı diziler ve dolayısıyla bazı sayılar hiçbir gösterime
 karşılık gelmez. Fakat $i$ böyle bir gösterimi kodluyorsa $f_i$, gösterimi
 $i$ ile kodlanan tek yerli ilkel özyinelemeli fonksiyon; aksi durumda sabit
@@ -64,7 +64,8 @@ numaralandırmanın açık bir yolunu elde ederiz.
 (Sabit sıfır fonksiyonu gibi bazı fonksiyonlar listede birden fazla kez
 görünür. Bu yalnızca kodlamamızın bir yan ürünü değildir; sabit sıfır
 fonksiyonunun birden fazla gösterime sahip olmasından da kaynaklanır. Daha
-sonra bu tekrarların hesaplanabilir biçimde önlenemeyeceğini göreceğiz.
+sonra hangi gösterimlerin aynı fonksiyonu temsil ettiğine hesaplanabilir
+biçimde karar verilemeyeceğini göreceğiz.
 Örneğin belirli bir gösterimin sabit sıfır fonksiyonunu temsil edip etmediğine
 karar veren hesaplanabilir bir fonksiyon yoktur.)
 

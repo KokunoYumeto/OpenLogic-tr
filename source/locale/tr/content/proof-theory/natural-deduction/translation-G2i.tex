@@ -10,6 +10,19 @@
 
 \olsection{\Log{G2i}'den \Log{N2i}'ye Çeviri}
 
+Burada \Log{G2i}, \Log{G2c}'nin sezgici çeşididir: her sekantın sağında
+en fazla bir formül vardır. Ayrıca \LeftR{\lor} yerine ortak artbileşenli
+şu kural kullanılır:
+\[
+\Axiom$!A,\Gamma_1 \fCenter \Delta$
+\Axiom$!B,\Gamma_2 \fCenter \Delta$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$!A\lor !B,\Gamma_1,\Gamma_2 \fCenter \Delta$
+\DisplayProof
+\]
+Burada $\Delta$ boştur ya da tek elemanlıdır. Diğer bütün aksiyom ve
+kurallar, aynı artbileşen kısıtlamasına tabi \Log{G2c} aksiyom ve kurallarıdır.
+
 \Log{G2i}'deki sekantların öncülleri !!{formula}s{}in çoklu kümeleri~$\Gamma$,
 \Log{N2i}'deki sekantların öncülleriyse her etiketin yalnızca bir kez geçtiği
 etiketli formül kümeleri~$\Gamma'$'dür. Etiketli !!{formula}s{}in bir
@@ -21,7 +34,7 @@ $!A$ kopyalarının sayısından) küçük ya da ona eşitse $\Gamma$ çoklu kü
 \begin{prop}\ollabel{prop:G2i-to-N2i}
 $\Log{G2i} + \Cut \Proves \Gamma \Sequent \Delta$ ise $\Log{N2i}
 \Proves \Gamma' \Sequent !C$ olur; burada $\Delta$ boşsa $!C \ident \lfalse$,
-aksi hâlde $\Delta = \{!A\}$'dır ve $\Gamma'$, $\Gamma$'ya karşılık gelir.
+aksi hâlde $\Delta = \{!C\}$'dır ve $\Gamma'$, $\Gamma$'ya karşılık gelir.
 \end{prop}
 
 \begin{proof}
@@ -132,10 +145,14 @@ aksi hâlde $\Delta = \{!A\}$'dır ve $\Gamma'$, $\Gamma$'ya karşılık gelir.
     \RightLabel{$\delta_1$}
     \Deduce$\Gamma_1' \fCenter !A$
     \RightLabel{\Elim{\lif}}
-    \BinaryInf$x: !A \lif !B \fCenter !B$
+    \BinaryInf$x: !A \lif !B, \Gamma_1' \fCenter !B$
     \DisplayProof
     \]
-    ve $\delta_2$ içindeki her $x:!B$ geçişini $x:!A \lif !B$ ile değiştirin.
+    ve aşılama tanımındaki gibi, $\delta_2$'nin etkilenen her bağlamında
+    $x:!B$ yerine $x:!A\lif!B,\Gamma_1'$ koyun. Aşılamadan önce
+    $\delta_2$'nin özdeğişkenlerini eklenen açık varsayımların dışında kalacak
+    biçimde yeniden adlandırın. Eklenen kopyaların iç boşaltma etiketlerini
+    ve özdeğişkenlerini de tazeleyin; açık-varsayım etiketlerini koruyun.
     Sonuç $\Subst{\delta_2}{\delta_3}{x:!B}$, $x:!A \lif !B, \Gamma_1',
     \Gamma_2' \Sequent !C$'nin bir !!a{proof}{}ıdır.
     \item $R$, \RightR{\land} ise $\pi$ şöyle biter:
@@ -203,6 +220,14 @@ aksi hâlde $\Delta = \{!A\}$'dır ve $\Gamma'$, $\Gamma$'ya karşılık gelir.
     $\Subst{\delta_2}{\delta_1}{x:!A}$ !!{proof}{}ı olarak~$\delta$'yı elde
     edersiniz.
   \end{enumerate}
+Kalan sağ mantıksal kurallar karşılık gelen ortaya sokmalarla çevrilir.
+Kalan her sol kural için, başlıca formülün taze bir varsayımından ilgili
+çıkarma kuralını uygulayıp tümevarım sonuçlarıyla birleştiririz. Kullanılan
+etkin varsayımın yerine aşılama yaparız; bu varsayım kullanılmamışsa ispatı
+değiştirmeden tutarız. Boşaltma boş olabilir. Özgün özdeğişken koşulları daha
+küçük çevrilmiş bağlamlarda da sağlanır. Her aşılamadan önce iç
+özdeğişkenleri eklenen varsayımlardan uzaklaştırıp tazeleyin ve belirtilen
+etiket uzlaşımını kullanın.
 \end{proof}
 
 \end{document}

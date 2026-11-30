@@ -1,6 +1,6 @@
 % Part: turing-machines
 % Chapter: machines-computations
-% Section: well-behaved-machines
+% Section: disciplined-machines
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -39,8 +39,9 @@ bir makineye dönüştürülebileceğini daha önce tartıştık. Bunun için ya
 yeni bir $h$ durumu ve özgün $\delta$ fonksiyonunun tanımsız olduğu her
 $\tuple{q,\sigma}$ çifti için
 $\delta(q,\sigma)=\tuple{h,\sigma,N}$ yönergesi eklenir. Kanıtlamak zahmetli
-olsa da her Turing makinesi~$M$'nin aynı girdilerde duran ve aynı çıktıyı
-üreten disiplinli bir Turing makinesi~$M'$ biçimine getirilebileceği
+olsa da her Turing makinesi~$M$'nin, $M$'nin çıktısı olduğunda aynı çıktıyı
+üreten ve $M$ durmadığında durmayan disiplinli bir Turing makinesi~$M'$
+biçimine getirilebileceği
 doğrudur. Örneğin Turing makinesi durduğunda $1$. karede değilse kafanın şerit
 sonu işaretini buluncaya kadar sola gitmesini, ardından bir kare sağa gidip
 durmasını sağlayan yönergeler ekleyebiliriz. Öteki koşulların nasıl ele
@@ -49,7 +50,7 @@ alınabileceğini düşünmeyi size bırakıyoruz.
 
 \begin{ex}
     \olref{fig:adder-disc} içinde \olref[una]{ex:adder} içindeki toplama
-    makinesini disiplinli bir makineye dönüştürüyoruz.
+    makinesini belirtilen sayısal girdilerde disiplinli olan bir makineye dönüştürüyoruz.
     \begin{figure}\[
 \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
                     semithick]
@@ -69,7 +70,7 @@ alınabileceğini düşünmeyi size bırakıyoruz.
         (D) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMleft}} (D)
         edge node {\TMtrans{\TMendtape}{\TMendtape}{\TMright}} (H);
 \end{tikzpicture}
-\]\caption{Disiplinli bir toplama makinesi}
+\]\caption{Sayısal girdilerde disiplinli bir toplama makinesi}
 \ollabel{fig:adder-disc}
 \end{figure}
 \end{ex}
@@ -88,8 +89,8 @@ $f(x)=x+1$ fonksiyonunu hesaplayan disiplinli bir makine verin.
 
 \begin{prob}\label{tur:mac:dis:prob:copier}
 $\TMstroke^n$ girdisinde başlatıldığında
-$\TMstroke^n \concat \TMblank \concat \TMstroke^n$ çıktısını üreten
-disiplinli bir makine bulun.
+$n>0$ için $\TMstroke^n \concat \TMblank \concat \TMstroke^n$ çıktısını,
+$n=0$ içinse boş çıktıyı üreten disiplinli bir makine bulun.
 \end{prob}
 
 \end{document}

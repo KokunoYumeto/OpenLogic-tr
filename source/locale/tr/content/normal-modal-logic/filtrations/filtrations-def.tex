@@ -78,40 +78,40 @@ için $w\equiv u$ sonucunu çıkarabiliriz.
       $p\in\Gamma$ ve $\mSat{M}{p}[v]$ olduğundan
       $\mSat{M}{\indfrm}[w]$.}
 
-    \tagitem{prvNot}{\iftag{probNot}{Alıştırma.}{\indcase{!A}{\lnot
-          !B}{$\mSat{M}{\indfrm}[w]$ ancak ve ancak
+    \tagitem{prvNot}{\indcase{!A}{\lnot
+          !B}{\iftag{probNot}{Alıştırma.}{$\mSat{M}{\indfrm}[w]$ ancak ve ancak
           $\mSat/{M}{!B}[w]$. Tümevarım varsayımıyla
           $\mSat/{M}{!B}[w]$ ancak ve ancak
           $\mSat/{M^*}{!B}[{[w]}]$. Son olarak
           $\mSat/{M^*}{!B}[{[w]}]$ ancak ve ancak
           $\mSat{M^*}{\indfrm}[{[w]}]$.}}}{}
 
-    \tagitem{prvAnd}{\iftag{probAnd}{Alıştırma.}{\indcase{!A}{(!B \land
-          !C)}{$\mSat{M}{\indfrm}[w]$ ancak ve ancak
+    \tagitem{prvAnd}{\indcase{!A}{(!B \land
+          !C)}{\iftag{probAnd}{Alıştırma.}{$\mSat{M}{\indfrm}[w]$ ancak ve ancak
           $\mSat{M}{!B}[w]$ ve $\mSat{M}{!C}[w]$. Tümevarım varsayımıyla
           $\mSat{M}{!B}[w]$ ancak ve ancak $\mSat{M^*}{!B}[{[w]}]$ ve
           $\mSat{M}{!C}[w]$ ancak ve ancak $\mSat{M^*}{!C}[{[w]}]$.
           $\mSat{M^*}{\indfrm}[{[w]}]$ da ancak ve ancak
           $\mSat{M^*}{!B}[{[w]}]$ ve $\mSat{M^*}{!C}[{[w]}]$.}}}{}
 
-    \tagitem{prvOr}{\iftag{probOr}{Alıştırma.}{\indcase{!A}{(!B \lor
-          !C)}{$\mSat{M}{\indfrm}[w]$ ancak ve ancak
+    \tagitem{prvOr}{\indcase{!A}{(!B \lor
+          !C)}{\iftag{probOr}{Alıştırma.}{$\mSat{M}{\indfrm}[w]$ ancak ve ancak
           $\mSat{M}{!B}[w]$ ya da $\mSat{M}{!C}[w]$. Tümevarım varsayımıyla
           $\mSat{M}{!B}[w]$ ancak ve ancak $\mSat{M^*}{!B}[{[w]}]$ ve
           $\mSat{M}{!C}[w]$ ancak ve ancak $\mSat{M^*}{!C}[{[w]}]$.
           $\mSat{M^*}{\indfrm}[{[w]}]$ da ancak ve ancak
           $\mSat{M^*}{!B}[{[w]}]$ ya da $\mSat{M^*}{!C}[{[w]}]$.}}}{}
 
-    \tagitem{prvIf}{\iftag{probIf}{Alıştırma.}{\indcase{!A}{(!B \lif
-          !C)}{$\mSat{M}{\indfrm}[w]$ ancak ve ancak
+    \tagitem{prvIf}{\indcase{!A}{(!B \lif
+          !C)}{\iftag{probIf}{Alıştırma.}{$\mSat{M}{\indfrm}[w]$ ancak ve ancak
           $\mSat/{M}{!B}[w]$ ya da $\mSat{M}{!C}[w]$. Tümevarım varsayımıyla
           $\mSat{M}{!B}[w]$ ancak ve ancak $\mSat{M^*}{!B}[{[w]}]$ ve
           $\mSat{M}{!C}[w]$ ancak ve ancak $\mSat{M^*}{!C}[{[w]}]$.
           $\mSat{M^*}{\indfrm}[{[w]}]$ da ancak ve ancak
           $\mSat/{M^*}{!B}[{[w]}]$ ya da $\mSat{M^*}{!C}[{[w]}]$.}}}{}
 
-    \tagitem{prvIff}{\iftag{probIff}{Alıştırma.}{\indcase{!A}{(!B \liff
-          !C)}{$\mSat{M}{\indfrm}[w]$ ancak ve ancak ya
+    \tagitem{prvIff}{\indcase{!A}{(!B \liff
+          !C)}{\iftag{probIff}{Alıştırma.}{$\mSat{M}{\indfrm}[w]$ ancak ve ancak ya
           $\mSat{M}{!B}[w]$ ve $\mSat{M}{!C}[w]$ ya da
           $\mSat/{M}{!B}[w]$ ve $\mSat/{M}{!C}[w]$. Tümevarım varsayımıyla
           $\mSat{M}{!B}[w]$ ancak ve ancak $\mSat{M^*}{!B}[{[w]}]$ ve
@@ -120,8 +120,8 @@ için $w\equiv u$ sonucunu çıkarabiliriz.
           $\mSat{M^*}{!B}[{[w]}]$ ve $\mSat{M^*}{!C}[{[w]}]$ ya da
           $\mSat/{M^*}{!B}[{[w]}]$ ve $\mSat/{M^*}{!C}[{[w]}]$.}}}{}
 
-    \tagitem{prvBox}{\iftag{probBox}{Alıştırma.}{\indcase{!A}{\Box
-          !B}{$\mSat{M}{\indfrm}[w]$ varsayalım. $\mSat{M^*}{\indfrm}[{[w]}]$
+    \tagitem{prvBox}{\indcase{!A}{\Box
+          !B}{\iftag{probBox}{Alıştırma.}{$\mSat{M}{\indfrm}[w]$ varsayalım. $\mSat{M^*}{\indfrm}[{[w]}]$
           göstermek için $R^*[w][v]$ olan bir $v$ alalım.
           \olref{defn:filtration}\olref{defn:filtration-R2} gereğince
           $\mSat{M}{!B}[v]$; tümevarım varsayımıyla
@@ -135,8 +135,8 @@ için $w\equiv u$ sonucunu çıkarabiliriz.
           Tümevarım varsayımıyla $\mSat{M}{!B}[v]$; $v$ gelişigüzel
           olduğundan $\mSat{M}{\indfrm}[w]$.}}}{}
 
-    \tagitem{prvDiamond}{\iftag{probDiamond}{Alıştırma.}{\indcase{!A}{\Diamond
-          !B}{$\mSat{M}{\indfrm}[w]$ varsayalım. O zaman bazı $v\in W$ için
+    \tagitem{prvDiamond}{\indcase{!A}{\Diamond
+          !B}{\iftag{probDiamond}{Alıştırma.}{$\mSat{M}{\indfrm}[w]$ varsayalım. O zaman bazı $v\in W$ için
           $Rwv$ ve $\mSat{M}{!B}[v]$. Tümevarım varsayımıyla
           $\mSat{M^*}{!B}[{[v]}]$; ayrıca
           \olref{defn:filtration}\olref{defn:filtration-R1} gereğince

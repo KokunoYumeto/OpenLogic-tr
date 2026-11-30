@@ -29,7 +29,7 @@ sağlıyorsa \emph{düzenlidir}:
 \begin{lem}\ollabel{lem:subst-regular} $\pi$ düzenliyse ve $\Gamma \Sequent
 \Delta$ ile bitiyorsa, $c$ $\pi$ içinde özdeğişken olarak kullanılmayan
 bir !!a{constant} ve $t$, $\pi$'nin hiçbir özdeğişkenini içermeyen bir
-terimse, $\pi$ içindeki her $c$ geçişinin $t$ ile değiştirilmesiyle elde
+kapalı terimse, $\pi$ içindeki her $c$ geçişinin $t$ ile değiştirilmesiyle elde
 edilen $\Subst{\pi}{t}{c}$ düzenli bir !!{proof}{}tır. $\Subst{\pi}{t}{c}$'nin
 son sekantı $\Subst{\Gamma}{t}{c} \Sequent \Subst{\Delta}{t}{c}$'dir;
 burada $\Subst{\Gamma}{t}{c} = \Setabs{!A(t)}{!A(c) \in \Gamma}$.
@@ -113,10 +113,10 @@ Yalnızca bu ispat için, $\pi$'nin bir özdeğişken çıkarımına; özdeğiş
 başka bir çıkarımın özdeğişkeni değilse ve $\pi$ içinde çıkarımın doğrudan
 alt-!!{proof}{}ı dışında hiçbir yerde geçmiyorsa \emph{temiz}, aksi hâlde
 \emph{kirli} diyelim. $n$, $\pi$ içindeki kirli özdeğişken çıkarımlarının
-sayısı olsun. $n$ üzerinde tümevarımla $\pi$'nin istenen düzenli
+sayısı olsun. $n$ üzerinde güçlü tümevarımla $\pi$'nin istenen düzenli
 !!{proof}~$\pi'$ye dönüştürülebileceğini gösteriyoruz. $n=0$ ise $\pi$
 içindeki bütün özdeğişken çıkarımları temizdir; dolayısıyla $\pi$ düzenlidir
-ve ispatlanacak bir şey yoktur. Aksi hâlde en üstteki bir özdeğişken
+ve ispatlanacak bir şey yoktur. Aksi hâlde en üstteki bir kirli özdeğişken
 çıkarımını, örneğin \RightR{\lforall}'ı seçelim. $\pi$'nin bu çıkarımla
 biten alt-!!{proof}{}ı~$\pi_1$ şu biçimdedir:
     \[
@@ -128,8 +128,8 @@ biten alt-!!{proof}{}ı~$\pi_1$ şu biçimdedir:
     \DisplayProof
     \]
 $c$ bir özdeğişken olduğundan $\Gamma$, $\Delta$ ya da
-$\lforall[x][!A(x)]$ içinde geçmez. $\pi_2$ hiçbir özdeğişken çıkarımı
-içermediği için düzenlidir. $a$, $\pi$ içinde geçmeyen bir !!a{constant}
+$\lforall[x][!A(x)]$ içinde geçmez. $\pi_2$ içindeki bütün özdeğişken çıkarımları
+$\pi$ içinde temiz olduğu için $\pi_2$ düzenlidir. $a$, $\pi$ içinde geçmeyen bir !!a{constant}
 olsun. \olref{lem:subst-regular} gereğince $\Subst{\pi_2}{a}{c}$,
 $\Gamma \fCenter \Delta, !A(a)$'nın düzenli bir ispatıdır ve buna
 $\RightR{\lforall}$ uygulayabiliriz. $\pi$ içindeki $\pi_1$'i şu
@@ -144,7 +144,7 @@ $\pi_1'$ ispatıyla değiştirirsek
     \]
 kirli bir özdeğişken çıkarımını temiz bir çıkarımla değiştirmiş oluruz;
 tek fark, $c$ özdeğişkeninin~$a$ ile değiştirilmesidir. Ortaya çıkan ispatta
-$n-1$ kirli özdeğişken çıkarımı vardır; sonuç tümevarım varsayımından çıkar.
+en fazla $n-1$ kirli özdeğişken çıkarımı vardır; sonuç tümevarım varsayımından çıkar.
 \end{proof}
 
 Az önce ispatlanan önermeye açıkça başvurmayacağız; ancak ele alınan bütün

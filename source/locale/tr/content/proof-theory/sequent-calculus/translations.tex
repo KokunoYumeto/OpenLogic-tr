@@ -38,10 +38,12 @@ $\Log{G1c} \Proves S$ ise $\Log{G3c} \Proves S$.
   öncüllerinin \Log{G3c}'de !!{proof}s{}ı bulunduğunu, yani doğrudan
   alt-!!{proof}s{}ın \Log{G3c}'ye çevirileri olduğunu güvence altına alır.
   $R$ kuralı \Log{G3c}'nin de bir kuralıysa onu öncüllerin çevrilmiş
-  !!{proof}s{}ına uygularız. \Log{G3c}'nin kuralı olmayan kuralların en azından
-  kabul edilebilir olduğunu daha önce göstermiştik. Dolayısıyla $R$ kuralı
-  $\LeftR{\land}$ ya da $\RightR{\lor}$ ise
-  \olref[adm]{prop:lor-G3-adm}; zayıflatma kuralıysa
+  !!{proof}s{}ına uygularız. $R$, $\LeftR{\land}$ ya da $\RightR{\lor}$ ise,
+  \olref[adm]{prop:weak-G3c-adm} ile eksik etkin formülü çevrilmiş öncüle
+  ekler, sonra \Log{G3c} kuralını uygularız. $R$, $\LeftR{\lforall}$ ya da
+  $\RightR{\lexists}$ ise, aynı kabul edilebilir zayıflatmayla başlıca
+  nicelemeli formülü öncüle ekler, sonra ilgili \Log{G3c} kuralını uygularız.
+  $R$ bir zayıflatma kuralıysa
   \olref[adm]{prop:weak-G3c-adm}; büzülme kuralıysa
   \olref[inv]{prop:G3c-cont-adm} uygulanır.
 \end{proof}
@@ -73,7 +75,8 @@ $\Log{G3c} \Proves S$ ise $\Log{G1c} \Proves S$.
   $\pi$ bir~$R$ kuralıyla bitiyorsa tümevarım varsayımı öncüllerin
   \Log{G1c}'de !!{proof}s{}ını verir ve aynı~$R$ kuralını bu !!{proof}s{}a
   uygulayabiliriz. İstisnalar, \Log{G1c} ile \Log{G3c}'de farklı olan
-  \LeftR{\land} ve \RightR{\lor} kurallarıdır. \Log{G3c} sürümleri
+  \LeftR{\land}, \RightR{\lor}, \LeftR{\lforall} ve \RightR{\lexists}
+  kurallarıdır. İlk ikisinin \Log{G3c} sürümleri
   \Log{G1c}'de şöyle türetilebilir:
   \[
   \Axiom$!A, !B, \Gamma \fCenter \Delta$
@@ -94,6 +97,12 @@ $\Log{G3c} \Proves S$ ise $\Log{G1c} \Proves S$.
   \UnaryInf$\Gamma \fCenter \Delta, !A \lor !B$
     \DisplayProof
   \]
+$\LeftR{\lforall}$ için çevrilmiş öncülde başlıca tümel formülü
+bağlamda tutar, örneğe \Log{G1c}'nin $\LeftR{\lforall}$ kuralını uygularız.
+Böylece başlıca formülün iki kopyası oluşur; bunları solda büzülmeyle
+birleştiririz. $\RightR{\lexists}$ için de başlıca varlıksal formülü
+artbileşen bağlamında tutarak \Log{G1c} kuralını uygular, sonra sağda
+büzülmeyle iki kopyayı birleştiririz.
 \end{proof}
 
 \end{document}

@@ -1,5 +1,5 @@
 % Part: lambda-calculus
-% Chapter: lambda-definablity
+% Chapter: lambda-definability
 % Section: arithmetical-functions
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -26,9 +26,9 @@ Ardıl fonksiyonunu !!{lambda define}s bir terim şudur:
     olduğunda bir Church sayısına indirgenir:}
    (\lambd[a][\lambd[fx][f ({a} f x)]])\,\num{n} & \redone
    \lambd[fx][f ({\num{n}} f x)].
-   \intertext{İçteki $\num{n}fx$ terimi bir redextir; çünkü
+   \intertext{İçteki $\num{n}fx$ terimi bir redex içerir; çünkü
      $\num{n}$, $\lambd[fx][f^nx]$'tir. Dolayısıyla
-     $\num{n}fx\redone f^nx$ ve bütün terim için}
+     $\num{n}fx\red f^nx$ ve bütün terim için}
    \fn{Succ}\, \num n & \red \lambd[fx][f(f^n(x))]
 \end{align*}
 elde edilir; bu da $\num{n+1}$'dir.
@@ -68,14 +68,14 @@ elde edilir; bu da $\num{n+1}$'dir.
   Sonuç, $f,x$ argümanlarını alıp $af(bfx)$ döndüren bir fonksiyondur.
   $a,b$ sırasıyla $\num n,\num m$ Church sayılarıysa bu,
   $f^{n+m}(x)$'e, yani $f^n(f^m(x))$'e indirgenir. Daha ayrıntılı olarak:}
-  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \redone
+  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \red
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
-  & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
-  & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
+  & \red \lambd[fx][\num{n}\, f (f^m x)] \\
+  & \red \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
 \intertext{İkinci toplama gösterimi $\fn{Add'}$ farklı çalışır. İki Church
   sayısı $\num n,\num m$'ye uygulandığında}
 \fn{Add}' \num n \,\num m
-& \redone \num{n}\, \fn{Succ}\, \num{m}.
+& \red \num{n}\, \fn{Succ}\, \num{m}.
 \intertext{Ancak $\num n f x$ her zaman $f^n(x)$'e indirgenir. Dolayısıyla}
   \num{n}\,\fn{Succ}\,\num{m} & \red \fn{Succ}^n(\num{m}).
 \end{align*}
@@ -111,24 +111,31 @@ Bu terimi $\eta$-indirgemeyle daha da sadeleştirebiliriz:
 Ancak bunun için önce $\eta$-indirgemeyi açıklamak gerekir.
 \end{editorial}
 
+\begin{prop}\ollabel{prop:mult-exp-ld}
+Çarpma ve üs alma şu terimlerle !!{lambda define}:
+\begin{align*}
+  \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ ve}\\
+  \fn{Exp}' & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
+\end{align*}
+\end{prop}
+
+\begin{proof}
+Alıştırma.
+\end{proof}
+
 \begin{prob}
-Şu terim çarpmayı !!{lambda define}:
-\[
-  \fn{Mult}' \ident \lambd[ab][a (\fn{Add}\, a) \num{0}].
-\]
-Neden çalıştığını açıklayın.
+\olref{prop:mult-exp-ld} içindeki çarpma ve üs alma tanımlarının neden çalıştığını açıklayın.
 \end{prob}
 
-Üs almanın $\lambd$-terimi olarak tanımı şaşırtıcı ölçüde basittir:
+\begin{editorial}
+Üs almanın $\lambd$-terimi olarak şaşırtıcı ölçüde basit bir tanımı şudur:
 \[
   \fn{Exp} \ident \lambd[be][e b].
 \]
 İlk $b$ argümanı taban, ikinci $e$ argümanı üstür. Sayı kodlamamız gereği
-$ef$, sezgisel olarak $f^e$'dir. Bu tanımı anlamak zor gelirse üs almayı
-yinelenen çarpmayla da tanımlayabiliriz:
-\[
-  \fn{Exp}' \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
-\]
+$e b$, sezgisel olarak $b^e$'dir. Ancak $\eta$-indirgeme olmadan
+bu tanım $0$ üssü için çalışmaz.
+\end{editorial}
 
 Church sayıları üzerinde öncül ve çıkarma düşündüğümüz kadar basit değildir;
 çiftlerin kodlanmasını gerektirir.

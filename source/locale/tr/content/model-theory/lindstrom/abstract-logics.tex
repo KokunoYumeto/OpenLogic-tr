@@ -1,4 +1,4 @@
-% Part: first-order-logic
+% Part: model-theory
 % Chapter: lindstrom
 % Section: abstract-logics
 
@@ -55,10 +55,13 @@ aşağıdaki özellikleri taşıyorsa \emph{normal}dir:
   $L(\Lang{L}) \subseteq L(\Lang{L'})$ olur.
 \item (\emph{Genişleme Özelliği}) Her $!E \in L(\Lang{L})$ için
   $\Lang{L}$'nin öyle \emph{sonlu} bir $\Lang{L'}$ alt kümesi vardır ki
-  $\Struct{M} \models_L !E$ bağıntısı yalnızca $\Struct{M}$ yapısının
+  $!E\in L(\Lang{L'})$ olur ve $\Struct{M} \models_L !E$ bağıntısı yalnızca $\Struct{M}$ yapısının
   $\Lang{L'}$'ye indirgenmesine bağlıdır. Başka bir deyişle $\Struct{M}$
   ile $\Struct{N}$ yapılarının $\Lang{L'}$'ye indirgenmeleri aynıysa
   $\Struct{M} \models_L !E$ ancak ve ancak $\Struct{N} \models_L !E$ olur.
+Daha genel olarak, $!E\in L(\Lang{L'})$ ve
+  $\Lang{L'}\subseteq\Lang{L}$ ise bir $\Lang{L}$-!!{structure},
+  $!E$'yi ancak ve ancak $\Lang{L'}$ diline indirgenmiş yapısı $!E$'yi sağlıyorsa sağlar.
 \item (\emph{İzomorfizm Özelliği}) $\Struct{M} \models_L !E$ ve
   $\Struct{M} \simeq \Struct{N}$ ise $\Struct{N} \models_L !E$ de olur.
 \item (\emph{Yeniden Adlandırma Özelliği}) $\models_L$ bağıntısı yeniden
@@ -67,9 +70,9 @@ aşağıdaki özellikleri taşıyorsa \emph{normal}dir:
   ayrı bir $c'$ sabitiyle değiştirilmesiyle elde edilmişse, her
   !!{structure}~$\Struct{M}$ ve !!{sentence}~$!E$ için
   $\Struct{M} \models_L !E$ ancak ve ancak
-  $\Struct{M}' \models_L !E'$ olur. Burada $\Struct{M}'$, $\Lang{L}$ ve
-  $!E' \in L(\Lang{L}')$ öğelerine karşılık gelen $\Lang{L}'$-!!{structure}
-  yapısıdır.
+  $\Struct{M}' \models_L !E'$ olur. Burada $\Struct{M}'$, $\Struct{M}$
+  yapısına karşılık gelen $\Lang{L}'$-!!{structure} yapısıdır ve
+  $!E' \in L(\Lang{L}')$, $!E$'nin yeniden adlandırılmasıdır.
 \item (\emph{Boole Özelliği}) $\tuple{L,\models_L}$ soyut mantığı Boole
   bağlaçları altında şu anlamda kapalıdır: Her $!E \in L(\Lang{L})$ için,
   $\Struct{M} \models_L !F$ ancak ve ancak
@@ -78,7 +81,7 @@ aşağıdaki özellikleri taşıyorsa \emph{normal}dir:
   $\Mod(L){!G}=\Mod(L){!E}\cap\Mod(L){!F}$ olacak bir $!G$ vardır.
   Atomik !!{formula}s ve öteki bağlaçlar için de benzer koşullar geçerlidir.
 \item (\emph{Niceleyici Özelliği}) $\Lang{L}$ içindeki her $c$ sabiti ve
-  $!E \in L(\Lang{L})$ için öyle bir $!F \in L(\Lang{L})$ vardır ki
+  $!E \in L(\Lang{L})$ için öyle bir $!F \in L(\Lang{L}')$ vardır ki
   \[
   \Mod[L'](L){!F} = \Setabs{\Struct{M}}{\Expan{M}{a} \in
   \Mod[L](L){!E} \text{ olacak bir } a \in \Domain{M} \text{ vardır}},
@@ -96,8 +99,9 @@ aşağıdaki özellikleri taşıyorsa \emph{normal}dir:
   \Expan{M}{X,b_1,\ldots,b_n}\models_L !F \text{ ancak ve ancak }
   \Struct{N}\models_L !E,
   \]
-  burada $\Struct{N}$, !!{domain}
-  $\Domain{N}=\Setabs{a\in\Domain{M}}{\Assign{R}{M}(a,b_1,\dots,b_n)}$
+  bu eşdeğerlik, aşağıdaki evren boş değilse ve $\Lang{L}$ dilindeki bütün
+  sabitlerin yorumlarını içeriyorsa geçerlidir. Burada $\Struct{N}$, !!{domain}
+  $\Domain{N}=\Setabs{a\in\Domain{M}}{\tuple{a,b_1,\dots,b_n}\in X}$
   olan $\Struct{M}$ alt yapısıdır (bkz. \olref[bas][sub]{rem:substructure});
   $\Expan{M}{X,b_1,\ldots,b_n}$ ise $R,c_1,\dots,c_n$ simgelerini sırasıyla
   $X,b_1,\dots,b_n$ olarak yorumlayan $\Struct{M}$ genişlemesidir
@@ -123,7 +127,8 @@ $\tuple{L_2,\models_{L_2}}\leq\tuple{L_1,\models_{L_1}}$ ise iki mantık
   Yukarıdaki özelliklerin birinci dereceden mantık için çoğu doğrudan
   görülür. Yalnızca genişleme özelliğinin kaplamsallığa dayandığını ve
   !!a{sentence} $!E$ ifadesinin $\Atom{R}{x,c_1,\dots,c_n}$ ifadesine
-  göreleleştirmesinin, her !!{subformula}
+  göreleleştirmesinin, önce varoluş niceleyicileri değilleme ve tümel
+  niceleyicilerle yeniden yazılıp sonra özyinelemeli olarak her !!{subformula}
   $\lforall[x][!F]$ yerine
   $\lforall[x][(\Atom{R}{x,c_1,\dots,c_n}\lif !F)]$ konularak elde
   edildiğini belirtelim. Üstelik $\tuple{L,\models_L}$ normalse,

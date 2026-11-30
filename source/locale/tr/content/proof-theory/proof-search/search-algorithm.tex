@@ -10,17 +10,18 @@
 
 \olsection{\Log{G3c} İçin Arama Algoritması}
 
+Özdeşlik içermeyen birinci dereceden tümcelerden oluşan sonlu sekantlarda
 \Log{G3c} için bir arama algoritması betimliyoruz. Bu, olanaklı tek
 algoritma olmadığı gibi en verimlisi de değildir. Ama doğrudur: Bir
 $\Gamma \Sequent \Delta$ sekantı için !!a{proof} varsa sonunda durup
 !!a{proof} bulur. Ayrıca şaşmazdır: !!a{proof} bulmadan durur ya da hiç
 durmazsa $\Gamma \Sequent \Delta$ baştan geçerli değildir.
 
-Algoritmanın zorunlu temel özelliklerinden biri, $\Gamma \Sequent \Delta$
-içindeki ya da ispat araması sırasında üretilen bir sekanttaki her
-!!{formula} için gerektiği kadar sık ``indirgeme'' yapılmasını güvence altına
-almasıdır; yani bu formül, geriye doğru uygulanan bir çıkarım kuralının
-asıl formülü olarak ele alınır. Bu özelliğe \emph{adillik} deriz.
+Algoritmanın zorunlu temel özelliklerinden biri, devam eden açık bir arama
+dalındaki uygun her atomik olmayan formül oluşumunun sonunda gerektiği
+kadar sık ``indirgenmesini'' güvence altına almasıdır; yani bu oluşum,
+geriye doğru uygulanan bir çıkarım kuralının asıl formülü olarak ele alınır.
+Bu özelliğe \emph{adillik} deriz.
 
 Algoritma aşamalar hâlinde çalışır. Her aşamanın çıktısı bir sekant ağacıdır;
 sonraki aşamanın çıktısı ise daha önce aksiyom olmayan her en üst sekantta
@@ -51,7 +52,7 @@ Algoritmanın $n$.~aşamada, ilişkilendirilmiş !!{constant} simgesi kümeleriy
 birlikte bir indisli sekantlar ağacı ürettiğini varsayın. $n+1$.~aşamada her
 en üst sekant için aşağıdakileri yaparız.
 
-Sekantın hem solunda hem sağında geçen bir !!a{formula}~$!A$ varsa ya da
+Sekantın hem solunda hem sağında geçen atomik bir !!{formula}~$!A$ varsa ya da
 sol taraf~$\lfalse$ içeriyorsa hiçbir şey yapmayız: Bu sekantların her biri
 için \Log{G3c} içinde bir !!{proof} vardır ve bu belirli en üst sekant için yapılacak
 başka bir şey kalmamıştır.
@@ -113,8 +114,7 @@ solda mı sağda mı geçtiğine göre belirlenen çıkarım kuralı uyarınca y
   \]
   Burada $t$, yalnızca~$C$ içindeki !!{constant} simgelerini içeren ve bu
   sekantın altında $\lexists[x][!B(x)]$ sağda indirgenirken daha önce
-  kullanılmamış ilk terimdir (böyle terimlerin tümü kullanılmışsa $\Obj
-  c_0$'dır). Yeni sekanta atanan !!{constant} simgesi kümesi~$C$'dir.
+  kullanılmamış ilk terimdir (böyle terimlerin tümü kullanılmışsa~$C$ içindeki ilk !!{constant} simgesidir). Yeni sekanta atanan !!{constant} simgesi kümesi~$C$'dir.
   \item $!A \ident \lforall[x][!B(x)]$ durumları benzerdir ve alıştırma
   olarak bırakılmıştır.
 \end{enumerate}
@@ -122,7 +122,7 @@ solda mı sağda mı geçtiğine göre belirlenen çıkarım kuralı uyarınca y
 $n+1$.~aşamada hiçbir en üst sekanta yeni bir sekant eklemediysek algoritma
 başarıyla sona erer. Bu durumda $n+1$.~aşamadaki ağaçtan bütün indisleri
 silerek elde edilen,~$\Gamma \Sequent \Delta$ için !!a{proof} bulmuşuzdur.
-En üst sekantların tümü $!A, \Pi \Sequent \Lambda, !A$ ya da $\lfalse,
+En üst sekantların tümü $!A$ atomik olmak üzere $!A, \Pi \Sequent \Lambda, !A$ ya da $\lfalse,
 \Pi \Sequent \Lambda$ biçimindedir. Bütün çıkarımlar doğru \Log{G3c}
 çıkarımlarıdır. Önerme mantığı çıkarımları için bu açıktır. Her adımda bir
 sekanta atanan !!{constant} simgesi kümesi~$C$'nin, sekantta geçen bütün

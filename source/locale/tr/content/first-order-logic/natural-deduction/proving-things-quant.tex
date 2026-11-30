@@ -36,8 +36,8 @@ $\lnot \lforall[x][!A(x)]$ ifadesine uygulanacak belirgin bir kural
 olmadığından, \Elim{\lexists} kuralını kullanabileceğimiz biçimde
 !!{derivation} kurarak ilerleyeceğiz. Burada özdeğişken koşuluna dikkat
 etmeli ve $\lexists[x][\lnot !A(x)]$ öncülünde, sonuçta veya ilgili
-kapatılmamış varsayımlarda geçmeyen bir sabit seçmeliyiz. (!!{constant}s
-kümesi boş olduğundan herhangi bir seçim uygundur.)
+kapatılmamış varsayımlarda geçmeyen bir sabit seçmeliyiz. Asıl $!A(x)$
+matrisi !!{constant}s içerebilir; seçtiğimiz sabit bu matriste de geçmemelidir.
 \begin{prooftree}
 \AxiomC{$\Discharge{\lexists[x][\lnot !A(x)]}{1}$}
 \AxiomC{$\Discharge{\lnot !A(a)}{2}$}
@@ -87,7 +87,8 @@ etmek en uygunudur.
 Özellikle niceleyicilerle uğraşırken, bu aşamada özdeğişken koşulunun ihlal
 edilmediğini yeniden denetlemek önemlidir. Uyguladığımız ve özdeğişken
 koşuluna bağlı olan tek kural \Elim{\lexists} olduğundan ve özdeğişken~$a$
-çıkarımın bağlı olduğu kapatılmamış varsayımların hiçbirinde geçmediğinden bu, doğru bir
+varlıksal öncülde, sonuçta veya bu çıkarımdan sonra !!{undischarged}
+kalan varsayımların hiçbirinde geçmediğinden bu, doğru bir
 !!{derivation} olur.
 \end{ex}
 
@@ -108,7 +109,9 @@ yazarız.
 Kullanabileceğimiz iki öncül vardır. İlkini kullanmak, yani
 $\lexists[x][(!A(x) \land !B(x))]$ ifadesinden $\lexists[x][!C(x, b)]$ için
 !!a{derivation} bulmaya çalışmak üzere \Elim{\lexists} kuralını kullanırız.
-Bu kuralın özdeğişken koşulu olduğundan önce onu uygularız. Şunu elde ederiz:
+Bu kuralın özdeğişken koşulu olduğundan önce onu uygularız. $b$'den farklı,
+başlangıçtaki iki varsayımda ve sonuç $\lexists[x][!C(x,b)]$ içinde
+geçmeyen bir $a$ sabiti seçelim. Şunu elde ederiz:
 \begin{prooftree}
 \AxiomC{$\lexists[x][(!A(x) \land !B(x))]$}
 \AxiomC{$\Discharge{!A(a) \land !B(a)}{1}$}

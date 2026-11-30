@@ -12,8 +12,9 @@
 
 \Log{N1i} sistemindeki !!a{proof} içinde bir kesmenin uzunluğu $1$ ise
 bu kesme, tek bir !!{formula} oluşumundan oluşan bir kesittir ve söz
-konusu !!{formula} hem !!a{introduction} çıkarımının sonucu hem de
-!!a{elimination} çıkarımının büyük öncülüdür. Normalleştirme ispatında
+konusu !!{formula} hem bir !!{introduction} çıkarımının ya da \FalseInt'in
+sonucu hem de bir !!{elimination} çıkarımının büyük öncülüdür. Önce
+tanıtım durumunu ele alıyoruz. Normalleştirme ispatında
 bu tür kesmeler, alt-!!{proof}---yani böyle bir
 !!{introduction}/!!{elimination} çiftiyle biten parça---yerine çıkarım
 çiftinin ortadan kaldırıldığı yeni bir !!{proof} konarak ``indirgenir''.
@@ -51,26 +52,27 @@ aşağıdakiyle değiştiririz:
 \DeduceC{$!C$}
 \DisplayProof
 \]
-$\Subst{\delta_2}{\delta_3}{!B^x}$ ile, $\delta_2$ içindeki $x$
-etiketli her $!B$ varsayımının yerine $\delta_3$ !!{proof} bütününün
-konmasıyla elde edilen !!{proof} kastediyoruz. Bu !!{proof} artık $x$
-etiketli, $!B$ biçiminde açık varsayımlara sahip değildir. Her zamanki
-gibi, aynı etiketli varsayımlar olarak iki farklı !!{formula}
-geçmediğini varsaydığımız için başka hiçbir varsayımı da $x$ ile
-etiketlenmiş değildir. Böylece yeni !!{proof}, $\delta_1$ ile aynı açık
-varsayımlara sahiptir; $\delta_2$ içinde varsayımları boşa çıkaran her
-çıkarım, $\Subst{\delta_2}{\delta_3}{!B^x}$ içinde aynı varsayımları
-boşa çıkarır ve $\delta_3$ içinde varsayımları boşa çıkaran her çıkarımın
-olasılıkla birden çok kopyası oluşarak $\Subst{\delta_2}{\delta_3}{!B^x}$
-içindeki karşılık gelen varsayımları boşa çıkarır.
+$\Subst{\delta_2}{\delta_3}{!B^x}$, $\delta_2$ içinde gösterilen tanıtımın
+boşalttığı her açık $!B^x$ varsayımının yerine bütün $\delta_3$ ispatının
+konmasıyla elde edilir. Önce alıcı ispattaki boşaltılmış varsayım
+etiketlerini $\delta_3$'ün açık etiketlerini yakalamayacak biçimde, onun
+özdeğişkenlerini de bu açık varsayımlarda geçmeyecek biçimde yeniden
+adlandırın. Eklenen kopyaların iç bağlı etiketlerini ve özdeğişkenlerini
+bağımsız olarak yenileyin; açık varsayım etiketlerini koruyun. Yeni ispatın
+sonucu $\delta_1$ ile aynıdır ve açık varsayımlarının hepsi zaten
+$\delta_1$'de vardır. Açık varsayım kümesi küçülebilir: gösterilen tanıtım
+hiçbir varsayımı boşaltmıyorsa $\delta_3$'ün hiçbir kopyası eklenmez.
+Belirtilen yeniden adlandırmayla, kalan boşaltma çıkarımları tam olarak
+amaçlanan varsayımları kapatır; eklenen ispatın varsayımları sırf bir
+etiket yeniden kullanıldı diye yanlışlıkla boşaltılmaz.
 
-Bütünüyle $\delta_2$ ya da $\delta_3$ içinde veya $\delta$ içindeki
-$\delta_1$'in bütünüyle dışında kalan her kesme değişmeden kalır: Yine
-aynı !!{formula} biçimlerini içerir ve aynı çıkarımlardan geçer; dolayısıyla
-özellikle, $\delta$ içindeki karşılık gelen kesmeyle aynı dereceye ve
-uzunluğa sahiptir. Uzunluğu $1$ olan bir maksimal kesmeyi kaldırdık;
-böylece ya kesme uzunluğunu ya da ($\delta$ için kesme uzunluğu $1$ ise
-ve bu tek maksimal kesmeyse) kesme derecesini azalttık.
+Bütünüyle $\delta_2$ veya $\delta_3$ içinde ve aşılama sınırlarından ayrı
+olan bir kesmenin sağ kalan kopyası, özgün kesmeyle aynı derece ve
+uzunluğa sahiptir. Bütünüyle $\delta_1$ dışındaki kesmeler değişmez.
+Ancak kopyalar çoğaltılabilir veya atılabilir; aşılama sınırlarına değen
+kesitler değişebilir. Bu nedenle seçilen maksimal kesmenin kaldırılması,
+gerekli azalmayı ancak aşağıdaki çoğaltma ve sınır incelemelerinden sonra
+sağlar.
 
 Ancak iki şey olabilir:
 \begin{enumerate}
@@ -78,21 +80,23 @@ Ancak iki şey olabilir:
   $\delta_3$ içindeki bütün kesmeleri çoğalttık. Bunlardan bazıları
   maksimal kesmeyse yeni !!{proof} için kesme uzunluğu, eski !!{proof}
   için kesme uzunluğundan daha büyük olabilir. Bunun gerçekleşmemesini
-  garanti etmeliyiz. Bu nedenle indirgeme dönüştürmelerini yalnızca
-  \emph{en sağdaki} maksimal kesmelere, yani $\delta$ boyunca indirgenen
-  kesmenin sağında kalan hiçbir dalda maksimal kesme bulunmayacak
-  nitelikteki kesmelere uygularız. $\delta_3$ içinde bir kesme olsaydı
-  burada indirgenen kesmenin sağında kalırdı ve dolayısıyla en sağdaki
-  bir kesme üzerinde çalışıyor olmazdık. Her zaman en sağdaki kesmeleri
-  seçerek, !!{proof} için kesme uzunluğunu azalttığımızı ya da kesme
-  derecesini bile düşürdüğümüzü garanti ederiz.
+  garanti etmeliyiz. Permütasyonlarla aynı seçim sırasını kullanın:
+  maksimal kesmelerden ilk oluşumu postorder dolaşmada en erken olanı
+  seçin; her giderimde küçük öncüllerin alt-ispatlarını büyük öncülünkinden
+  önce ziyaret edin. Bu koşullu örneğinde $\delta_3$'ün tamamı seçilen
+  tanıtım sonucundan önce ziyaret edilir. Genel olarak, bir indirgemede
+  kopyalanan her alt-ispat ya bu tanıtım sonucunun üzerindedir ya da önce
+  ziyaret edilen küçük öncüllerden birindedir. Dolayısıyla dışarıda bitse
+  bile hiçbir maksimal kesme kopyalanan bir alt-ispatta başlamaz. Bu,
+  bütün kural biçimlerinde maksimal kesmelerin çoğaltılmasını dışlar;
+  sırada ele alınan yeni sınır kesmeleri daha düşük derecelidir.
   \item $\delta_2$ içindeki bir $!B^x$ varsayımı !!a{elimination}
   çıkarımının büyük öncülüyse ve $\delta_3$'ün son çıkarımı
-  \Elim{\lor}, \Elim{\lexists} ya da !!a{introduction} çıkarımıysa
+  \Elim{\lor}, \Elim{\lexists}, bir !!{introduction} çıkarımı ya da \FalseInt ise
   $\delta_3$'ü böyle bir varsayım noktasında $\delta_2$'ye aşılayarak
   yeni bir kesme üretmiş oluruz. $\delta_2$ içinde yalnızca varsayım
-  olan şey artık uzunluğu $1$ olan bir kesme (!!a{introduction}
-  çıkarımının sonucu ve !!a{elimination} çıkarımının büyük öncülü) ya
+  olan şey artık uzunluğu $1$ olan bir kesme (bir !!{introduction}
+  çıkarımının veya \FalseInt'in sonucu ve bir !!{elimination} çıkarımının büyük öncülü) ya
   da bir kesme kesitinin son !!{formula} oluşumudur (!!a{elimination}
   çıkarımının büyük öncülü ve \Elim{\lor} ya da \Elim{\lexists}
   sonucu). $!B^x$, \Elim{\lor} ya da \Elim{\lexists} çıkarımının küçük
@@ -109,7 +113,10 @@ Ancak iki şey olabilir:
 Uzunluğu $1$ olan bir kesmeyi indirgeme işlemine \emph{indirgeme
 dönüştürmesi} (ya da \emph{dolambaç dönüştürmesi}) denir. Bazı kural
 çiftlerine ilişkin kalıplar \olref{tab:reduction-conversions}'da
-verilmiştir. (Kalanlar alıştırma olarak bırakılmıştır.)
+verilmiştir. (Kalanlar alıştırma olarak bırakılmıştır.) Gösterilen nicelikli
+yerine koymadan önce bütün iç özdeğişkenleri kapalı tanık terim~$t$'de
+geçmeyecek biçimde yeniden adlandırın. Yukarıdaki yakalamadan kaçınan
+aşılama uzlaşımlarını elde edilen ispatlara ve eklenen her kopyaya uygulayın.
 
 \begin{table}
 \begin{multline*}

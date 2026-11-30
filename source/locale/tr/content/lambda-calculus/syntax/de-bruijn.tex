@@ -25,7 +25,7 @@ değişkenini, içteki soyutlama $y$ değişkenini bağlar. $y x$ alt terimi
 içteki soyutlamanın kapsamındadır. $y$ ile onu bağlayan $\lambd[y]$ arasında
 başka soyutlama yoktur; $x$ ile onu bağlayan $\lambd[x]$ arasında ise bir
 soyutlama vardır. Bu nedenle $y x$ için $0\,1$, bütün terim için de
-$\lambd[][\lambd[][01]]$ yazarız.
+$\lambd[][\lambd[][0\,1]]$ yazarız.
 
 \begin{defn}
   De Bruijn terimleri tümevarımlı olarak şöyle tanımlanır:
@@ -45,7 +45,7 @@ Alışılmış lambda terimlerinden De Bruijn indisli terimlere biçimselleştir
     F_\Gamma(\lambd[x][N]) &= \lambd[][F_{x,\Gamma}(N)]
   \end{align*}
   Burada $\Gamma$, sıfırdan başlayarak indislenmiş bir değişkenler listesidir;
-  $\Gamma(x)$, $x$ değişkeninin $\Gamma$ içindeki konumunu gösterir. Örneğin
+  $\Gamma(x)$, $x$ değişkeninin $\Gamma$ içindeki ilk geçişinin konumunu gösterir. Örneğin
   $\Gamma$ listesi $x,y,z$ ise $\Gamma(x)=0$ ve $\Gamma(z)=2$ olur.
 
   $x,\Gamma$, $x$'in $\Gamma$ listesinin başına eklenmesiyle elde edilen

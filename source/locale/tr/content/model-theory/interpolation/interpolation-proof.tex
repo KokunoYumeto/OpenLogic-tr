@@ -12,7 +12,7 @@
 
 \begin{thm}[Craig aradeğerleme teoremi]
 \ollabel{thm:interpol}
-$\Entails !A\lif !B$ ise $\Entails !A\lif !C$ ve
+$!A$ ve $!B$ !!{sentence}s olup $\Entails !A\lif !B$ ise $\Entails !A\lif !C$ ve
 $\Entails !C\lif !B$ olacak bir !!a{sentence}~$!C$ vardır; ayrıca
 $!C$ içindeki her !!{constant}, !!{function} ve !!{predicate}
 ($\eq$ dışında) hem $!A$ hem $!B$ içinde geçer. !!{sentence}~$!C$
@@ -38,7 +38,7 @@ olsun.
 
 Amacımız $(\{!A\},\{\lnot !B\})$ çiftini maksimal ayrılamaz bir
 $(\Gamma^*,\Delta^*)$ çiftine genişletmektir. $!A_0,!A_1,!A_2,\dots$,
-$\Lang L_1$ dilinin; $!B_0,!B_1,!B_2,\dots$ ise $\Lang L_2$ dilinin
+$\Lang L'_1$ dilinin; $!B_0,!B_1,!B_2,\dots$ ise $\Lang L'_2$ dilinin
 !!{sentence}s ifadelerini numaralandırsın. $n\geq0$ için artan iki
 !!{sentence}s kümeleri dizisi $(\Gamma_n,\Delta_n)$ tanımlayalım.
 $\Gamma_0=\{!A\}$ ve $\Delta_0=\{\lnot !B\}$ alınsın.
@@ -87,12 +87,12 @@ ispatlayabiliriz:
 \end{enumerate}
 Bu, yukarıdaki \olref{part-a} ve \olref{part-b} için tümevarım temelini
 tamamlar. Şimdi tümevarım adımına geçelim. \olref{part-a} için
-$\Delta_{n+1}=\Delta_n\cup\{!B_n\}$ ise $\Gamma_{n+1}$ ile
+$\Gamma_{n+1}$ ile $\Delta_n\cup\{!B_n\}$ ayrılamazsa $\Gamma_{n+1}$ ile
 $\Delta_{n+1}$ kuruluş gereği ayrılamazdır ($!B_n$ varoluşsal olsa
 bile \olref[sep]{lem:sep2} gereği). $\Delta_{n+1}=\Delta_n$ ise
 ($\Gamma_{n+1}$ ile $\Delta_n\cup\{!B_n\}$ ayrılabildiği için)
 \olref{part-b} tümevarım varsayımını kullanırız. \olref{part-b} için
-$\Gamma_{n+2}=\Gamma_{n+1}\cup\{!A_{n+1}\}$ ise $\Gamma_{n+2}$ ile
+$\Gamma_{n+1}\cup\{!A_{n+1}\}$ ile $\Delta_{n+1}$ ayrılamazsa $\Gamma_{n+2}$ ile
 $\Delta_{n+1}$ kuruluş gereği ayrılamazdır ($!A_{n+1}$ varoluşsal
 olsa bile \olref[sep]{lem:sep2} gereği); $\Gamma_{n+2}=\Gamma_{n+1}$
 ise az önce ispatlanan \olref{part-a} tümevarım adımını kullanırız.
@@ -160,7 +160,7 @@ $\Atom P c\in\Gamma^*$, ancak ve ancak $\Atom P c\in\Delta^*$, ancak
 ve ancak $\Assign c{M'_2}\in\Assign P{M'_2}$. İzomorfizmanın öteki
 koşulları da benzer biçimde gösterilir.
 
-Şimdi !!{language}~$\Lang L_1\cup\Lang L_2$ için bir $\Struct M$
+Şimdi !!{language}~$\Lang L'_1\cup\Lang L'_2$ için bir $\Struct M$
 modelini şöyle tanımlayalım:
 \begin{enumerate}
 \item !!{domain}~$\Domain M$, tam olarak $\Domain{M_2}$, yani bütün
@@ -175,7 +175,8 @@ modelini şöyle tanımlayalım:
 \item !!a{predicate}~$P$, $\Lang L_0$ içindeyse
   $\Assign P M=\Assign P{M'_2}=h(\Assign P{M'_1})$;
 \item $\Lang L_1\cup\Lang L_2$ dilinin !!^{function}s, !!{constant}s
-  dâhil, benzer biçimde ele alınır.
+  dâhil, benzer biçimde ele alınır; yeni ortak sabitler
+  $\Struct{M'_2}$ içindeki yorumlarını korur.
 \end{enumerate}
 
 Son olarak !!{formula}s üzerinde tümevarımla $\Struct M$ yapısının

@@ -20,7 +20,7 @@ ${}\Sequent\eq[t][t]$ biçimindeki başlangıç sekantları geçerlidir; çünk�
 yani değişken içermeyen bir terim olduğunu varsaydığımıza göre değişken
 atamaları önemsizdir.)
 
-Bir !!a{derivation} içindeki son çıkarımın $=$ kuralı olduğunu varsayalım. O zaman
+Bir !!a{derivation} içindeki son çıkarımın ilk $=$ kuralı olduğunu varsayalım. O zaman
 öncül $\eq[t_1][t_2],\Gamma\Sequent\Delta,!A(t_1)$, sonuç ise
 $\eq[t_1][t_2],\Gamma\Sequent\Delta,!A(t_2)$ olur. Bir
 !!a{structure}~$\Struct M$ ele alalım. Sonucun geçerli olduğunu göstermemiz
@@ -38,6 +38,8 @@ $\Sat{M}{\eq[t_1][t_2]}$ olduğu için $\Value{t_1}{M}=\Value{t_2}{M}$ ve
 dolayısıyla $s(x)=\Value{t_2}{M}$. \olref[syn][ext]{prop:ext-formulas}
 önermesini yeniden uygulayınca $\Sat{M}{!A(t_2)}[s]$ elde ederiz.
 \olref[syn][ass]{prop:sentence-sat-true} uyarınca $\Sat{M}{!A(t_2)}$.
+İkinci $=$ kuralı, aynı eşdeğerlikte $t_1$ ve $t_2$ yer değiştirilerek
+ele alınır.
 \end{proof}
 
 \end{document}

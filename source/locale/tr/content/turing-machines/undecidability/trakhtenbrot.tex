@@ -32,7 +32,7 @@
   modelin evreni $\Nat$, yani sonsuzdu. Ama $M$, $w$ girdisinde gerçekten
   duruyorsa aynı yolla sonlu bir $\Struct M'$ modeli kurabiliriz. $M$'nin
   $w$ girdisinde başlatıldığında $k$ adım sonra durduğunu varsayalım.
-  $n$, $k+1$ ile $w$'nin uzunluğundan büyük olanı olmak üzere
+  $n$, $k$ ile $w$'nin uzunluğundan büyük olanına $1$ eklenerek elde edilen sayı olmak üzere
   $\Domain{M'}$ evrenini $\{0,\dots,n\}$ kümesi olarak alın ve
   \[
     \Assign{\prime}{M'}(x) = 
@@ -180,7 +180,7 @@ bağlacı $!T'(M,w)$ olsun.
     \end{cases} \\
     \tuple{x,y} \in \Assign{<}{M'} &\text{ ancak ve ancak $x < y$ ya da $x = y = n$ ise,}
   \end{align*}
-  biçiminde olsun; burada $n=\max(k+1,\len{w})$ ve $k$, $w$ girdisinde
+  biçiminde olsun; burada $n=\max(k,\len{w})+1$ ve $k$, $w$ girdisinde
   başlatılan $M$'nin $k$ adım sonra durduğu en küçük sayıdır.
   $\Sat{M'}{!T'(M,w)\land !E(M,w)}$ olduğunun doğrulanmasını alıştırma olarak
   bırakıyoruz.
@@ -204,8 +204,9 @@ bağlacı $!T'(M,w)$ olsun.
   
   Tıpkı \olref[ver]{lem:config} içindeki gibi, $w$ girdisinde başlatılan $M$,
   $n$ adım sonra henüz durmamışsa
-  $!T'(M,w)\Entails !C(M,w,n)\land !B(\num{n})$ olduğunu kanıtlayabiliriz.
-  $w$ girdisinde başlatılan $M$ durmadığından bütün $n\in\Nat$ için
+  $!T'(M,w)\Entails !C(M,w,n)$ olduğunu ve $n>0$ ise ayrıca
+  $!T'(M,w)\Entails !B(\num{n})$ olduğunu kanıtlayabiliriz.
+  $w$ girdisinde başlatılan $M$ durmadığından bütün $n>0$ için
   $!T'(M,w)\Entails !C(M,w,n)\land !B(\num{n})$.
   \olref[rep]{prop:mlessk} gereği bütün $k<n$ için
   $!T'(M,w)\Entails \num{k}<\num{n}$ olduğuna da dikkat edin. Ayrıca
@@ -218,7 +219,7 @@ bağlacı $!T'(M,w)$ olsun.
 \end{proof}
 
 \begin{prob}
-  $w$ girdisinde başlatılan $M$, $n$ adım sonra henüz durmamışsa
+  $w$ girdisinde başlatılan $M$, $n$ adım sonra henüz durmamışsa ve $n>0$ ise
   $!T'(M,w)\Entails !B(\num{n})$ olduğunu kanıtlayarak
   \olref[tur][und][tra]{lem:sat-halts} kanıtını tamamlayın.
 \end{prob}

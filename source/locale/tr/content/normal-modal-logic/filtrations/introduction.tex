@@ -32,7 +32,8 @@ kadar, yani $2^{n^2}$ tane).
   \Log{K} mantığıyla değil, bir modeller sınıfıyla tanımlanmış bir mantıkla
 (örneğin yansımalı geçişli modellerle) ilgileniyorsak, erişilebilirlik
 bağıntısının doğru türden olup olmadığını da sınayabilmeliyiz. İlgilendiğimiz
-çerçeveler modal !!{formula}s ile tanımlanabildiğinde bunu yapabiliriz
+çerçeveler açıkça verilmiş sonlu bir modal !!{formula}s listesiyle
+tanımlandığında bunu yapabiliriz
 (örneğin \Ax{T} ile \Ax{4}'ün çerçevede geçerli olup olmadığını sınayarak).
 O hâlde fikir, bütün sonlu çerçeveleri sırayla ele almak, her birinin
 ilgilendiğimiz sınıftan olup olmadığını sınamak, sonra o çerçeve üzerindeki
@@ -54,8 +55,8 @@ dönüştürme yolu bulmaktır. Bu yapılabiliyorsa $!A$'nın doğru olmadığı
 model bulunduğunda ortaya çıkan sonlu model de $!A$'yı doğru yapmaz. Bu
 sonlu model bütün sonlu modeller listemizde görünür ve geçerli olmayan her
 formülün geçersiz olduğunu sonunda belirleriz. Formül geçerliyse yordamımız
-sona ermez. Ek olarak, yordamımızın verdiği sonlu modelin yalnızca $!A$
-!!{formula}{}üne bağlı bir azami büyüklüğü olduğunu gösterebilirsek,
+sona ermez. Ek olarak, yordamımızın verdiği sonlu modelin azami büyüklüğünün $!A$
+!!{formula}{}ünden hesaplanabildiğini gösterebilirsek,
 karşı-model ararken sonlu modelleri hangi büyüklüğe kadar sınamamız
 gerektiğini biliriz. O noktaya kadar karşı-model bulamadıysak hiç yoktur.
   Yordamımız o zaman her !!{formula} $!A$ için ``$!A$ geçerli mi?'' sorusuna
@@ -66,11 +67,11 @@ yapının ilgili bakımlardan aynı davranan !!{element}s{}ını
 ``özdeşleştirmektir.'' $\mModel{M}$ içinde ilgili bakımlardan aynı davranan
 sonsuz sayıda dünya varsa, \emph{bütün} dünyaları bu tür dünyaların sonlu
 sayıda (kendileri sonsuz olabilen) ``sınıfında'' toplayabiliriz. Başka bir
-deyişle dünyalar kümesini doğru biçimde bölümlemeliyiz: her bölüm sonsuz
-sayıda dünya içerebilir, ama yalnızca sonlu sayıda bölüm bulunmalıdır. Sonra
-dünyaları bu bölümler olan yeni bir $\mModel{M^*}$ modeli tanımlarız. Eski
-modelde sonlu sayıda bölüm, yeni modelde sonlu sayıda dünya; yani sonlu bir
-model verir. Bir $w$ dünyasının bulunduğu bölüme $[w]$ diyelim. Eski model
+deyişle dünyalar kümesini doğru biçimde bölümlemeyi deneyebiliriz: yalnızca
+sonlu sayıda sınıf bulunmalı, her sınıf sonlu ya da sonsuz olabilmelidir.
+Sonra dünyaları bu sınıflar olan yeni bir $\mModel{M^*}$ modeli tanımlarız.
+Eski modeldeki sonlu sayıda sınıf, yeni modelde sonlu sayıda dünya; yani
+sonlu bir model verir. Bir $w$ dünyasının bulunduğu sınıfa $[w]$ diyelim. Eski model
 $!A$'nın bir karşı-modeliyse yenisinin de öyle olmasını istediğimizden
 $\mSat{M}{!A}[w]$ ancak ve ancak $\mSat{M^*}{!A}[{[w]}]$ olmalıdır. Bunun
 için hem bölümlemeyi hem $\mModel{M^*}$ modelinin erişilebilirlik bağıntısını
@@ -80,16 +81,16 @@ doğru biçimde tanımlamalıyız.
   tümel olduğu basitleştirilmiş durumu düşünün. $\mSat{M}{\Box!B}[w]$ ancak
   ve ancak her $v\in W$ için $\mSat{M}{!B}[v]$; $\mModel{M^*}$ için de ancak
   ve ancak $W^*$ içindeki her $[v]$ için $\mSat{M^*}{!B}[{[v]}]$ geçerli olsun. İlk
-  fikir olarak, $u$ ile $v$ dünyaları $\mModel{M}$ içindeki
-bütün !!{propositional variable}s konusunda uyuşuyorsa, yani
-$\mSat{M}{p}[u]$ ancak ve ancak $\mSat{M}{p}[v]$ ise denk (aynı bölümde)
+  fikir olarak, $u$ ile $v$ dünyaları sabit $!A$ formülünde geçen her
+!!{propositional variable} konusunda uyuşuyorsa, yani bu tür her $p$ için
+$\mSat{M}{p}[u]$ ancak ve ancak $\mSat{M}{p}[v]$ ise denk (aynı sınıfta)
 sayılsın. $V^*(p)=\Setabs{[w]}{\mSat{M}{p}[w]}$ olsun. Amacımız
 $\mSat{M}{!A}[w]$ ancak ve ancak $\mSat{M^*}{!A}[{[w]}]$ göstermektir.
 Bunu açıkça tümevarımla ispatlarız. Taban durumu $!A\equiv p$ olsun. Önce
   $\mSat{M}{p}[w]$ varsayalım. Tanım gereğince $[w]\in V^*(p)$; dolayısıyla
 $\mSat{M^*}{p}[{[w]}]$. Tersine $\mSat{M^*}{p}[{[w]}]$ varsayalım. Bu,
 $[w]\in V^*(p)$, yani $w$'ye denk bazı $v$ için $\mSat{M}{p}[v]$ demektir.
-Fakat ``$w$, $v$'ye denk'' demek, ``$w$ ile $v$ tam olarak aynı
+Fakat ``$w$, $v$'ye denk'' demek, ``$w$ ile $v$, $!A$ içinde geçen aynı
 !!{propositional variable}s{}ni doğru yapar'' demektir; dolayısıyla
 $\mSat{M}{p}[w]$. Tümevarım adımında örneğin $!A\ident\lnot!B$ olsun.
 O zaman $\mSat{M}{\lnot!B}[w]$ ancak ve ancak $\mSat/{M}{!B}[w]$ ancak ve
@@ -107,9 +108,9 @@ bir $\mModel{M^*}$ modeline \emph{süzme} diyeceğiz. O zaman her
 $\mModel{M^*}$ süzmesi, $!A$'yı $[w]$'de ancak ve ancak $\mModel{M}$
 $!A$'yı $w$'de doğru yapıyorsa doğru yapar. Fakat artık süzmelerin
 \emph{var} olduğunu, yani $R^*$'yi gereken koşulları sağlayacak biçimde
-  tanımlayabildiğimizi de göstermeliyiz. Bunun işlemesi için $u$ ve $v$ dünyalarını
-yalnızca bütün !!{propositional variable}s konusunda değil, $!A$'nın bütün
-alt !!{formula}s{}i konusunda uyuştuklarında denk saymalıyız. $!A$ yalnızca
+  tanımlayabildiğimizi de göstermeliyiz. Bunun işlemesi için $u$ ve $v$ dünyalarını, ancak ve ancak $!A$'nın bütün
+alt !!{formula}s{}i (dolayısıyla $!A$ içinde geçen !!{propositional variable}s)
+konusunda uyuştuklarında denk saymalıyız. $!A$ yalnızca
 sonlu sayıda alt !!{formula}s içerdiğinden bu yine süzmenin sonlu olmasını
 güvence altına alır. Bir süzmeyi tanımlamanın tek bir yolu yoktur ve
 süzmenin erişilebilirlik bağıntısının gerekli özellikleri (yansımalılık,

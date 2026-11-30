@@ -54,9 +54,11 @@ $\Gamma_0\subseteq\Gamma$ için $\Gamma_0\Sequent !A$ sekantının
 $\lnot !A,\Gamma_0\Sequent\quad$ sekantının !!a{derivation}{}ini elde ederiz;
 yani $\Gamma\cup\{\lnot !A\}$ tutarsızdır.
 
-$\Gamma\cup\{\lnot !A\}$ tutarsızsa sonlu bir $\Gamma_1\subseteq\Gamma$
+$\Gamma\cup\{\lnot !A\}$ tutarsızsa buna sonlu bir tanık seçelim.
+Gerekirse zayıflatma ve yer değiştirme ile, sonlu bir $\Gamma_1\subseteq\Gamma$
 için $\lnot !A,\Gamma_1\Sequent\quad$ sekantının !!a{derivation}{}i $\pi_1$
-vardır. Aşağıdaki, $\Gamma_1\Sequent !A$ sekantının !!a{derivation}{}idir:
+elde edilir. Aşağıdaki, $\Gamma_1\Sequent !A$ sekantının !!a{derivation}{}idir
+ve dolayısıyla $\Gamma\Proves !A$ olduğunu gösterir:
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
   \RightLabel{\RightR{\lnot}}

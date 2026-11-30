@@ -51,12 +51,12 @@ fonksiyonudur.
 \emph{Sağdan sola.} $A$ sabit olsun. $A=\emptyset$ ise sonuç açıktır;
 bundan sonra $A\neq\emptyset$ varsayın. Seçim gereği
 $\Pow{A}\setminus\{\emptyset\}$ için bir $f$ seçim fonksiyonu vardır.
-Sonlu Ötesi Özyineleme'yi kullanarak bir fonksiyon tanımlayın:
+Sonlu Ötesi Özyineleme'yi kullanarak bir terim tanımlayın:
 \begin{align*}
 	g(0) &= f(A)\\
 	g(\alpha) &=
 		\begin{cases}
-			\text{dur!{}} &\text{eğer }A = \funimage{g}{\alpha}\\
+			\text{dur!{}} &\text{eğer }A \subseteq \funimage{g}{\alpha}\\
 			f(A \setminus \funimage{g}{\alpha}) & \text{aksi hâlde}\\	
 		\end{cases}
 \end{align*}
@@ -65,8 +65,8 @@ kısaltmasıdır. Yani $A=\funimage{g}{\alpha}$ ilk kez olduğunda bütün
 $\alpha\leq\delta$ için $g(\delta)=A$ olsun. İlk aşamada bunun yalnızca
 bir \emph{terim} tanımladığından emin olabiliriz (bkz.
 \olref[sth][spine][recursion]{transrecursionschema} sonrasındaki
-açıklamalar); fakat gerçekten gereksinim duyduğumuz fonksiyonu elde
-ettiğimizi göstereceğiz.
+açıklamalar); fakat ilk durmadan önceki aşamalara kısıtlamasının bir
+küme fonksiyonu olduğunu göstereceğiz.
 
 $f$ bir seçim fonksiyonu olduğundan her $\alpha$ için (durmadan önce)
 $g(\alpha)=f(A\setminus\funimage{g}{\alpha})\in

@@ -1,4 +1,4 @@
-% Part: first-order-logic
+% Part: model-theory
 % Chapter: lindstrom
 % Section: lindstrom-proof
 
@@ -17,7 +17,7 @@ $n\in\Nat$ bulunduğunu varsayalım ki !!{structure}s sınıfından herhangi
 $\Struct{M}$ ve $\Struct{N}$ için, $\Struct{M}\equiv_n\Struct{N}$ ve
 $\Struct{M}\models_L !E$ ise $\Struct{N}\models_L !E$ de olsun. O zaman
 $!E$ bir birinci dereceden !!{sentence} ile eşdeğerdir; yani
-$\Mod(L){!E}=\Mod(L){!D}$ olacak bir birinci dereceden $!D$ vardır.
+$\Mod(L){!E}=\Mod(F){!D}$ olacak bir birinci dereceden $!D$ vardır.
 \end{lem}
 
 \begin{proof}
@@ -29,7 +29,7 @@ $n$'den büyük olmayan birinci dereceden !!{sentence}s, sonlu bir
 sayıdadır. Şimdi sabit bir !!{structure}~$\Struct{M}$ için
 $!D_{\Struct{M}}$, $\Struct{M}$ içinde doğru olan ve
 $\QuantRank{!E}\leq n$ koşulunu sağlayan bütün birinci dereceden
-!!{sentence}s~$!E$ öğelerinin birleşimi olsun. Bu birleşim sonludur ve
+!!{sentence}s~$!E$ öğelerinin birleşimi olsun. Her mantıksal eşdeğerlik sınıfından bir temsilci seçildiğinde bu birleşim sonludur ve
 $\Struct{N}\models !D_{\Struct{M}}$ ancak ve ancak
 $\Struct{N}\equiv_n\Struct{M}$ olduğunda geçerlidir. Ardından
 \[
@@ -38,7 +38,7 @@ $\Struct{N}\equiv_n\Struct{M}$ olduğunda geçerlidir. Ardından
 \]
 olsun. Bu ayrışım da mantıksal eşdeğerlik dışında sonludur.
 
-$\Mod(L){!E}=\Mod(L){!D}$ olduğu artık görülür. Gerçekten,
+$\Mod(L){!E}=\Mod(F){!D}$ olduğu artık görülür. Gerçekten,
 $\Struct{N}\models !D$ ise bazı $\Struct{M}\models_L !E$ için
 $\Struct{N}\models !D_{\Struct{M}}$ olur; dolayısıyla lemmanın varsayımı
 uyarınca $\Struct{N}\models_L !E$ olur. Tersine,
@@ -49,7 +49,7 @@ $\Struct{N}\models !D$ de olur.
 
 \begin{thm}[Lindstr\"om Teoremi]
   \ollabel{thm:lindstrom}
-  $\tuple{L,\models_L}$ Tıkızlık ve L\"owenheim--Skolem Özelliklerine
+  $\tuple{L,\models_L}$ normal olsun ve Tıkızlık ve L\"owenheim--Skolem Özelliklerine
   sahip olsun. O zaman
   $\tuple{L,\models_L}\leq\tuple{F,\models}$ olur; dolayısıyla
   $\tuple{L,\models_L}$ birinci dereceden mantığa eşdeğerdir.
@@ -85,11 +85,16 @@ yapı olarak içeren tek en küçük !!{structure} olsun. Şimdi
 !!{language} içinde birleştirme yüklemleri $P$ ile $Q$'yu içerecek biçimde
 $\Struct{M}^*$ yapısına genişletelim.
 
-$\Struct{N}_n$, $\Struct{N}$ ve $\Struct{N}^*$ benzer biçimde tanımlansın.
+Aynı eşleştirilmiş alt dizi kullanılarak $\Struct{N}_n$, $\Struct{N}$ ve
+$\Struct{N}^*$ benzer biçimde tanımlansın. Önceki ispattaki gibi elemanlar,
+diziler ve indisler için ayrı etiketler verilmiş, birbirinden ayrık
+kopyalar kullanın. Bileşenler, ilgili dil kopyalarına indirgenmiş
+yapıların alt yapılarıdır; karşılaştırılırken adlandırmaları geri alınır.
 Şimdi bir $\Struct{K}$ !!{structure} kuralım. Bu yapının !!{domain},
 $\Struct{M}^*$ ile $\Struct{N}^*$ yapılarının !!{domain}s öğelerinin yanı
 sıra doğal sıralamaları $\leq$ ile birlikte doğal sayıları $\Nat$ içersin.
-!!{language} dili, $\Domain{M}$, $\Domain{N}$,
+!!{language} dili, iki tarafta $\Lang{L}$ dilinin ayrık yeniden adlandırılmış
+kopyalarından ve $\Domain{M}$, $\Domain{N}$,
 $\Domain{M}^{<\omega}$ ve $\Domain{N}^{<\omega}$ !!{domain}s öğelerini
 temsil eden ek yüklemler ile $\Struct{M}_n$ ve $\Struct{N}_n$ evrenlerini
 aşağıdaki anlamda kodlayan yüklemler içersin:
@@ -101,26 +106,31 @@ aşağıdaki anlamda kodlayan yüklemler içersin:
   \Domain{N}^{<\omega}_n & =
     \Setabs{a\in\Domain{N}^{<\omega}}{S(a,n)}.
 \end{align*}
-!!{structure}~$\Struct{K}$ ayrıca, $J(n,\mathbf a,\mathbf b)$ ancak ve
-ancak $I_n(\mathbf a,\mathbf b)$ olduğunda geçerli olacak bir üçlü $J$
-bağıntısına sahip olsun.
+!!{structure}~$\Struct{K}$ ayrıca dörtlü bir $J$ bağıntısına sahip olsun:
+$J(m,n,\mathbf a,\mathbf b)$ ancak ve ancak $\mathbf a$ ile $\mathbf b$
+sırasıyla $\Domain{M_m}$ ile $\Domain{N_m}$ öğelerinden oluşan dizilerse
+ve $I_n(\mathbf a,\mathbf b)$, $\Struct{M}_m$ ile $\Struct{N}_m$ için
+geçerliyse sağlansın.
 
 Şimdi öyle !!a{sentence}~$!D$ vardır ki $R$, $S$, $J$ vb. simgelerle
 genişletilmiş !!{language} içinde $\leq$ bağıntısının ilk elemanı bulunan fakat
-son elemanı bulunmayan ayrık bir tam sıralama olduğunu;
+son elemanı bulunmayan ayrık bir tam sıralama olduğunu; her $m$ indisi için
+$J(m,m,\emptyseq,\emptyseq)$ olduğunu;
 $\Struct{M}_n\models_L !E$ ve $\Struct{N}_n\not\models_L !E$ olduğunu; ayrıca
-sıralamadaki her $n$ için $J(n,\mathbf a,\mathbf b)$ ancak ve ancak
-$I_n(\mathbf a,\mathbf b)$ olduğunu söyler.
+sıralamadaki her $n$ ve her $m$ için $J(m,n,\mathbf a,\mathbf b)$ bağıntısının
+sabit $\Struct{M}_m$, $\Struct{N}_m$ çifti için ilk derecedeki ve ardıl
+derecelerdeki koşulları kodladığını söyler. Dizilerin her derecede bu
+çiftte aynı atomik !!{formula}s ifadelerini sağlaması istenir.
 
 Tıkızlık Özelliğini kullanarak $!D$'nin, sıralamasında standart olmayan bir
 $n^*$ elemanı bulunan bir $\Struct{K}^*$ modelini elde edebiliriz. Özellikle
 $\Struct{K}^*$, $\Struct{M}_{n^*}\models_L !E$ ve
-$\Struct{N}_{n^*}\not\models_L !E$ olacak biçimde alt!!{structure}s
+$\Struct{N}_{n^*}\not\models_L !E$ olacak biçimde bileşen indirgenmiş yapılar
 $\Struct{M}_{n^*}$ ile $\Struct{N}_{n^*}$ yapısını içerir. Şimdi
 $\Domain{M_{n^*}}$ ile $\Domain{N_{n^*}}$ evrenlerinden gelen $k$-lilerin
 çiftlerinden oluşan bir $\mathcal I$ kümesini şöyle tanımlayabiliriz:
 $\tuple{\mathbf a,\mathbf b}\in\mathcal I$ ancak ve ancak
-$J(n^*-k,\mathbf a,\mathbf b)$ olsun; burada $k$, $\mathbf a$ ile
+$J(n^*,n^*-k,\mathbf a,\mathbf b)$ olsun; burada $k$, $\mathbf a$ ile
 $\mathbf b$ dizilerinin uzunluğudur. $n^*$ standart olmadığından, her
 standart $k$ için $n^*-k>0$ olur ve $\mathcal I$ kümesi
 $\Struct{M}_{n^*}\simeq_p\Struct{N}_{n^*}$ olduğunu gösterir. Oysa

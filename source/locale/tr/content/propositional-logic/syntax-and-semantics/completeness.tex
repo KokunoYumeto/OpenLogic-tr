@@ -35,7 +35,7 @@ $\Gamma$ maksimal tutarlı olsun. O zaman:
   $\Gamma$ tutarsız olurdu; dolayısıyla $\lnot !A \notin \Gamma$.
   Tersine $\lnot !A \notin \Gamma$ olsun. $!A \notin \Gamma$ da olsaydı
   ne $!A$ ne de $\lnot !A$, $\Gamma$ içinde bulunurdu. Bu durumda
-  \olref[axd]{prop:phi} uyarınca $\Gamma\cup\{!A\}$ ile
+  \olref[pl][axd][prv]{prop:provability-exhaustive} uyarınca $\Gamma\cup\{!A\}$ ile
   $\Gamma \cup \{\lnot !A\}$ kümelerinden biri tutarlı olurdu; bu da
   $\Gamma$'nın maksimal oluşuyla çelişirdi. Öyleyse $!A \in \Gamma$.
 \item $!A \in \Gamma$ ise elbette $\Gamma \Proves !A$. Tersine,
@@ -79,7 +79,7 @@ Ardından şunu tanımlayalım:
 İspat şimdi sırasıyla aşağıdaki olguların gösterilmesiyle ilerler:
 \begin{enumerate}
 \item Her $n$ için $\Gamma_n$ kümesi tutarlıdır ($n$ üzerinde
-  \olref[axd]{prop:phi} kullanılarak tümevarımla);
+  \olref[pl][axd][prv]{prop:provability-exhaustive} kullanılarak tümevarımla);
 \item $\Gamma^*$ tutarlıdır;
 \item $\Gamma^*$ maksimaldir.
 \end{enumerate}
@@ -96,7 +96,7 @@ $\Gamma \Entails !A$ ise $\Gamma \Proves !A$.
 \end{cor}
 
 \begin{proof}
-$\Gamma\Proves/ !A$ ise \olref[axd]{prop:prov-incons} uyarınca
+$\Gamma\Proves/ !A$ ise \olref[pl][axd][prv]{prop:prov-incons} uyarınca
 $\Gamma \cup \{\lnot !A\}$ tutarlıdır. O halde tamlık teoremine göre
 $\Gamma \cup \{\lnot !A\}$ sağlanabilirdir ve $\Gamma \Entails/ !A$.
 \end{proof}

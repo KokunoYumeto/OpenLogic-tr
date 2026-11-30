@@ -14,10 +14,10 @@ Günümüzde yukarıdaki problemin standart çözümü sonsuz küçükleri ortad
 kaldırmaktır. Bunun nasıl yapıldığını görelim.
 
 $\beta$ küçüldükçe eğime ilişkin daha iyi yaklaşımlar elde ettiğimizi gördük.
-Gerçekten de $\beta$, $0$'a istediğimiz kadar yaklaştığında $f'(c)$'nin değeri
-istediğimiz eğime ``sınırsızca yaklaşır''. Öyleyse $\beta = 0$ \emph{iken}
-ne olduğunu ele almak yerine, yalnızca $f'(c)$'nin, $\beta$ $0$'a yaklaşırken
-gösterdiği \emph{eğilimi} ele almamız gerekir.
+Gerçekten de $\beta$, $0$'a istediğimiz kadar yaklaştığında fark oranının,
+$(f(c+\beta)-f(c))/\beta$'nın değeri istediğimiz eğime yaklaşır.
+Öyleyse $\beta = 0$ \emph{iken} ne olduğunu ele almak yerine, yalnızca bu
+oranın, $\beta$ $0$'a yaklaşırken gösterdiği \emph{eğilimi} ele almamız gerekir.
 
 Bu biçimde ortaya konduğunda genel güçlük, şu biçimdeki iddiaları
 anlamlandırmaktır:
@@ -44,7 +44,7 @@ eşitliği $x \geq 0$ iken, $|x| =-x$ eşitliği de $x < 0$ iken geçerlidir;
 	\draw[->, gray] (-2.5,0) -- (2.5,0) node[right] {$x$};
 	\draw[->, gray] (0,-.2) -- (0,2.5) node[above] {$|x|$};
 	
-	\foreach \x/\xtext in {-2/-2, -1,1, 1/1, 2/2}
+	\foreach \x/\xtext in {-2/-2, -1/-1, 1/1, 2/2}
 	\draw[shift={(\x,0)}] (0pt,2pt) -- (0pt,-2pt) node[below] {{$\xtext$}};
 	
 	\foreach \y/\ytext in {1/1, 2/2}
@@ -54,8 +54,8 @@ eşitliği $x \geq 0$ iken, $|x| =-x$ eşitliği de $x < 0$ iken geçerlidir;
 	\end{tikzpicture}
 \end{center}
 Öyleyse tanım kabaca şunu söyler: ``Hatanızı'' $\epsilon$'dan küçük (yani
-$|g(x) - \ell| < \epsilon$) kılabilirsiniz; bunun için $\delta$'dan fazla
-uzakta olmayan argümanları $c$ çevresinden seçersiniz (yani
+$|g(x) - \ell| < \epsilon$) kılabilirsiniz; bunun için $c$'den farklı ve
+$c$'ye uzaklığı $\delta$'dan küçük olan argümanlar seçersiniz (yani
 $0 < |x - c| < \delta$).
 
 Limit kavramını tanımladıktan sonra, $f$'nin $c$'deki eğiminin şu formülle

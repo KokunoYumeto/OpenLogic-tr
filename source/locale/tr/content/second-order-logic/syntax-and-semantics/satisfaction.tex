@@ -68,21 +68,21 @@ değişkenler $X$ ya da $u$ için de benzer biçimde.)
 \begin{defn}
   $s$ bir !!a{variable} ataması, bu atama !!a{structure}~$\Struct M$'ye ait ve
   $m \in \Domain{M}$ ise~$\Subst{s}{m}{x}$ ataması,
-  \[\Subst{s}{m}{y} = \begin{cases}
+  \[\Subst{s}{m}{x}(y) = \begin{cases}
     m & \text{eğer } y \ident x\\
     s(y) & \text{aksi hâlde},
   \end{cases}\]
   ile tanımlanan !!{variable} atamasıdır.
   $X$, $n$-li bir bağıntı !!{variable} ve $M \subseteq \Domain{M}^n$ ise
   $\Subst{s}{M}{X}$,
-  \[\Subst{s}{M}{y} = \begin{cases}
+  \[\Subst{s}{M}{X}(y) = \begin{cases}
     M & \text{eğer } y \ident X\\
     s(y) & \text{aksi hâlde}.
   \end{cases}\]
   ile tanımlanan !!{variable} atamasıdır.
   $u$, $n$-li bir fonksiyon !!{variable} ve
   $f\colon \Domain{M}^n \to \Domain{M}$ ise $\Subst{s}{f}{u}$,
-  \[\Subst{s}{f}{y} = \begin{cases}
+  \[\Subst{s}{f}{u}(y) = \begin{cases}
     f & \text{eğer } y \ident u\\
     s(y) & \text{aksi hâlde}.
   \end{cases}\]
@@ -125,9 +125,9 @@ elde edilir:
   ifadesini ele alalım. İkinci dereceden niceleyici içermez; fakat burada
   birli oldukları kabul edilen ikinci dereceden $X$ ve~$Y$ !!{variable}s
   öğelerini içerir. Buna karşılık gelen birinci dereceden !!{sentence}
-  $\lforall[z][(\Atom{P}{z} \liff \lnot \Atom{R}{z})]$, $P$'nin yorumu
-  kapsamına giren her şeyin~$R$'nin yorumu kapsamına girmediğini, bunun
-  tersinin de geçerli olduğunu söyler. !!a{structure} içinde
+  $\lforall[z][(\Atom{P}{z} \liff \lnot \Atom{R}{z})]$, her nesnenin~$P$'nin yorumu
+  kapsamına ancak ve ancak~$R$'nin yorumu kapsamına girmiyorsa girdiğini
+  söyler. !!a{structure} içinde
   !!a{predicate}~$P$'nin yorumu~$\Assign{P}{M}$ ile verilir. Ancak $X$
   ve~$Y$ gibi ikinci dereceden !!{variable}s öğelerinin yorumunu
   !!{structure} değil, !!a{variable} ataması verir. İkinci dereceden
@@ -135,8 +135,8 @@ elde edilir:
   !!{variable}s öğelerini içerir), ancak !!a{structure}~$\Struct{M}$ ile
   birlikte !!a{variable} ataması~$s$'ye göre sağlanır.
 
-  $s(X)$'in !!{element}s öğeleri $s(Y)$'nin !!{element}s öğeleri değilse
-  ve bunun tersi de geçerliyse, yani ancak ve ancak
+  Her nesne~$s(X)$ ve~$s(Y)$ kümelerinden tam olarak birine aitse ve ancak
+  o zaman, yani ancak ve ancak
   $s(Y) = \Domain{M} \setminus s(X)$ ise
   $\Sat{M}{\lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})]}[s]$ olur.
   Örneğin $\Domain{M} = \{1, 2, 3\}$ olsun. Hiçbir !!{predicate},
@@ -210,7 +210,8 @@ elde edilir:
   \begin{enumerate}
     \item İkinci dereceden mantıkta $!A \land !B$ ifadesinin
     $\lforall[X][(!A \lif (!B \lif \lforall[x][X(x)])\lif
-    \lforall[x][X(x)])]$ ile eşdeğer olduğunu kanıtlayın.
+    \lforall[x][X(x)])]$ ile eşdeğer olduğunu kanıtlayın; burada birli bağıntı
+    değişkeni~$X$, ne~$!A$ ne de~$!B$ içinde serbest geçer.
     \item Yalnızca $\lforall$ ve $\lif$ kullanan ve $!A \lor !B$ ile
     eşdeğer olan ikinci dereceden bir formül bulun.
   \end{enumerate}

@@ -51,14 +51,14 @@ yoktur.
 \end{defn}
 
 \begin{defn}
-$a$ ve $b$ doğal sayıları, $c\mid(a-b)$ ise ancak ve ancak
+$c>0$ için, $a$ ve $b$ doğal sayıları, $c\mid(a-b)$ ise ancak ve ancak
 \emph{$c$ modülüne göre denktir}; bunu $a\equiv b\mod c$ ile yazarız. Yani
 $a$ ile $b$, $c$'ye bölündüğünde aynı kalanı verir.
 \end{defn}
 
 Sunzi Teoremi şöyledir:
 \begin{thm}
-$x_0$, \dots,~$x_n$'in (çifter çifter) aralarında asal olduğunu varsayın.
+$x_0$, \dots,~$x_n$'in pozitif ve (çifter çifter) aralarında asal olduğunu varsayın.
 $y_0$, \dots,~$y_n$ herhangi sayılar olsun. O zaman aşağıdakileri sağlayan
 bir $z$ sayısı vardır:
 \begin{align*}
@@ -138,7 +138,8 @@ L(z) & = \bmin{y \leq z}{\bexists{x \leq z}{z = J(x,y)}};
 % \[
 % \bforall{y \leq x}{(y \mid x \lif y = 1 \lor y = x)}.
 % \]
-\item $y$, $x$'e bölündüğünde kalanı döndüren $\fn{rem}(x,y)$ fonksiyonu.
+\item $x>0$ için $y$, $x$'e bölündüğünde kalanı döndüren ve
+  $\fn{rem}(0,y)=0$ değerini alan $\fn{rem}(x,y)$ fonksiyonu.
 \end{enumerate}
 Şimdi
 \begin{align*}

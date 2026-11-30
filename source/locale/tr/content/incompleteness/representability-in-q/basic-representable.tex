@@ -114,18 +114,18 @@ da bunun $\Th{Q}$'nun \emph{dışındaki} tümevarım olduğuna da dikkat edin.
 \begin{proof}[\olref{prop:rep-id} İspatı]
 $n=m$ ise $\num{n}$ ile $\num{m}$ aynı terimdir ve $\Char{=}(n,m)=1$ olur.
 Fakat $\Th{Q} \Proves (\eq[\num{n}][\num{m}] \land
-\eq[\num{1}][\num{1}])$ olduğundan $!A_=(\num{n},\num{m},\num{1})$'i
+\eq[\num{1}][\num{1}])$ olduğundan $!A_{\Char{=}}(\num{n},\num{m},\num{1})$'i
 ispatlar. $n\neq m$ ise $\Char{=}(n,m)=0$ olur.
 % [tr source emendation] Upstream omits braces in two \Char{=} calls.
 \olref{lem:q-proves-neq} uyarınca $\Th{Q} \Proves
 \eq/[\num{n}][\num{m}]$ olur; dolayısıyla
 $(\eq/[\num{n}][\num{m}] \land \Obj 0 = \Obj 0)$ da olur. Böylece
-$\Th{Q} \Proves !A_=(\num{n}, \num{m}, \num{0})$ elde edilir.
+$\Th{Q} \Proves !A_{\Char{=}}(\num{n}, \num{m}, \num{0})$ elde edilir.
 
 İkinci bölüm için yine iki durum vardır. $n=m$ ise
-$\Th{Q} \Proves \lforall[y][(!A_=(\num{n}, \num{m}, y)
+$\Th{Q} \Proves \lforall[y][(!A_{\Char{=}}(\num{n}, \num{m}, y)
   \lif \eq[y][\num{1}])]$ olduğunu göstermeliyiz. Biçimsel olmayan biçimde
-$!A_=(\num{n},\num{m},y)$, yani
+$!A_{\Char{=}}(\num{n},\num{m},y)$, yani
 \[
 (\eq[\num{n}][\num{n}] \land \eq[y][\num{1}]) \lor
 (\eq/[\num{n}][\num{n}] \land \eq[y][\num{0}])
@@ -135,7 +135,7 @@ gerektirir; sağ ayrılan ise mantıkça ispatlanabilir olan
 $\eq[\num{n}][\num{n}]$ ile çelişir.
 
 Öte yandan $n\neq m$ olduğunu varsayın. O zaman
-$!A_=(\num{n},\num{m},y)$ şudur:
+$!A_{\Char{=}}(\num{n},\num{m},y)$ şudur:
 \[
 (\eq[\num{n}][\num{m}] \land \eq[y][\num{1}]) \lor
 (\eq/[\num{n}][\num{m}] \land \eq[y][\num{0}])

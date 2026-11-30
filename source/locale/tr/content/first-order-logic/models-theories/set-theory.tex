@@ -82,8 +82,9 @@ $\Pow X$ kümesinin !!{element}s ise tam olarak $X$'in alt kümeleridir.
 Ne var ki bu, $x\cup y$ veya $\Pow x$ ifadelerini birer terimmiş gibi
 kullanmamıza izin vermez; yalnızca $X\cup Y=Z$ ve $\Pow X=Y$
 bağıntılarını tanımlayan bütün !!{formula}s ifadelerini kullanabiliriz.
-Hatta bu bağıntıların herhangi bir zaman sağlandığını, yani birleşim ve
-kuvvet kümelerinin her zaman var olduğunu henüz bilmiyoruz. Örneğin
+Hatta yalnızca bu tanımlardan bu bağıntıların her girdi için onları sağlayan
+bir çıktı verdiğini, yani birleşim ve kuvvet kümelerinin her zaman var
+olduğunu henüz bilmiyoruz. Örneğin
 $\lforall[x][\lexists[y][\Pow{x}=y]]$ !!{sentence}, $\Log{ZFC}$
 sisteminin başka bir aksiyomudur (kuvvet kümesi aksiyomu).
 
@@ -122,7 +123,7 @@ yazılabilir:
  \lforall[x][(x \in X \lif {}] &
       (\lexists[y][(y \in Y \land \mathrm{maps}(f, x, y))] \land {}\\
 & (\lforall[y][\lforall[y'][((\mathrm{maps}(f, x, y) \land
-    \mathrm{maps}(f, x, y')) \lif y = y')]])).
+    \mathrm{maps}(f, x, y')) \lif y = y')]]))).
 \end{align*}
 Burada $\mathrm{maps}(f,x,y)$, $\lexists[v][(v\in f\land
 \tuple{x,y}=v)]$ ifadesinin kısaltmasıdır (bu !!{formula},
@@ -149,6 +150,8 @@ $\Pow X$ kümesinden $X$ kümesine !!{injective} bir fonksiyon yoktur:
 Kümeler kuramının, her tanımlayıcı özellik için bir kümenin varlığını
 güvence altına alan başka bir aksiyom gerektirdiği düşünülebilir.
 $!A(x)$, $x$ değişkeninin serbest olduğu bir kümeler kuramı formülü ise
+$!A(x)$ içinde geçmeyen bir $y$ seçin. Aşağıdaki formülün kalan bütün
+serbest parametreler üzerindeki evrensel kapanışı olan
 \[
 \lexists[y][\lforall[x][(x \in y \liff !A(x))]]
 \]
@@ -163,7 +166,8 @@ denir. Çok yararlı görünür; ne yazık ki tutarsızdır. $!A(x)\ident
 ifadesini, yani kendi kendisinin !!{element}s olmayan bütün kümelerin
 kümesinin var olduğunu söyler. Böyle bir küme var olamaz; bu Russell
 paradoksudur. $\Log{ZFC}$ aslında bu ilkenin kısıtlanmış ve tutarlı bir
-biçimi olan ayırma ilkesini içerir:
+biçimi olan ayırma ilkesini içerir (burada da kalan bütün serbest
+parametreler üzerinden evrensel kapanış alınır):
 \[
 \lforall[z][\lexists[y][\lforall[x][(x \in y \liff (x \in z \land
       !A(x)))]]].

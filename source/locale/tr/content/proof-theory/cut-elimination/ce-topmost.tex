@@ -71,7 +71,10 @@ ya kesme derecesi $= \cutrank{\pi}$ ve kesmenin !!{height}~değeri
 $< \cheight{\pi}$ ise ya da kesme derecesi~$< \cutrank{\pi}$ ise
 giderilebilir. $\cheight{\pi} = 0$ olduğu durum (iki öncülün de
 aksiyom olması) A ve~B durumlarınca kapsanır. $\cheight{\pi} > 0$
-olduğu durumlar C--D durumlarınca kapsanır.
+olduğu durumlar C--E durumlarınca kapsanır.
+
+A ve B durumlarının ilk sürümleri, aksiyomların atomik özdeşlik aksiyomları
+olduğunu varsayar; aşağıdaki alternatif sürümler yanlışlık aksiyomlarını da kapsar.
 
 \paragraph{Durum A:}
 Bir $!B$, hem $\Gamma$'da hem de~$\Delta$'da geçer.
@@ -375,8 +378,9 @@ Son durum, hem $\pi_1$ hem de $\pi_2$'nin $!A$'nın asıl olduğu
 Her !!{main operator} için bir tane olmak üzere altı durum vardır.
 
 Her durumda kesme !!{formula}{}ü~$!A$ olan bir \CutCS{}'yi,
-$!A$'nın alt-!!{formula}{}ü üzerinde, yani $!A$'nın asıl
-!!{formula} olduğu çıkarımların etkin !!{formula}{}ü üzerinde bir ya
+$!A$'nın öz alt-!!{formula}s{}i ya da nicelemeli matrisinin yerine koyma
+örnekleri üzerinde, hepsi daha küçük derinlikte olacak biçimde, yani
+$!A$'nın asıl !!{formula} olduğu çıkarımların etkin !!{formula}s{}i üzerinde bir ya
 da daha çok kesmeye dönüştürürüz. Bu durumlara bu yüzden çoğu kez
 kesme çıkarımının “indirgenmesi” ya da “dönüştürülmesi” denir.
 
@@ -496,8 +500,8 @@ $\Gamma \fCenter \Delta$'nın ispatı olarak elde edilir.
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2''$}
-\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2''[!B \Sequent {}]$}
+\Deduce$!C, !B, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \DisplayProof
@@ -563,8 +567,10 @@ $!B(x)$, $\Gamma$ ya da~$\Delta$ içinde geçmez. !!{proof}~$\pi$'nin
 düzenli olduğunu varsayarız; öyleyse $c$, yalnızca aşağıdaki
 $\RightR{\lforall}$ çıkarımının özdeğişkenidir ve yalnızca onun üstünde,
 yani yalnızca~$\pi_1'$ içinde geçer; ayrıca $\pi_1'$ içindeki bir
-çıkarımın özdeğişkeni değildir. $c$, $\pi_2$ içinde geçmediği için
-$t$ içinde de geçemez. \olref[seq][qua]{lem:subst-regular} uyarınca
+çıkarımın özdeğişkeni değildir. $x$, $!B(x)$ içinde serbest değilse,
+$t$'yi taze bir sabit seçin; bu, $!B(t)$'yi değiştirmez. $\pi_1'$'nün
+$t$ içinde geçen özdeğişkenlerini, son-sekantı ve yüksekliği değiştirmeden,
+taze sabitlerle yeniden adlandırın. \olref[seq][qua]{lem:subst-regular} uyarınca
 !!{proof}~$\Subst{\pi_1'}{t}{c}$,
 $\Gamma \Sequent \Delta, !B(t)$'nin !!a{proof}{}ıdır. Şimdi tümevarım
 varsayımını şu !!{proof}{}a uygularız:
@@ -595,7 +601,7 @@ olduğunu açıkça belirtmektir.)
 \end{prob}
 
 \begin{prob}
-\olref{lem:cut-adm-G3c} ispatındaki D durumunun, $!A$'nın
+\olref{lem:cut-adm-G3c} ispatındaki C durumunun, $!A$'nın
 $\pi_1$'in $\LeftR{\lforall}$ ile biten son çıkarımında asıl olmadığı
 alt durumu doğrulayın.
 \end{prob}
@@ -625,8 +631,8 @@ içeren bir !!a{proof}{}a dönüştürdük:
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2''$}
-\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2''[!B \Sequent {}]$}
+\Deduce$!C, !B, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \RightSubproofLabel{$\pi_1''$}
@@ -635,9 +641,9 @@ içeren bir !!a{proof}{}a dönüştürdük:
 \DisplayProof
 \]
 $\pi_1'$ ile $\pi_2''$ arasındaki üst \CutCS{}'nin hem kesme derecesi
-hem de kesme !!{height}~değeri~$\pi$'ninkilerden düşüktür. Fakat tümevarım
-varsayımının uygulanmasıyla elde edilen~!!{proof}~$\pi_1''$ artık
-$\pi$'den daha düşük kesme !!{height}~değerine sahip değildir. Bununla
+hem de kesme !!{height}~değeri~$\pi$'ninkilerden düşüktür. Fakat üst kesmenin giderilmesiyle elde edilen !!{proof} daha büyük
+!!{height} değerine sahip olabilir; dolayısıyla onu kullanan alt kesmenin
+kesme !!{height} değeri, $\pi$'ninkinden daha küçük olmak zorunda değildir. Bununla
 birlikte alt \CutCS{}'nin kesme !!{formula}{}ü $!B$ olduğu için kesme
 \emph{derecesi}, $\pi$'nin kesme derecesinden düşüktür.
 

@@ -25,14 +25,15 @@ Vitali Paradoksu'nu ispatlamak Banach--Tarski Paradoksu'nu ispatlamaktan
 küme teorisiyle ilgili yönleri birbirine çok benzer. Sonuçlar arasındaki
 temel fark yalnızca şudur: Banach--Tarski \emph{sonlu} bir ayrıştırmayı,
 Vitali Paradoksu ise \emph{sayılabilir sonsuz} bir ayrıştırmayı ele alır.
-\citet{Weston2003} şöyle der: Vitali Paradoksu ``kesinlikle Banach--Tarski
+\citet[p.~2]{Weston2003}, çember ve onun yarıçaplarından oluşan örneğini
+betimlerken şöyle der: Bu örnek ``kesinlikle Banach--Tarski
 paradoksu kadar çarpıcı değildir, fakat geometrik paradoksların `basit'
 durumlarda bile ortaya çıkabileceğini gösterir.''
 
 Vitali Paradoksu iki boyutlu bir şekil olan çemberle ilgilidir. Dolayısıyla
 $\Real^2$ düzleminde çalışacağız. $\rotationsgroup$, noktaları başlangıç
-noktası çevresinde $[0,2\pi)$ arasındaki \emph{rasyonel} radyan değerleri
-kadar (saat yönünde) döndüren dönüşümlerin kümesi olsun. İşte
+noktası çevresinde, $0\leq q<1$ koşulunu sağlayan \emph{rasyonel} $q$
+için $2\pi q$ radyan kadar (saat yönünde) döndüren dönüşümlerin kümesi olsun. İşte
 $\rotationsgroup$ hakkında bazı cebirsel olgular (sonucun ifadesini
 anlamazsanız ispat anlamını açıklayacaktır):
 
@@ -72,8 +73,8 @@ parçalanış vardır.
 \end{lem}
 
 \begin{proof}
-$\rotationsgroup_{1}$, $[0,\pi)$ aralığındaki rasyonel radyan değerleri
-kadar döndürmelerden oluşsun;
+$\rotationsgroup_{1}$, $0\leq q<\frac12$ koşulunu sağlayan rasyonel $q$
+için $2\pi q$ radyan kadar döndürmelerden oluşsun;
 $\rotationsgroup_2=\rotationsgroup\setminus\rotationsgroup_1$ olsun.
 Temel cebir gereği
 $\Setabs{\comp{\rho}{\rho}}{\rho\in\rotationsgroup_1}=
@@ -188,7 +189,7 @@ karmaşık olmasıdır. Fakat bu cebirsel olguların Seçim'le hiçbir ilgisi
 yoktur. Bunları kısaca özetleyeceğiz.
 
 Banach--Tarski'yi ispatlamak için \olref{disjointgroup} sonucunun bir
-benzerini kurarak başlarız: her \emph{serbest grup}, sezgisel olarak
+benzerini kurarak başlarız: en az iki üreteç üzerindeki her \emph{serbest grup}, sezgisel olarak
 ``hareket ettirerek'' bütün grubun iki kopyasını geri elde edebileceğimiz
 dört parçaya ayrılabilir.\footnote{\emph{Dört} parça kullanabilmemiz
 \cite{Robinson1947} sonucudur. Güncel bir ispat için
@@ -201,11 +202,15 @@ yok.) Şimdi kürenin yüzeyindeki noktaları, ancak ve ancak biri ötekinden
 $F$ içindeki bir döndürmeyle elde edilebiliyorsa ``benzer'' sayarız. Sonra
 ``benzer'' noktaların her denklik sınıfından tam bir nokta seçmek için
 \emph{Seçim'i kullanırız}. $F$'yi bölüşümüzü kürenin yüzeyine
-\olref{pseudobanachtarski} içindeki gibi uygulayıp yüzeyi dört parçaya
-ayırır ve bunları ``hareket ettirerek'' küre yüzeyinin iki kopyasını elde
-ederiz. Böylece \citep{Hausdorff1914} kurulur:
+\olref{pseudobanachtarski} içindeki gibi uygulayıp yüzeyi ($F$ içindeki
+aşikâr olmayan bir döndürmenin sabit bıraktığı sayılabilir çokluktaki
+noktalar çıkarıldıktan sonra) dört parçaya ayırır ve bunları ``hareket
+ettirerek'' istisnai noktaları çıkarılmış küre yüzeyinin iki kopyasını
+elde ederiz. Bu, Hausdorff Paradoksu'dur \citep{Hausdorff1914}.
+Ayrı bir soğurma argümanı bu noktaları geri katarak şu sonucu verir
+\citep[Theorem 5.1]{Weston2003}:
 
-\begin{thm}[Hausdorff Paradoksu ($\ZFC$ içinde)]
+\begin{thm}[Küre yüzeyi için Banach--Tarski Paradoksu ($\ZFC$ içinde)]
 Her kürenin yüzeyi sonlu sayıda parçaya ayrılabilir ve bu parçalar
 (döndürme ve öteleme yoluyla) yeniden bir araya getirilerek o kürenin iki
 ayrık kopyası oluşturulabilir.
@@ -233,28 +238,32 @@ düzenleyip ``Banach--Tarski Banach--Tarski'' oluşturmak istiyorsak
 sayılabilir \emph{sonsuzlukta} parçaya ayrılmalıdır. Şakayı düzeltmek için
 üç boyutta yazmak gerekir. Bunu okura alıştırma olarak bırakıyoruz.
 
-Son bir yorum. \olref[banach]{sec} içinde elde edilen küre ``parçalarının''
-\emph{ölçülebilir} olamayacağını, gözde canlandırılamayan ``sonsuz
-saçılımlar'' olmaları gerektiğini belirttik. Seçim'i
-\olref{pseudobanachtarski} sonucunu elde etmek için kullanışımızda da aynı
-şey geçerlidir. Bütün bunlar açıklanmaya değer.
+Son bir yorum. \olref[banach]{sec} içinde paradoksal bir ayrıştırmanın
+parçalarının hepsinin \emph{ölçülebilir} olamayacağını belirttik.
+\olref{pseudobanachtarski} için kullanılan Vitali kuruluşunun belirli
+parçalarının ise her birinin, çember üzerindeki normalize edilmiş ve
+döndürmeler altında değişmeyen uzunluk ölçüsüne göre ölçülemez olduğu
+gösterilebilir. Bunu açıklayalım.
 
 Yine biraz arka planın taslağını çizmeliyiz (fakat bu \emph{yalnızca} bir
 taslaktır; \emph{ölçü} hakkındaki bir ders kitabı maddesine başvurmak
 isteyebilirsiniz). Bir $X$ kümesi için ölçü tanımlamak, $X$ üzerindeki bir
 ``$\sigma$-cebiri'' içinde bulunan her $E$ için bir
-$\mu(E)\in\Real$ değeri atamaktır. Ayrıntılar önemli değildir; şu kadar ki
+$\mu(E)\geq0$ koşuluyla $\mu(E)\in\Real$ değeri atamaktır. Ayrıntılar önemli değildir; şu kadar ki
 $\mu$ fonksiyonu sayılabilir toplamsallık ilkesine uymalıdır: ayrık
 kümelerin sayılabilir bir birleşiminin ölçüsü onların ayrı ayrı ölçülerinin
 toplamıdır; yani $X_n$'ler ayrık olduğunda
 $\mu(\bigcup_{n < \omega} X_n) = \sum_{n < \omega}\mu(X_n)$ olur. Bir
-kümenin ``ölçülemez'' olduğunu söylemek, ona uygun biçimde hiçbir ölçü
-atanamayacağını söylemektir. Şimdi önceki $\rotationsgroup$ grubumuzu
+kümenin belirli bir ölçüye göre ``ölçülemez'' olduğunu söylemek, o
+ölçünün ölçülebilir kümelerden oluşan tanım kümesinin dışında kaldığını
+söylemektir. Şimdi önceki $\rotationsgroup$ grubumuzu
 kullanarak:
 
 \begin{cor}[Vitali]
-$\mu(\onesphere)=1$ olan ve $X$ ile $Y$ eşse
-$\mu(X)=\mu(Y)$ koşulunu sağlayan bir $\mu$ ölçüsü olsun. O zaman her
+$\mu$, $\onesphere$'ın altkümelerinden oluşan ve döndürmeler altında
+kapalı bir $\sigma$-cebiri üzerinde tanımlı bir ölçü olsun.
+$\mu(\onesphere)=1$ ve her ölçülebilir $X$ ile her $\rho$ döndürmesi için
+$\mu(\funimage{\rho}{X})=\mu(X)$ olsun. O zaman her
 $\rho\in\rotationsgroup$ için $\funimage{\rho}{C}$ ölçülemezdir.
 \end{cor}
 

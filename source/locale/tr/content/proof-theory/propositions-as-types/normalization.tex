@@ -10,18 +10,19 @@
 
 \olsection{Normalleştirme}
 
-Bu kısımda tipli ispat terimleri için \emph{$\beta$-normalleştirme}
-sonucunu ele alıyoruz. Tip olarak önerme karşılığından yararlanarak her ispat
-teriminin, aşağıda ölçülen üç $\beta$-indirgenen ailesi bakımından normal bir
-biçime indirgenebildiğini göstereceğiz; doğal tümdengelim !!{derivation}s için
-karşılık gelen $\beta$-indirgemeleri hakkındaki sonuç da bundan çıkacaktır.
-Yer değiştirme dönüşümlerini de kapsayan tam normalleştirme savı, bu ölçünün
-kapsamı dışındadır.
+Bu bölüm, $\land$, $\lor$, $\lif$ ve $\lfalse$ içeren önermesel parçadaki
+iyi tiplenmiş terimleri ele alır. Asıl beta bağıntısı~$\redone[\beta]$ ile
+ispat permütasyonlarını ve çelişki dönüşümlerini de temsil eden tam terim
+dönüşüm bağıntısı~$\redone$'ı ayırıyoruz. Önce yerel beta indirgenenlerinin
+derecelerini inceliyoruz. Tam zayıf normalleştirme, önceki doğal çıkarım
+normalleştirme teoreminden ve tip olarak önerme karşılığından çıkar.
+Standart güçlü beta normalleştirme özelliği, hesaplama ve Church--Rosser
+özelliği tartışılırken ayrıca belirtilecektir.
 
 Önce terimlerin karmaşıklığını ölçen bazı fonksiyonlar tanımlayalım.
 !!a{formula}s için \emph{uzunluk}~$\len{!A}$ şöyle tanımlanır:
 \begin{align*}
-  \len{p} &= 0\\
+  \len{p} &= 0,\qquad \len{\lfalse}=0\\
   \len{!A \land !B} &= \len{!A} + \len{!B} + 1\\
   \len{!A \lor !B} &= \len{!A} + \len{!B} + 1 \\
   \len{!A \lif !B} &= \len{!A} + \len{!B} + 1.
@@ -33,16 +34,15 @@ Bir indirgenen~$M$'nin karmaşıklığı, onun \emph{kesme
   \len{!A} + \len{!B} + 1 \\
   \cutrank{\ande{i}{\andi{\typeof{M}{!A}}{\typeof{N}{!B}}}} &=
   \len{!A} + \len{!B} + 1 \\
-  \cutrank{\ore{\ori{i}{!A_{i}}{\typeof{M}{!A_i}}}
+  \cutrank{\ore{\ori{i}{!A_{3-i}}{\typeof{M}{!A_i}}}
     {\typeof{x_1}{!A_1}}{\typeof{N_1}{!C}}
     {\typeof{x_2}{!A_2}}{\typeof{N_2}{!C}}} &=
   \len{!A_1} + \len{!A_2} + 1.
 \end{align*}
 Bir ispat teriminin $\beta$-karmaşıklığı, içerdiği en karmaşık
-$\beta$-indirgenenin kesme derecesidir; terim $\beta$-normalse bu değer~$0$'dır:
+$\beta$-indirgeneninin (asıl indirgenen) kesme derecesidir; terim $\beta$-normalse bu değer~$0$'dır:
 \[
-  \maxrank{M} = \max \bigl(\{\cutrank{N} \mid N, M\text{'nin indirgenen
-    bir alt terimidir}\}\cup\{0\}\bigr).
+  \maxrank{M} = \max \bigl(\{\cutrank{N} \mid N, M\text{'nin asıl beta indirgenen bir alt terimidir}\}\cup\{0\}\bigr).
 \]
 
 \begin{lem}\ollabel{lem:subst}
@@ -52,9 +52,9 @@ $\beta$-indirgenenin kesme derecesidir; terim $\beta$-normalse bu değer~$0$'dı
   \item $M$'nin kendisi bir indirgenendir;
   \item $M$, $\ande{i}{x}$ biçimindedir ve $N$, $\andi{P_1}{P_2}$
     biçimindedir;
-  \item $M$, $\ore{i}{x_1}{P_1}{x_2}{P_2}$ biçimindedir ve $N$,
+  \item $M$, $\ore{x}{x_1}{P_1}{x_2}{P_2}$ biçimindedir ve $N$,
     $\ori{i}{}{Q}$ biçimindedir;
-  \item $M$, $x Q$ biçimindedir ve $N$, $\lambd[x][P]$ biçimindedir.
+  \item $M$, $x Q$ biçimindedir ve $N$, gerektiğinde bağlayıcısı yeni seçilerek $\lambd[y][P]$ biçimindedir.
   \end{enumerate}
   İlk durumda $\cutrank{\Subst{M}{N}{x}} = \cutrank{M}$; öteki
   durumlarda $\cutrank{\Subst{M}{N}{x}} = \len{!A}$ olur.
@@ -106,8 +106,8 @@ $\beta$-indirgenenin kesme derecesidir; terim $\beta$-normalse bu değer~$0$'dı
   \item $M$,
     $(\lambd[\typeof{x}{!A}][N])\typeof{Q}{!A}$ biçimindeyse $M'$,
     $\Subst{N}{\typeof{Q}{!A}}{\typeof{x}{!A}}$'dır. $M'$ içindeki bir
-    indirgeneni ele alalım. Ya $N$ içinde aynı kesme derecesine sahip
-    karşılık gelen bir indirgenen vardır ve varsayım gereği bu derece
+    indirgeneni ele alalım. Ya $N$ içinde karşılık gelen veya $Q$'dan
+    kopyalanan, aynı kesme derecesine sahip bir indirgenen vardır ve varsayım gereği bu derece
     $\cutrank{M}$'den küçüktür; ya da kesme derecesi $\len{!A}$'dır ve bu
     da tanım gereği
     $\cutrank{(\lambd[x^{!A}][N])Q}$'dan küçüktür.
@@ -118,8 +118,8 @@ $\beta$-indirgenenin kesme derecesidir; terim $\beta$-normalse bu değer~$0$'dı
         {\typeof{x_2}{!A_2}}{\typeof{N_2}{!C}}
     \]
     biçimindeyse $M' \ident \Subst{N_i}{N}{\typeof{x_i}{!A_i}}$ olur.
-    $M'$ içindeki bir indirgeneni ele alalım. Ya $N_i$ içinde aynı kesme
-    derecesine sahip karşılık gelen bir indirgenen vardır ve varsayım gereği
+    $M'$ içindeki bir indirgeneni ele alalım. Ya $N_i$ içinde karşılık gelen
+    veya $N$'den kopyalanan, aynı kesme derecesine sahip bir indirgenen vardır ve varsayım gereği
     bu derece $\cutrank{M}$'den küçüktür; ya da kesme derecesi
     $\len{!A_i}$'dır ve bu da tanım gereği
     $\cutrank{\ore{\ori{i}{}{\typeof{N}{!A_i}}}
@@ -128,37 +128,20 @@ $\beta$-indirgenenin kesme derecesidir; terim $\beta$-normalse bu değer~$0$'dı
   \end{enumerate}
 \end{proof}
 
-\begin{thm}
-  Bütün ispat terimleri, yukarıdaki üç $\beta$-indirgenen ailesi bakımından
-  normal bir biçime indirgenir; bütün !!{derivation}s da karşılık gelen
-  $\beta$-indirgemeler bakımından normal !!{derivation}s elde edilecek biçimde
-  indirgenir.
+\begin{thm}[Tam zayıf normalleştirme]
+Belirtilen önermesel parçadaki her iyi tiplenmiş ispat teriminin tam bir
+normal biçimi vardır. Karşılık gelen her sezgici çıkarımın tam ispat
+dönüşümleri altında bir normal biçimi vardır.
 \end{thm}
-
 \begin{proof}
-  İkinci iddia birinciden çıkar. Birinciyi, bir ispat terimi~$M$ için
-  $m=\maxrank{M}$ üzerinde güçlü tümevarımla ispatlayalım.
-  \begin{enumerate}
-  \item $m=0$ ise $M$ zaten bu anlamda $\beta$-normaldir.
-  \item Aksi durumda, $M$ içinde kesme derecesi~$m$ olan indirgenenlerin
-    sayısı~$n$ üzerinde tümevarım yaparız.
-    \begin{enumerate}
-    \item $n=1$ ise $m = \cutrank{N}$ olacak ve indirgenen olan her öz
-      alt terim~$P$ için $\cutrank{N} > \cutrank{P}$ olacak biçimde bir
-      indirgenen~$N$ seçin. Böyle bir indirgenen vardır; çünkü her terimin
-      yalnızca sonlu sayıda alt terimi bulunur.
-
-      $N$'nin indirgenmişini $N'$ ile gösterelim. Önceki lemma gereği
-      $\maxrank{N'} < \maxrank{N}$ olur. Böylece kesme derecesi~$m$ olan
-      indirgenenlerin sayısı sıfıra iner; dolayısıyla bütün terimin azami
-      kesme derecesi azalır ve $m$ için tümevarım varsayımını uygulayabiliriz.
-    \item Tümevarım adımı için $n>1$ varsayın. İşlem benzerdir: kesme
-      derecesi~$m$ olan ve aynı derecede indirgenen bir öz alt terim
-      içermeyen bir~$N$ seçip büzün. Bu kez $n$ yalnızca daha küçük pozitif
-      bir sayıya iner ve $m$ değişmez. $n$ için tümevarım varsayımını
-      uygularız.
-    \end{enumerate}
-  \end{enumerate}
+Terimin doğal çıkarımını serbest değişken bağlamını kullanarak yeniden
+kurun. Önceki \Log{N2i} normalleştirme teoremini uygulayın ve elde edilen
+çıkarımlara terimler atayın. Tam terim dönüşümlerinin tanımı gereği her
+ispat dönüşümü karşılık gelen terim dönüşümüyle temsil edilir. Son
+çıkarım ve terimi tam olarak normaldir. Dönüşümler kullanılmayan
+varsayımları atabilir; daha büyük herhangi bir çevre tipleme bağlamı
+zayıflatmayla geri eklenir. Bu, yerel derece lemmasını değil, önceki
+ispat normalleştirme teoremini kullanır.
 \end{proof}
 
 Tipli $\lambd$-terimlerinin $\beta$-normalleşmesi, böyle her terimin bir
@@ -179,30 +162,24 @@ değil, \emph{her} yolunda sonunda normal biçime ulaşılır. Bu özelliğe
 ispatlamaz; aşağıdaki Church--Rosser tartışmasında onu açık bir varsayım olarak
 kullanır.
 
-Bir hesaplamayı yürütmenin farklı yollarının \emph{aynı} değeri ürettiğini
-nasıl biliriz? Şimdiye kadar tip korunumundan yalnızca bütün sonuçların aynı
-tipte olduğunu biliyoruz. Tipli $\lambd$-kalkülüsünün başka bir önemli
-özelliği daha vardır: sistem \emph{Church--Rosser özelliğine sahiptir}.
-$N \red N_1$ ve $N \red N_2$ ise $N_1 \red N'$ ve
-$N_2 \red N'$ olacak biçimde bir $N'$ terimi vardır. $N \red N'$ ifadesinin,
-$N'$'nin sıfır ya da daha çok $\redone$-indirgeme adımıyla $N$'den elde
-edildiği anlamına geldiğini anımsayın. $N_1$ normal biçimdeyse $N_1 \red N'$
-olacak tek $N'$ terimi, sıfır $\redone$-indirgeme adımıyla elde edilen
-$N_1$'in kendisidir. Dolayısıyla hem $N_1$ hem $N_2$ normal biçimdeyse
-$N_1=N'=N_2$ olur. Başka bir deyişle, $\red$ güçlü normalleştirici olduğu
-için bir terimi indirgemenin her yolu sonunda normal biçime ulaşır;
-$\red$ Church--Rosser özelliğine sahip olduğu için de her iki normal biçim
-eşittir. Böylece tipli $\lambd$-kalkülüsünde hesaplama her zaman sona erer ve
-hesaplamanın nasıl ilerlediğinden bağımsız olarak aynı değeri (normal biçimi)
-verir.
+Aynı iyi tiplenmiş terimin farklı beta hesaplamaları, bağlı değişkenlerin
+yeniden adlandırılmasına kadar aynı normal biçimi üretir. Tek adımlı
+$\redone[\beta]$ bağıntısı güçlü normalleştiricidir; onun yansımalı
+geçişli kapanışı~$\red[\beta]$ Church--Rosser özelliğine sahiptir:
+$N\red[\beta]N_1$ ve $N\red[\beta]N_2$ ise $N_1\red[\beta]N'$ ve
+$N_2\red[\beta]N'$ olan bir $N'$ vardır. İki ardıl terim beta-normal ise
+bu son indirgemeler sıfır adımlıdır; dolayısıyla normal biçimler bağlı
+değişkenlerin yeniden adlandırılmasına kadar eşittir. Sonlanma, yansımalı
+kapanışın değil tek adımlı indirgemenin özelliğidir. Aşağıda Church--Rosser
+özelliği yalnız beta indirgemesi için ispatlanır; daha geniş tam ispat
+dönüşüm bağıntısı için böyle bir iddia gerekmez.
 
 Bir bağıntının Church--Rosser özelliğine sahip olduğunu ispatlamak genellikle
 güçtür. Ancak şu daha
 zayıf koşulu kolayca gösterebiliriz:
 
-\begin{prop}[Zayıf Church--Rosser özelliği (ispat taslağı)]
-$N \redone N_1$ ve $N \redone N_2$ ise $N_1 \red N'$ ve $N_2 \red N'$
-olacak biçimde bir $N'$ terimi vardır.
+\begin{prop}[Beta indirgemesi için zayıf Church--Rosser özelliği (ispat taslağı)]
+$N\redone[\beta]N_1$ ve $N\redone[\beta]N_2$ ise $N_1\red[\beta]N'$ ve $N_2\red[\beta]N'$ olan bir $N'$ terimi vardır.
 \end{prop}
 
 \begin{proof}
@@ -227,36 +204,23 @@ olacak biçimde bir $N'$ terimi vardır.
 \end{proof}
 
 \begin{lem}[Newman lemması]
-$\red$ güçlü normalleştiriciyse ve zayıf Church--Rosser özelliğine sahipse
-Church--Rosser özelliğine sahiptir.
+Tek adımlı $\redone[\beta]$ bağıntısı güçlü normalleştiriciyse ve zayıf
+Church--Rosser özelliğine sahipse, yansımalı geçişli kapanışı
+$\red[\beta]$ Church--Rosser özelliğine sahiptir.
 \end{lem}
-
 \begin{proof}
-  $\red$ güçlü normalleştirici olduğundan her indirgeme dizisi bir normal
-  biçimde sona erer. Bu koşul altında normal biçimlerin tekliği,
-  $\red$'in Church--Rosser özelliğine sahip olmasına denktir. Bir $N$
-  teriminin, şu indirgeme
-  dizileriyle elde edilen iki farklı $N'$ ve $N''$ normal biçimi bulunduğunu
-  varsayalım:
-  \begin{align*}
-  N &\redone N_1' \redone N_2' \redone \dots \redone N_k' = N'
-    \text{ ve}\\
-  N &\redone N_1'' \redone N_2'' \redone \dots \redone N_l'' = N''.
-  \end{align*}
-  (İndirgeme dizileri sıfır uzunluklu olamaz; yoksa $N$ zaten normal biçimde
-  olurdu.)
-
-  $N_1'=N_1''$ ise bu ortak terimin iki farklı normal biçimi ($N'$ ve
-  $N''$) vardır. $N_1'\neq N_1''$ ise zayıf Church--Rosser özelliği gereği
-  $N_1'\red N'''$ ve $N_1''\red N'''$ olacak biçimde bir $N'''$ vardır.
-  Güçlü normalleştirme gereği $N'''$ bir normal biçim~$P$'ye indirgenir.
-  $N'\neq N''$ olduğundan $P\neq N'$ ya da $P\neq N''$ olur. Dolayısıyla
-  $N_1'$ ile $N_1''$ terimlerinden en az birinin iki farklı normal biçimi
-  vardır. Böylece $N$'nin iki farklı normal biçimi varsa
-  $N\redone N_1$ olacak ve $N_1$'in de iki farklı normal biçimi bulunacak
-  bir $N_1$ teriminin var olduğunu gösterdik. Aynı akıl yürütmeyi sürdürerek
-  $N\redone N_1\redone N_2\redone\dots$ sonsuz dizisini elde ederiz. Ancak
-  bu, $\redone$ güçlü normalleştirici olduğu için olanaksızdır.
+Güçlü normalleştirme her terimin bir normal biçimi olmasını sağlar.
+Normal biçimlerin tekliğini $N$'nin tek adımlı ardılları üzerinde iyi
+temelli tümevarımla ispatlıyoruz. $N$, normal biçimler $U$ ve $V$'ye
+indirgensin. $N$ zaten normalse ikisi de $N$'dir. Değilse iki indirgeme
+$N\redone[\beta]N_1$ ve $N\redone[\beta]N_2$ gerçek adımlarıyla başlar.
+Zayıf Church--Rosser özelliği $N_1,N_2$ için ortak bir ardıl~$Q$ verir.
+Güçlü normalleştirmeyle $Q$'yu normal biçim~$W$'ye indirgeyin. Öz ardıllar
+$N_1,N_2$ için tümevarım varsayımı sırasıyla $U=W$ ve $V=W$ verir.
+Teklik böylece ispatlanır. Son olarak $N$'nin herhangi iki ardılı da
+normal biçimlere indirgenir. Bunlar $N$'nin de normal biçimleri olduğundan
+eşittir ve gerekli ortak ardılı verir.
 \end{proof}
+
 
 \end{document}

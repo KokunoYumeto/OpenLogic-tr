@@ -1,4 +1,4 @@
-% part: intuitionistic-logic
+% part: proof-theory
 % chapter: propositions-as-types
 % section: proof-terms
 
@@ -10,10 +10,16 @@
 
 \olsection{İspat Terimleri}
 
+Bu bölümde ispat-terimi karşılığı $\lif$, $\land$, $\lor$ ve $\lfalse$
+içeren önermesel parçayla sınırlıdır; olumsuzlama
+$\lnot !A\equiv(!A\lif\lfalse)$ kısaltması olarak ele alınır. Tablolardaki
+terim etiketli önermesel sistemler \Log{tN2ip} ve \Log{tN3ip}'dir;
+metinde bu adları \Log{tN2i} ve \Log{tN3i} olarak kısaltırız.
+
 \Log{N1i}'de varsayımları kapatma etiketleri olarak değişkenlerle (örneğin
 $!A^x$) etiketleriz. \Log{N2i}'deki her $\Gamma \Sequent !A$ sekantının
-soldaki $\Gamma$ bağlamında değişken--!!{formula} çiftlerinden oluşan bir
-liste vardır. Böylece \Log{N2i}'de bir !!a{proof} içindeki her sekant,
+soldaki $\Gamma$ bağlamında değişken--!!{formula} çiftlerinden oluşan
+uyumlu bir küme vardır. Böylece \Log{N2i}'de bir !!a{proof} içindeki her sekant,
 yalnız !!{proof}{}ın o ana kadar neyi !!{prove}{}dığı (yani $!A$) bilgisini
 değil, her noktada hangi varsayımların açık olduğu (yani $\Gamma$) bilgisini
 de taşır. Her sekanta $!A$'nın \emph{nasıl} !!{prove}{}dığı bilgisini de

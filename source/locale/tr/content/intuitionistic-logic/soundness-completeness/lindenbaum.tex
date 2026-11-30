@@ -53,7 +53,7 @@ kullanacağız:
 \begin{proof}
   $!B\lor !C$ biçimindeki bütün !!{formula}s
   $!B_1\lor !C_1$, $!B_2\lor !C_2$, \dots{} diye numaralandırılsın. Her
-  $\Gamma_{n+1}$'in $\Gamma_n$'ye yeni bir !!{formula} eklenerek
+  $\Gamma_{n+1}$'in $\Gamma_n$'ye en fazla bir yeni !!{formula} eklenerek
   tanımlandığı, artan bir !!{formula}s kümeleri dizisi $\Gamma_n$
   tanımlayacağız. $\Gamma^*$, bütün $\Gamma_n$'lerin birleşimi olacaktır.
   Yeni !!{formula}s, $\Gamma^*$'ın asal kalmasını ve hâlâ
@@ -85,7 +85,7 @@ kullanacağız:
 
   Önce her $n$ için $\Gamma_n\Proves/ !A$ olduğunu gösteriyoruz. $n$
   üzerinde tümevarımla ilerleyelim. $n=0$ için iddia teoremin varsayımı,
-  yani $\Gamma\Proves/ !A$ gereği geçerlidir. $n>0$ için
+  yani $\Gamma\Proves/ !A$ gereği geçerlidir. $n\ge 0$ için
   $\Gamma_n\Proves/ !A$ ise $\Gamma_{n+1}\Proves/ !A$ olduğunu
   göstermeliyiz. $i(n)$ tanımsızsa $\Gamma_{n+1}=\Gamma_n$ ve
   ispatlanacak bir şey yoktur. Öyleyse $i(n)$ tanımlı olsun. Kısalık için
@@ -130,9 +130,11 @@ kullanacağız:
   numaralandırmasında, diyelim ki $!B_j\lor !C_j$ olarak geçer.
   $!B_j\lor !C_j$, $i(n)$ tanımındaki özellikleri sağlar: elimizde
   $\Gamma_n\Proves !B_j\lor !C_j$ varken $!B_j\notin\Gamma_n$ ve
-  $!C_j\notin\Gamma_n$ olur. Her aşamada koşulları sağlayan daha küçük
-  indekslerden en az biri elenir (çünkü $!B_i$ ya da $!C_i$ eklenir);
-  dolayısıyla bir $m$ aşamasında $j=i(m)$ olur. Fakat o zaman ya
+  $!C_j\notin\Gamma_n$ olur. Sonraki her aşamada $j$, seçilene kadar
+  koşulları sağlamayı sürdürür. Bu nedenle koşulları sağlayan en küçük indeks
+  en fazla $j$'dir. Daha küçük her indeks en fazla bir kez seçilebilir; çünkü
+  o zaman onun ayrıklarından biri kalıcı olarak eklenir. Daha küçük yalnızca
+  sonlu sayıda indeks bulunduğundan bir $m$ aşamasında $j=i(m)$ olur. Fakat o zaman ya
   $!B\in\Gamma_{m+1}$ ya da $!C\in\Gamma_{m+1}$ olur; bu da
   $!B\notin\Gamma^*$ ve $!C\notin\Gamma^*$ varsayımına aykırıdır.
 

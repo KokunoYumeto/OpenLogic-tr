@@ -15,16 +15,22 @@ Her hesaplanabilir kısmi fonksiyon !!{lambda definable}.
 \end{thm}
 
 \begin{proof}
-Her kısmi hesaplanabilir $f$ fonksiyonunun bir $F$ lambda terimi tarafından
-!!{lambda defined} olduğunu göstermeliyiz. Kleene normal biçim teoremi
-gereği, her ilkel özyinelemeli fonksiyonun bir lambda terimi tarafından
-!!{lambda defined} olduğunu ve ardından !!{lambda definable} fonksiyonların
-uygun bileşimler ve sınırsız arama altında kapalı olduğunu göstermek
-yeterlidir. Her ilkel özyinelemeli fonksiyonun bir lambda terimi tarafından
-!!{lambda defined} olduğunu göstermek için başlangıç fonksiyonlarının
-!!{lambda definable} olduğunu ve !!{lambda definable} kısmi fonksiyonların
-bileşim, ilkel özyineleme ve sınırsız arama altında kapalı olduğunu
-göstermek yeterlidir.
+Kleene normal biçim teoremine göre her kısmi hesaplanabilir~$f$ için
+\[
+f(\vec x)\simeq u(\umin{t}{r(\vec x,t)})
+\] olacak biçimde ilkel özyinelemeli
+$r$ ve~$u$ fonksiyonları vardır. Önce başlangıç fonksiyonlarını temsil edip
+\emph{toplam} fonksiyonlar için bileşim ve ilkel özyineleme altında
+kapalılığı kanıtlarız. Böylece $r$ ve~$u$ için terimler elde ederiz.
+Ardından çözümlenmiş~$u(t)$ değerini yalnızca başarılı dalında döndüren bir
+arama kurarız; \olref[min]{sec} sonundaki yapı, başarısız aramanın normal
+biçimi olmadığını da kanıtlar. Böylece olağan lambda uygulamasının
+tanımsızlığı koruduğunu varsaymadan teoremi kanıtlamış oluruz.
+
+Bu yapıdan sonra genel kısmi kapalılık sonuçları, lambda-tanımlanabilir
+fonksiyonların hesaplanabilirliğinden (\olref[cmp]{thm:lambda-computable})
+ve kısmi hesaplanabilir fonksiyonlar üzerindeki karşılık gelen sıkı
+kapalılık işlemlerinden çıkar.
 \end{proof}
 
 İspatın geri kalanını daha okunaklı kılmak için daha alışılmış bir gösterim

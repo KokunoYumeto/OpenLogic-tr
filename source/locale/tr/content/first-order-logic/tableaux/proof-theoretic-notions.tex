@@ -123,7 +123,12 @@ oluşturur. Dolayısıyla dallardan birinde
 \{\sFmla{\False}{!B}, \sFmla{\True}{!A},
 \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_n}\}
 \]
-ifadelerinin tümü bulunur. Bu varsayımlar için kapalı bir !!{tableau}
+ifadelerinin tümü bulunur. \iftag{FOL}{İki tableau'dan herhangi birini eklemeden önce, özdeğişken olarak
+kullanılan sabitlerini birleşik varsayımlarda ve kesme formülünde geçmeyen yeni
+sabitlerle her yerde aynı biçimde yeniden adlandırın. İlk varsayımlar bu
+sabitleri içermediğinden değişmez; bütün kural uygulamaları ve dal kapanmaları
+korunur.}{}
+Bu varsayımlar için kapalı bir !!{tableau}
 olduğundan onu bu dala ekleyebiliriz; $\sFmla{\True}{!A}$ içinden geçen her
 dal kapanır. Diğer dalda
 \[

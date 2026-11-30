@@ -15,7 +15,7 @@ Olağan önerme bağlaçlarının kuralları, yalnızca önekler eklenmiş olmak
 durumda, $\sFmla{S}{!A}[\sigma]$ işaretli !!{formula}{}üne uygulanan kural,
 yine $\sigma$ ile öneklenmiş yeni !!{formula}s üretir. Bu sezgisel olarak
 açıktır: örneğin $!A \land !B$, $\sigma$'nın adlandırdığı dünyada doğruysa
-$!A$ ile $!B$ de $\sigma$'da (başka bir dünyada değil) doğrudur. Önermesel
+$!A$ ile $!B$ de $\sigma$'da (kural diğer dünyalar hakkında bir şey söylemez) doğrudur. Önermesel
 kuralları \olref{tab:prop-rules}'te bir araya getiriyoruz.
 
 \begin{table}
@@ -196,7 +196,7 @@ bir !!{tableau} sayardık:
             [\pFmla{\False}{\lnot\formula{A}}{1.1},
               just = {\TRule{\False}{\Diamond}[4]}
               [\pFmla{\True}{\formula{A}}{1.1},
-                  just ={\TRule{\True}{\lnot}[5]}, close]
+                  just ={\TRule{\False}{\lnot}[5]}, close]
             ]
           ]
         ]
@@ -225,7 +225,7 @@ $\Diamond \formula{A} \Entails/ \Box \formula{A}$; ancak
   \begin{oltableau}
     [\pFmla{\True}{\lnot\Box\lnot \formula{A}}{1}, just = \TAss
       [\pFmla{\False}{\Box \formula{A}}{1}, just = \TAss
-        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\True}{\Box}[2]}
+        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\False}{\Box}[2]}
           [\pFmla{\False}{\Box\lnot\formula{A}}{1},
             just ={\TRule{\True}{\lnot}[1]}
             [\pFmla{\False}{\lnot\formula{A}}{1.1},

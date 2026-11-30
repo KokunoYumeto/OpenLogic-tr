@@ -171,21 +171,21 @@ için sağlam ve tam sistemler elde edilir.
       \hline
       Mantık & $R$ bağıntısı \dots{} & Kurallar\\
       \hline
-      $\Log{T} = \Log{KT}$ & yansımalı & $\Box$,
+      $\Log{T} = \Log{KT}$ & yansımalı & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}
       \\ \hline
-      $\Log{D} = \Log{KD}$ & seri & $\Box$,
+      $\Log{D} = \Log{KD}$ & seri & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
       \iftag{prvBox}{%
         \iftag{prvDiamond}{D}{D$\Box$}}{D$\Diamond$}
       \\ \hline
-      $\Log{K4}$ & geçişli & $\Box$,
+      $\Log{K4}$ & geçişli & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
       \iftag{prvBox}{4$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{4$\Diamond$}{}
       \\ \hline
-      $\Log{B} = \Log{KTB}$ & yansımalı, & $\Box$,
+      $\Log{B} = \Log{KTB}$ & yansımalı, & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -194,7 +194,7 @@ için sağlam ve tam sistemler elde edilir.
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{B$\Diamond$}{}
       \\ \hline
-      $\Log{S4} = \Log{KT4}$ & yansımalı, & $\Box$,
+      $\Log{S4} = \Log{KT4}$ & yansımalı, & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -203,7 +203,7 @@ için sağlam ve tam sistemler elde edilir.
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{4$\Diamond$}{}
       \\ \hline
-      $\Log{S5} = \Log{KT5}$ & yansımalı, & $\Box$,
+      $\Log{S5} = \Log{KT5}$ & yansımalı, & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{, }\iftag{prvDiamond}{$\Diamond$}{},
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -267,13 +267,15 @@ için sağlam ve tam sistemler elde edilir.
     \UnaryInf$\fCenter \Box\lnot!A, \lnot\Box\lnot!A$
     \RightLabel{5$\Box$}
     \UnaryInf$ \fCenter \Box\lnot!A, \Box\lnot\Box\lnot!A$
+    \RightLabel{\RightR{\Exchange}}
+    \UnaryInf$ \fCenter \Box\lnot\Box\lnot!A, \Box\lnot!A$
     \RightLabel{\LeftR{\lnot}}
     \UnaryInf$\lnot\Box\lnot!A \fCenter \Box\lnot\Box\lnot!A$
     \RightLabel{\RightR{\lif}}
     \UnaryInf$\fCenter \lnot\Box\lnot!A \lif \Box\lnot\Box\lnot!A$
   \end{prooftree}
 \end{ex}
-}}{% only <> prmitive
+}}{% only <> primitive
 \begin{ex}
   $\Log{S5} \Proves \Ax{5}$, yani $\Diamond!A \lif \Box\Diamond!A$
   olduğunu gösteren bir sekant !!{derivation}{}i verelim.
@@ -293,8 +295,9 @@ için sağlam ve tam sistemler elde edilir.
 \begin{ex}
 \Log{S5} sekant hesabı \Cut{} kuralı olmadan tam değildir; örneğin
 \iftag{prvBox}{$\Diamond\Box !A \lif !A$}{$!A \lif \Box\Diamond !A$}
-$\Log{S5}$'te geçerli olduğu hâlde \Cut{} olmadan bir ispatı yoktur.
-İşte \Cut{} kullanan bir !!a{derivation}:
+$\Log{S5}$'te geçerli olduğu hâlde, $!A$ bir !!{propositional variable}
+olduğunda \Cut{} olmadan bir ispatı yoktur. İşte gelişigüzel $!A$ için
+geçerli olan ve \Cut{} kullanan bir !!a{derivation}:
 \begin{prooftree}
 \iftag{prvBox}{\iftag{prvDiamond}{% both [] and <> primitive
 \Axiom$\Box !A \fCenter \Box!A$
@@ -322,6 +325,8 @@ $\Log{S5}$'te geçerli olduğu hâlde \Cut{} olmadan bir ispatı yoktur.
 \UnaryInf$\Box!A \fCenter !A$
 \RightLabel{\Cut}
 \BinaryInf$ \fCenter \Box\lnot\Box!A, !A$
+\RightLabel{\RightR{\Exchange}}
+\UnaryInf$ \fCenter !A, \Box\lnot\Box!A$
 \RightLabel{\LeftR{\lnot}}
 \UnaryInf$\lnot\Box\lnot\Box!A \fCenter !A$
 \RightLabel{\RightR{\lif}}
@@ -336,11 +341,13 @@ $\Log{S5}$'te geçerli olduğu hâlde \Cut{} olmadan bir ispatı yoktur.
 \UnaryInf$\lnot\Diamond!A , \Diamond!A \fCenter$
 \RightLabel{5$\Diamond$}
 \UnaryInf$\Diamond\lnot\Diamond!A , \Diamond!A\fCenter$
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$\Diamond!A, \Diamond\lnot\Diamond!A\fCenter $
 
 \RightLabel{\Cut}
-\BinaryInf$\Diamond\lnot\Diamond!A, !A\fCenter $
+\BinaryInf$!A, \Diamond\lnot\Diamond!A\fCenter $
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$\Diamond\lnot\Diamond!A, !A\fCenter $
 \RightLabel{\RightR{\lnot}}
 \UnaryInf$!A \fCenter \lnot\Diamond\lnot\Diamond!A$
 \RightLabel{\RightR{\lif}}

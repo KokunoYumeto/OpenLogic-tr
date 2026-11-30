@@ -21,8 +21,8 @@ Bir~$R$ kuralı
 \DisplayProof
 \]
 bir sistemde, $\Proves S$ olduğunda $i = 1$, \dots,~$n$ için
-$\Proves S_i$ de oluyorsa \emph{tersinirdir}. $\Proves[n] S$ olduğunda
-$i = 1$, \dots,~$n$ için $\Proves[n] S_i$ de oluyorsa o sistemde
+$\Proves S_i$ de oluyorsa \emph{tersinirdir}. Her $h$ için, $\Proves[h] S$ olduğunda
+$i = 1$, \dots,~$n$ için $\Proves[h] S_i$ de oluyorsa o sistemde
 \emph{!!{height}-koruyarak tersinir} (ya da \emph{!!{hp}-tersinir}) denir.
 \end{defn}
 
@@ -69,7 +69,8 @@ $\pheight{\pi'} \le \pheight{\pi}$ olan bir !!a{proof}{}ı~$\pi'$ bulunduğunu
 göstermeliyiz. Bunu $n = \pheight{\pi}$ üzerinde tümevarımla yaparız.
 
 $n = 0$ ise $\pi$ yalnız $!A \land !B, \Gamma \Sequent \Delta$
-aksiyomundan oluşur. \Log{G3c}'de aksiyomlar, $!C$ atomik olmak üzere
+aksiyomundan oluşur. $\Gamma$ içinde $\lfalse$ varsa $!A,!B,\Gamma\Sequent\Delta$
+da bir yanlışlık-sol aksiyomudur. Aksi hâlde aksiyom, $!C$ atomik olmak üzere
 $!C, \Gamma \Sequent \Delta, !C$ biçimindedir. Başka bir deyişle $!C$,
 $!A \land !B$ olamaz. $!A \land !B, \Gamma \Sequent \Delta$ aksiyomsa
 atomik bir $!C$, hem $\Gamma$ hem de~$\Delta$ içinde !!a{element} olmalıdır.
@@ -162,7 +163,8 @@ $\lexists[x][!A(x)]$ içinde geçmeyen herhangi bir sabittir.
   !A(a)$ biçimindedir ve onunla biten doğrudan alt-!!{proof}~$\pi_1$ için
   $\pheight{\pi_1} < \pheight{\pi}$ olur. Üstelik özdeğişken koşulu $a$'nın
   $\Gamma$, $\Delta$ ya da $\lforall[x][!A(x)]$ içinde geçmediğini verir.
-  $\pi_1$'in düzenli olduğunu varsayabileceğimizden
+  $\pi_1$'in düzenli olduğunu ve özdeğişkenlerinin $a$ ile $c$'den farklı
+olduğunu varsayabileceğimizden
   \olref[qua]{lem:subst-regular} gereğince $\Subst{\pi_1}{c}{a}$,
   $\Gamma \Sequent \Delta, !A(c)$'nin aynı !!{height} değerine sahip bir
   !!a{proof}{}tır.
@@ -224,9 +226,10 @@ $n = \pheight{\pi}$ üzerinde tümevarımla yaparız.
 
 $n=0$ ise $\pi$ yalnız bir aksiyomdur. Ancak $\Gamma \Sequent \Delta,
 !A, !A$ bir \Log{G3c} aksiyomuysa $\Gamma \Sequent \Delta, !A$ da
-aksiyomdur: ya atomik bir~$!C$ hem $\Gamma$ hem de~$\Delta$ içinde
+aksiyomdur: ya $\Gamma$ içinde $\lfalse$ geçer ya atomik bir~$!C$ hem $\Gamma$ hem de~$\Delta$ içinde
 !!a{element}{}dır ya da $!A$ atomiktir ve $\Gamma$ içinde !!a{element}{}dır.
-Son sekant $!A, !A, \Gamma \Sequent \Delta$ ise aynı akıl yürütme geçer.
+Son sekant $!A, !A, \Gamma \Sequent \Delta$ ise aynı akıl yürütme geçer:
+soldaki iki $\lfalse$ oluşumunu büzmek yine bir yanlışlık-sol aksiyomu bırakır.
 
 $n>0$ ise $\pi$ bir~$R$ kuralıyla biter. Bu son çıkarımda $!A$ başlıca
 değilse \olref{lem:G3c-invert} ispatındaki gibi, tümevarım varsayımını
@@ -328,7 +331,8 @@ zaman $\pi$ şöyle biter:
 \olref{lem:invert-quant} gereğince $\Gamma \fCenter \Delta,
 \lforall[x][!B(x)], !B(a)$ içinde geçmeyen herhangi bir~$c$ için $\Gamma
 \fCenter \Delta, !B(c), !B(a)$'nın !!{height} değeri $\le \pheight{\pi_1}$ olan
-bir !!a{proof}{}ı~$\pi_1'$ vardır. $\pi_1'$in düzenli olduğunu varsayabiliriz;
+bir !!a{proof}{}ı~$\pi_1'$ vardır. $\pi_1'$in düzenli olduğunu ve hiçbir özdeğişkeninin $a$ veya $c$ olmadığını
+varsayabiliriz;
 öyleyse \olref[qua]{lem:subst-regular} gereğince
 $\Subst{\pi_1'}{a}{c}$ de $\Gamma \fCenter \Delta, !B(a), !B(a)$'nın
 !!{height} değeri $\le \pheight{\pi_1}$ olan bir !!a{proof}{}tır. Şimdi tümevarım

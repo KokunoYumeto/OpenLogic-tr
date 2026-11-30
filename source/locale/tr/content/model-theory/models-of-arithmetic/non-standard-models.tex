@@ -26,9 +26,11 @@ $\Struct M$ yapısının \emph{standart sayıları}; böyle olmayanlar ise
 \begin{explain}
 \olref[stm]{prop:standard-domain} gereği $\Lang{L_A}$ için her standart
 !!{structure} yalnızca standart !!{element}s içerir. Dolayısıyla
-standart olmayan !!a{structure} en az bir standart olmayan eleman
-içermelidir. Aslında standart olmayan !!a{element} bulunması,
-!!{structure} ifadesinin standart olmadığını güvence altına alır.
+standart olmayan !!a{element} bulunması, !!{structure} ifadesinin
+standart olmadığını güvence altına alır. Tersine,
+\olref[stm]{prop:thq-standard} gereği $\Th Q$'nun standart olmayan
+bir modeli en az bir standart olmayan eleman içermelidir; bu,
+gelişigüzel !!{structure}s için geçerli değildir.
 \end{explain}
 
 \begin{prop}
@@ -90,7 +92,7 @@ $\Lang{L_A}$ dilini yeni bir !!{constant}~$c$ ile genişletin ve
 \]
 !!{sentence}s kümesini ele alın. $\Gamma$'nın herhangi bir
 $\Struct{M^c}$ modeli, bütün $n\in\Nat$ için
-$x\neq\Value{\num n}{M}$ olan $x=\Assign{c}{M}$ !!a{element}
+$x\neq\Value{\num n}{M^c}$ olan $x=\Assign{c}{M^c}$ !!a{element}
 içerir; dolayısıyla $x$ standart değildir. Ayrıca
 $\Th{TA}\subseteq\Gamma$ olduğundan açıkça
 $\Sat{M^c}{\Th{TA}}$. Yalnız $c$ simgesini unutarak $\Struct{M^c}$
@@ -98,7 +100,7 @@ yapısını $\Lang{L_A}$ için !!a{structure}~$\Struct M$ biçimine
 getirirsek evreni yine standart olmayan $x$ elemanını içerir ve
 $\Sat{M}{\Th{TA}}$ geçerliliğini korur. Sonuncusu, $c$ simgesinin
 $\Th{TA}$ içinde geçmemesiyle güvence altındadır. Dolayısıyla
-$\Gamma$'nın bir modeli olduğunu göstermek yeterlidir.
+$\Gamma$'nın bir modeli olduğunu göstermek yeterlidir: Dili sayılabilir olduğundan L\"owenheim--Skolem teoremi uyarınca !!a{enumerable} modeli de vardır.
 
 $\Gamma$'nın bir modeli bulunduğunu göstermek için tıkızlık teoremini
 kullanırız. $\Gamma$'nın her sonlu alt kümesi sağlanabilirse $\Gamma$

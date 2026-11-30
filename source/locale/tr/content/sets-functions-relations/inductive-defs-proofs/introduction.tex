@@ -48,8 +48,8 @@ $x$ çiftse $x+2$ de çifttir. Çift sayı olma özelliği ardıl fonksiyonu alt
 korunmaz; çünkü $x$ çiftse $x+1$ tektir.
 
 Tümevarım doğal sayılar üzerinde işler; çünkü her doğal sayıya, ardıl
-fonksiyonunu sonlu sayıda uygulayarak $0$'dan ulaşılabilir. Bu, üzerinde
-tümevarım yapabileceğimiz her kümenin ayırt edici özelliğidir.
+fonksiyonunu sonlu sayıda uygulayarak $0$'dan ulaşılabilir. Bu, burada ele alınan
+tümevarım biçimini karakterize eder.
 \end{explain}
 
 \begin{defn}[$\Nat$ üzerinde tümevarım]
@@ -57,9 +57,9 @@ $0$, bir $P$ özelliğini taşıyor ve $P$ ardıl fonksiyonu altında korunuyors
 her doğal sayı $P$ özelliğini taşır.
 \end{defn}
 
-\begin{ex} İlk $n$ doğal sayının toplamı $\frac{n(n+1)}{2}$'dir. \\
+\begin{ex} $n$'ye kadar olan doğal sayıların toplamı $\frac{n(n+1)}{2}$'dir. \\
 
-\textbf{Temel durum.} İlk $0$ doğal sayının toplamı
+\textbf{Temel durum.} $0$'a kadar olan doğal sayıların toplamı
 $0=\frac{0\cdot 1}{2}$'dir.\\
 
 \textbf{Tümevarım adımı.} Özelliğin $k$ için geçerli olduğunu varsayın.
@@ -85,8 +85,9 @@ Dolayısıyla tümevarım adımı geçerlidir ve iddiayı ispatladık.
 \begin{explain}
 !!{formula}s için temel elemanlar atomik !!{formula}s{}dir. Daha karmaşık
 !!{formula}s, daha az karmaşık !!{formula}s{}in işleçlerle birleştirilmesiyle
-elde edilir. Her işleç, iki !!{formula}{}ü söz konusu işleçle birleştiren yeni
-bir !!{formula} döndüren bir fonksiyona karşılık gelir. Örneğin iki
+elde edilir. Her işleç, söz konusu işleci argümanlarına uygulayarak yeni bir
+!!{formula} döndüren bir fonksiyona karşılık gelir (olumsuzlama ve
+sabit bir değişkenli niceleyici için bir, iki yerli bağlaç için iki argüman). Örneğin iki
 !!{formula} olan $!A$ ve $!B$'yi bir tümel evetlemede birleştiren fonksiyon
 $\mathcal E _\land (!A, !B) = !A \land !B$ biçiminde yazılabilir. Bunlara
 \emph{formül-kurma fonksiyonları} diyebiliriz. !!{formula}s kümesi bu

@@ -47,7 +47,7 @@ $\Delta$'ya \emph{artbileşen} denir.
 $!G$, $\Gamma$ içindeki !!{formula}s{}in tümel evetlemesi (boş tümel evetleme
 $\ltrue$ alınır); $!D$ ise $\Delta$ içindeki !!{formula}s{}in ayrışımı (boş
 ayrışım $\lfalse$ alınır) olsun. O zaman $\Gamma \Sequent \Delta$ sekantı,
-(bir $\Struct{M}$ yapısında) ancak ve ancak $!G \lif !D$ doğruysa doğrudur.
+(bir $\Struct{M}$ yapısında sabit bir değişken ataması altında) ancak ve ancak $!G \lif !D$ doğruysa doğrudur.
 Klasik mantıkta bu, $\Gamma$ içindeki !!{formula}s{}den en az birinin yanlış ya
 da $\Delta$ içindeki !!{formula}s{}den en az birinin doğru olmasıyla aynıdır.
 
@@ -84,8 +84,14 @@ $\Log{G3c}$ ise birer sürümünü içerir. Ayrıca $\Log{G1c}$, ``büzülme''
 (\LeftR{\Weakening}, \RightR{\Weakening}) denen ek ``yapısal kurallara''
 sahiptir.
 
-$\Log{G1c}$ ile $\Log{G3c}$ klasik mantık için sağlam ve tamdır. Başka bir
-deyişle bu sistemlerde !!{provable} olan her sekant her !!{structure} içinde
+İspat kuramı hesaplarında $\ltrue$, $\lnot\lfalse$ ifadesini;
+$!A\liff!B$ ise $(!A\lif!B)\land(!B\lif!A)$ ifadesini kısaltır.
+Kuralları uygulamadan veya sözdizimsel ölçüleri ya da altformülleri
+hesaplamadan önce bunları özyinelemeli biçimde açın.
+
+$\Log{G1c}$ ile $\Log{G3c}$, tümce sekantlarıyla sınırlı, özdeşlik içermeyen
+klasik birinci dereceden mantık için sağlam ve tamdır. Başka bir
+deyişle bu sistemlerde !!{provable} olan her böyle sekant her !!{structure} içinde
 doğrudur ve her !!{structure} içinde doğru olan her sekantın !!a{proof}{}ı
 vardır. Dolayısıyla bir sekantın !!a{proof}{}ının bulunup bulunmadığı sorusu,
 mantığın başka yöntemleriyle de (örneğin model kuramıyla) yanıtlanabilir. İki

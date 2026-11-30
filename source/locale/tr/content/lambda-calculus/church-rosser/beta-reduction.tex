@@ -13,11 +13,17 @@
 \begin{lem}\ollabel{lem:one-par}
   $M \bredone M'$ ise $M \bredpar M'$.
 \end{lem}
-\begin{proof} $M \bredone M'$ ise bazı $x,N,Q$ için
-    $M=(\lambd[x][N])Q$ ve $M'=\Subst{N}{Q}{x}$ olur.
-    \olref[pb]{thm:refl} gereği $N\bredpar N$ ve $Q\bredpar Q$ olduğundan,
-    \olref[pb]{defn:bredpar}\olref[pb]{defn:bredpar4} gereği doğrudan
-    $(\lambd[x][N])Q\bredpar\Subst{N}{Q}{x}$ elde edilir.
+\begin{proof}
+Bağdaşır tek adımlı daraltmanın türetimi üzerinde tümevarım yapalım.
+Kökteki redex durumunda bazı $x,N,Q$ için
+$M=(\lambd[x][N])Q$ ve $M'=\Subst{N}{Q}{x}$ olur.
+\olref[pb]{thm:refl} gereği $N\bredpar N$ ve $Q\bredpar Q$ olduğundan,
+\olref[pb]{defn:bredpar}\olref[pb]{defn:bredpar4} doğrudan
+$(\lambd[x][N])Q\bredpar\Subst{N}{Q}{x}$ verir. Soyutlama içindeki bir
+daraltmada tümevarım varsayımını \olref[pb]{defn:bredpar2} ile kaldırırız.
+Bir uygulamanın iki alt teriminden birindeki daraltmada, tümevarım
+varsayımını değişmeyen alt terimdeki \olref[pb]{thm:refl} ile birleştirip
+\olref[pb]{defn:bredpar3} kullanırız.
 \end{proof}
 
 \begin{lem}\ollabel{lem:par-red}

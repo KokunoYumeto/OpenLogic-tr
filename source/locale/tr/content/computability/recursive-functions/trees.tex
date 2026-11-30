@@ -35,12 +35,12 @@ $\tuple{2,\tuple{0,l_2},\tuple{0,l_3},l_1}$ ile kodlanır.
 \begin{proof}
   Önce $\fn{ISubtrees}(t)=\fn{subseq}(t,1,(t)_0)$ fonksiyonunun ilkel
   özyinelemeli olduğuna ve $t$ ağacının dolaysız alt ağaçlarının kodlarını
-  döndürdüğüne dikkat edin. Şimdi kökten $n$ düğüm uzakta bulunan bütün alt
+  döndürdüğüne dikkat edin. Şimdi kökten en fazla $n$ düğüm uzakta bulunan bütün alt
   ağaçların dizisini hesaplayan yardımcı bir $\fn{hSubtreeSeq}(t,n)$
   fonksiyonu tanımlayabiliriz. Kökten $0$ düğüm uzakta bulunan, başka bir
   deyişle $t$'nin kökünde başlayan alt ağaçlar dizisi yalnızca $t$'den
-  oluşur. $t$'nin $(n+1)$. düzeydeki bütün alt ağaçlarının dizisini elde
-  etmek için $n$. düzeydeki alt ağaçların dizisini, bunların bütün dolaysız
+  oluşur. $t$'nin en fazla $(n+1)$. düzeydeki bütün alt ağaçlarının dizisini elde
+  etmek için en fazla $n$. düzeydeki alt ağaçların dizisini, bunların bütün dolaysız
   alt ağaçlarından oluşan diziyle art arda birleştiririz. Bunların tümünün
   listesini elde etmek için şu gözlemi kullanın: $f(x)$ dizi kodları döndüren
   ilkel özyinelemeli bir fonksiyonsa

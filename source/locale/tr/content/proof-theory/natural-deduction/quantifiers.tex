@@ -30,7 +30,7 @@ Bir doğal tümdengelim !!{proof}{}ı~$\delta$, aşağıdaki koşulları sağlı
 \begin{lem}\ollabel{lem:subst-regular} $\delta$ düzenliyse, $!C$ ile
 bitiyorsa, $c$ $\delta$ içinde özdeğişken olarak kullanılmayan bir
 !!a{constant}{}se ve $t$, $\delta$'nın hiçbir özdeğişkenini içermeyen bir
-terimse, $\delta$ içindeki her $c$ geçişinin $t$ ile değiştirilmesiyle ortaya
+kapalı terimse, $\delta$ içindeki her $c$ geçişinin $t$ ile değiştirilmesiyle ortaya
 çıkan $\Subst{\delta}{t}{c}$ düzenli bir !!{proof}{}tır.
 $\Subst{\delta}{t}{c}$'nin son-!!{formula}{}ü $\Subst{!C}{t}{c}$'dir.
 $!A^x$, $\delta$'nın açık bir varsayımıysa $\Subst{!A}{t}{c}^x$ de
@@ -130,18 +130,26 @@ $\Subst{\delta}{t}{c}$'nin açık bir varsayımıdır.
 $\delta$, \Log{N1c} ya da \Log{N1i}'de bir !!a{proof} ise düzenli bir
 !!{proof}~$\delta'$ vardır; bu ispat $\delta$ ile aynı yapıya (özellikle aynı
 !!{height}~değerine) sahiptir ve ondan yalnızca özdeğişkenlerin değiştirilmesi
-bakımından ayrılır.
+ve boşaltılan varsayım etiketlerinin tutarlı biçimde yeniden
+adlandırılması bakımından ayrılır.
 \end{prop}
 
 \begin{proof}
+Önce boşaltılan varsayım etiketlerini tutarlı biçimde yeniden adlandırın;
+hiçbir boşaltma etiketi, kendi çıkarımının boşalttığı varsayımlar dışında
+yeniden kullanılmasın. Bu işlem açık varsayımları ve ispatın yapısını korur;
+sonraki yerel yerine koymaların aynı etikette uyumsuz formüller oluşturmasını
+önler.
+
 Yalnızca bu ispat için, $\delta$'nın bir özdeğişken çıkarımına, özdeğişkeni
 başka bir çıkarımın özdeğişkeni değilse ve $\delta$ içinde o çıkarımın
-doğrudan alt-!!{proof}{}ı dışında hiçbir yerde geçmiyorsa \emph{temiz}, aksi
+\Intro{\lforall} için doğrudan alt-!!{proof}{}ı, \Elim{\lexists} için
+yan öncüle götüren alt-!!{proof} dışında hiçbir yerde geçmiyorsa \emph{temiz}, aksi
 hâlde \emph{kirli} diyelim. $n$, $\delta$'daki kirli özdeğişken çıkarımlarının
 sayısı olsun. $n$ üzerinde tümevarımla $\delta$'nın gerekli düzenli
 $\delta'$ !!{proof}{}ına dönüştürülebileceğini gösteriyoruz. $n=0$ ise
 $\delta$'daki bütün özdeğişken çıkarımları temizdir; dolayısıyla $\delta$
-düzenlidir ve ispatlanacak bir şey yoktur. Aksi hâlde en üstteki özdeğişken
+düzenlidir ve ispatlanacak bir şey yoktur. Aksi hâlde en üstteki kirli özdeğişken
 çıkarımlarından birini, örneğin \Intro{\lforall}'ı seçin. $\delta$'nın bu
 çıkarımla biten alt-!!{proof}{}ı~$\delta_1$ şu biçimdedir:
     \[
@@ -153,8 +161,9 @@ düzenlidir ve ispatlanacak bir şey yoktur. Aksi hâlde en üstteki özdeğişk
     \DisplayProof
     \]
 $c$ bir özdeğişken olduğundan $\lforall[x][!A(x)]$ içinde ya da açık bir
-varsayımda geçmez. $\delta_2$ ispatı düzenlidir; çünkü hiçbir özdeğişken
-çıkarımı içermez. $a$, $\delta$ içinde geçmeyen bir !!a{constant} olsun.
+varsayımda geçmez. $\delta_2$ ispatı düzenlidir; çünkü seçilen çıkarımın
+üstündeki bütün özdeğişken çıkarımları temizdir. Ayrıca $c$, $\delta_2$'nin
+özdeğişkeni değildir; öyle bir üst çıkarım da kirli olurdu. $a$, $\delta$ içinde geçmeyen bir !!a{constant} olsun.
 \olref{lem:subst-regular} gereği $\Subst{\delta_2}{a}{c}$, $!A(a)$'nın
 düzenli bir ispatıdır. Özdeğişken koşulu gereği $\delta_2$'nin hiçbir açık
 varsayımı $c$'yi içermez; dolayısıyla $\Subst{\delta_2}{a}{c}$'nin hiçbir açık
@@ -170,11 +179,11 @@ $\delta$ içindeki $\delta_1$'i şu $\delta_1'$ ispatıyla değiştirirsek
     \]
 kirli bir özdeğişken çıkarımını temiz bir çıkarımla değiştirmiş oluruz ve tek
 fark, $c$ özdeğişkeninin~$a$ ile değiştirilmesidir. Ortaya çıkan ispatta
-$n-1$ kirli özdeğişken çıkarımı vardır; sonuç tümevarım varsayımından çıkar.
+$n$'den az kirli özdeğişken çıkarımı vardır; sonuç tümevarım varsayımından çıkar.
 \end{proof}
 
 \begin{prob}
-\olref{prop:regular} ispatında en üstteki özdeğişken çıkarımının
+\olref{prop:regular} ispatında seçilen en üstteki kirli özdeğişken çıkarımının
 \Elim{\lexists} olduğu durumu betimleyin.
 \end{prob}
 

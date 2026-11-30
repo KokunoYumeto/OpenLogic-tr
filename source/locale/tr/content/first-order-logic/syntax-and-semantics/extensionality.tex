@@ -1,6 +1,6 @@
 % Part: first-order-logic
 % Chapter: syntax-and-semantics
-% Section: substitution
+% Section: extensionality
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -14,7 +14,7 @@
 Bazen ilgililik de denen kaplamsallık, gayriresmî olarak şöyle ifade
 edilebilir: !!{formula}~$!A$ ifadesinin !!a{structure}~$\Struct M$
 içinde !!a{variable} ataması~$s$'ye göre sağlanmasını etkileyen
-tek etmenler, !!{domain} büyüklüğü ile $\Struct M$ ve $s$ tarafından
+tek etmenler, !!{domain} ile $\Struct M$ ve $s$ tarafından
 $!A$ içinde gerçekten geçen dil ögelerine yapılan atamalardır.
 
 Kaplamsallığın doğrudan bir sonucu şudur: İki !!{structure}s~$\Struct
@@ -36,7 +36,7 @@ da uyuşmak zorundadır.
 \end{prop}
 
 \begin{proof}
-  Önce her terim için $\Value{t}{M_1}[s]=\Value{t}{M_2}[s]$
+  Önce sabitleri ve fonksiyon simgeleri $!A$ içinde geçen her terim için $\Value{t}{M_1}[s]=\Value{t}{M_2}[s]$
   eşitliğini $t$ üzerinde tümevarımla ispatlayın. Ardından, tümevarımın
   $!A$'nın atomik olduğu temel durumunda az önce ispatlanan savı
   kullanarak önermeyi $!A$ üzerinde tümevarımla ispatlayın.
@@ -91,7 +91,7 @@ $t$ üzerinde tümevarımla.
 
 \item $t\ident\Atom{f}{t_1,\dots,t_n}$ ise:
 \begin{multline*}
-  \Value{\Subst{t}{t'}{x}}{M}[s]  = \\
+  \Value{\Subst{t}{t'}{x}}{M}[s]  \\
   \begin{aligned}[b]
 & = \Value{\Atom{f}{\Subst{t_1}{t'}{x}, \dots, \Subst{t_n}{t'}{x}}}{M}[s]\\
 & \qquad    \text{$\Subst{t}{t'}{x}$ tanımı gereği}\\

@@ -30,10 +30,9 @@ sağlandığını ise ana bağlaca ya da niceleyiciye ve dolaysız
 !!{subformula}s ifadelerinin sağlanıp sağlanmamasına göre tanımlarız.
 
 Niceleyiciler söz konusu olduğunda durum biraz inceliklidir; çünkü
-niceleyicili bir ifadenin dolaysız !!{subformula} ifadesinde serbest
-!!{formula} bileşeni olarak bir !!{variable} bulunur ve !!{structure}s
-bunların !!{value}s öğelerini, yani !!{variable}s ifadelerinin
-değerlerini belirtmez. Bu güçlüğü aşmak için
+niceleyicili bir !!{formula} ifadesinin dolaysız !!{subformula} ifadesinde
+serbest bir !!{variable} bulunabilir ve !!{structure}s bu değişkenlerin
+!!{value}s değerlerini belirtmez. Bu güçlüğü aşmak için
 \emph{değişken atamaları} da kullanır ve sağlamayı yalnızca
 !!a{structure} bakımından değil, !!a{structure} ile !!a{variable}
 ataması bakımından tanımlarız.
@@ -175,8 +174,8 @@ değişkenleri evrenin !!{element}s öğelerine doğrudan bağlamamızı sağlar
 O halde örneğin
 \iftag{prvEx}{$\lexists[x][!B(x)]$}{$\lforall[x][!B(x)]$} ifadesinin
 ~$\Struct M$ içinde sağlanmasını, \iftag{prvEx}{en az bir
-$m \in \Domain{M}$ için}{her $m \in \Domain{M}$ için
-$\Sat{M}{!B(m)}$} diye açıklamak yerine; bu ifadenin~$\Struct M$ içinde
+$m \in \Domain{M}$ için}{her $m \in \Domain{M}$ için}
+$\Sat{M}{!B(m)}$ diye açıklamak yerine; bu ifadenin~$\Struct M$ içinde
 ~$s$'ye \emph{göre} sağlanmasını, $!B(x)$ ifadesinin
 $\Subst{s}{m}{x}$'e göre \iftag{prvEx}{en az bir}{her}
 $m \in \Domain M$ için sağlanmasıyla açıklarız.
@@ -220,7 +219,7 @@ $\Sat{M}{R(b,f(a,b))}[s]$; fakat $\tuple{1, 3} \notin
 \Assign{R}{M}$ olduğundan $\Sat/{M}{R(x, f(a,b))}[s]$.
 
 Atomik olmayan formül~$!A$'nın sağlanıp sağlanmadığını
-belirlemek için tümevarımlı tanımda ana bağlaca karşılık gelen maddeyi
+belirlemek için tümevarımlı tanımda ana işlece (bağlaç veya niceleyiciye) karşılık gelen maddeyi
 uygularız. Örneğin $R(a, a) \lif (R(b, x) \lor R(x, b))$ ifadesinin
 ana bağlacı~$\lif$ olduğundan
 \begin{align*}
@@ -320,7 +319,7 @@ belirlemeliyiz. Örneğin
 Önce her $m \in \Domain M$ için
 $\Sat{M}{R(x,a) \lif R(a,x)}[\Subst{s}{m}{x}]$
 ($\Sat{M}{R(a,x)}[\Subst{s}{1}{x}]$ ve $m = 2$, $3$ ya da~$4$ için
-$\Sat/{M}{R(a,x)}[\Subst{s}{m}{x}]$). Dolayısıyla
+$\Sat/{M}{R(x,a)}[\Subst{s}{m}{x}]$). Dolayısıyla
 $\Sat{M}{\lnot(R(x,a) \lif R(a,x))}[\Subst{s}{m}{x}]$ olacak hiçbir
 $m \in \Domain M$ yoktur ve bu nedenle
 $\Sat/{M}{\lexists[x][\lnot(R(x,a) \lif R(a,x))]}[s]$. Sonuç olarak
@@ -370,9 +369,10 @@ dolayısıyla
 \Sat/{M}{\lexists[x][(R(a,x) \land \lforall[y][R(x,y)])]}[s].
 \]
 $\Sat{M}{R(a,x)}[\Subst{s}{m}{x}]$ yalnızca $m = 1$ ve $m = 2$ için
-doğrudur. Ancak~$m$'nin bu iki değeri için de, sırası geldiğinde
-$n = 4$ olmak üzere, $\Sat/{M}{R(x,y)}[\Subst{\Subst{s}{m}{x}}{n}{y}]$
-olacak bir $n \in \Domain M$ vardır; dolayısıyla $m = 1$ ve $m = 2$
+doğrudur. Ancak~$m$'nin bu değerlerinin her biri için
+$\Sat/{M}{R(x,y)}[\Subst{\Subst{s}{m}{x}}{n}{y}]$
+olacak bir $n \in \Domain M$ vardır; örneğin $m=1$ ise $n=4$,
+$m=2$ ise $n=1$ alınabilir. Dolayısıyla $m = 1$ ve $m = 2$
 için $\Sat/{M}{\lforall[y][R(x,y)]}[\Subst{s}{m}{x}]$. Sonuç olarak
 $\Sat{M}{R(a,x) \land \lforall[y][R(x,y)]}[\Subst{s}{m}{x}]$ olacak
 hiçbir $m \in \Domain M$ yoktur.

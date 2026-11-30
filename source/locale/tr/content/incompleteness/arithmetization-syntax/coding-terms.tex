@@ -63,7 +63,7 @@ terimin bir kuruluş dizisini kodlar:
 \begin{enumerate}
 \item $\fn{Var}((y)_i)$; ya da
 \item $\fn{Const}((y)_i)$; ya da
-\item her $z_l$, bir $i'<i$ için $(y)_{i'}$'ye eşit olacak biçimde bir $n$
+\item her $z_l$, bir $i'<i$ için $(y)_{i'}$'ye eşit olacak biçimde $n$, $j$
   ve $z=\tuple{z_1,\dots,z_n}$ sayısı vardır ve
 \[
 (y)_i = \Gn{\Obj f^n_j(} \concat \fn{flatten}(z) \concat \Gn{)},
@@ -80,9 +80,10 @@ olan terimin bir kuruluş dizisinin kodudur'' ifadesini bu bağıntının ilkel
 özyinelemeli olduğunu gösterecek biçimde yazabiliriz.
 
 Şimdi yalnızca $y$ üzerinde ilkel özyinelemeli bir sınır bulunduğuna ikna
-olmalıyız. $x$ bir terimin Gödel numarasıysa, en çok $\len{x}$ terimli bir
-kuruluş dizisi vardır; çünkü $s$'nin kuruluş dizisindeki her terim $s$
-içinde bir konumda başlamalıdır ve iki alt terim aynı konumda başlayamaz.
+olmalıyız. $x$ bir terimin Gödel numarasıysa, $s$'nin alt terimlerinden
+oluşan ve her terimin kendi dolaysız alt terimlerinden sonra geldiği bir
+kuruluş dizisi seçin. Bu dizinin en çok $\len{x}$ girdisi vardır; çünkü
+her alt terim geçişi $s$ içinde farklı bir konumda başlar.
 $s$'nin her alt teriminin Gödel numarası elbette $\le x$'tir. Dolayısıyla
 $k=\len{x}$ olmak üzere kodu $\le p_{k-1}^{k(x+1)}$ olan bir kuruluş dizisi
 her zaman vardır.

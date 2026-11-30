@@ -8,14 +8,20 @@ The 80 modules omitted from the previous PDF now appear with their actual
 bodies and navigable OLP identifiers/bookmarks. This is a reader correction,
 not a claim of 80 new translations.
 
-Version: OLP-0722-READER-20260904
-Pages: 1,198
-Bytes: 6,200,006
-SHA-256: 4af08c16e61aa058500cc1e96acb5d700c988718a729d4d6cbbe4aea9664df94
+Version: OLP-0722-SYNC-20261130
+Pages: 1,223
+Bytes: 6,288,161
+SHA-256: 071f47e4a42694a7ad1b2e6b6a2f3c4f1715c43e4dedde6668474900f20b669b
 Bookmarks: 904
-Internal links: 3,172; broken internal links: 0.
+Internal links: 3,213; broken internal links: 0.
 
-The exact PDF passed the checks recorded in evidence/reader722/FINAL_QA.json.
+Update of 30 November 2026: the English changes to commit 2e19d095 and the 154 corrections proposed upstream on
+29 November 2026 are carried into the Turkish text (405 files; GPT-6.0 Astra, ChatGPT Pro mode; integration and
+build: Claude Opus 5.5, effort max). Record: evidence/sync-20261130/. Build: no errors, no undefined references or
+citations; the title page and generated all-722 overlay come from evidence/reader722/generate_all722.py, run on
+the updated sources (04 archive).
+
+The PDF of 2026-09-04 passed the checks recorded in evidence/reader722/FINAL_QA.json.
 All 722 original translated target hashes and source-body round trips were
 verified. PDF text/links and visual rendering were checked. These are local
 checks of the PDF itself; publication has its own verification receipt.

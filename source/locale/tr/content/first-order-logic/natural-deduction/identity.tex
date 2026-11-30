@@ -64,7 +64,8 @@ Aşağıda !!{derive} eylemini gerçekleştirerek şu !!{sentence} ifadesine ula
 \intertext{şu !!{sentence} ifadesinden:}
 & \lexists[x][\lforall[y][(!A(y) \lif \eq[y][x])]].
 \end{align*}
-!!{derivation} üzerinde geriye doğru ilerleriz:
+Gösterilen öncülde veya $!A(x)$ içinde geçmeyen, birbirinden farklı
+$a$, $b$ ve $c$ sabitlerini seçelim. !!{derivation} üzerinde geriye doğru ilerleriz:
 \begin{prooftree}
 \AxiomC{$\lexists[x][\lforall[y][(!A(y) \lif \eq[y][x])]]
 \quad \Discharge{!A(a) \land !A(b)}{1}$}

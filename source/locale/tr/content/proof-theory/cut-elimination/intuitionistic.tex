@@ -1,3 +1,8 @@
+Burada başlıca formülü koruyan \LeftR{\lif}, \Log{G3c}'nin türetilmiş
+bir kuralıdır: ikinci öncülü $!B\lif!C$ ile zayıflatın, olağan
+\LeftR{\lif} kuralını uygulayın ve sonuçtaki iki $!B\lif!C$ kopyasını
+büzülmeyle birleştirin.
+
 $!A \ident (!B \lif !C)$ ise $\pi$ şöyle biter:
 \[
 \AxiomC{}
@@ -50,7 +55,7 @@ varsayımı, $\Gamma, \Pi \fCenter \Delta, \Lambda, !B$ sekantının
 \]
 Bunun hem kesme derecesi hem de kesme !!{height}~değeri, $\pi$'nin kesme derecesi
 ile !!{height}~değerinden küçüktür. Dolayısıyla tümevarım varsayımı,
-$!B, \Gamma, \Pi, \Pi \fCenter \Delta, \Lambda, \Lambda$ sekantının bir
+$!B, \Gamma, \Pi \fCenter \Delta, \Lambda$ sekantının bir
 \Log{G3c}-!!{proof}{}ı~$\pi_2'''$nü verir. Şimdi tümevarım varsayımını
 \Cut{} ile biten şu !!{proof}{}a uygulayın:
 \[
@@ -59,14 +64,13 @@ $!B, \Gamma, \Pi, \Pi \fCenter \Delta, \Lambda, \Lambda$ sekantının bir
 \Deduce$\Gamma, \Pi \fCenter \Delta, \Lambda, !B$
 \AxiomC{}
 \RightLabel{$\pi_2'''$}
-\Deduce$!B, \Gamma, \Pi, \Pi \fCenter \Delta, \Lambda,
-\Lambda$
+\Deduce$!B, \Gamma, \Pi \fCenter \Delta, \Lambda$
 \RightLabel{\Cut}
-\BinaryInf$!B, \Gamma, \Pi \fCenter \Delta, \Lambda$
+\BinaryInf$\Gamma, \Gamma, \Pi, \Pi \fCenter \Delta, \Delta, \Lambda, \Lambda$
 \DisplayProof
 \]
 Bunun kesme derecesi $< \cutr{\pi}$ olduğundan
-$\Gamma,\Gamma,\Pi,\Pi,\Pi \fCenter \Delta,\Lambda,\Lambda,\Lambda$
+$\Gamma,\Gamma,\Pi,\Pi \fCenter \Delta,\Delta,\Lambda,\Lambda$
 sekantının !!a{proof}{}ını elde ederiz. \olref[seq][inv]{prop:G3c-cont-adm}
 uygulanarak $\Gamma,\Pi \fCenter \Delta,\Lambda$ sekantının
 !!{proof}{}ı~$\pi'$ elde edilir.

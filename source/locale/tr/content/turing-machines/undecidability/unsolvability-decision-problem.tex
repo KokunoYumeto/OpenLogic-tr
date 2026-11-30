@@ -21,8 +21,8 @@ $D$ sonunda dursun ve ancak ve ancak $!B$ geçerliyse $1$, aksi durumda $0$
 Karar probleminin çözülebilir, yani bir $D$ Turing makinesinin var olduğunu
 varsayalım. O zaman durma problemini şöyle çözebilirdik. Girdi olarak $M_e$
 Turing makinesinin $e$ numarasıyla $w$ girdisi verildiğinde karşılık gelen
-!!{sentence}~$!T(M_e,w)\lif !E(M_e,w)$'yi hesaplayıp şeritteki en soldaki
-kareyi tararken duran bir $E$ Turing makinesi kurarız. $E\concat D$ makinesi,
+!!{sentence}~$!T(M_e,w)\lif !E(M_e,w)$'yi hesaplayıp çıktısının ilk karesi olan
+$1$. kareyi tararken duran bir $E$ Turing makinesi kurarız. $E\concat D$ makinesi,
 $e$ ile $w$ girdisi verildiğinde önce $!T(M_e,w)\lif !E(M_e,w)$'yi hesaplar,
 sonra karar problemi makinesi $D$'yi bu girdide çalıştırırdı. $D$ ancak ve
 ancak $!T(M_e,w)\lif !E(M_e,w)$ geçerliyse $1$, aksi durumda $0$ çıktısıyla
@@ -43,7 +43,7 @@ olmadığı karar verilemezdir.
 \begin{proof}
   Doyurulabilirliğe bir $S$ Turing makinesince karar verilebildiğini
   varsayalım. O zaman karar problemini şöyle çözebilirdik: Girdi olarak
-  !!a{sentence}~$B$ verildiğinde $!B$'yi bir kare sağa taşıyın. $1$. kareye
+  !!a{sentence}~$!B$ verildiğinde $!B$'yi bir kare sağa taşıyın. $1$. kareye
   dönüp $\lnot$ simgesini yazın.
 
   Şimdi $S$ Turing makinesini çalıştırın. Makine sonunda şeritte ya $1$

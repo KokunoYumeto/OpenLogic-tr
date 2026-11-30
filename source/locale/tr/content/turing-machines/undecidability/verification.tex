@@ -66,8 +66,9 @@ $!C(M,w,n)$ şu !!{sentence} olsun:
 \] 
 Burada $q$, $n$ anında $M$'nin durumu; $m$, $n$ anında $M$'nin taradığı
 kare; $\sigma_i$, $0\le i\le k$ için $n$ anında $i$. karenin içerdiği simge
-ve $k$ de $0$ anında şeridin en sağdaki boş olmayan karesiyle $n$ adım içinde
-şerit kafasının ziyaret ettiği en sağdaki kareden daha büyük olanıdır.
+ve $k$, şu iki sayının büyüğüdür: tam girdi sözcüğü~$w$'nin uzunluğu ve
+şerit kafasının $n$ anına kadar ziyaret ettiği en sağdaki karenin
+(başlangıç konumu~$1$ dâhil) numarası.
 \end{defn}
 
 \begin{lem}\ollabel{lem:halt-config-implies-halt}
@@ -106,13 +107,17 @@ $!T(M,w)\Entails !C(M,w,n)$ olduğunu göstereceğiz.
 
 \begin{lem}
 \ollabel{lem:config}
-Her $n$ için, $M$ $n$ adım sonunda henüz durmamışsa
+Her $n$ için, $M$ $n$. adımdan önce durmamışsa
 $!T(M,w)\Entails !C(M,w,n)$.
 \end{lem}
 
 \begin{proof}
-Tümevarım tabanı: $n=0$ ise $!C(M,w,0)$'ın bağlaçları aynı zamanda
-$!T(M,w)$'nin bağlaçlarıdır; dolayısıyla onun tarafından gerektirilirler.
+Tümevarım tabanı: $n=0$ ve $w$ boş değilse $!C(M,w,0)$'ın bağlaçları
+$!T(M,w)$'nin bağlaçlarıdır. $w$ boşsa $k=1$ olur. Girdi kuyruğu aksiyomu
+ile $\num{0}<\num{1}$, $\Obj S_\TMblank(\num{1},\num{0})$ verir.
+Geçişlilikten $\num{1}<x\lif\num{0}<x$ elde edilir; dolayısıyla aynı
+kuyruk aksiyomu, $\num{1}$'in ötesindeki kuyruk bağlacını da verir.
+Böylece her iki durumda da $!T(M,w)$ bütün bağlaçları gerektirir.
 
 Tümevarım varsayımı: $M$, $n$. adımdan önce durmamışsa
 $!T(M,w)\Entails !C(M,w,n)$. $!C(M,w,n)$ bir durma konfigürasyonunu
@@ -240,7 +245,8 @@ Her $n$ için $!T(M,w)\Entails !C(M,w,n)$ olduğunu gösterdik.
 \end{prob}
 
 \begin{prob}
-$\Obj S_{\sigma_i}(\num{i},\num{n})$ ile $!A(m,n)$'den
+$\Obj S_{\sigma_i}(\num{i},\num{n})$ ile $!A(\num{m},\num{n})$'den ve
+$!T(M,w)$ içindeki $<$ için ardılın büyümesi ve geçişlilik aksiyomlarından
 $\Obj S_{\sigma_i}(\num{i},\num{n}')$ için !!a{derivation} verin
 ($i\neq m$, yani $i<m$ ya da $m<i$ olduğunu varsayın).
 \end{prob}
@@ -251,7 +257,7 @@ $\lforall[x][x<x']$ ve
 $\lforall[x][\lforall[y][\lforall[z][ ((x < y \land y < z) \lif x <
       z)]]]$ tümcelerinden
 $\lforall[x][(\num{k}'<x\lif\Obj S_\TMblank(x,\num{n}'))]$ için
-!!a{derivation} verin.)
+!!a{derivation} verin.
 \end{prob}
 
 

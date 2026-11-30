@@ -30,6 +30,12 @@ koşulu $!A$ ile biten ve $\Gamma$'dan başlayan !!a{derivation} bulunmasıdır.
 Bunu $\Gamma \Proves !A$ ile gösteririz.
 \end{defn}
 
+\iftag{FOL}{Keyfî bir öncül kümesi için $\Gamma \Proves !A$, sonlu bir
+$\Gamma_0 \subseteq \Gamma$ altkümesinden böyle bir !!{derivation} bulunması
+demektir. Yeni sabitler dilin sonlu bir genişlemesinden seçilebilir;
+niceleyici kurallarındaki yenilik koşulları bu seçilmiş sonlu öncül kümesine
+ilişkindir.}{}
+
 \begin{defn}[Teoremler]
 Bir !!^a{formula}~$!A$, boş kümeden $!A$ için bir !!a{derivation} varsa
 \emph{teorem}dir. $!A$ teoremse $\Proves !A$, değilse $\Proves/ !A$ yazarız.
@@ -56,8 +62,11 @@ $\Gamma \subseteq \Delta$ ve $\Gamma \Proves !A$ ise $\Delta \Proves !A$.
 \end{prop}
 
 \begin{proof}
-$\Gamma$'dan $!A$ için her !!{derivation}, $\Delta$'dan $!A$ için de bir
-!!a{derivation} oluşturur.
+\iftag{FOL}{$\Gamma\Proves !A$ için tanıklık eden sonlu
+$\Gamma_0\subseteq\Gamma$, aynı zamanda $\Delta$'nın sonlu bir altkümesidir.
+Bu nedenle $\Gamma_0$'dan aynı !!{derivation}, $\Delta\Proves !A$ için de tanıktır.}
+{$\Gamma$'dan $!A$ için her !!{derivation}, $\Delta$'dan $!A$ için de bir
+!!a{derivation} oluşturur.}
 \end{proof}
 
 \begin{prop}[Geçişlilik]
@@ -75,6 +84,13 @@ $\Gamma \cup \Delta \Proves !B$.
   vardır; başka deyişle şu !!a{derivation} söz konusudur:
   $!A_1$, \dots, $!A_k = !A$. Burada her $!A_i$ aksiyom, $\Gamma$ içinde
   yer alan bir !!a{element} veya bir çıkarım kuralınca doğru bir adımdır.
+  \iftag{FOL}{Önce iki !!{derivation} için sonlu öncül destekleri seçin.
+  Bunları birleştirmeden önce her niceleyici kuralının özdeğişken sabitini
+  desteklerin birleşimi için yeni olacak biçime getirin: o kuralın öncülüne
+  götüren alt-türetimi kopyalayıp özdeğişken sabitini kopyanın her yerinde
+  yeni bir sabitle değiştirin. Kuralın sonucu ve ilk öncüller bu sabiti
+  içermediğinden değişmez. Sonlu sayıda kural uygulaması için bunu yinelemek,
+  her iki !!{derivation} işlemini birleşik destek üzerinde geçerli kılar.}{}
   Şu diziyi düşünelim:
   \[
   !A_1, \dots, !A_k = !A, !B_1, \dots, !B_l = !B.
@@ -128,7 +144,7 @@ Alıştırma.
       mantıksal aksiyom, $\Gamma$ içinde yer alan bir !!a{element} ya da
       önceki !!{formula}s üzerine uygulanan izinli bir çıkarım kuralının
       sonucudur.
-      $\Gamma_0$, bu $!A_i$'ler arasından $\Gamma$'da bulunanların kümesi
+      $\Gamma_0$, öncül adımları olarak kullanılan !!{formula}s kümesi
       olsun. Aynı !!{derivation}, $\Gamma_0$ bakımından da geçerlidir; yani
       yine !!a{derivation} olur;
       dolayısıyla $\Gamma_0 \Proves !A$.

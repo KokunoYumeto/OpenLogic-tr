@@ -183,7 +183,7 @@ olan olası çıkarımları ele alırız.
   $\lforall[x][!A(x)]$ !!a{sentence} olduğundan bunun anlamı, her değişken
   ataması~$s$ için $\Sat{M}{!A(x)}[s]$ olduğunu göstermemiz gerektiğidir
   (\olref[syn][ass]{prop:sat-quant}). $\Gamma$ tümüyle tümcelerden oluştuğu
-  için, \olref[syn][sat]{defn:satisfaction} uyarınca her $!B \in \Gamma$
+  için, \olref[syn][ass]{defn:sat} ve \olref[syn][ass]{defn:satisfaction} uyarınca her $!B \in \Gamma$
   için $\Sat{M}{!B}[s]$ olur. $\Struct{M'}$, $\Assign{a}{M'} = s(x)$ olması
   dışında $\Struct{M}$ gibi olsun. $a$, $\Gamma$ içinde geçmediğinden
   \olref[syn][ext]{cor:extensionality-sent} uyarınca $\Sat{M'}{\Gamma}$ olur.
@@ -204,7 +204,7 @@ olan olası çıkarımları ele alırız.
 \end{enumerate}
 
 Şimdi birden çok öncülü olan olası çıkarımları ele alalım:
-\Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif} ve
+\Elim{\lor}, \Intro{\land}, \Elim{\lnot}, \iftag{FOL}{\Elim{\lif} ve
   \Elim{\lexists}}{\Elim{\lif}}.
 \begin{enumerate}
 

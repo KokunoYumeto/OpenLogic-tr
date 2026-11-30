@@ -11,16 +11,19 @@
 \olsection{$\beta\eta$-indirgeme}
 
 Church--Rosser özelliği $\beta\eta$-indirgeme ($\bered$) için geçerlidir.
+$M\beredone N$, $M\bredone N$ veya $M\eredone N$ olduğunda yazılsın;
+böylece $\beredone$, iki bağdaşır tek adımlı daraltma bağıntısının birleşimidir.
 
 \begin{lem}\ollabel{lem:one-par}
   $M \beredone M'$ ise $M \beredpar M'$.
 \end{lem}
 
 \begin{proof}
-  $M \beredone M'$ !!{derivation} üzerinde tümevarımla. Eğer
-  $M \eredone M'$, yani bu adım $\eta$-dönüşümüyle
-  (\olref[syn][eta]{defn:beredone}) elde edilmişse
-  \olref[pbe]{thm:refl} kullanılır. Diğer durumlar
+  Bağdaşır tek adımlı daraltmanın türetimi üzerinde tümevarım yapalım.
+  Kökteki bir $\eta$-daraltmasında $M=\lambd[x][Nx]$, $M'=N$ ve
+  $x\notin\FV{N}$ olur. \olref[pbe]{thm:refl} gereği $N\beredpar N$
+  kullanıp ardından \olref[pbe]{defn:beredpar5} uygularız.
+  Kökteki $\beta$ durumu ile soyutlama ve uygulama bağlamları
   \olref[b]{lem:one-par} içindeki gibidir.
 \end{proof}
 

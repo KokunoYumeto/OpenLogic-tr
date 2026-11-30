@@ -1,6 +1,6 @@
 % Part: proof-theory
 % Chapter: sequent-calculus
-% Section: rules-G1c
+% Section: rules-G1i
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -108,9 +108,10 @@ $!A \Sequent !A$ & $\lfalse \Sequent \quad$
 $\RightR{\forall}$ ve $\LeftR{\exists}$ kurallarında !!{constant}~$a$,
 sonuç sekantında bulunmamalıdır. $\Gamma$, !!{formula}s{}den oluşan bir
 çoklukümedir; $\Delta$ boş olabilir ya da tek bir !!{formula} içerebilir.
-$\RightR{\Contraction}$ kuralı yoktur. \Log{G1m}, \Log{G1i}'den
-~\RightR{\Weakening} kuralıyla $\lfalse,\Gamma\Sequent\Delta$
-aksiyomlarının çıkarılmasıyla elde edilir.}
+$\RightR{\Contraction}$ kuralı yoktur. \Log{G1m}'de artbileşenler boş değildir ve $\lnot !A$, $!A\lif\lfalse$
+ifadesinin kısaltmasıdır. İlkel değilleme kuralları çıkarılır; ayrıca
+\RightR{\Weakening} ve $\lfalse\Sequent\quad$ aksiyomu dışındaki
+\Log{G1i} kuralları kullanılır.}
 \ollabel{tab:G1i}
 \end{table}
 

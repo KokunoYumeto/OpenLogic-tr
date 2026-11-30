@@ -21,8 +21,8 @@ gerektirir. Genel olarak özdeğişken koşuluna bağlı kuralları önce ele al
 ileriye bakıp başlangıç sekantının nasıl görüneceğini kestirmeye çalışmak da
 iyi bir fikirdir. Bizim örneğimizde başlangıç sekantı $!A(a) \Sequent !A(a)$
 gibi bir şey olmalıdır. Bu, niceleyici kurallarını ``tersine'' uygularken hem
-$\lforall$ hem de $\lexists$ kuralı için aynı terimi---$a$ diyeceğimiz
-terimi---seçmemiz gerektiği anlamına gelir. Her kural için farklı bir terim
+$\lforall$ hem de $\lexists$ kuralı için aynı terimi---$!A(x)$ içinde geçmeyecek biçimde seçilmiş bir $a$
+sabitini---seçmemiz gerektiği anlamına gelir. Her kural için farklı bir terim
 seçseydik $!A(a) \Sequent !A(b)$ gibi, elbette türetilemeyen bir sekant elde
 ederdik.
 
@@ -101,7 +101,7 @@ Aşağıdaki sekantlar için !!{derivation}s verin:
 \item $(\lforall[x][!A(x)] \lif !B) \Sequent \lexists[y][(!A(y) \lif !B)]$.
 \item $\Sequent \lexists[x][(!A(x) \lif \lforall[y][!A(y)])]$.
 \end{enumerate}
-(Bunların tümü $\RightR{\Contraction}$ kuralını gerektirir.)
+($\RightR{\Contraction}$ kuralı bunlar için yararlıdır.)
 \end{prob}
 
 \end{document}

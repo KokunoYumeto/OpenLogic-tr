@@ -13,10 +13,11 @@
 Lambda kalkülüsü basit bir hesaplama modelidir. Değişkenlerden kurulan
 terimler üzerinde işler. $N$ ile $M$ terimse $(NM)$ de bir terimdir
 (``$N$'nin~$M$'ye uygulanması''). $N$ bir terimse $\lambd[x][N]$ de bir
-terimdir. $N$,~$x$ değişkenini içeriyorsa $\lambd[x][N]$ içindeki karşılık
-gelen $x$ geçişleri $\lambd[x]$ işleci tarafından bağlanır ve artık serbest
+terimdir. $N$,~$x$ değişkeninin serbest geçişlerini içeriyorsa bu geçişler
+$\lambd[x][N]$ içinde dıştaki $\lambd[x]$ işleci tarafından bağlanır ve artık serbest
 değildir. $(\lambd[x][N]M)$ biçimindeki bir terimin $\Subst{N}{M}{x}$'e,
-yani $N$ içindeki her serbest $x$ geçişinin $M$ ile değiştirilmesi sonucuna
+yani gerektiğinde önce $N$'nin bağlı değişkenleri yeniden adlandırılarak,
+her serbest $x$ geçişinin yakalamadan kaçınacak biçimde $M$ ile değiştirilmesi sonucuna
 $\beta$-büzüldüğü söylenir. $N'$; $N$'nin bir alt teriminin
 $\beta$-büzülmesiyle elde ediliyorsa $N$ terimi~$N'$'ye $\beta$-dönüşür ve
 $N \redone N'$ yazarız. Lambda kalkülüsündeki bir hesaplama $N \redone
@@ -52,7 +53,8 @@ $(M_1M_2)$'nin tipi~$B$'dir.
 
 Bu tipleme kuralları artık doğal tümdengelimdeki !!{derivation}s{}e açıkça
 karşılık gelir: tipler !!{formula}s ile, !!{derivation}s ise lambda
-terimleriyle temsil edilir. Örneğin $!A \lif !B$'nin bir !!a{derivation}{}i,
+terimleriyle temsil edilir. Örneğin $!A \lif !B$'nin \Intro{\lif} ile biten ve açık varsayımı
+kalmayan bir !!a{derivation}{}i,
 fonksiyon tipi $!A \lif !B$ olan $\lambd[\typeof{x}{!A}][N]$ terimine
 karşılık gelir. Doğal tümdengelimin çıkarım kuralları tipli lambda
 kalkülüsündeki tipleme kurallarına karşılık gelir; örneğin:

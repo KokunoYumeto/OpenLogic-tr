@@ -120,7 +120,8 @@ $(!A \lif !B) \land (!B \lif !A)$'nın kısaltmasıdır. Şu kuralların
 \BinaryInf$\Gamma \fCenter \Delta, !A \liff !B$
 \DisplayProof
 \end{enumerate}
-(a)~\Log{G1c} ve (b)~\Log{G3c}'de türetilebilir olduğunu gösterin.
+\Log{G1c}'de türetilebilir olduğunu gösterin. \Log{G3c}'de sağ kuralın
+türetilebilir, her iki kuralın da kabul edilebilir olduğunu gösterin.
 \end{prob}
 
 
@@ -134,7 +135,8 @@ $(!A \lif !B) \land (!B \lif !A)$'nın kısaltmasıdır. Şu kuralların
 \]
 \Log{G3c}'de kabul edilebilirdir. İspatın düşüncesi basittir: \Log{G3c}'de
 $\Gamma \Sequent \Delta$ öncülünün bir !!a{proof}{}ı~$\pi$ bulunduğunu
-varsayın. $\pi$ içindeki her sekantın artbileşenine !!{formula}~$!A$'yı
+varsayın. Önce $\pi$ içindeki özdeğişkenleri, yüksekliği değiştirmeden,
+hiçbiri $!A$ içinde geçmeyecek biçimde yeniden adlandırın. $\pi$ içindeki her sekantın artbileşenine !!{formula}~$!A$'yı
 ekleyin. Aksiyomlar aksiyom olarak, doğru çıkarımlar da doğru çıkarım olarak
 kalır. Yeni !!{proof}{}ın son sekantı $\Gamma \Sequent \Delta, !A$'dır.
 
@@ -203,7 +205,7 @@ $\pheight{\pi} = \pheight{\pi_1}$ olur; ancak bu gerekli değildir.
   bir \Log{G3c}-!!{proof}{}ı~$\pi'$ bulunduğunu göstermeliyiz. Bunu $n$
   üzerinde tümevarımla ispatlıyoruz. $n=0$ ise $\pi$ yalnız $\Gamma
   \Sequent \Delta$ aksiyomudur (yani atomik bir $!C$, hem $\Gamma$ hem de
-  $\Delta$ içinde geçer); $\Gamma \Sequent \Delta, !A$ da aksiyomdur.
+  $\Delta$ içinde geçer ya da $\lfalse$, $\Gamma$ içinde geçer); $\Gamma \Sequent \Delta, !A$ da aksiyomdur.
   $n = \pheight{\pi} >0$ ise !!{proof}~$\pi$'nin bir son çıkarımı vardır.
   Kullanılan kurala göre durumları ayırırız. Yalnız bir örnek verelim: son
   çıkarımın $\RightR{\land}$ olduğunu varsayın. O zaman $\Delta = \Delta',

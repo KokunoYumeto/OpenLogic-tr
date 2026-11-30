@@ -68,18 +68,20 @@ $\cardfont{a}=\aleph_\gamma$ olur.
 \end{prop}
 
 \begin{proof}
-Kardinal sayılar üzerinde sonlu ötesi tümevarımla. Tümevarım için
-$\cardfont{b}<\cardfont{a}$ ise
+Sonsuz kardinal sayılar üzerinde sonlu ötesi tümevarımla. Tümevarım için
+$\omega\leq\cardfont{b}<\cardfont{a}$ ise
 $\cardfont{b}=\aleph_{\gamma_\cardfont{b}}$ olduğunu varsayın.
+$\cardfont{a}=\omega$ ise $\cardfont{a}=\aleph_0$ olur.
 Bir $\cardfont{b}$ için
-$\cardfont{a}=\cardsucc{\cardfont{b}}$ ise
+$\cardfont{a}=\cardsucc{\cardfont{b}}$ ise $\cardfont{b}$ sonsuzdur ve
 $\cardfont{a}=\cardsucc{(\aleph_{\gamma_\cardfont{b}})}=
-\aleph_{\gamma_\cardfont{b}+1}$ olur. $\cardfont{a}$ hiçbir kardinal
-sayının ardılı değilse, kardinal sayılar sıra sayıları olduğundan
-$\cardfont{a}=\bigcup_{\cardfont{b}<\cardfont{a}}\cardfont{b}=
-\bigcup_{\cardfont{b}<\cardfont{a}}{\aleph_{\gamma_\cardfont{b}}}$;
+\aleph_{\gamma_\cardfont{b}+1}$ olur. Aksi durumda $\omega<\cardfont{a}$
+ve $\cardfont{a}$ hiçbir kardinal sayının ardılı değildir; kardinal sayılar
+sıra sayıları olduğundan
+$\cardfont{a}=\bigcup_{\omega\leq\cardfont{b}<\cardfont{a}}\cardfont{b}=
+\bigcup_{\omega\leq\cardfont{b}<\cardfont{a}}{\aleph_{\gamma_\cardfont{b}}}$;
 dolayısıyla
-$\gamma=\bigcup_{\cardfont{b}<\cardfont{a}}\gamma_\cardfont{b}$ olmak
+$\gamma=\bigcup_{\omega\leq\cardfont{b}<\cardfont{a}}\gamma_\cardfont{b}$ olmak
 üzere $\cardfont{a}=\aleph_\gamma$ olur.
 \end{proof}
 
@@ -94,7 +96,7 @@ Her $\alpha$ için $\aleph_\alpha=\beth_\alpha$.
 \end{defish}
 
 Üstelik GCH geçerli olsaydı kardinal üs alma işleminde önemli
-sadeleştirmeler yapabilirdik. Özellikle $\cardfont{b}<\cardfont{a}$
+sadeleştirmeler yapabilirdik. Özellikle $\cardfont{a}$ sonsuz ve $0<\cardfont{b}<\cardfont{a}$
 olduğunda $\cardexpo{\cardfont{a}}{\cardfont{b}}$ değerinin
 $\cardfont{a}\leq\cardexpo{\cardfont{a}}{\cardfont{b}}\leq
 \cardsucc{\cardfont{a}}$ arasında sıkıştığını gösterebilirdik. Daha sonra

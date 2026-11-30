@@ -28,7 +28,7 @@ alın. Her $\beta\in\cardfont{b}$ için
 $f_\cardfont{b}(\beta)=f(\beta,0)$ ve her
 $\gamma\in\cardfont{c}$ için $f_\cardfont{c}(\gamma)=f(\gamma,1)$
 tanımlayarak bunu ``ikiye ayırın''. $f\mapsto
-(f_\cardfont{b}\times f_\cardfont{c})$ eşlemesi
+\tuple{f_\cardfont{b},f_\cardfont{c}}$ eşlemesi
 $\funfromto{\cardfont{b} \disjointsum \cardfont{c}}{\cardfont{a}} \to
 (\funfromto{\cardfont{b}}{\cardfont{a}} \times
 \funfromto{\cardfont{c}}{\cardfont{a}})$ bir !!a{bijection} olur.
@@ -41,7 +41,7 @@ $\tuple{\beta,\gamma}\in\cardfont{b}\times\cardfont{c}$ için
 $f^*(\beta,\gamma)=(f(\gamma))(\beta)$ tanımlayın. $f\mapsto f^*$
 eşlemesi
 $\funfromto{\cardfont{c}}{(\funfromto{\cardfont{b}}{\cardfont{a}})}
-\to \funfromto{\cardfont{b} \cardtimes \cardfont{c}}{\cardfont{a}}$
+\to \funfromto{\cardfont{b} \times \cardfont{c}}{\cardfont{a}}$
 bir !!a{bijection} olur.
 \end{proof}
 
@@ -68,7 +68,7 @@ $\cardexpo{\cardfont{a}}{\cardfont{b}} =
 \end{align*}
 \end{proof}
 
-\olref[card-arithmetic][opps]{lem:SizePowerset2Exp} gereği
+\olref[card-arithmetic][opps]{cantorcor} gereği
 $\cardfont{b}<\cardexpo{2}{\cardfont{b}}$ olduğundan bunu daha fazla
 sadeleştirebilmeyi gerçekten beklememeliyiz. Ancak bu,
 $\cardfont{b}<\cardfont{a}$ olduğunda

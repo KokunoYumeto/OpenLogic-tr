@@ -38,8 +38,8 @@ tanımlanır:
   \]
   olur.
 \item $\pi$, bir ya da iki öncüllü bir çıkarımla bitiyorsa, sonucu
-  $\Gamma \Sequent \Delta$ ise ve $\pi_1$ ile $\pi_2$ son çıkarımın
-  öncülleriyle biten dolaysız alt ispatlar ise $\Gn{\pi}$ sırasıyla
+  $\Gamma \Sequent \Delta$ ise ve $\pi_1$ (iki öncüllü durumda ayrıca $\pi_2$)
+  son çıkarımın ilgili öncülleriyle biten dolaysız alt ispatlar ise $\Gn{\pi}$ sırasıyla
   \begin{align*}
     & \tuple{1, \Gn{\pi_1}, \Gn{\Gamma \Sequent \Delta}, k} \text{ ya da}\\
     & \tuple{2, \Gn{\pi_1}, \Gn{\pi_2}, \Gn{\Gamma \Sequent \Delta}, k}
@@ -75,14 +75,14 @@ tanımlanır:
     \RightLabel{\RightR{\lif}}
     \UnaryInf$\fCenter (!A \land !B) \lif !A$
   \end{prooftree}
-  Başlangıç sekantının Gödel numarası $p_0 = \tuple{0,
+  Tek düğümlü !!{derivation}{}in Gödel numarası $p_0 = \tuple{0,
     \Gn{!A \Sequent !A}}$ olurdu. $\LeftR{\land}$ sonucuyla biten
   !!{derivation}{}in Gödel numarası $p_1 =
     \tuple{1, p_0, \Gn{!A \land !B \Sequent !A}, 9}$ olurdu
   ($\LeftR{\land}$ bir öncüllü olduğu için $1$, sonucun yani
   $!A \land !B \Sequent !A$'nın Gödel numarası ve $\LeftR{\land}$'ı
   kodlayan sayı olduğu için $9$). Böylece bütün !!{derivation}{}in Gödel
-  numarası $\tuple{1, p_1, \Gn{\Sequent (!A \land !B) \lif !A)}, 14}$,
+  numarası $\tuple{1, p_1, \Gn{\Sequent (!A \land !B) \lif !A}, 14}$,
   yani
   \[
   \tuple{1, \tuple{1, \tuple{0, \Gn{!A \Sequent !A}}, \Gn{!A \land !B \Sequent !A}, 9},
@@ -99,7 +99,7 @@ basittir: Örneğin !!a{derivation}{}in $p$ Gödel numarası verildiğinde
 $\fn{EndSequent}(p) = (p)_{(p)_0+1}$ bize son sekantının Gödel numarasını,
 $\fn{LastRule}(p) = (p)_{(p)_0+2}$ ise son kuralının kodunu verir.
 \[
-  \len{s} = 2 \land \bforall{i<\len{(s)_0} + \len{(s)_1}}{\fn{Sent}(((s)_0 \concat (s)_1)_i)}
+  \fn{Seq}(s)\land\len{s}=2\land\fn{SentSeq}((s)_0)\land\fn{SentSeq}((s)_1)
 \]
 ile tanımlanan $\fn{Sequent}(s)$ özelliği, ancak ve ancak $s$ !!{sentence}s{}den
 oluşan bir sekantın Gödel numarasıysa geçerlidir. Bazı işlemler ise çok daha
@@ -108,6 +108,18 @@ Amaç, ``$\pi$, $\Gamma$'dan $!A$'nın !!a{derivation}{}idir'' bağıntısının
 $\pi$ ile $!A$'nın Gödel numaraları üzerinde ilkel özyinelemeli bir bağıntı
 olduğunu göstermektir.
 \end{explain}
+
+Burada $\fn{SentSeq}(u)$,
+$\fn{Seq}(u)\land\bforall{i<\len{u}}{\fn{Sent}((u)_i)}$ ifadesini kısaltır.
+Ayrıca şu ilkel özyinelemeli $\fn{Node}(p)$ yüklemini kullanacağız:
+\begin{multline*}
+\fn{Seq}(p)\land\fn{Sequent}(\fn{EndSequent}(p))\land{}\\
+[((p)_0=0\land\len{p}=2)\lor
+ ((p)_0=1\land\len{p}=4)\lor{}\\
+ ((p)_0=2\land\len{p}=5)].
+\end{multline*}
+Bu yüklem, öngörülen sıralı çoklu biçimini ve son sekantı sınar;
+çıkarımın ve alt türetimlerinin doğruluğu ayrı ayrı sınanır.
 
 \begin{prop}\ollabel{prop:followsby}
   Gödel numarası $p$ olan $\pi$ !!{derivation}{}indeki son çıkarımın doğru
@@ -119,16 +131,22 @@ olduğunu göstermektir.
   $\Gamma \Sequent \Delta$, ya $\Gamma \Sequent \Delta$ sekantı
   $!A \Sequent !A$ olacak biçimde !!a{sentence}~$!A$ varsa ya da
   $\Gamma \Sequent \Delta$ sekantı $\emptyset \Sequent \eq[t][t]$ olacak
-  biçimde bir $t$ terimi varsa bir başlangıç sekantıdır. Gödel numaralarıyla
+  biçimde bir kapalı $t$ terimi varsa bir başlangıç sekantıdır. Gödel numaralarıyla
   $\fn{InitSeq}(s)$ ancak ve ancak
   \begin{align*}
   \bexists{x < s}{} (\fn{Sent}(x) & \land
   s = \tuple{\tuple{x},\tuple{x}})
   \lor {}\\
-  \bexists{t<s}{} (\fn{Term}(t) & \land
+  \bexists{t<s}{} (\fn{ClTerm}(t) & \land
   s = \tuple{0, \tuple{\Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)}}})
+  \iftag{prvTrue}{\\
+  {}\lor s &= \tuple{0,\tuple{\Gn{\ltrue}}}}{}
+  \iftag{prvFalse}{\\
+  {}\lor s &= \tuple{\tuple{\Gn{\lfalse}},0}}{}.
   \end{align*}
   geçerliyse geçerlidir.
+  \iftag{prvTrue}{Doğruluk başlangıç sekantı da kapsanır.}{}
+  \iftag{prvFalse}{Yanlışlık başlangıç sekantı da kapsanır.}{}
 
   Ayrıca her $R$ çıkarım kuralı için $\fn{FollowsBy}_R(p)$ bağıntısının
   ilkel özyinelemeli olduğunu göstermeliyiz. Burada
@@ -162,6 +180,9 @@ olduğunu göstermektir.
   $\fn{FollowsBy}_{\RightR{\land}}(p)$ ancak ve ancak
 \begin{align*}
 & \bexists{g < p}{\bexists{d < p}{\bexists{a < p}{\bexists{b < p}{\quad}}}} \\
+& \fn{Node}(p)\land\fn{Node}((p)_1)\land\fn{Node}((p)_2)\land{}\\
+& \qquad \fn{SentSeq}(g)\land\fn{SentSeq}(d)\land
+  \fn{Sent}(a)\land\fn{Sent}(b)\land{}\\
 & \qquad \fn{EndSequent}(p) =
   \tuple{g, d \concat
     \tuple{\Gn{(} \concat a \concat \Gn{\land} \concat b \concat \Gn{)}}} \land {} \\
@@ -183,11 +204,14 @@ $\pi$'deki son çıkarımın $\RightR\lexists$ kuralının doğru bir uygulamas�
 olması, ancak ve ancak $\pi$'nin son sekantı
 $\Gamma \Sequent \Delta, \lexists[x][!A]$ ve $\pi_1$'in son sekantı
 $\Gamma \Sequent \Delta, \Subst{!A}{t}{x}$ olacak biçimde $\Gamma$ ile
-$\Delta$ dizileri, !!a{formula}~$!A$, bir $x$ değişkeni ve bir $t$ terimi
+$\Delta$ dizileri, !!a{formula}~$!A$, bir $x$ değişkeni ve bir kapalı $t$ terimi
 varsa geçerlidir. Dolayısıyla Gödel numaralarıyla
 $\fn{FollowsBy}_{\RightR\lexists}(p)$ ancak ve ancak
 \begin{align*}
   & \bexists{g<p}{\bexists{d<p}{\bexists{a<p}{\bexists{x<p}{\bexists{t<p}{\quad}}}}}\\
+  & \fn{Node}(p)\land\fn{Node}((p)_1)\land{}\\
+  & \qquad \fn{SentSeq}(g)\land\fn{SentSeq}(d)\land{}\\
+  & \qquad \fn{Frm}(a)\land\fn{Var}(x)\land\fn{ClTerm}(t)\land{}\\
   & \qquad \fn{EndSequent}(p) =
   \tuple{
     g,
@@ -202,7 +226,7 @@ $\fn{FollowsBy}_{\RightR\lexists}(p)$ ancak ve ancak
 \end{align*}
 geçerliyse geçerlidir. Ardından $\fn{Correct}(p)$'yi şöyle tanımlarız:
 \begin{multline*}
-  \fn{Sequent}(\fn{EndSequent}(p)) \land {}\\
+  \fn{Node}(p) \land {}\\
   [(\fn{LastRule}(p) = 1 \land
   \fn{FollowsBy}_{\LeftR\Weakening}(p)) \lor \dots \lor {}\\
   (\fn{LastRule}(p) = 20 \land \fn{FollowsBy}_{\eq}(p)) \lor {}\\
@@ -230,8 +254,8 @@ olduğu durumu kapsar.
 
 \begin{prop}
   \ollabel{prop:deriv}
-  $p$'nin doğru bir $\pi$ !!{derivation}{}inin Gödel numarası olması durumunda
-  geçerli olan $\fn{Deriv}(p)$ bağıntısı ilkel özyinelemelidir.
+  Ancak ve ancak $p$, doğru bir $\pi$ !!{derivation}{}inin Gödel numarası
+  olduğunda geçerli olan $\fn{Deriv}(p)$ bağıntısı ilkel özyinelemelidir.
 \end{prop}
 
 \begin{proof}

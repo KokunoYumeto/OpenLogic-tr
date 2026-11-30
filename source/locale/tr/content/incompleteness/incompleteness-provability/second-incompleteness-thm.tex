@@ -52,7 +52,10 @@ olsun. (P1)--(P3) !!{derivability} koşullarını kullanarak $\Th{PA}$'nın
 $\OCon[\Th{PA}] \lif !G_\Th{PA}$ formülünü !!{derive} ettiğini göstereceğiz.
 Bu, $\Th{PA}$'nın $\OCon[\Th{PA}]$'yı !!{derive} etmediğini gösterecektir.
 Aşağıda ispatın $\Th{PA}$ içindeki bir taslağı verilmiştir. (Sadelik için
-$\Th{PA}$ alt indislerini kaldırıyoruz.)
+$\Th{PA}$ alt indislerini kaldırıyoruz.) $\Th{PA}$,
+$\eq[0][1]\liff\lfalse$ ifadesini ispatladığından P1 ve P2 koşulları,
+bunların ispatlanabilirlik ifadelerinin karşılık gelen eşdeğerliğini verir.
+Dolayısıyla $\Th{PA}$, $\OCon\liff\lnot\OProv(\gn{\lfalse})$ ifadesini ispatlar.
 \begin{align}
 & !G \liff \lnot \OProv(\gn{!G}) \ollabel{G2-1}\\
 & \qquad\text{$!G$ bir G\"odel tümcesidir}\notag \\
@@ -79,7 +82,8 @@ $\Th{PA}$ alt indislerini kaldırıyoruz.)
 & \OProv(\gn{!G}) \lif \OProv(\gn{\lfalse}) \ollabel{G2-8}\\
   & \qquad \text{\olref{G2-6} ve \olref{G2-7}'den mantık aracılığıyla}\notag\\
 & \OCon \lif \lnot \OProv(\gn{!G}) \ollabel{G2-9}\\
-  & \qquad\text{\olref{G2-8}'in karşıt tersi ve $\OCon \ident \lnot \OProv(\gn{\lfalse})$}\notag \\
+  & \qquad\text{\olref{G2-8}'in karşıt tersi ve ispatlanabilir}\notag \\
+  & \qquad\text{$\OCon \liff \lnot \OProv(\gn{\lfalse})$ eşdeğerliği}\notag \\
 & \OCon \lif !G \notag\\
   & \qquad\text{\olref{G2-1} ve \olref{G2-9}'dan mantık aracılığıyla}\notag
 \end{align}

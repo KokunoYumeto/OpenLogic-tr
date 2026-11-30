@@ -113,8 +113,9 @@ elemanlarının kümesi olarak nitelenebilir.
 
 \begin{proof}
 Böyle bir $[x]$ kümesi her zaman vardır; çünkü $\Domain M$ içindeki
-her !!{element}~$y$ tek bir ardıla~$y^\nssucc$ ve $y\neq\nszero$ ise
-tek bir öncüle~$^\nssucc y$ sahiptir. Ardışık $y,y^\nssucc$
+her standart olmayan !!{element}~$y$ tek bir ardıla~$y^\nssucc$ ve
+tek bir öncüle~$^\nssucc y$ sahiptir; ikisi de yine standart değildir.
+Ardışık $y,y^\nssucc$
 !!{element}s için $y\nsless y^\nssucc$ ve $y^\nssucc$, $\Domain M$
 içinde $y$'den $\nsless$ olan en küçük !!{element} ifadesidir.
 Her zaman $^\nssucc y\nsless y$ ve $y\nsless y^\nssucc$ olduğundan
@@ -166,7 +167,7 @@ durumu da benzerdir.
 \begin{explain}
 Bu, blokların kendilerinin $\nsless$ sıralamasına uygun biçimde
 sıralanabileceği anlamına gelir: $[x]\nsless[y]$ ancak ve ancak
-$x\nsless y$; eşdeğer olarak herhangi $u\in[x]$ ve $v\in[y]$ için
+$[x]\neq[y]$ ve $x\nsless y$; eşdeğer olarak herhangi $u\in[x]$ ve $v\in[y]$ için
 $u\nsless v$. Standart blok $[0]$ açıkça en küçük bloktur. Hiçbir
 standart olmayan blokla kesişmez; iki standart olmayan blok da
 birbiriyle kesişmez. Özellikle ardılları veya öncülleri tekrar tekrar
@@ -204,7 +205,7 @@ $x=(y\nsplus y)^\nssucc$; öyleyse $y\nsless x$ ve $y\notin[x]$.
 \end{proof}
 
 \begin{prop}
-En büyük blok yoktur.
+$\Struct M$ standart değilse en büyük blok yoktur.
 \end{prop}
 
 \begin{proof}
@@ -238,7 +239,8 @@ $x\nsless z$ ve $z\nsless y$; neden $[x]\neq[z]$ ve $[z]\neq[y]$?
 \end{prob}
 
 \begin{explain}
-Sayılabilir standart olmayan bir modelde standart olmayan bloklar
+Her standart olmayan modelde standart olmayan bloklar uç noktaları
+olmayan yoğun bir doğrusal sıralama oluşturur. Sayılabilir standart olmayan bir modelde standart olmayan bloklar
 rasyoneller gibi sıralanır: Uç noktaları olmayan !!a{denumerable}
 yoğun doğrusal sıralama oluştururlar. Böyle herhangi iki
 !!{denumerable} sıralamanın izomorf olduğu gösterilebilir. Buradan,

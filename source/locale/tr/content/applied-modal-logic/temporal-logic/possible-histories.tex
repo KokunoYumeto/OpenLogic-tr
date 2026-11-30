@@ -1,4 +1,4 @@
-% Part: applied-modal-logics
+% Part: applied-modal-logic
 % Chapter: temporal-logic
 % Section: possible-histories
 
@@ -41,13 +41,16 @@ eklemeyi de düşünebiliriz.
   olduğunda $p$'nin $t$'de \emph{doğru} olduğunu söyleriz.
 \end{defn}
 
+Aşağıdaki semantik için $C$ içindeki hiçbir tarihçenin aynı durumu
+birden fazla kez içermediğini varsayalım.
+
 İlgili tek değişiklik, bir $t$ zaman noktasındaki !!a{formula} doğruluğunu
 bir $\mModel M$ modelinde değerlendirirken bunu bir $\sigma$ tarihçesine
 göre yapmamızdır; bu tarihçede $t$ bir durum olarak yer alır. Buna karşılık
-!!{propositional variable}s ya da doğruluk fonksiyonlu bağlaçların hiçbirinin
-semantiğini değiştirmemiz gerekmez. Bunların tümü tam olarak
-\olref[sem]{defn:tmodels}'deki gibidir; çünkü hiçbiri $\sigma$'ya gönderimde
-bulunmaz. Fakat şimdi gelecek işlecimiz $\Ftemp$'i yeniden tanımlıyor ve bu
+!!{propositional variable}s{}in semantiğini değiştirmemiz gerekmez; bu
+semantik $\sigma$'dan bağımsız kalır. \olref[sem]{defn:tmodels}'deki doğruluk
+fonksiyonlu bağlaçların maddeleri aynı doğruluk fonksiyonlarını korur; her
+alt formül aynı $t,\sigma$ çiftinde değerlendirilir. Fakat şimdi gelecek işlecimiz $\Ftemp$'i yeniden tanımlıyor ve bu
 tarihçelere göre $\Diamond$ işlecimizi ekliyoruz.
 
 \begin{defn}\ollabel{defn:phmodels}
@@ -67,7 +70,8 @@ tarihçelere göre $\Diamond$ işlecimizi ekliyoruz.
 
 Diğer zamansal ve modal işleçler benzer biçimde tanımlanabilir. Ancak artık
 zaman kipini ve modaliteyi birleştiren iddiaları temsil edebiliriz. Örneğin
-``$p$ gerçekleşmeyecek ama gerçekleşebilirdi'' iddiasını
+``$p$ bu tarihçede gerçekleşmeyecek ama başka bir olası tarihçede
+gerçekleşebilir'' iddiasını
 $\lnot\Ftemp p\land\Diamond\Ftemp p$ formülüyle simgeleyebiliriz. Bu formül,
 $p$'nin bir ardıl durumda doğru hâle gelmediği bir nokta ve tarihçede,
 $p$'nin doğru hâle geleceği alternatif bir tarihçe bulunduğunda geçerli olur.

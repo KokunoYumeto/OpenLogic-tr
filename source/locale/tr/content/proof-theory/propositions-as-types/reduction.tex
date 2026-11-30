@@ -10,8 +10,8 @@
 
 \olsection{İndirgeme}
 
-Doğal tümdengelim !!{derivation}{}inde, bir !!a{introduction} kuralını izleyen
-bir !!a{elimination} kuralı ``indirgenebilen'' bir dolambaçtır. Örneğin
+Doğal tümdengelim !!{derivation}{}inde, sonucu hemen karşılık gelen
+giderim kuralının büyük öncülü olarak kullanılan bir tanıtım kuralı ``indirgenebilen'' bir dolambaçtır. Örneğin
 \Intro{\land}'ı izleyen \Elim{\land} ``birbirini götürür''; çünkü
 \Elim{\land}'ın sonucu her zaman \Intro{\land}'ın ürettiği ve bağlaçlı
 yapının bileşenlerinden biridir ve \Intro{\land}'ın öncülleri de iki
@@ -45,7 +45,7 @@ benzer bir indirgeme bağıntısı ele alabiliriz. $N_1$,~$\delta_1$'in;
 $N_2$ de~$\delta_2$'nin ispat terimiyse soldaki ispatın ispat teriminin
 (bir adımda) sağdaki ispatın ispat terimine indirgendiğini söyleyebiliriz:
 \[
-  \proj{i}{\pair{N_1}{N_2}} \redone N_i
+  \proj{i}{\pair{N_1}{N_2}} \redone[\beta] N_i
 \]
 Tipli lambda kalkülüsünde bu, çarpım tipi için \emph{beta indirgeme}
 kuralıdır.
@@ -57,8 +57,18 @@ sağındaki terime \emph{indirgenmiş} denir. Yalnız
 $(\lambd[x][N])Q$'nun indirgenen sayıldığı tiplenmemiş lambda kalkülüsünden
 farklı olarak tipli lambda kalkülüsünün sözdizimi $\pair{N}{M}$,
 $\proj{i}{N}$, $\inj[!A]{i}{N}$, $\dcase{N}{x_1}{M_1}{x_2}{M_2}$ ve
-$\abort{!A}{N}$ içeren terimlerle, bunlara karşılık gelen indirgenenleri de
-kapsayacak biçimde genişletilmiştir.
+$\abort{!A}{N}$ içeren terimleri kapsayacak biçimde genişletilmiştir.
+
+$\redone[\beta]$, üç asıl beta büzülmesinin herhangi bir alt terimde
+uygulanmasına izin veren bağıntıyı gösterir: bir soyutlamanın uygulanması,
+bir çiftin izdüşümü ve $\inj[!A]{i}{N}$ biçimindeki bir terimin durumlara göre çözümlenmesi.
+Çelişki kurucusunun kökte beta büzülmesi yoktur.
+
+İndekssiz $\redone$, önermesel \Log{N2i} ispat dönüşümlerinden aktarılan
+daha geniş bağıntıyı gösterir; permütasyonlar ve çelişki dönüşümleri de
+buna dahildir. Böylece her beta adımı bir $\redone$ adımıdır, ama tersi
+geçerli olmayabilir. Bütün yerine koymalar ve dönüşümler yakalamadan
+kaçınır; gerektiğinde bağlı değişkenler yeniden adlandırılır.
 
 Veya bağlacı için de benzer bir indirgeme vardır:
 \begin{gather*}
@@ -89,7 +99,7 @@ Veya bağlacı için de benzer bir indirgeme vardır:
 \end{gather*}
 Bu, ispat terimleri üzerinde şu indirgemeye karşılık gelir:
 \begin{gather*}
-  \dcase{\inj[!A_i]{i}{M}}{x_1}{N_1}{x_2}{N_2} \redone
+  \dcase{\inj[!A_{3-i}]{i}{M}}{x_1}{N_1}{x_2}{N_2} \redone[\beta]
   \Subst{N_i}{M}{x_i}
 \end{gather*}
 burada $M$,~$\delta$'nın; $N_i$ ise~$\delta_i$'nin ispat terimidir. Bu,
@@ -125,7 +135,7 @@ dolambacının kaldırılmasına karşılık gelir:
 İspat terimleri için bu, sıradan beta indirgemesidir:
 \begin{gather*}
   (\lambd[\typeof{x}{!A}][N]M)
-  \redone \Subst{N}{M}{x}
+  \redone[\beta] \Subst{N}{M}{x}
 \end{gather*}
 
 !!{proof}s üzerindeki indirgeme dönüşümlerine ek olarak yer değiştirme
@@ -171,7 +181,8 @@ bir !!{elimination} kuralı gelen (alt-)!!{proof}{}ına uygulanır; örneğin:
   \TrinaryInfC{$!C_i$}
   \DisplayProof
 \end{multline*}
-$\delta$, $\delta_1$ ve $\delta_2$'nin ispat terimleri sırasıyla $M$,
+Veya bağlacını tanıtan bütün ispatın, $\delta_1$ ve $\delta_2$'nin ispat
+terimleri sırasıyla $M$,
 $N_1$ ve $N_2$ ise ispat terimleri, yani lambda terimleri için karşılık
 gelen indirgeme kuralı şöyledir:
 \[
@@ -181,16 +192,18 @@ gelen indirgeme kuralı şöyledir:
 
 Elbette dolambaçları yalnız !!{proof}{}ın sonunda değil, dolambaçla biten
 bir alt-!!{proof}{}a indirgeme dönüşümü uygulayarak !!{proof}{}ın içinde de
-giderebiliriz. Benzer biçimde $\beta$-indirgemesi lambda terimlerinin alt
-terimlerine uygulanır. $N$, $M$'nin bir alt terimi ve $N \redone N'$ ise
+giderebiliriz. Tanımlanan her terim-dönüşüm bağıntısı, alt terimlerin
+indirgenmişleriyle değiştirilmesine kapalıdır. $N$, $M$'nin bir alt terimi ve $N \redone N'$ ise
 $M$ içindeki $N$ alt terimini~$N'$ ile değiştirip $M'$yi elde edebiliriz.
 Bu durumda $M \redone M'$ de yazarız. $M = M_1 \redone M_2 \redone \dots
 \redone M_k = M'$ biçiminde bir dizi varsa ($k=1$, yani $M=M'$ durumu
 dâhil) $M \red M'$ yazarız.
 
-Hiçbir alt-!!{proof}{}ına dönüşüm uygulanamayan bir !!a{proof}{}a
-\emph{normal} denir. Benzer biçimde hiçbir (alt terimine) dönüşüm
-uygulanamayan bir lambda terimine \emph{normal} denir. Normal bir lambda
-terimine \emph{normal biçim} de denir.
+Sıfır veya daha çok beta adımını $\red[\beta]$ ile gösterelim. Hiçbir
+$\redone[\beta]$ adımı uygulanamayan terim \emph{beta-normal}dir. Bir
+ispat veya karşılık gelen terimi, tam ispat dönüşümlerinden hiçbiri
+uygulanamıyorsa \emph{tam olarak normal}dir; terimler için bu, hiçbir
+$\redone$ adımının olmaması demektir. Permütasyonlar veya çelişki
+dönüşümleri varken bu iki kavram farklıdır.
 
 \end{document}

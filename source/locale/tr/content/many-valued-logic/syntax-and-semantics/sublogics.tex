@@ -34,7 +34,8 @@ fonksiyonlarıdır.
     eğer $x,y\in\{\True,\False\}$ ise.
   \end{enumerate}
   O zaman her $p\in\PVar$ için $\pAssign v(p)\in\{\True,\False\}$ olan,
-  $V$'ye giden her $\pAssign v$ değerlemesi ve her $!A$ formülü için
+  $V$'ye giden her $\pAssign v$ değerlemesi ve önerme değişkenlerinden yalnızca
+  bu bağlaçlarla kurulmuş her $!A$ formülü için
   $\pValue v[\Log L](!A)=\pValue v[\LogCL](!A)$.
 \end{prop}
 
@@ -43,7 +44,7 @@ fonksiyonlarıdır.
   \begin{enumerate}
   \item $!A\ident p$ atomikse
   $\pValue v[\Log L](!A)=\pAssign v(p)=\pValue v[\LogCL](!A)$.
-  \item $!A\ident\lnot B$ ise
+  \item $!A\ident\lnot !B$ ise
   \begin{align*}
     \pValue v[\Log L](!A) & = \tf{\lnot}[\Log L](\pValue v[\Log L](!B)) & &\text{\olref[val]{defn:pValue} gereği}\\
     & = \tf{\lnot}[\Log L](\pValue v[\LogCL](!B)) && \text{tümevarım varsayımı gereği}\\

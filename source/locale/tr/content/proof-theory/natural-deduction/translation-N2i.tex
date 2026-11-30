@@ -50,9 +50,10 @@ $\delta$ bir çıkarım kuralıyla bitiyorsa durumları ayırırız:
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
   \]
-  Tümevarım varsayımı $\Gamma' \Sequent !C$'nin bir $\pi_1$ !!a{proof}{}ını
-  verir; buradan $!B$ ile \LeftR{\Weakening}, ardından~\RightR{\lif}
-  uygulayarak $\pi$'yi elde ederiz.
+  Tümevarım varsayımı $\Gamma'\Sequent !C$'nin ya da $!C\ident\lfalse$
+  ise $\Gamma'\Sequent\ $'nin bir $\pi_1$ !!a{proof}{}ını verir.
+  İkinci durumda önce $!C$ ile \RightR{\Weakening} uygulayın.
+  Sonra $!B$ ile \LeftR{\Weakening} ve \RightR{\lif} uygulayarak $\pi$'yi elde edin.
   \item $R$, \Elim{\lif} ise $\delta$ şöyle biter:
   \[
   \AxiomC{}
@@ -67,8 +68,10 @@ $\delta$ bir çıkarım kuralıyla bitiyorsa durumları ayırırız:
   \]
   burada $\Gamma = \Gamma_1 \cup \Gamma_2$'dir. Tümevarım varsayımı
   !!{proof}s $\pi_1$ ile $\pi_2$'yi verir: birincisi $\Gamma_1' \Sequent !B
-  \lif !A$'yı, ikincisi $\Gamma_2' \Sequent !B$'yi ispatlar.
-  !!{proof}~$\pi$'yi şöyle elde ederiz:
+  \lif !A$'yı, ikincisi $\Gamma_2'\Sequent !B$'yi ispatlar; ancak
+  $!B\ident\lfalse$ ise ikincisinin artbileşeni boştur. Bu durumda önce
+  $\pi_2$'ye $!B$ ile \RightR{\Weakening} ekleyin. $!A\not\ident\lfalse$
+  ise !!{proof}~$\pi$'yi şöyle elde ederiz:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -89,10 +92,18 @@ $\delta$ bir çıkarım kuralıyla bitiyorsa durumları ayırırız:
   fakat $(\Gamma_1 \cup \Gamma_2)'$ yalnızca bir kopya içerir. Uygun
   \LeftR{\Contraction} çıkarımları ekleyerek bunu düzeltebiliriz.
 
-  $!A \ident \lfalse$ olması durumunda $\delta_2$'ye uygulanan tümevarım
-  varsayımı $\Gamma_2' \Sequent \ $'nin bir !!a{proof}{}ını verir; buradan uygun
-  \LeftR{\Weakening} çıkarımları ve $!A$ ile bir \RightR{\Weakening} ekleyerek
-  $\pi$ !!{proof}{}ını elde edebiliriz.
+  $!A\ident\lfalse$ ise aynı kuruluşta $!A\Sequent !A$ yerine
+  $\lfalse\Sequent\ $ aksiyomunu kullanın. Böylece \LeftR{\lif} ve
+  ardından gelen \Cut çıkarımlarının artbileşeni gerektiği gibi boş olur.
+  Aynı önbileşen büzülmelerini uygulayın.
+\item Kalan kurallarda ortaya sokmaları karşılık gelen sağ kurallarla,
+  çıkarmaları ise karşılık gelen sol kurallar ve ardından \Cut ile çevirin.
+  Koşullu durumlarında olduğu gibi, yanlışlık sonuçları için boş artbileşen
+  kullanın; gerektiğinde ara yanlışlık formülünü sağda zayıflatmayla geri
+  ekleyin ve boş boşaltma için solda zayıflatma kullanın. \FalseInt{}
+  sağda zayıflatmayla çevrilir. Yinelenen bağlamları ve \Log{G2c}'de
+  \LeftR{\lor} sonucundaki yinelenen ortak artbileşeni gerektiğinde büzün.
+  Etiketler kaldırılınca özgün özdeğişken koşulları korunur.
 \item $R$, \FalseCl{} ise $\delta$ şöyle biter:
   \[
   \AxiomC{}
@@ -115,10 +126,17 @@ $\delta$ bir çıkarım kuralıyla bitiyorsa durumları ayırırız:
   \BinaryInf$\Gamma' \fCenter !A$
   \DisplayProof
   \]
+  $!A\ident\lfalse$ ise gerekli boş artbileşeni elde etmek için
+  $\lfalse\Sequent\ $ aksiyomuyla bir kesme ekleyin. $\FalseCl$ hiçbir
+  varsayımı boşaltmıyorsa öncülünde $x:\lnot !A$ yoktur. Tümevarım
+  varsayımı bu durumda zaten $\Gamma'\Sequent\ $'nin ispatını verir;
+  $!A\ident\lfalse$ ise onu tutun, değilse $!A$ ile \RightR{\Weakening}
+  uygulayın.
 \end{enumerate}
-Yalnızca \FalseCl{} çevirisinin !!a{proof}~$\pi$ ürettiğine ve bu ispatın
-sağında birden çok !!{formula} bulunduğuna dikkat edin. Başka bir deyişle bir~\Log{N2i}
-!!{proof}{}ının çevirisi bir \Log{G2i}-!!{proof}{}ıdır.
+Klasik olmayan bütün durumlar, ortak artbileşenli \LeftR{\lor} kuralı
+kullanılarak doğrudan $\Log{G2i}+\Cut$ içinde yapılabilir. \FalseCl
+kuruluşu, sağında iki formül olan klasik bir sekant kullanır. Dolayısıyla
+bir \Log{N2i} ispatı, $\Log{G2i}+\Cut$ ispatına çevrilir.
 \end{proof}
 
 \end{document}

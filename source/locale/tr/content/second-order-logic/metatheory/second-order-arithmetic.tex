@@ -104,8 +104,9 @@ $!A_\le(x,y)$ formülü bulmalıyız. Şu formülü ele alalım:
 \[
 !B(x, Y) \ident Y(x) \land \lforall[y][(Y(y) \lif Y(y'))]
 \]
-Açıkça, $Y\subseteq\Nat$ için $!B(\num n,Y)$ ancak ve ancak
-$\Setabs{m}{n\le m}\subseteq Y$ ise sağlanır. Dolayısıyla
+Bir $Y\subseteq\Nat$ kümesi $!B(\num n,Y)$ ifadesini sağlıyorsa
+$\Setabs{m}{n\le m}\subseteq Y$ olur. Bu kuyruk kümesinin kendisi de
+$!B(\num n,Y)$ ifadesini sağlar. Dolayısıyla
 $!A_\le(x,y)\ident\lforall[Y][(!B(x,Y)\lif Y(y))]$ alabiliriz.
 
 Toplamanın tanımlanabilir olduğunu görmek için $k+l=m$ olmasının, ancak ve

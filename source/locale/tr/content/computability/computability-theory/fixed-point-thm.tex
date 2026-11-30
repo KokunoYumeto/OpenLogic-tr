@@ -77,8 +77,8 @@ $(1)\Rightarrow(2)$: $f$ verilsin ve
 $g(x,y)\simeq\fn{Un}(f(x),y)$ olarak tanımlansın. (1)'i kullanarak her $y$
 için
 \begin{align*}
-  \cfind{e}(y) & = \fn{Un}(f(e),y)\\
-  & = \cfind{f(e)}(y)
+  \cfind{e}(y) & \simeq \fn{Un}(f(e),y)\\
+  & \simeq \cfind{f(e)}(y)
 \end{align*}
 olacak bir $e$ indisi elde edin.
 
@@ -86,8 +86,8 @@ $(2)\Rightarrow(1)$: $g$ verilsin. $s$-$m$-$n$ teoremini kullanarak her
 $x$ ve $y$ için $\cfind{f(x)}(y)\simeq g(x,y)$ olacak bir $f$ elde edin.
 (2)'yi kullanarak
 \begin{align*}
-  \cfind{e}(y) & = \cfind{f(e)}(y)\\
-  & = g(e,y)
+  \cfind{e}(y) & \simeq \cfind{f(e)}(y)\\
+  & \simeq g(e,y)
 \end{align*}
 olacak bir $e$ indisi elde edin. Bu, ispatı tamamlar.
 \end{proof}
@@ -183,9 +183,9 @@ Sabit nokta teoreminin ispatına yalnızca birkaç adım uzaktayız. Yazdırma
 fonksiyonunun bir $x$ dizgesi ile başka bir sayısal $y$ argümanı alan ve
 $x$ dizgesini $y$ kez yazdıran $\fn{print}(x,y)$ sürümünü düşünelim. O zaman
 \begin{quote}
+\footnotesize
 \begin{verbatim}
-getinput(y);
-print(diag('getinput(y); print(diag(x), y)'), y)
+getinput(y); print(diag('getinput(y); print(diag(x), y)'), y)
 \end{verbatim}
 \end{quote}
 ``programı'', $y$ girdisinde kendisini $y$ kez yazdırır.
@@ -210,7 +210,8 @@ neden çalıştığını anlamanın başka yollarını tartışacağız.
 \begin{digress}
 Aynı düşünce bir ``sabit nokta'' birleşimleyicisi elde etmek için de
 kullanılabilir. Bir lambda terimi $g$ verilsin ve $k$'nin $gk$ ile
-$\beta$-eşdeğer olduğu bir $k$ terimi istensin. Gösterim uzlaşımlarımızla
+$\beta$-eşdeğer olduğu bir $k$ terimi istensin. $x$, $g$ içinde serbest
+  geçmeyecek biçimde seçilsin. Gösterim uzlaşımlarımızla
 \[
   \fn{diag}(x)=xx
 \]

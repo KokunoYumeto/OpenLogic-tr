@@ -144,6 +144,18 @@ sağlanabilir bir~$\Gamma^*$ kümesine genişletilebilir
   $\Gamma^*$'ın tutarlı (hatta !!{complete} ya da doygun) olmasına
   değil, yalnızca $\Struct{M(\Gamma^*)}$ yapısının örtülmüş olmasına
   dayandığına dikkat edin.}{}
+\iftag{FOL}{Özdeşlik geçiyorsa bunun yerine
+\olref[ide]{defn:term-model-factor} içindeki bölüm kuruluşunu kullanın:
+kapalı terimler için $t\approx t'$ ancak ve ancak $\eq[t][t']\in\Gamma^*$.
+$\Gamma^*$'ın tamlığı ve sonlu olarak sağlanabilirliği yansımalılığı,
+simetrikliği, geçişliliği ve fonksiyonlarla yüklemlerle uyumluluğu verir.
+Bunlardan herhangi biri bozulursa ilgili sonlu sayıda özdeşlik ile bunların
+semantik sonucunun değillemesi $\Gamma^*$ içinde bulunur ve sağlanamayan
+sonlu bir altküme oluşturur. Böylece bölüm yorumları iyi tanımlıdır.
+Bölüm kapalı terimlerle örtülüdür; atomik özdeşlik durumu tam olarak
+$\equivrep{t}{\approx}=\equivrep{t'}{\approx}$ ancak ve ancak
+$\eq[t][t']\in\Gamma^*$ olmasıdır. \olref[ide]{lem:truth} içindeki doğruluk
+lemması da aşağıdaki sonlu sağlanabilirlik değişikliklerini kullanır.}{}
 Doğruluk Lemması'nın (\olref[mod]{lem:truth}) ispatı,
 \olref[ccs]{prop:ccs}\iftag{FOL}{ ve
 \olref[hen]{prop:saturated-instances} göndermelerini sırasıyla}{ göndermesini}

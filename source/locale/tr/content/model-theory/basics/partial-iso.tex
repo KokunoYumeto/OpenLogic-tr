@@ -1,5 +1,5 @@
-% Part: first-order-logic
-% Chapter: model-theory
+% Part: model-theory
+% Chapter: basics
 % Section: partial-iso
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -24,8 +24,8 @@
     $p$'nin tanım kümesindeyse
     $\langle a_1,\dots,a_n\rangle\in\Assign P M$ ancak ve ancak
     $\langle p(a_1),\dots,p(a_n)\rangle\in\Assign P N$;
-  \item her $n$ yerli !!{function}~$f$ için $a_1,\dots,a_n$,
-    $p$'nin tanım kümesindeyse
+  \item her $n$ yerli !!{function}~$f$ için $a_1,\dots,a_n$ ve
+    $\Assign f M(a_1,\dots,a_n)$, $p$'nin tanım kümesindeyse
     $p(\Assign f M(a_1,\dots,a_n))=
     \Assign f N(p(a_1),\dots,p(a_n))$.
   \end{enumerate}
@@ -67,7 +67,7 @@ zaman bir kısmi izomorfizmadır.
     $p_n\subseteq p_{n+1}$ olan ve $a_r$'yi tanım kümesinde içeren bir
     $p_{n+1}\in I$ bulun;
   \item $n+1$ çiftse, $n+1=2r$ yazıp geri özelliğiyle
-    $p_n\subseteq p_{n+1}$ olan ve $b_r$'yi görüntü kümesinde içeren bir
+    $p_n\subseteq p_{n+1}$ olan ve $b_{r-1}$'yi görüntü kümesinde içeren bir
     $p_{n+1}\in I$ bulun.
   \end{enumerate}
 Şimdi
@@ -93,8 +93,10 @@ alırsak $p$, $\Struct M$ ile $\Struct N$ arasında bir izomorfizmadır.
 \begin{proof}
   !!{formula}s üzerinde tümevarımla şu gösterilir: $a_1,\dots,a_n$ ile
   $b_1,\dots,b_n$ arasında her $a_i$'yi $b_i$'ye eşleyen bir kısmi
-  izomorfizma~$p$ varsa ve $s_1(x_i)=a_i$, $s_2(x_i)=b_i$
-  ($i=1,\dots,n$) ise $\Sat{M}{!A}[s_1]$ ancak ve ancak
+  izomorfizma~$p\in I$ varsa (burada $I$, \olref{defn:partialisom}'daki gibi
+  bir kümedir) ve $s_1(x_i)=a_i$, $s_2(x_i)=b_i$
+  ($i=1,\dots,n$) ve $!A$'nın bütün serbest değişkenleri
+  $x_1,\dots,x_n$ arasında ise $\Sat{M}{!A}[s_1]$ ancak ve ancak
   $\Sat{N}{!A}[s_2]$. $n=0$ durumu
   $\Struct M\elemequiv\Struct N$ sonucunu verir.
 \end{proof}
@@ -122,14 +124,14 @@ kurularak aşamalara ``ayrılabilir.''
 
 \begin{prop}\ollabel{prop:qr-finite}
   $\Lang L$, sonlu sayıda !!{predicate}s ve !!{constant}s içeren,
-  hiçbir !!{function}s içermeyen sonlu salt bağıntısal !!a{language}
+  hiçbir !!{function}s içermeyen sonlu !!a{language}
   olsun. O zaman her $n\in\Nat$ için $\Lang L$ !!{language} içindeki
   niceleyici derecesi en çok $n$ olan birinci dereceden
   !!{sentence}s, mantıksal eşdeğerlik altında yalnızca sonlu sayıdadır.
 \end{prop}
 
 \begin{proof}
-  $n$ üzerinde tümevarımla.
+  Serbest değişkenleri sabit bir sonlu değişken kümesinde bulunan !!{formula}s için $n$ üzerinde tümevarımla.
 \end{proof}
 
 \begin{defn}
@@ -150,8 +152,9 @@ kurularak aşamalara ``ayrılabilir.''
    \item $I_0(\mathbf a,\mathbf b)$ ancak ve ancak $\mathbf a$ ile
      $\mathbf b$, $\Struct M$ ve $\Struct N$ içinde aynı atomik
      !!{formula}s ifadelerini sağlıyorsa; yani $s_1(x_i)=a_i$,
-     $s_2(x_i)=b_i$ ve bütün !!{variable}s $x_1,\dots,x_n$ arasında
-     bulunan $!A$ atomikse $\Sat{M}{!A}[s_1]$ ancak ve ancak
+     $s_2(x_i)=b_i$ ve bütün !!{variable}s $x_1,\dots,x_k$ arasında
+     bulunan $!A$ atomikse (burada $k$, $\mathbf a$ ile $\mathbf b$'nin
+     uzunluğudur) $\Sat{M}{!A}[s_1]$ ancak ve ancak
      $\Sat{N}{!A}[s_2]$ ise.
    \item $I_{n+1}(\mathbf a,\mathbf b)$ ancak ve ancak her
      $a\in\Domain M$ için $I_n(\mathbf aa,\mathbf bb)$ olacak bir
@@ -168,8 +171,9 @@ kurularak aşamalara ``ayrılabilir.''
 
 \begin{thm}\ollabel{thm:b-n-f}
   $\Lang L$ salt bağıntısal !!a{language} olsun.
-  $I_n(\mathbf a,\mathbf b)$ ise $\QuantRank{!A}\leq n$ olan her
-  $!A$ için $\Sat{M}{!A}[\mathbf a]$ ancak ve ancak
+  $I_n(\mathbf a,\mathbf b)$ ise, $k$ dizilerin uzunluğu olmak üzere,
+  $\QuantRank{!A}\leq n$ olan ve bütün serbest değişkenleri
+  $x_1,\dots,x_k$ arasında bulunan her $!A$ için $\Sat{M}{!A}[\mathbf a]$ ancak ve ancak
   $\Sat{N}{!A}[\mathbf b]$ olur (burada yine $s(x_i)=a_i$ olan herhangi
   bir $s$, $!A$'yı sağlıyorsa $\mathbf a$ da $!A$'yı sağlar). Üstelik
   $\Lang L$ sonluysa bunun tersi de geçerlidir.
@@ -200,8 +204,8 @@ kurularak aşamalara ``ayrılabilir.''
 
   $a\in\Domain M$ verildiğinde $!T^a_n$, $\Struct M$ içinde
   $\mathbf aa$ tarafından sağlanan, derecesi en çok $n$ olan
-  $!B(x,\mathbf y)$ !!{formula}s kümesi olsun. Eşdeğerlik altında
-  $!T^a_n$ sonlu olduğundan, temsilcilerinin sonlu birleşimini tek bir
+  $!B(x,\mathbf y)$ !!{formula}s kümesi olsun. Mantıksal eşdeğerlik altında
+  $!T^a_n$ sonlu olduğundan (\olref{prop:qr-finite}), temsilcilerinin sonlu birleşimini tek bir
   birinci dereceden !!{formula} olarak alabiliriz. O zaman $\mathbf a$,
   niceleyici derecesi en çok $n+1$ olan
   $\lexists[x][!T^a_n(x,\mathbf y)]$ formülünü sağlar. Varsayım gereği

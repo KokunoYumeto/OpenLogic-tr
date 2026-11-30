@@ -56,11 +56,8 @@ herhangi bir varsayımda ($!A(a)$ varsayımları dışında) geçmez. $a$'ya
 \Elim{\lexists} çıkarımının
 \emph{özdeğişkeni} deriz.
 
-Bir özdeğişkenin, \Intro{\lforall} veya \Elim{\lexists} çıkarımında yukarıda
-belirtilen yasaklı sonuç ya da ana öncül formüllerinde geçmemesi; ayrıca
-!!{undischarged} kalan varsayımlarla öncüllere götüren !!{derivation}s içinde
-yer almaması koşuluna
-\emph{özdeğişken koşulu} denir.
+\Intro{\lforall} ve \Elim{\lexists} için yukarıda ayrı ayrı belirtilen
+geçmeme kısıtlamalarına \emph{özdeğişken koşulları} denir.
 
 \begin{explain}
 $!A$ bir !!a{formula} olduğunda ve !!{variable}~$x$ bu formülde serbest
@@ -101,7 +98,7 @@ verilirdi:
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \RightLabel{\Elim{\lexists}}
+  \DischargeRule{\Elim{\lexists}}{1}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
 Oysa $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$.

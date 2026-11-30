@@ -11,9 +11,9 @@
 \olsection{Süzme Örnekleri}
 
 Henüz herhangi bir süzmenin var olduğunu göstermedik. Oysa her
-$\mModel{M}$ modeli için $\Gamma$ üzerinden $\mModel{M}$'nin pek çok
-süzmesi vardır. Bunlardan özellikle ikisini belirleriz: en ince ve en kaba
-süzmeleri. Aynı modelin süzmeleri erişilebilirlik bağıntıları bakımından
+$\mModel{M}$ modeli için $\Gamma$ üzerinden $\mModel{M}$'nin en az bir
+süzmesi vardır. En ince ve en kaba süzme olmak üzere iki uç yapı vereceğiz;
+bunlar çakışabilir. Aynı modelin süzmeleri erişilebilirlik bağıntıları bakımından
   farklılaşır (\olref[fil]{defn:filtration}, $W^*$ ile~$V^*$'nin ne olması
 gerektiğini doğrudan belirler). En ince süzmede bağıntılı dünya sayısı
 olabildiğince az, en kaba süzmede ise olabildiğince çoktur.
@@ -104,7 +104,7 @@ olabildiğince az, en kaba süzmede ise olabildiğince çoktur.
 
 \begin{ex}
   $W = \PosInt$, $Rnm$ ancak ve ancak $m = n + 1$ ve
-  $V(p) = \Setabs{2n}{n \in \Nat}$ olsun. $\mModel{M} = \tuple{W, R, V}$
+  $V(p) = \Setabs{2n}{n \in \PosInt}$ olsun. $\mModel{M} = \tuple{W, R, V}$
   modeli \olref{fig:ex-filtration}'de gösterilmiştir. Dünyalar $1$, $2$,
   vb.'dir; her dünya tam olarak bir başka dünyaya---ardılına---erişebilir
   ve $p$ tam olarak çift sayılarda doğrudur.
@@ -139,8 +139,12 @@ olabildiğince az, en kaba süzmede ise olabildiğince çoktur.
     \ollabel{fig:ex-filtration}
   \end{figure}
 
-  Şimdi $\Gamma$, $\Box p \lif p$'nin alt-!!{formula}s{}inin kümesi, yani
-  $\{p, \Box p, \Box p \lif p\}$ olsun. $p$ tam olarak çift sayılarda,
+  Şimdi tanımlı bağlaçları açtıktan sonra $\Box p \lif p$'nin bütün
+  alt-!!{formula}s{}inin kümesine $\Gamma$ diyelim. $\Box$ ile $\lif$
+  ilkelse bu küme $\{p, \Box p, \Box p \lif p\}$ olur. Diğer
+  sunumlardaki ek alt formüller $p$ ve $\Box p$'nin aynı doğruluk
+  değerlerine bağlıdır; bu yüzden aşağıdaki sınıflar değişmez.
+  $p$ tam olarak çift sayılarda,
   $\Box p$ ise tam olarak tek sayılarda doğrudur; dolayısıyla
   $\Box p \lif p$ tam olarak çift sayılarda doğrudur. Başka bir deyişle,
   her tek sayı $\Box p$'yi doğru, fakat $p$ ile $\Box p \lif p$'yi yanlış
@@ -157,7 +161,9 @@ olabildiğince az, en kaba süzmede ise olabildiğince çoktur.
   $R^*[1][2]$ olmalıdır; $R23$ olduğundan $R^*[2][3]$ olmalıdır ve
   $[3]=[1]$. Buna karşılık $\tuple{[1],[1]}$ ikilisini içeremez: içerseydi
   $R^*[1][1]$, $\mSat{M}{\Box p}[1]$ ve $\mSat/{M}{p}[1]$ birlikte
-  geçerli olur, bu da \olref[fil]{defn:filtration-R2} ile çelişirdi.
+  geçerli olur. \iftag{prvBox}{Bu, \olref[fil]{defn:filtration-R2} ile çelişirdi.}{Bu,
+  \olref[fil]{defn:filtration-R3}'ün $\Diamond\lnot p$'ye uygulanmasına
+  aykırıdır: $\lnot p$, $1$'de doğru, fakat $\Diamond\lnot p$ orada yanlıştır.}
   $R^*[2][2]$'yi ne gerektiren ne de dışlayan bir koşul vardır. Dolayısıyla
   $\mModel{M}$'nin aşağıdaki iki erişilebilirlik bağıntısına karşılık gelen
   iki olası süzmesi vardır:
@@ -175,8 +181,8 @@ olabildiğince az, en kaba süzmede ise olabildiğince çoktur.
   $W = \Setabs{0\sigma}{\sigma \in \Bin^*}$, yani $0$ ile başlayan
   $0$ ve~$1$ dizilerinin kümesi olsun. Ayrıca $R\sigma\sigma'$ ancak ve
   ancak $\sigma' = \sigma 0$ ya da $\sigma' = \sigma 1$ olsun ve
-  $V(p) = \Setabs{\sigma 0}{\sigma \in \Bin^*}$ ile
-  $V(q) = \Setabs{\sigma 1}{\sigma \in \Bin^* \setminus \{1\}}$
+  $V(p) = W \cap \Setabs{\sigma 0}{\sigma \in \Bin^*}$ ile
+  $V(q) = W \cap \Setabs{\sigma 1}{\sigma \in \Bin^* \setminus \{1\}}$
   olarak tanımlansın. Bu durumda $\mModel{M} = \tuple{W, R, V}$ modelini
   düşünün. Modelin bir resmi şöyledir:
   \begin{center}

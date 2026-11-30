@@ -1,5 +1,5 @@
 % Part: lambda-calculus
-% Chapter: introduction
+% Chapter: syntax
 % Section: term-revisited
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -48,14 +48,14 @@ Sınıflar içine yerine koyma gösterimini de yeniden kullanırız:
 \begin{defn} \ollabel{def:sub}
   $M$ içindeki $y$ yerine $R$ koyma, yani $\Subst{M}{R}{y}$, yerine koymayı
   tanımlı kılan herhangi bir $\rep{M}$ ve $\rep{R}$ için
-  $\Subst{\rep{M}}{\rep{R}}{y}$ olarak tanımlanır.
+  $\Subst{\rep{M}}{\rep{R}}{y}$ terimini içeren $\alpha$-denklik sınıfı olarak tanımlanır.
 \end{defn}
 
 \olref[alp]{cor:sub} içinde gösterildiği gibi bu tanım da iyi tanımlıdır.
 
 Bu tanımın akıl yürütmemizi ne kadar sadeleştirdiğine dikkat edin. Örneğin:
 \begin{align}
-  \Subst{\lambd[x][x]}{y}{x} & =\ollabel{eq:1}\\
+  \Subst{\lambd[x][x]}{y}{x} & \ollabel{eq:1}\\
   &= \Subst{\lambd[z][z]}{y}{x} \ollabel{eq:2}\\
   &= \lambd[z][\Subst{z}{y}{x}] \\
   &= \lambd[z][z].

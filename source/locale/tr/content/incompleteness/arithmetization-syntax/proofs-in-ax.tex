@@ -90,7 +90,7 @@ göstermeliyiz.
   tanımlayabiliriz:
   \begin{multline*}
   \fn{IsAx}_{!B \lif (!C \lif !B)}(n) \defiff \bexists{b< n}{
-    \bexists{c < n}{(\fn{Sent}(b) \land \fn{Sent}(c) \land {}}}\\ n =
+    \bexists{c < n}{(\fn{Frm}(b) \land \fn{Frm}(c) \land {}}}\\ n =
   \Gn{(} \concat b \concat \Gn{\lif} \concat \Gn{(} \concat c \concat
   \Gn{\lif} \concat b \concat \Gn{))}
   \end{multline*}
@@ -110,48 +110,49 @@ göstermeliyiz.
   özyinelemeli bir bağıntı tanımlar.
 \item $\delta$'nın bir satırı, $!B \lif \lforall[x][!A(x)]$ biçimindeyse,
   önceki bir satır bir $c$ !!{constant}{}i için $!B \lif !A(c)$ ise ve $c$,
-  $!B$ içinde geçmiyorsa \QR{} ile gerekçelendirilmiştir. Bu, ancak ve ancak
+  $!B$ veya $!A(x)$ içinde geçmiyorsa \QR{} ile gerekçelendirilmiştir. Bu, ancak ve ancak
   aşağıdakiler geçerliyse böyledir:
   \begin{enumerate}
-  \item !!a{sentence}~$!B$ ve
-  \item yalnızca tek bir $x$ değişkeninin serbest olduğu !!a{formula}~$!A(x)$
-    vardır ve
+  \item !!a{formula}~$!B$ ve
+  \item !!a{formula}~$!A(x)$ ile bir $x$ değişkeni vardır ve
   \item $i$'inci satır $!B \lif \lforall[x][!A(x)]$ içerir,
   \item bir $c$ sabiti için $j<i$ olan bir $j$ satırı
     $!B \lif \Subst{!A}{c}{x}$ içerir,
-  \item ayrıca $c$, $!B$ içinde geçmez.
+  \item ayrıca $c$, $!B$ veya $!A(x)$ içinde geçmez.
   \end{enumerate}
   Bunların tümü ilkel özyinelemeli biçimde sınanabilir. Çünkü $!B$, $!A(x)$
-  ve $x$'in Gödel numaraları $i$'inci satırdaki formülün Gödel numarasından,
-  $c$'nin Gödel numarası da $j$'inci satırdaki formülün Gödel numarasından
-  küçüktür:
+  ve $x$'in Gödel numaraları $i$'inci satırdaki formülün Gödel numarasından
+  küçüktür. $x$, $!A(x)$ içinde serbest geçiyorsa $c$ sabitinin kodu,
+  $j$'inci satırdaki öncülün kodundan küçüktür. Aksi halde ispatın bütün
+  simge indisleri $d$'den küçük olduğundan yeni $\Obj c_d$ sabitini
+  seçebiliriz. Böylece her iki durumda da $c<1+\Gn{\Obj c_d}$ sınırı yeterlidir:
   \begin{multline*}
-    \fn{QR}_1(d, i) \defiff \bexists{b < (d)_i}{\bexists{x <
-        (d)_i}{\bexists{a < (d)_i}{\bexists{j<i}{\bexists{c < (d)_j}{(}}}}}
-    \\ \fn{Var}(x) \land \fn{Const}(c) \land {} \\
+    \fn{QR}_1(d, i) \defiff \bexists{b < (d)_i}{}\bexists{x <
+        (d)_i}{}\\ \bexists{a < (d)_i}{}\bexists{j<i}{}\bexists{c < 1+\Gn{\Obj c_d}}{(}
+    \fn{Var}(x) \land \fn{Const}(c) \land {} \\
     (d)_i = \Gn{(} \concat
     b \concat \Gn{\lif} \concat \Gn{\lforall} \concat x \concat a
     \concat \Gn{)} \land {}\\
     (d)_j = \Gn{(} \concat b \concat
-    \Gn{\lif} \concat \fn{Subst}(a,c,x) \concat \Gn{)} \land {}\\ \fn{Sent}(b)
-    \land \fn{Sent}(\fn{Subst}(a,c,x)) \land {} \bforall{k <
-      \len{b}}{(b)_k \neq (c)_0})
+    \Gn{\lif} \concat \fn{Subst}(a,c,x) \concat \Gn{)} \land {}\\ \fn{Frm}(b)
+    \land \fn{Frm}(a) \land {} \bforall{k <
+      \len{b \concat a}}{(b \concat a)_k \neq (c)_0})
   \end{multline*}
-  Burada $x$ ile $c$'nin, ele alınan değişken ile sabitin terim olarak Gödel
-  numaraları (yani simge kodları değil) olduğunu varsayıyoruz. $x$'in
-  $!A(x)$'in tek serbest değişkeni olduğunu $\Subst{!A(x)}{c}{x}$'in
-  !!a{sentence} olup olmadığını sınayarak belirleriz; $c$'nin $!B$ içinde
-  geçmemesini ise $!B$'nin her simgesinin $c$'den farklı olmasını isteyerek
-  sağlarız.
+  Burada $c$ ile $x$'in, sabit ile değişkenin terim olarak Gödel
+  numaraları (yani simge kodları değil) olduğunu varsayıyoruz. $!B$ ile
+  $!A(x)$'in formül olduğunu sınarız; her iki formülün bütün simgelerinin
+  kodu $(c)_0$ olan simgeden farklı olmasını isteyerek $c$'nin bu iki
+  formülde de geçmemesini sağlarız.
 
   \QR{} kuralının öteki sürümünü alıştırma olarak bırakıyoruz.
 \item $d$, ancak ve ancak içindeki her satır bir aksiyomsa ya da modus ponens
   veya \QR{} ile gerekçelendirilmişse doğru bir !!{derivation}{}in Gödel
   numarasıdır. Dolayısıyla
-  \[
-  \fn{Deriv}(d) \defiff \bforall{i < \len{d}}{(\fn{IsAx}((d)_i) \lor
-    \fn{MP}(d,i) \lor \fn{QR}(d, i))}
-  \]
+  \begin{multline*}
+  \fn{Deriv}(d) \defiff \fn{Seq}(d)\land\len{d}>0\land{}\\
+  \bforall{i < \len{d}}{(\fn{Frm}((d)_i)\land
+    (\fn{IsAx}((d)_i) \lor \fn{MP}(d,i) \lor \fn{QR}(d, i)))}
+  \end{multline*}
   olur.
 \end{enumerate}
 \end{proof}
@@ -168,8 +169,9 @@ tanımlayın:
 
 \begin{prop}
 $\Gamma$'nın ilkel özyinelemeli bir !!{sentence}s kümesi olduğunu varsayın.
-O zaman ``$x$, $\Gamma$'dan $!A$'nın !!a{derivation}{}i olan $\delta$'nın kodudur
-ve $y$, $!A$'nın Gödel numarasıdır'' ifadesini veren
+O zaman ``$x$, önbileşenleri $\Gamma$'da bulunan ve artbileşeni $!A$ olan
+iç içe geçmiş bir koşullunun varsayımsız !!a{derivation}{}i~$\delta$'nın
+kodudur ve $y$, $!A$'nın Gödel numarasıdır'' ifadesini veren
 $\Prf[\Gamma](x, y)$ bağıntısı ilkel özyinelemelidir.
 \end{prop}
 
@@ -177,7 +179,8 @@ $\Prf[\Gamma](x, y)$ bağıntısı ilkel özyinelemelidir.
 ``$y \in \Gamma$'' ifadesinin ilkel özyinelemeli $R_\Gamma(y)$ yüklemiyle
 verildiğini varsayın. $\Prf[\Gamma](x,y)$ bağıntısının ilkel özyinelemeli
 olduğunu göstermeliyiz; burada $\Prf[\Gamma](x,y)$, ancak ve ancak $y$,
-!!a{sentence}~$!A$'nın Gödel numarasıysa ve $x$, $\Gamma$'dan $!A$'nın
+!!a{sentence}~$!A$'nın Gödel numarasıysa ve $x$, önbileşenleri $\Gamma$'da
+bulunan, artbileşeni $!A$ olan iç içe geçmiş bir koşullunun varsayımsız
 !!a{derivation}{}inin koduysa geçerlidir.
 
 Önceki önermeye göre $x$'in doğru bir $\delta$ !!{derivation}{}inin kodu olması
@@ -185,8 +188,9 @@ durumunda geçerli olan $\fn{Deriv}(x)$ özelliği ilkel özyinelemelidir. Ancak
 bu tanım, $\Gamma$ kümesini !!{derivation}{}deki satırları gerekçelendirmenin
 ek bir yolu olarak hesaba katmamıştı. Bir satırın \QR{} ile gerekçelendirilip
 gerekçelendirilmediğini sınayan ilkel özyinelemeli sınamamızda, $c$ sabitinin
-$\Gamma$'da geçmesine izin verilmediği koşulunu da hesaba katmamıştık.
-Tanımımızı $\Gamma$'yı doğrudan hesaba katacak biçimde değiştirmek mümkündür;
+$\Gamma$'dan kullanılan sonlu varsayım kümesinde geçmesine izin
+verilmediği koşulunu da hesaba katmamıştık. Bu sonlu desteği kodlayıp
+doğrudan sınamak mümkündür;
 ancak $\fn{Deriv}$'i ve tümdengelim teoremini kullanmak daha kolaydır.
 $\Gamma \Proves !A$ olması, ancak ve ancak $!B_1$, \dots, $!B_n \in
 \Gamma$ olan sonlu bir !!{sentence}s listesi için
@@ -197,7 +201,9 @@ göre bu, $\Proves (!B_1 \lif (!B_2 \lif
 sınanabilir. Böylece $x$'i, Gödel numarası $y$ olan !!{sentence}{}nin
 \emph{$\Gamma$'dan} !!a{derivation}{}inin Gödel numarası olarak görmek yerine,
 yukarıdaki biçimde iç içe geçmiş bir koşullunun $\emptyset$'tan
-!!a{derivation}{}inin Gödel numarası olarak görürüz.
+!!a{derivation}{}inin Gödel numarası olarak görürüz. Tümdengelim teoremi,
+böyle bir belgenin ancak ve ancak $\Gamma\Proves !A$ olduğunda var
+olduğunu güvence altına alır.
 
 Önce bir !!{sentence}s dizimiz varsa bütün bu tümceleri önbileşen, verilmiş
 !!{sentence}{}yi da artbileşen yapan koşulluyu ilkel özyinelemeli biçimde
@@ -208,7 +214,7 @@ kurabiliriz:
   \concat \fn{hCond}(s, y, n) \concat \Gn{)}\\
   \fn{Cond}(s, y) & = \fn{hCond}(s, y, \len{s})\\
   \intertext{Böylece $\Prf[\Gamma](x, y)$'yi şöyle tanımlayabiliriz:}
-  \Prf[\Gamma](x, y) & \defiff \bexists{s < \fn{sequenceBound}(x,x)}{(} \\
+  \Prf[\Gamma](x, y) & \defiff \fn{Sent}(y)\land\bexists{s < \fn{sequenceBound}(x,x)}{(\fn{Seq}(s)\land{}} \\
   &\qquad (x)_{\len{x}-1} = \fn{Cond}(s,y) \land {} \\
   &\qquad\bforall{i<\len{s}}{(s)_i \in \Gamma} \land {} \\
   &\qquad\fn{Deriv}(x))

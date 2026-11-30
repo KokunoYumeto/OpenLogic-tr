@@ -72,9 +72,14 @@ $z$ girdisini yok sayıp $\cfind{x}(y)$ değerini hesaplayan makinenin indisidir
 olur. Başka bir deyişle $\tuple{x,y}\in K_0$ ancak ve ancak
 $s(e,x,y)\in K_1$ olur. Dolayısıyla
 \[
-  g(w)=s(e,(w)_0,(w)_1)
+  g(w)=\begin{cases}
+  s(e,(w)_0,(w)_1) & \text{$w=\tuple{(w)_0,(w)_1}$ ise}\\
+  a & \text{aksi durumda}
+  \end{cases}
 \]
-ile tanımlanan $g$, $K_0$'ın $K_1$'e bir indirgemesidir.
+ile tanımlanan $g$, $K_0$'ın $K_1$'e bir indirgemesidir; burada $a$,
+hiçbir yerde tanımlı olmayan fonksiyonun bir indisidir. ($w$ bir çifti
+kodlamıyorsa $w\notin K_0$ ve $g(w)=a\notin K_1$ olur.)
 \end{proof}
 
 \end{document}

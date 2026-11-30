@@ -32,13 +32,15 @@ edilebilen fonksiyonlardır. Bütün genel özyinelemeli fonksiyonların
   \begin{align*}
     \fn{Search} & \ident \lambd[g][\lambd[f\,\vec{x}\,y][
         \fn{IsZero} (f\, \vec{x}\, y)\, y\,
-        (g\, \vec{x} (\fn{Succ}\, y))]]\\
+        (g\, f\, \vec{x} (\fn{Succ}\, y))]]\\
     H & \ident \lambd[\vec x][(Y \, \fn{Search}) F\, \vec{x}\, \num{0}],
   \end{align*}
-  burada $Y$ herhangi bir sabit nokta kombinatörüdür. Gayriresmî olarak
-  $\fn{Search}$ kendine gönderme yapan bir fonksiyondur: $y$'den başlayarak
-  $f\vec x y$'nin sıfır olup olmadığını sınar; sıfırsa $y$'yi döndürür,
-  değilse kendisini $\fn{Succ}\,y$ ile çağırır. Dolayısıyla
+  burada $Y$, \olref[fp]{defn:Turing-Y} içindeki Turing sabit nokta
+  kombinatörüdür. Gayriresmî olarak $\fn{Search}$ bir arama adımını
+  betimler: $y$'den başlayıp $f\,\vec x\,y$'nin sıfır olup olmadığını
+  sınar; sıfırsa~$y$'yi döndürür, değilse~$g$ parametresini $f$, $\vec x$
+  ve $\fn{Succ}\,y$ ile çağırır. $Y\,\fn{Search}$ sabit noktası
+  özyinelemeli aramayı sağlar. Dolayısıyla
   $(Y\,\fn{Search})F\num{n_1}\dots\num{n_k}\num0$,
   $f(n_1,\dots,n_k,m)=0$ olan en küçük $m$'yi döndürür.
 

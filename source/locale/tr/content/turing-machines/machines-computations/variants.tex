@@ -44,11 +44,12 @@ makinelerimizin şeritleri yalnızca bir yönde sonsuz olduğundan bir Turing
 makinesinin bir yönergeyi gerektiği gibi yerine getiremeyeceği durumlar vardır:
 En soldaki kareyi okuyup sola gitmesi gerekiyorsa. Tanımımıza göre ``şeritten
 düşmek'' yerine yerinde kalır; ama böyle olduğunda duracak biçimde de
-tanımlayabilirdik. Bu tanım da eşdeğerdir: $0$. kareden sola gitmeye
-çalıştığında duran bir Turing makinesinin davranışını, her
+tanımlayabilirdik. Bu tanım da eşdeğerdir: Yalnızca $0$. karede bulunan
+şerit sonu işaretini koruyan ve bu kareden sola gitmeye çalıştığında duran
+bir Turing makinesinin davranışını, her
 $\delta(q,\TMendtape)=\tuple{q',\sigma,\TMleft}$ geçişini silerek
 benzetebiliriz; böylece makine $\TMendtape$ üzerinde sola gitmeye çalışmak
-yerine durur.\footnote{Bu çözüm \emph{tam olarak} işlemez; çünkü
+yerine durur.\footnote{İşarete ilişkin bu varsayım olmadan çözüm \emph{tam olarak} işlemez; çünkü
 $\TMendtape$ simgesini $0$. kare dışındaki karelere yazmamızı ve oralarda
 okumamızı hiçbir şey engellemez (bkz.~\olref[una]{ex:mover}). Böyle bir amaç
 için kullanılacak ikinci bir~$\TMendtape'$ simgesi ekleyerek bunu aşabiliriz.}

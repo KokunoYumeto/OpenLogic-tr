@@ -20,8 +20,12 @@ bir sayı olan bir demetle temsil ederiz.
 \end{explain}
 
 \begin{defn}
-  $\delta$, doğal tümdengelimde !!a{derivation} ise $\Gn{\delta}$ tümevarımlı
-  olarak aşağıdaki gibi tanımlanır:
+  Bir doğal tümdengelim !!{derivation} ifadesini kodlamadan önce, farklı
+  kapatma çıkarımları farklı etiketler taşıyacak biçimde pozitif sayısal
+  etiketleri yeniden adlandırın. Bir varsayımın etiketi o çıkarıma gönderme
+  yapar ve yalnızca kuralın kapatmaya izin verdiği öncüllerde bulunur.
+  Bu yeniden adlandırma hiçbir formülü veya kapatma ilişkisini değiştirmez.
+  Sonra $\Gn{\delta}$ tümevarımlı olarak aşağıdaki gibi tanımlanır:
   \begin{enumerate}
   \item
     $\delta$ yalnızca $!A$ varsayımından oluşuyorsa $\Gn{\delta}$
@@ -95,6 +99,16 @@ $!A$'nın !!a{derivation}{}idir'' bağıntısının $\delta$ ile $!A$'nın Göde
 numaraları üzerinde ilkel özyinelemeli bir bağıntı olduğunu göstermektir.
 \end{explain}
 
+$\fn{Node}(d)$ şu ilkel özyinelemeli yüklem olsun:
+\[
+\fn{Seq}(d)\land
+[((d)_0=0\land\len{d}=3)\lor
+ ((d)_0\leq3\land\len{d}=(d)_0+4)].
+\]
+Bu, bir varsayımın veya çıkarımın tam sıralı çoklu biçimini sınar.
+Aşağıdaki her kural sınaması ayrıca $\fn{Node}(d)$ ve her dolaysız
+alt türetim için $\fn{Node}((d)_i)$, $1\leq i\leq(d)_0$, koşullarını ister.
+
 \begin{prop}
   Aşağıdaki bağıntılar ilkel özyinelemelidir:
   \begin{enumerate}
@@ -118,12 +132,13 @@ numaraları üzerinde ilkel özyinelemeli bir bağıntı olduğunu göstermektir
     kodlama biçimimizin \olref[cmp][rec][tre]{sec}'te tanıtılan ağaç
     kodlamasının özel bir durumu olduğuna dikkat edin. Dolayısıyla ilkel
     özyinelemeli $\fn{SubtreeSeq}(d)$ fonksiyonu, $d$'nin bütün
-    alt-!!{derivation}s{}inin (uzunluğu en çok $d$ olan) Gödel numaraları
-    dizisini verir. Böylece
-    \[
-    \fn{Assum}(x, d, n) \defiff \bexists{i<d}{(\fn{SubtreeSeq}(d))_i =
+    alt-!!{derivation}s{}inin Gödel numaraları dizisini verir. Bu listede
+    tekrarlar bulunabilir. Böylece
+    \begin{multline*}
+    \fn{Assum}(x, d, n) \defiff {}\\
+    \bexists{i<\len{\fn{SubtreeSeq}(d)}}{(\fn{SubtreeSeq}(d))_i =
       \tuple{0, x, n}}
-    \]
+    \end{multline*}
     olarak tanımlayabiliriz.
   \item Gödel numarası $d$ olan !!{derivation} içindeki $n$ etiketli bütün
     varsayımların Gödel numarası $x$ olan !!{formula} olması durumunda geçerli
@@ -179,7 +194,7 @@ numaraları üzerinde ilkel özyinelemeli bir bağıntı olduğunu göstermektir
   yoktur, yani $n=0$'dır. Ancak $!A$, kapalı bir $t$ terimi için
   $\eq[t][t]$ biçiminde olmalıdır. İlkel özyinelemeli bir tanım şöyledir:
   \begin{multline*}
-    (d)_0 = 0 \land \fn{DischargeLabel}(d) = 0 \land {}\\
+    (d)_0 = 0 \land \fn{DischargeLabel}(d) = 0 \land \fn{LastRule}(d)=15 \land {}\\
     \bexists{t<d}{(\fn{ClTerm}(t) \land
       \fn{EndFmla}(d) = {}\\
       \Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)})}
@@ -187,12 +202,16 @@ numaraları üzerinde ilkel özyinelemeli bir bağıntı olduğunu göstermektir
 
   Daha karmaşık bir örnek için $\fn{FollowsBy}_{\Intro{\lif}}(d)$, ancak ve
   ancak $\delta$'nın sonundaki !!{formula} $(!A \lif !B)$ biçimindeyse,
-  $\delta_1$'in sonundaki !!{formula} $!B$ ise ve $\delta$'da $n$ ile etiketli
-  her varsayım $!A$ biçimindeyse geçerlidir. Bunu ilkel özyinelemeli biçimde
+  $\delta_1$'in sonundaki !!{formula} $!B$ ise ve kapatma etiketi $n$
+  pozitif olduğunda $\delta_1$ içinde bu etiketli en az bir varsayım
+  bulunup bu etiketli bütün varsayımlar $!A$ biçimindeyse geçerlidir. Bunu ilkel özyinelemeli biçimde
   şöyle ifade edebiliriz:
   \begin{multline*}
-    (d)_0 = 1 \land {}\\
-    \bexists{a<d}{(\fn{Discharge}(a, (d)_1, \fn{DischargeLabel}(d)) \land {}}\\
+    (d)_0 = 1 \land \fn{LastRule}(d)=5 \land {}\\
+    \bexists{a<d}{((\fn{DischargeLabel}(d)=0 \lor
+      \fn{Discharge}(a, (d)_1, \fn{DischargeLabel}(d))) \land {}}\\
+      (\fn{DischargeLabel}(d)=0 \lor
+      \fn{Assum}(a,(d)_1,\fn{DischargeLabel}(d))) \land {}\\
       \fn{EndFmla}(d) = (\Gn{(} \concat a \concat \Gn{\lif}
       \concat \fn{EndFmla}((d)_1) \concat \Gn{)}))
   \end{multline*}
@@ -205,7 +224,7 @@ numaraları üzerinde ilkel özyinelemeli bir bağıntı olduğunu göstermektir
   kapalı bir $t$ terimi ve !!a{variable}~$x$ varsa doğrudur. Dolayısıyla
   $\fn{FollowsBy}_{\Intro{\lexists}}(d)$ ancak ve ancak
   \begin{multline*}
-    (d)_0 = 1 \land \fn{DischargeLabel}(d) = 0 \land {} \\
+    (d)_0 = 1 \land \fn{DischargeLabel}(d) = 0 \land \fn{LastRule}(d)=13 \land {} \\
     \bexists{a < d}{\bexists{x<d}{\bexists{t<d}{
           (\fn{ClTerm}(t) \land \fn{Var}(x)  \land {}}}}\\
     \fn{Subst}(a,t,x) = \fn{EndFmla}((d)_1) \land
@@ -215,7 +234,7 @@ numaraları üzerinde ilkel özyinelemeli bir bağıntı olduğunu göstermektir
 
   Ardından $\fn{Correct}(d)$'yi şöyle tanımlarız:
   \begin{multline*}
-    \fn{Sent}(\fn{EndFmla}(d)) \land {}\\
+    \fn{Node}(d)\land\fn{Sent}(\fn{EndFmla}(d)) \land {}\\
     [(\fn{LastRule}(d) = 1 \land
     \fn{FollowsBy}_{\Intro\land}(d)) \lor \dots \lor {}\\
     (\fn{LastRule}(d) = 16 \land \fn{FollowsBy}_{\Elim\eq}(d)) \lor {}\\
@@ -245,8 +264,8 @@ numaraları üzerinde ilkel özyinelemeli bir bağıntı olduğunu göstermektir
 
 \begin{prop}
   \ollabel{prop:deriv}
-  $d$'nin doğru bir $\delta$ !!{derivation}{}inin Gödel numarası olması
-  durumunda geçerli olan $\fn{Deriv}(d)$ bağıntısı ilkel özyinelemelidir.
+  Ancak ve ancak $d$, doğru bir $\delta$ !!{derivation}{}inin Gödel numarası
+  olduğunda geçerli olan $\fn{Deriv}(d)$ bağıntısı ilkel özyinelemelidir.
 \end{prop}
 
 \begin{proof}
@@ -255,21 +274,34 @@ numaraları üzerinde ilkel özyinelemeli bir bağıntı olduğunu göstermektir
   biri doğru bir çıkarımla bitiyorsa doğrudur. Dolayısıyla $\fn{Deriv}(d)$
   ancak ve ancak
   \[
-  \bforall{i<\len{\fn{SubtreeSeq}(d)}}{\fn{Correct}((\fn{SubtreeSeq}(d))_i)}
+  \fn{Labels}(d)\land\bforall{i<\len{\fn{SubtreeSeq}(d)}}{\fn{Correct}((\fn{SubtreeSeq}(d))_i)}
   \]
   geçerliyse geçerlidir.
+
+  Burada $\fn{Labels}(d)$, kodlama tanımındaki etiketleme uzlaşımını
+  sınar. Pozitif çıkarım etiketleri yalnızca kapatma kurallarında bulunmalı,
+  her etiket yalnız bir çıkarım geçişine ait olmalıdır. Bu etiketi taşıyan
+  her varsayım, ilgili çıkarımın üzerinde ve kuralın kapatmaya izin verdiği
+  bir öncülde bulunmalıdır: $\Elim{\lor}$ için ikinci ve üçüncü öncüller,
+  $\Elim{\lexists}$ için ikinci öncül. Pozitif etiketi ağaçtaki hiçbir
+  çıkarımla eşleşmeyen varsayım, bu alt türetimde açık kalır.
+  Bu, ilkel özyinelemeli bir sınamadır: Uzunluğu en çok $d$ olan çocuk
+  indisleri yollarıyla düğüm geçişlerini numaralandırıp etiketlerini ve
+  ata yollarını karşılaştırın. Gerçek çocuk kodları ebeveyn kodlarından
+  küçük olduğundan bu sınır bütün geçişleri kapsar. Birikimli alt ağaç
+  listesinden farklı olarak bu yollar, aynı alt ağacın ayrı kopyalarını ayırt eder.
 \end{proof}
 
 \begin{prop}
   \ollabel{prop:openassum} Gödel numarası $z$ olan bir $!A$ varsayımının,
   Gödel numarası $d$ olan $\delta$ !!{derivation}{}inin !!a{undischarged}
-  varsayımı olması durumunda geçerli olan $\fn{OpenAssum}(z, d)$ bağıntısı
+  varsayımı olmasıyla eşdeğer olan $\fn{OpenAssum}(z, d)$ bağıntısı
   ilkel özyinelemelidir.
 \end{prop}
 
 \begin{proof}
   Bir varsayım geçişi, $\delta$'nın kapatma etiketi $n$ olan bir kuralla
-  biten alt-!!{derivation}{}inde $n$ etiketiyle geçiyorsa !!{discharged}{}tır.
+  biten alt-!!{derivation}{}inde pozitif $n$ etiketiyle geçiyorsa !!{discharged}{}tır.
   Dolayısıyla $!A$, ancak ve ancak geçişlerinden en az biri $\delta$ içinde
   !!{discharged} değilse $\delta$'nın !!a{undischarged} varsayımıdır. Dikkatli
   olmalıyız: $\delta$, $!A$'nın hem !!{discharged} hem de !!{undischarged}
@@ -279,26 +311,32 @@ numaraları üzerinde ilkel özyinelemeli bir bağıntı olduğunu göstermektir
   $\Discharge{!A}{n}$ varsayımı olacak ve $\delta_{i+1}$,
   $\delta_i$'nin dolaysız bir alt-!!{derivation}{}i olacak biçimde bir
   $\delta_0$, \dots, $\delta_k$ dizisini ele alın. Hiçbir $\delta_i$'nin
-  kapatma etiketi $n$ olan bir çıkarımla bitmediği böyle bir dizi varsa
+  pozitif kapatma etiketi $n$ olan bir çıkarımla bitmediği böyle bir dizi varsa
   $!A$, $\delta$'nın !!a{undischarged} varsayımıdır.
 
   İlkel özyinelemeli $\fn{SubtreeSeq}(d)$ fonksiyonu bize $\delta$'nın bütün
-  alt-!!{derivation}s{}inin Gödel numaraları dizisini verir. $\delta$'nın
-  alt-!!{derivation}s{}inin Gödel numaralarından oluşan her dizi bunun bir alt
-  dizisidir. Alt dizi olma, ilkel özyinelemeli bir bağıntıdır:
-  $\fn{Subseq}(s, s')$ ancak ve ancak
+  alt-!!{derivation}s{}inin Gödel numaraları dizisini verir.
+  Bir dizinin her girdisinin bu listede bulunup bulunmadığı ilkel
+  özyinelemeli olarak sınanabilir:
+  $\fn{AllIn}(s, s')$ ancak ve ancak
   $\bforall{i<\len{s}}{\lexists[j<\len{s'}][(s)_i = (s')_j]}$ geçerliyse
   geçerlidir. Dolaysız alt-!!{derivation} olma da öyledir:
   $\fn{Subderiv}(d, d')$ ancak ve ancak
   $\bexists{j<(d')_0}{d = (d')_{j+1}}$ geçerliyse geçerlidir. Dolayısıyla
   $\fn{OpenAssum}(z, d)$'yi şöyle tanımlayabiliriz:
   \begin{multline*}
-    \bexists{s<\fn{SubtreeSeq}(d)}{(\fn{Subseq}(s, \fn{SubtreeSeq}(d))
-      \land (s)_0 = d \land {}} \\
+    \bexists{s\leq\fn{SubtreeSeq}(d)}{(\fn{Seq}(s)\land\len{s}>0\land {}} \\
+      \fn{AllIn}(s, \fn{SubtreeSeq}(d))
+      \land (s)_0 = d \land {} \\
     \bexists{n<d}{((s)_{\len{s} \tsub 1} = \tuple{0, z, n} \land {}}\\
       \bforall{i<(\len{s} \tsub 1)}{(\fn{Subderiv}((s)_{i+1}, (s)_i) \land {}}\\
-      \fn{DischargeLabel}((s)_i) \neq n)))
+      (n=0\lor\fn{DischargeLabel}((s)_i) \neq n))))
   \end{multline*}
+
+  Ayrı $\fn{Subderiv}$ sınamaları yol sırasını dayatır. Bu sınır yeterlidir;
+  çünkü kökten yaprağa her yol, birikimli alt ağaç listesinde sırası
+  korunarak yer alır. Dolayısıyla asal kuvvetleriyle verilen kodu,
+  o listenin kodundan büyük değildir.
 \end{proof}
 
 \begin{prop}

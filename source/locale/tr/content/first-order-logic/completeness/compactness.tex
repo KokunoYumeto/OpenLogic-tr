@@ -94,18 +94,18 @@ ispatlayın.
 
 \iftag{FOL}{%
 \begin{ex}
-Bir~$\Gamma$ kuramının her~$\Struct{M}$ modelinde her~$t$ terimi elbette
+Bir~$\Gamma$ kuramının her~$\Struct{M}$ modelinde her kapalı~$t$ terimi elbette
 $\Domain{M}$ içindeki !!a{element} öğesini gösterir. Tersinin de doğru
-olduğunu, yani $\Domain{M}$ içindeki her !!{element} öğesinin bir terim
+olduğunu, yani $\Domain{M}$ içindeki her !!{element} öğesinin bir kapalı terim
 tarafından gösterildiğini güvence altına alabilir miyiz? Başka bir
 deyişle, bütün modelleri örtülmüş olan~$\Gamma$ kuramları var mıdır?
 Tıkızlık teoremi, $\Gamma$'nın sonsuz modelleri varsa bunun mümkün
 olmadığını gösterir. Şöyle görelim: $\Struct{M}$,~$\Gamma$'nın sonsuz
 bir modeli ve $c$,~$\Gamma$ dilinde bulunmayan !!a{constant} olsun.
-$\Delta$,~$\Gamma$'nın $\Lang L$ dilindeki her~$t$ terimi için bütün
+$\Delta$,~$\Gamma$'nın $\Lang L$ dilindeki her kapalı~$t$ terimi için bütün
 $\eq/[c][t]$ tümcelerinin kümesi olsun; yani
   \[
-  \Delta = \Setabs{\eq/[c][t]}{t \in \Trm[L]}.
+  \Delta = \Setabs{\eq/[c][t]}{t \in \Trm[L]\text{ kapalıdır}}.
   \]
 $\Gamma\cup\Delta$ kümesinin sonlu bir alt kümesi, $\Gamma'\subseteq
 \Gamma$ ve $\Delta'\subseteq\Delta$ olmak üzere
@@ -122,9 +122,10 @@ sonlu $\Gamma'\cup\Delta'$ alt kümesi için
 $\Sat{M'}{\Gamma'\cup\Delta'}$ olur. Demek ki $\Gamma\cup\Delta$'nın
 her sonlu alt kümesi sağlanabilirdir. Tıkızlık gereği
 $\Gamma\cup\Delta$'nın kendisi de sağlanabilirdir. Dolayısıyla
-$\Sat{M}{\Gamma\cup\Delta}$ olan modeller vardır. Böyle her~$\Struct{M}$,
+$\Sat{M}{\Gamma\cup\Delta}$ olan modeller vardır. Böyle her~$\Struct{M}$
+yapısının $\Lang L$ diline indirgenmişi,
 $\Gamma$'nın bir modelidir fakat örtülmüş değildir; çünkü~$\Lang L$
-dilinin bütün~$t$ terimleri için
+dilinin bütün kapalı~$t$ terimleri için
 $\Value{c}{M}\neq\Value{t}{M}$.
 \end{ex}
 
@@ -151,7 +152,7 @@ olsun ve $\Delta$ şu küme olsun:
 \]
 (burada $\num{k}=(\Obj{1}+(\Obj{1}+\dots+(\Obj{1}+\Obj{1})\dots))$
 ve ifadede $k$ tane~$\Obj{1}$ vardır). $\Delta$'nın herhangi bir sonlu
-$\Delta_0$ alt kümesi için öyle bir~$K$ vardır ki $\Delta_0$ içindeki
+$\Delta_0$ alt kümesi için öyle bir pozitif tam sayı~$K$ vardır ki $\Delta_0$ içindeki
 bütün $c\times\num{k}<\Obj{1}$ !!{sentence}s ifadelerinde $k<K$ olur.
 $\Struct{Q}$ yapısını $\Assign{c}{Q'}=1/K$ olacak biçimde
 $\Struct{Q'}$ yapısına genişletirsek her sonlu $\Gamma_0\subseteq

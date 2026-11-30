@@ -1,5 +1,5 @@
 % Part: second-order-logic
-% Chapter: sol-and-sets
+% Chapter: sol-and-set-theory
 % Section: comparing-sets
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -29,15 +29,16 @@ $\Sat{M}{\lexists[x][X(x)]}[s]$ ancak ve ancak $s(X)\neq\emptyset$ ise.
 
 Bir $X$ kümesi, bir $Y$ kümesinden daha büyük değildir,
 $\cardle{X}{Y}$, ancak ve ancak !!a{injective} $f\colon X\to Y$ fonksiyonu
-varsa. Bir fonksiyonun bire bir olduğunu ve $X$ içindeki argümanlardaki
-değerlerinin $Y$ içinde bulunduğunu ifade edebildiğimizden, tanım kümesinin
+varsa. Bir fonksiyonun $X$ içindeki argümanlarda bire bir olduğunu ve
+bu argümanlardaki değerlerinin $Y$ içinde bulunduğunu ifade edebildiğimizden, tanım kümesinin
 alt kümeleri üzerinde daha büyük olmama bağıntısını da tanımlayabiliriz.
 
 \begin{prop}
-\[
-\lexists[u][(\lforall[x][(X(x) \lif Y(u(x)))] \land \lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif
+\begin{multline*}
+\lexists[u][(\lforall[x][(X(x) \lif Y(u(x)))] \land {}\\
+\lforall[x][\lforall[y][((X(x) \land X(y) \land \eq[u(x)][u(y)]) \lif
       \eq[x][y])]])]
-\]
+\end{multline*}
 formülü daha büyük olmama bağıntısını tanımlar.
 \end{prop}
 
@@ -47,7 +48,7 @@ ancak !!a{bijective} $f\colon X\to Y$ fonksiyonu varsa.
 \begin{prop}
 \begin{multline*}
   \lexists[u][(\lforall[x][(X(x) \lif Y(u(x)))] \land {}\\
-    \lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]]
+    \lforall[x][\lforall[y][((X(x) \land X(y) \land \eq[u(x)][u(y)]) \lif \eq[x][y])]]
   \land {} \\\\lforall[y][(Y(y) \lif \lexists[x][(X(x)
       \land \eq[y][u(x)])])])]
 \end{multline*}

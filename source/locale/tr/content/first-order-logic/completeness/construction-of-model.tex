@@ -138,8 +138,8 @@ olsun.
     değişken ataması~$s$ için $\Sat{M(\Gamma^*)}{!A(x)}[s]$ ise.
     $\Domain{M(\Gamma^*)}$,~$\Lang{L}$ dilinin kapalı terimlerinden
     oluştuğundan bu, ancak ve ancak $s(x)=t$ ve
-    $\Sat{M(\Gamma^*)}{!A(x)}[s]$ olacak biçimde en az bir kapalı~$t$
-    terimi varsa geçerlidir. \olref[fol][syn][ext]{prop:ext-formulas}
+    $\Sat{M(\Gamma^*)}{!A(x)}[s]$ olacak biçimde bir değişken ataması~$s$
+    ve bir kapalı~$t$ terimi varsa geçerlidir. \olref[fol][syn][ext]{prop:ext-formulas}
     uyarınca, $s(x)=t$ olduğunda $\Sat{M(\Gamma^*)}{!A(x)}[s]$ ancak
     ve ancak $\Sat{M(\Gamma^*)}{!A(t)}[s]$ ise.
     \olref[fol][syn][ass]{prop:sentence-sat-true} uyarınca $!A(t)$ bir
@@ -250,15 +250,28 @@ $!A\in\Gamma^*$ ise.
     \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if} uyarınca bu da ancak
     ve ancak $(!B\lif !C)\in\Gamma^*$ ise geçerlidir.}}}{}
 
+\tagitem{prvIff}{%
+\iftag{probIff}{%
+  \indcase!{!A}{!B \liff !C}{}}{%
+  \indcase{!A}{!B \liff !C}
+    {Önermesel kurallar ve
+    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in} ile iki koşullu ifade için
+    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if} uyarınca,
+    $(!B\liff !C)\in\Gamma^*$ ancak ve ancak $!B$ ile $!C$'nin ikisi de
+    $\Gamma^*$'da ise veya ikisi de değilse geçerlidir. Tümevarım varsayımlarıyla
+    bu, $!B$ ile $!C$'nin \iftag{FOL}{$\Struct{M(\Gamma^*)}$}{$\pAssign{v(\Gamma^*)}$}
+    içinde aynı doğruluk değerine sahip olmasına denktir; bu da tam olarak
+    $!B\liff !C$ ifadesinin sağlanma koşuludur.}}}{}
+
 \iftag{FOL}{%
 \tagitem{prvAll}{%
   \iftag{probAll}{%
     \indcase!{!A}{\lforall[x][!B(x)]}{}}{%
     \indcase{!A}{\lforall[x][!B(x)]}
-      {$\Sat{M(\Gamma^*)}{\indfrm}$ ancak ve ancak bütün~$t$ terimleri
+      {$\Sat{M(\Gamma^*)}{\indfrm}$ ancak ve ancak bütün kapalı~$t$ terimleri
       için $\Sat{M(\Gamma^*)}{!B(t)}$ ise
       (\olref{prop:quant-termmodel}). Tümevarım varsayımına göre bu,
-      ancak ve ancak bütün~$t$ terimleri için $!B(t)\in\Gamma^*$ ise;
+      ancak ve ancak bütün kapalı~$t$ terimleri için $!B(t)\in\Gamma^*$ ise;
       \olref[hen]{prop:saturated-instances} uyarınca bu da ancak ve
       ancak $\lforall[x][!B(x)]\in\Gamma^*$ ise geçerlidir.}}}{}
 
@@ -266,17 +279,17 @@ $!A\in\Gamma^*$ ise.
   \iftag{probEx}{%
     \indcase!{!A}{\lexists[x][!B(x)]}{}}{%
     \indcase{!A}{\lexists[x][!B(x)]}
-      {$\Sat{M(\Gamma^*)}{\indfrm}$ ancak ve ancak en az bir~$t$ terimi
+      {$\Sat{M(\Gamma^*)}{\indfrm}$ ancak ve ancak en az bir kapalı~$t$ terimi
       için $\Sat{M(\Gamma^*)}{!B(t)}$ ise
       (\olref{prop:quant-termmodel}). Tümevarım varsayımına göre bu,
-      ancak ve ancak en az bir~$t$ terimi için $!B(t)\in\Gamma^*$ ise;
+      ancak ve ancak en az bir kapalı~$t$ terimi için $!B(t)\in\Gamma^*$ ise;
       \olref[hen]{prop:saturated-instances} uyarınca bu da ancak ve
       ancak $\lexists[x][!B(x)]\in\Gamma^*$ ise geçerlidir.}}}{}
 }{}
 \end{enumerate}
 \end{proof}
 
-\tagprob[FOL]{probOr,probAnd,probIf,probEx,probAll}
+\tagprob[FOL]{probOr,probAnd,probIf,probIff,probEx,probAll}
 
 \begin{prob}
 \olref[fol][com][mod]{lem:truth} lemmasının ispatını tamamlayın.
@@ -284,7 +297,7 @@ $!A\in\Gamma^*$ ise.
 
 \tagendprob
 
-\tagprob[notFOL]{probOr,probAnd,probIf}
+\tagprob[notFOL]{probOr,probAnd,probIf,probIff}
 
 \begin{prob}
 \olref[pl][com][mod]{lem:truth} lemmasının ispatını tamamlayın.

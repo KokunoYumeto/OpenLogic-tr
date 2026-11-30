@@ -66,8 +66,11 @@ teoremi ispatlayacaktır: Her kapalı !!{tableau}, yalnızca~$\Gamma$'dan gelen
 varsayımlardan oluşan !!{tableau}'ya çıkarım kurallarının uygulanmasıyla elde
 edilir. Dolayısıyla $\Gamma$ sağlanabilir olsaydı onun için her !!{tableau}
 sağlanabilir olurdu. Oysa kapalı bir !!{tableau}'nun sağlanabilir olmadığı
-açıktır: her dal hem $\sFmla{\True}{!A}$ hem de $\sFmla{\False}{!A}$ içerir
-ve hiçbir semantik nesnenin~$!A$'yı hem sağlaması hem de sağlamaması mümkün değildir.
+açıktır: hiçbir \iftag{FOL}{!!{structure}}{!!{valuation}}, hem
+$\sFmla{\True}{!A}$ hem de $\sFmla{\False}{!A}$ ifadesini sağlayamaz.
+\iftag{prvTrue}{$\sFmla{\False}{\ltrue}$ ifadesini de sağlayamaz.}{}
+\iftag{prvFalse}{$\sFmla{\True}{\lfalse}$ ifadesini de sağlayamaz.}{}
+Dolayısıyla her kapalı dal sağlanamaz.
 
 Sağlanabilir bir !!{tableau}, yani en az bir sağlanabilir dalı olan
 !!a{tableau} bulunduğunu varsayın. Bir çıkarım kuralının uygulanması ya dala
@@ -77,8 +80,8 @@ genişletilmiş !!{tableau} içinde de sağlanabilir kalır; dolayısıyla
 genişletilmiş tableau sağlanabilirdir. Bu nedenle yalnızca bir kuralın
 sağlanabilir bir dala uygulandığı durumu ele almalıyız.
 
-$\Gamma$ bu daldaki !!{signed formula}s kümesi ve
-$\sFmla{S}{!A} \in \Gamma$, kuralın uygulandığı !!{signed formula} olsun.
+$\Gamma$ bu daldaki !!{signed formula}s kümesi olsun; \Cut{} dışında,
+$\sFmla{S}{!A} \in \Gamma$ kuralın uygulandığı !!{signed formula} olsun.
 Kural dalı ikiye ayırmıyorsa genişletilmiş dalın, yani kuralın sonuçlarıyla
 birlikte $\Gamma$'nın hâlâ sağlanabilir olduğunu göstermeliyiz. Kural dalı
 ikiye ayırıyorsa ortaya çıkan iki daldan en az birinin sağlanabilir olduğunu

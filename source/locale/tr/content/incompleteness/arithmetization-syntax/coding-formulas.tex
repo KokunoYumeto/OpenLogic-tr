@@ -22,7 +22,8 @@ $\fn{Atom}(x)$ bağıntısı ilkel özyinelemelidir.
 $x$ sayısı, ancak ve ancak aşağıdakilerden biri geçerliyse atomik bir
 !!{formula} için Gödel numarasıdır:
 \begin{enumerate}
-\item Her $i<n$ için $\fn{Term}((z)_i)$ olacak biçimde $n,j<x$ ve $z<x$
+\item $k=\len{x}$ olmak üzere, $\len{z}=n$ ve her $i<n$ için
+  $\fn{Term}((z)_i)$ olacak biçimde $n,j<x$ ve $z\le p_{k-1}^{k(x+1)}$
   vardır ve $x=$
 \[
 \Gn{\Obj P^n_j(} \concat \fn{flatten}(z) \concat \Gn{)}.
@@ -44,12 +45,14 @@ $\fn{Frm}(x)$ bağıntısı ilkel özyinelemelidir.
 \end{prop}
 
 \begin{proof}
-Bir $s$ simge dizisi, ancak ve ancak !!a{formula} ise ve $s$'nin atomik
-!!{formula}s{}den kuruluş kurallarına göre nasıl kurulduğunu kaydeden,
-!!{formula}s{}den oluşan bir $s_0$, \dots, $s_{k-1}=s$ kuruluş dizisi varsa
-formüldür. Her $s_i$'nin
-kodu (hatta $\tuple{s_0,\dots,s_{k-1}}$ dizisinin kodunun kodu), $s$'nin
-$x$ kodundan küçüktür.
+Bir $s$ simge dizisi, ancak ve ancak $s$'nin atomik !!{formula}s{}den
+kuruluş kurallarına göre nasıl kurulduğunu kaydeden, !!{formula}s{}den
+oluşan bir $s_0$, \dots, $s_{m-1}=s$ kuruluş dizisi varsa !!a{formula}dır.
+Yalnızca $s$'nin alt formüllerinden oluşan böyle bir dizi seçin. $x$,
+$s$'nin kodu ve $k=\len{x}$ ise bu dizinin uzunluğu $m\leq k$ olur;
+her $\Gn{s_i}$ kodu en çok $x$ ve
+$\tuple{\Gn{s_0},\dots,\Gn{s_{m-1}}}$ dizi kodu en çok
+$p_{k-1}^{k(x+1)}$ olur.
 \end{proof}
 
 \begin{prob}
@@ -85,7 +88,7 @@ $\fn{Sent}(x)$ özelliği ilkel özyinelemelidir.
 Bir !!{sentence}, !!a{formula} olup !!{variable}s{}in serbest geçişlerini içermez.
 Dolayısıyla $\fn{Sent}(x)$ ancak ve ancak
 \begin{multline*}
-\bforall{i<\len{x}}{\bforall{z<x}{}}\\
+\fn{Frm}(x) \land \bforall{i<\len{x}}{\bforall{z<x}{}}\\
 (\bexists{j<z}{z=\Gn{\Obj v_j}} \lif \lnot\fn{FreeOcc}(x,z,i))
 \end{multline*}
 geçerliyse geçerlidir.

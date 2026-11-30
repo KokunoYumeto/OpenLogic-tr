@@ -21,11 +21,11 @@ $\Sigma_1$ !!{sentence}{}si ise $\Th{Q} \Proves !A$ olduğunu göstereceğiz
 
 \begin{defn}
 \ollabel{defn:bd-quant}
-Bir \emph{sınırlı varlıksal !!{formula}}, $t$ herhangi bir terim olmak üzere
+Bir \emph{sınırlı varlıksal !!{formula}}, $t$, $x$ içermeyen bir terim olmak üzere
 $\lexists[x][(x<t\land !A(x))]$ biçimindedir; bunu uzlaşımsal olarak
 $\bexists{x<t}{!A(x)}$ diye yazarız.
 %
-Bir \emph{sınırlı evrensel !!{formula}}, $t$ herhangi bir terim olmak üzere
+Bir \emph{sınırlı evrensel !!{formula}}, $t$, $x$ içermeyen bir terim olmak üzere
 $\lforall[x][(x<t\lif !A(x))]$ biçimindedir; bunu uzlaşımsal olarak
 $\bforall{x<t}{!A(x)}$ diye yazarız.
 \end{defn}
@@ -111,7 +111,7 @@ $m=\Value{t_2}{N}$ değerlerini sabitleyelim.
 
 $!A\ident t_1=t_2$ olduğunu varsayın. \olref{lem:q-proves-clterm-id}
 uyarınca $\Th{Q} \Proves \eq[t_1][\num n]$ ve
-$\Th{Q} \Proves \eq[t_2][\num n]$ olur. $n=m$ ise
+$\Th{Q} \Proves \eq[t_2][\num m]$ olur. $n=m$ ise
 $\Th{Q} \Proves \eq[\num n][\num m]$ ve dolayısıyla özdeşliğin geçişliliği
 uyarınca $\Th{Q} \Proves \eq[t_1][t_2]$ olur. $n\neq m$ ise
 $\Th{Q} \Proves \eq/[\num n][\num m]$ ve yine özdeşliğin geçişliliği
@@ -124,7 +124,7 @@ $\Sat{N}{t_1<t_2}$ olduğunu varsayın. O zaman $n+k+1=m$ olacak bir
 $k\in\Nat$ vardır. \olref{lem:q-proves-clterm-id} uyarınca
 $\Th{Q} \Proves \eq[t_1][\num n]$ ve
 $\Th{Q} \Proves \eq[t_2][\num m]$ olur; bu lemmanın ilk bölümü uyarınca da
-$\Th{Q} \Proves \eq[\num n+{\num k}'][\num m]$ olur. Özdeşliğin
+$\Th{Q} \Proves \eq[{\num k}'+\num n][\num m]$ olur. Özdeşliğin
 geçişliliğinden $\Th{Q} \Proves \eq[{\num k}'+t_1][t_2]$ ve dolayısıyla
 $\Th{Q} \Proves \lexists[z][\eq[z'+t_1][t_2]]$ çıkar. $!Q_8$'in sağdan
 sola yönü uyarınca $\Th{Q} \Proves t_1<t_2$ olur.
@@ -137,11 +137,11 @@ $\Th{Q} \Proves \eq[t_1][\num n]$ ve
 $\Th{Q} \Proves \eq[t_2][\num m]$ olduğundan
 $\eq[z'+\num n][\num m]$ olur.
 %
-$!Q_5$ kullanılarak $m$ üzerinde dışsal bir tümevarımla
+$!Q_5$ ve $!Q_1$ kullanılarak $m$ üzerinde dışsal bir tümevarımla
 $\eq[z'+\num{n-m}][\Obj 0]$ elde edilir.
 % [tr source emendation] Upstream prints a negated equality and cites Q_3;
 % the derived equality contradicts the no-successor-is-zero axiom Q_2.
-$m=n$ ise $\eq[z'][\Obj 0]$ olur ve bu $!Q_2$ aracılığıyla çelişki verir.
+$m=n$ ise $!Q_4$ uyarınca $\eq[z'][\Obj 0]$ olur ve bu $!Q_2$ aracılığıyla çelişki verir.
 $m<n$ ise yine $!Q_5$ uyarınca
 $\eq[(z'+\num{n-m-1})'][\Obj 0]$ olur ve bu da $!Q_2$ aracılığıyla çelişki
 verir. Dolayısıyla $\Th{Q} \Proves \lnot(t_1<t_2)$ olur.
@@ -202,7 +202,10 @@ $\Th{Q} \Proves !A$ olur.
 \end{lem}
 
 \begin{proof}
-Bunu !!{formula} karmaşıklığı üzerinde tümevarımla ispatlarız.
+Önce öteki önerme bağlaçlarını $\lnot$, $\land$ ve $\lor$ kullanan
+alışılmış ifadeleriyle değiştiririz; doğruluk sabitlerini mantıkla ele alırız.
+Bu bağlaçların ve sınırlı niceleyicilerin sayısı üzerinde tümevarım yaparız.
+Sayımların yerine konması bu sayıyı değiştirmez.
 %
 Başlangıç durumu \olref{lem:atomic-completeness} tarafından verilir;
 dolayısıyla tümevarım adımına geçeriz. Yalınlık için değilleme durumunu,

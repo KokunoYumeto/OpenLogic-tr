@@ -1,6 +1,6 @@
 % Part: model-theory
 % Chapter: models-of-arithmetic
-% Section: non-standard-models
+% Section: models-of-q
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -135,7 +135,7 @@ $\Struct K$ içinde yanlış !!a{sentence} bulun.
 \end{prob}
 
 \begin{ex}
-\ollabel{ex:model-L-of-Q} $\Domain L=\Nat\cup\{a,b\}$ evrenli,
+\ollabel{ex:model-L-of-Q} $\Domain L=\Nat\cup\{a,b\}$ evrenli, $\Assign{\Obj{0}}{L}=0$ olan,
 $\Assign{\prime}{L}=\nssucc$ ve $\Assign{+}{L}=\nsplus$ yorumları
 \[
 \begin{array}{c|c}
@@ -167,7 +167,7 @@ $y$ standartsa $x\nsplus y^\nssucc=x=x^\nssucc=
 \begin{align*}
 &  a \nsplus a^\nssucc  = b = b^\nssucc = (a \nsplus a)^\nssucc\\
 &  b \nsplus b^\nssucc  = a = a^\nssucc = (b \nsplus b)^\nssucc\\
-&  b \nsplus a^\nssucc  = b = b^\nssucc = (b \nsplus y)^\nssucc\\
+&  b \nsplus a^\nssucc  = b = b^\nssucc = (b \nsplus a)^\nssucc\\
 &  a \nsplus b^\nssucc  = a = a^\nssucc = (a \nsplus b)^\nssucc
 \intertext{$x$ standart, $y$ standart değilse}
 &  n \nsplus a^\nssucc  = n \nsplus a = b = b^\nssucc = (n \nsplus a)^\nssucc\\

@@ -19,8 +19,8 @@ $V^+ = \{\True, \Undef\}$ koşulu konarak bir mantık elde edilir.
 \begin{defn}
 \emph{Paradoks mantığı}~$\LogLP$ şu matrisle tanımlanır:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$ bağlaçlarını içeren standart
-  önerme dili $\Lang L_0$.
+  \item $\Lang L_0$ dilinin yalnızca $\lnot$, $\land$, $\lor$, $\lif$
+  bağlaçlarını içeren alt dili.
   \item Doğruluk değerleri kümesi $V = \{\True, \Undef, \False\}$.
   \item $\True$ ile $\Undef$ belirlenmiştir; yani
   $V^+ = \{\True, \Undef\}$.
@@ -31,8 +31,8 @@ $V^+ = \{\True, \Undef\}$ koşulu konarak bir mantık elde edilir.
 \begin{defn}
 Halld\'en'in \emph{anlamsızlık mantığı}~$\LogHal$ şu matrisle tanımlanır:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$ ve bir-konumlu $+$ bağlacını
-  içeren standart önerme dili $\Lang L_0$.
+  \item $\Lang L_0$ dilinin yalnızca $\lnot$, $\land$, $\lor$, $\lif$
+  bağlaçlarını içeren alt dilinin bir-konumlu $+$ bağlacıyla genişletilmesi.
   \item Doğruluk değerleri kümesi $V = \{\True, \Undef, \False\}$.
   \item $\True$ ile $\Undef$ belirlenmiştir; yani
   $V^+ = \{\True, \Undef\}$.
@@ -168,7 +168,8 @@ $!B$ durumlarında, örneğin $!B$ bir totolojiyse geçerlidir.)
   \end{enumerate}
 \end{prob}
 
-$\LogLuk[3]$ içinde $\Undef$'ı belirlenmiş sayarsanız ne olur?
+$\LogLuk[3]$ içinde $\Undef$'ı belirlenmiş sayıp $\lif$ bağlacının
+doğruluk fonksiyonunu da değiştirirseniz ne olur?
 
 \begin{defn}
   \emph{3-değerli R-Mingle} mantığı~$\LogRM[3]$ şu matrisle tanımlanır:
@@ -178,8 +179,18 @@ $\LogLuk[3]$ içinde $\Undef$'ı belirlenmiş sayarsanız ne olur?
     \item Doğruluk değerleri kümesi $V = \{\True, \Undef, \False\}$.
     \item $\True$ ile $\Undef$ belirlenmiştir; yani
     $V^+ = \{\True, \Undef\}$.
-    \item Doğruluk fonksiyonları \L ukasiewicz mantığı~$\LogLuk[3]$ ile
-    aynıdır.
+    \item Koşulun doğruluk tablosu şöyledir:
+\[
+\begin{array}{c|ccc}
+\tf{\lif} & \True & \Undef & \False\\
+\hline
+\True & \True & \False & \False\\
+\Undef & \True & \Undef & \False\\
+\False & \True & \True & \True
+\end{array}
+\]
+    Diğer bağlaçların doğruluk fonksiyonları \L ukasiewicz mantığı~$\LogLuk[3]$
+    ile aynıdır ve $\tf{\lfalse}=\False$ alınır.
   \end{enumerate}
 \end{defn}
 

@@ -77,7 +77,7 @@ fonksiyondur. Bunu doğru yapmak için önce bağlı $y$ değişkenini
     $\Subst{P}{N}{x}$ tanımlıdır; ayrıca $x\neq y$ ve
     $x\notin\FV{P}$ olur. O hâlde:
     \begin{multline*}
-      \FV{\Subst{\lambd[y][P]}{N}{x}} = \\
+      \FV{\Subst{\lambd[y][P]}{N}{x}} \\
     \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} &&
       \text{\olref{defn:substitution-4} gereği}\\
@@ -115,7 +115,7 @@ fonksiyondur. Bunu doğru yapmak için önce bağlı $y$ değişkenini
     $\Subst{P}{N}{x}$ tanımlı, $x\neq y$ ve $y\notin\FV{N}$'dir.
     $x\in\FV{\lambd[y][P]}$ olduğundan $x\in\FV{P}$ de geçerlidir. Şimdi:
     \begin{multline*}
-      \FV{\Subst{(\lambd[y][P])}{N}{x}} = \\
+      \FV{\Subst{(\lambd[y][P])}{N}{x}} \\
       \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\

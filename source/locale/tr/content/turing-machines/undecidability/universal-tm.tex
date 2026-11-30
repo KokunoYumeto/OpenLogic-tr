@@ -79,6 +79,9 @@ Dikkate değer bir sonuç şudur:
   $\TMendtape$ simgesinin numarası $1$ ve $\TMblank$ simgesinin numarası
   $2$'dir). $U$'nun şeridinde $\TMblank$ simgeleriyle ayrılmış bu bloklar
   dizisinin sol ucuna, $\TMendtape$ kodu olan tek bir $\TMstroke$ yazar.
+  Ayrıca başlangıçtaki boş bir kare için iki çizgilik bir blok ekler;
+  benzetilen kafa temsil edilen şeridin dışına her çıktığında böyle bir
+  blok daha ekler.
 
   Artık $U$'nun şeridinde şunlar bulunur: $e$ indisi, $n$ sayısı, başlangıç
   durumunun kod numarası (``mevcut durum''), ilk kafa konumu~$1$'in sayısı
@@ -99,9 +102,10 @@ Dikkate değer bir sonuç şudur:
     yazacağı simgenin kod numarasıyla değiştirin,
     \item Kafayı mevcut ``durumu'' kaydettiği yere götürüp oradaki sayıyı
     yeni durumun numarasıyla değiştirin,
-    \item ``Şerit konumunu'' kaydettiği yere gidip yönerge sırasıyla sola ya
-    da sağa gitmeyi söylüyorsa bir~$\TMstroke$ silin ya da
-    bir~$\TMstroke$ ekleyin.
+    \item ``Şerit konumunu'' kaydettiği yere gidin. Yönerge sola gitmeyi
+    söylüyorsa ve sayaç boş değilse bir~$\TMstroke$ silin; sağa gitmeyi
+    söylüyorsa bir~$\TMstroke$ ekleyin. Yerinde kalma yönergesinde ya da
+    $0$. karede sola gitme durumunda sayacı değiştirmeyin.
     \item Yineleyin.\footnote{Burada bazı ince güçlükleri atlıyoruz. Örneğin
     $U$, ``mevcut kafa konumunu'' izlediği sayacı artırırken ek yere gereksinim
     duyabilir; bu durumda bütün ``şeridi'' sağa kaydırması gerekir.}
@@ -109,18 +113,16 @@ Dikkate değer bir sonuç şudur:
   $M_e$, $n$ girdisinde başlatıldığında hiç durmazsa $U$ da hiç durmaz;
   dolayısıyla çıktısı tanımsızdır.
 
-  \olref{find-inst} adımında $M_e$ betiminin mevcut ``durum''/``simge'' çifti
-  için bir yönerge içermediği ortaya çıkarsa $M_e$ dururdu. Bu olduğunda $U$,
-  şeridinin ``şeridin'' solunda kalan bölümünü siler. $M_e$'nin şeridindeki
-  bir~$\TMstroke$ simgesini gösteren üçlü $\TMstroke$ bloklarının her biri
-  için kendi şeridinin sol ucuna bir $\TMstroke$ yazar ve ``şeridi'' art arda
-  siler. İşlem bittiğinde $U$'nun şeridinde uzunluğu $m$ olan tek bir
-  $\TMstroke$ bloğu bulunur.
-  
-  $U$, ``şeritte'' üç $\TMstroke$ simgesinden oluşan bir blok dışında bir
-  şeyle karşılaşırsa hemen durur. Bu durumda $U$'nun şeridi tek bir
-  $\TMstroke$ bloğu içermediğinden çıktısı doğal bir sayı değildir; yani bu
-  durumda $f(e,n)$ tanımsızdır.
+  \olref{find-inst} adımında mevcut ``durum''/``simge'' çifti için bir
+  yönerge yoksa $M_e$ dururdu. Kodlanmış ``şeridin'', $\TMendtape$ kodunun
+  ardından $m$ tane $\TMstroke$ kodu ve sonra sıfır ya da daha çok
+  $\TMblank$ kodundan oluşup oluşmadığını sınayın. Öyleyse $U$, kendi
+  şerit sonu işaretini koruyarak çalışma verilerini siler, işaretin hemen
+  sağına $m$ çizgi yazar ve durur. Buna çıktının boş olduğu $m=0$ durumu
+  da dâhildir. Aksi durumda $U$, çalışma verilerini siler ve tek bir çizgi
+  bloğu olmayan $\TMblank\TMstroke$ çıktısıyla durur. Böylece $M_e$
+  durduğunda $U$ da durur; $U$'nun sayısal çıktısı tam olarak $M_e$'nin
+  sayısal çıktısı olduğunda tanımlıdır.
 \end{proof}
 
 \end{document}

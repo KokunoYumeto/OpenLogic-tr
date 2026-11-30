@@ -51,7 +51,7 @@ da bunun $\Th{Q}$'nun \emph{dışında} yapılan bir tümevarım olduğuna da di
 edin.
 
 Sıfırı, ardılı, toplamayı, çarpmayı, eşitliğin karakteristik fonksiyonunu ve
-izdüşümleri temsil edebileceğiz. Her durumda uygun temsil eden fonksiyon
+izdüşümleri temsil edebileceğiz. Her durumda uygun temsil eden formül
 son derece doğrudandır; örneğin sıfır
 \[
 y = 0,
@@ -129,7 +129,7 @@ $\eq[(x' + \num n')][(x + \num n')']$ ifadesini ispatladığını göstermeliyiz
 Aşağıdaki eşitlikler zinciri $\Th{Q}$ içinde türetilebilir:
 \begin{eqnarray*}
 (x' + \num n') & \eq & (x' + \num n)' \quad \text{5. aksiyom} \\
-& \eq & (x + \num n')' \quad \text{tümevarım varsayımından}
+& \eq & (x + \num n')' \quad \text{tümevarım varsayımından ve 5. aksiyomdan}
 \end{eqnarray*}
 \end{proof}
 
@@ -154,11 +154,10 @@ birinci dereceden mantığın aksiyomları ve kuralları kullanılarak
 $\lforall[y][\eq/[(y' + x)][0]]$ ifadesine denktir. Fikir şudur:
 $\eq[(y'+x)][0]$ olsun. $x$, $0$ ise $\eq[(y' + 0)][0]$ elde ederiz. Fakat
 $\Th{Q}$'nun 4. aksiyomuna göre $\eq[(y' + 0)][y']$, 2. aksiyomuna göre ise
-$\eq/[y'][0]$ vardır; bu bir çelişkidir. Böylece
-$\lforall[y][\eq/[(y' +x)][0]]$. $x$, $0$ değilse 3. aksiyoma göre
+$\eq/[y'][0]$ vardır; bu bir çelişkidir. $x$, $0$ değilse 3. aksiyoma göre
 $\eq[x][z']$ olacak biçimde bir $z$ vardır. O zaman
 $\eq[(y' + z')][0]$. 5. aksiyom uyarınca $\eq[(y' + z)'][0]$ elde edilir ve
-bu yine 2. aksiyomla çelişir.
+bu yine 2. aksiyomla çelişir. Böylece $\lforall[y][\eq/[(y' +x)][0]]$.
 
 2. madde için $n$ üzerinde tümevarım kullanın. $n=0$ olan temel durumu ele
 alalım. Bu durumda $x < \num 1 \lif \eq[x][\num 0]$ olduğunu göstermeliyiz.
@@ -179,8 +178,8 @@ fonksiyonlar kümesi olarak nitelenebileceğini gösterdik. Gerçekte ispat daha
 geneldir. Temsil edilebilirlik tanımından, $\Th{Q}$'yu genişleten (ya da
 $\Th{Q}$'nun yorumlanabildiği) her kuramın hesaplanabilir fonksiyonları temsil
 edebildiğini görmek zor değildir. Tersine, ispat kavramının hesaplanabilir
-olduğu her !!{derivation} sisteminde temsil edilebilir her fonksiyon
-hesaplanabilirdir. Dolayısıyla hesaplanabilir fonksiyonlar kümesi, örneğin
+olduğu her !!{derivation} sisteminde, tutarlı bir kuramda temsil edilebilir
+her fonksiyon hesaplanabilirdir. Dolayısıyla hesaplanabilir fonksiyonlar kümesi, örneğin
 Peano aritmetiğinde, hatta Zermelo--Fraenkel küme kuramında temsil edilen
 fonksiyonlar kümesi olarak nitelenebilir. Gödel'in belirttiği gibi bu biraz
 şaşırtıcıdır. İspatlanabilirlik söz konusu olduğunda soruların ele alınan
