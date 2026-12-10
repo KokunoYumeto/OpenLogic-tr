@@ -11,8 +11,6 @@ Project content closure.
   `f67757bb9305b173634082ab4cefd5601a707a34`
 - Coverage: OLP-0001 through OLP-0722, exactly 722/722 content files
 - Missing scope inside the frozen closure: none
-- Stable Turkish concept DOI: `10.5281/zenodo.21921844`
-- Exact release DOI: `10.5281/zenodo.21927145`
 
 The complete reader imports `content/open-logic-about.tex` and
 `content/content.tex`, whose ordered import graph reaches the full configured

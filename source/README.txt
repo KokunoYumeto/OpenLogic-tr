@@ -12,8 +12,6 @@ styles, standalone section/chapter/part templates, the complete-reader driver,
 terminology, source-adverse disclosure, translation manifest, and target hash
 manifest are adjacent. The build entry point is ../build/BUILD.ps1.
 
-Stable Turkish concept DOI: 10.5281/zenodo.21921844
-Exact release DOI:         10.5281/zenodo.21927145
 
 Generated TeX intermediates, render scratch images, caches, credentials, and
 workbench Git metadata are intentionally excluded. Complete production and
