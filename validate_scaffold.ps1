@@ -4,14 +4,14 @@ Set-StrictMode -Version Latest
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 $errors = [System.Collections.Generic.List[string]]::new()
 $expectedCount = 722
-$expectedConceptDoi = '10.5281/zenodo.21921844'
-$expectedVersionDoi = '10.5281/zenodo.21927145'
+$expectedConceptDoi = ''
+$expectedVersionDoi = ''
 $expectedCommit = '9620cc73f9c8e0ad003c514a5d3748f29611c4c0'
 $expectedStandaloneCommit = '7cd0e89be208e2db9964b360aa1c17ec7e175319'
 $expectedStandaloneTree = 'c8d38e63d1098a10736a3e98a15a93198b351d96'
 $expectedTagObject = '22b4196d87f6246c552487d3c6df40116468bd2e'
 $expectedReleaseUrl = 'https://github.com/KokunoYumeto/OpenLogic-tr/releases/tag/tr-olp-0722-20260814'
-$expectedZenodoUrl = 'https://zenodo.org/records/21927145'
+$expectedZenodoUrl = ''
 $expectedClosureBytes = 1058824
 $expectedClosureSha = '4F0DFAA58C38B54C00180DE30AE09507D0DF9FBEA1E0ED6729DB7E2FA77AAC2F'
 $readerRelative = 'reader\00_OPENLOGIC_tr_COMPLETE_LINKED_READER_OLP-0722.pdf'

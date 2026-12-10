@@ -2,7 +2,6 @@
   "schema": 1,
   "status": "PASS",
   "policy": "Replace case-insensitive private profile identifier with [maintainer]; preserve every other entry byte and all entry names.",
-  "original_public_record": "https://zenodo.org/records/21927145",
   "historical_assets_unchanged": true,
   "archives": {
     "01_OPENLOGIC_tr_EDITABLE_SOURCES_OLP-0722.zip": {

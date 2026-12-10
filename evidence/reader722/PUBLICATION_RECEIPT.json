@@ -139,7 +139,6 @@
   "zenodo": {
     "id": 22306530,
     "doi": "10.5281/zenodo.22306530",
-    "url": "https://zenodo.org/records/22306530",
     "readback": {
       "00_OPENLOGIC_tr_COMPLETE_LINKED_READER_OLP-0722.pdf": {
         "size": 6200006,

@@ -5,7 +5,7 @@ State: **PUBLIC / DONE-SUBMITTED / FOUR-ASSET READBACK VERIFIED**
 
 ## DOI and record identity
 
-- Public record: https://zenodo.org/records/21927145
+- Public record: record `21927145`
 - Zenodo record id: `21927145`
 - Exact immutable release DOI: `10.5281/zenodo.21927145`
 - Stable Turkish concept DOI: `10.5281/zenodo.21921844`

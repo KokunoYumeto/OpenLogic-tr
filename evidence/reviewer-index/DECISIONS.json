@@ -15,7 +15,6 @@
     },
     "release_tag": "tr-olp-0722-reader-frontmatter-correction-20260905",
     "repository": "https://github.com/KokunoYumeto/OpenLogic-tr",
-    "doi": "https://doi.org/10.5281/zenodo.21921844",
     "source_revision": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
     "coverage_state": "complete",
     "source_units": 722,

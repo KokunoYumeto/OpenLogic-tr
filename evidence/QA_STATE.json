@@ -20,10 +20,24 @@
     "receipt_sha256": "46F5FE080693D3A99DE234A9588C28D5A683D0FDACFA62AD2323AC3B8EB01499"
   },
   "aggregate_admission": {
-    "structural": {"state": "PASS_AGGREGATE_CORPUS", "targets": 722},
-    "semantic": {"state": "ADMITTED_AGGREGATE_MODEL_REVIEW", "targets": 722},
-    "build": {"state": "PASS_AGGREGATE_COMPLETE_READER", "applicable_targets": 642, "not_applicable_retained_nonreader": 80},
-    "render": {"state": "CLEAN_AGGREGATE_COMPLETE_READER", "applicable_targets": 642, "not_applicable_retained_nonreader": 80}
+    "structural": {
+      "state": "PASS_AGGREGATE_CORPUS",
+      "targets": 722
+    },
+    "semantic": {
+      "state": "ADMITTED_AGGREGATE_MODEL_REVIEW",
+      "targets": 722
+    },
+    "build": {
+      "state": "PASS_AGGREGATE_COMPLETE_READER",
+      "applicable_targets": 642,
+      "not_applicable_retained_nonreader": 80
+    },
+    "render": {
+      "state": "CLEAN_AGGREGATE_COMPLETE_READER",
+      "applicable_targets": 642,
+      "not_applicable_retained_nonreader": 80
+    }
   },
   "deterministic_build": {
     "status": "PASS",
@@ -59,7 +73,25 @@
     "pages_rendered": 1037,
     "pages_inspected": 1037,
     "prior_inspected_pages_byte_identical": 1020,
-    "changed_pages_reinspected_original_detail": [868, 869, 871, 873, 875, 876, 877, 878, 879, 880, 881, 882, 883, 885, 896, 897, 898],
+    "changed_pages_reinspected_original_detail": [
+      868,
+      869,
+      871,
+      873,
+      875,
+      876,
+      877,
+      878,
+      879,
+      880,
+      881,
+      882,
+      883,
+      885,
+      896,
+      897,
+      898
+    ],
     "changed_pages_result": "CLEAN",
     "contact_sheets": 65,
     "page_metrics_sha256": "FEBE3788B88808B70BF16D6208B56415DD02D938D4C0C7ABE56D1CDC63D9A8C9"
@@ -68,10 +100,23 @@
     "status": "COMPLETE_LOCAL",
     "output_file_count": 4,
     "independent_package_audit": "PASS",
-    "reader": {"bytes": 5470171, "sha256": "2D9939692A971EDF468D3B41F38C57283C046BE9D110783CF50D10CDB3152900"},
-    "editable_sources_zip": {"identity": "EXTERNAL_MANIFEST", "audit_errors": 0},
-    "evidence_and_provenance_zip": {"identity": "EXTERNAL_MANIFEST", "audit_errors": 0},
-    "public_manifest": {"identity": "NON_EMBEDDED_POST_PACKAGE_RECEIPT", "payload_rows": 3, "replay_errors": 0},
+    "reader": {
+      "bytes": 5470171,
+      "sha256": "2D9939692A971EDF468D3B41F38C57283C046BE9D110783CF50D10CDB3152900"
+    },
+    "editable_sources_zip": {
+      "identity": "EXTERNAL_MANIFEST",
+      "audit_errors": 0
+    },
+    "evidence_and_provenance_zip": {
+      "identity": "EXTERNAL_MANIFEST",
+      "audit_errors": 0
+    },
+    "public_manifest": {
+      "identity": "NON_EMBEDDED_POST_PACKAGE_RECEIPT",
+      "payload_rows": 3,
+      "replay_errors": 0
+    },
     "public_upload_or_readback_claimed": true
   },
   "publication_readback": {
@@ -87,7 +132,6 @@
       "receipt_sha256": "517B2E227018BD7FDCCDA4EEAF8171406993E5E5AB001F613668EFD7D92B6C51"
     },
     "zenodo": {
-      "record_url": "https://zenodo.org/records/21927145",
       "record_id": 21927145,
       "workflow_state": "done/submitted",
       "exact_version_doi": "10.5281/zenodo.21927145",
