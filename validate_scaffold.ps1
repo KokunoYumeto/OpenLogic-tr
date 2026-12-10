@@ -26,12 +26,12 @@ $required = @(
     $readerRelative,
     'reader\README.txt',
     'source\locale\tr\README.md',
-    'source\locale\tr\open-logic-complete.tex',
-    'source\locale\tr\open-logic-config.sty',
-    'source\locale\tr\open-logic-locale.sty',
-    'source\locale\tr\include\open-logic-part.tex',
-    'source\locale\tr\include\open-logic-chapter.tex',
-    'source\locale\tr\include\open-logic-section.tex',
+    'open-logic-complete.tex',
+    'open-logic-config.sty',
+    'open-logic-locale.sty',
+    'include\open-logic-part.tex',
+    'include\open-logic-chapter.tex',
+    'include\open-logic-section.tex',
     'source\locale\tr\SOURCE_ADVERSE_0722.md',
     'source\locale\tr\TERMINOLOGY.csv',
     'source\locale\tr\TRANSLATION_MANIFEST.csv',
@@ -152,7 +152,7 @@ if (Test-Path -LiteralPath $manifestPath -PathType Leaf) {
     }
 }
 
-$contentRoot = Join-Path $root 'source\locale\tr\content'
+$contentRoot = Join-Path $root 'content'
 if (Test-Path -LiteralPath $contentRoot -PathType Container) {
     $contentCount = @(Get-ChildItem -LiteralPath $contentRoot -Recurse -File -Filter '*.tex').Count
     if ($contentCount -ne $expectedCount) {

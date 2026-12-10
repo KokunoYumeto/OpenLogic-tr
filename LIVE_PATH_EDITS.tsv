@@ -1,0 +1,9 @@
+file	line	kind	before	after	reason
+validate_scaffold.ps1	29	path	source\locale\tr\open-logic-complete.tex	open-logic-complete.tex	Exact origin map or verified uniform directory move
+validate_scaffold.ps1	30	path	source\locale\tr\open-logic-config.sty	open-logic-config.sty	Exact origin map or verified uniform directory move
+validate_scaffold.ps1	31	path	source\locale\tr\open-logic-locale.sty	open-logic-locale.sty	Exact origin map or verified uniform directory move
+validate_scaffold.ps1	32	path	source\locale\tr\include\open-logic-part.tex	include\open-logic-part.tex	Exact origin map or verified uniform directory move
+validate_scaffold.ps1	33	path	source\locale\tr\include\open-logic-chapter.tex	include\open-logic-chapter.tex	Exact origin map or verified uniform directory move
+validate_scaffold.ps1	34	path	source\locale\tr\include\open-logic-section.tex	include\open-logic-section.tex	Exact origin map or verified uniform directory move
+validate_scaffold.ps1	155	path	source\locale\tr\content	content	Exact origin map or verified uniform directory move
+edition/README.original.md	0	readme-original-archive	README.md	edition/README.original.md	Exact original SHA256 3fe141f106fe0a3013d80a7376db94bafb1c6c075547486a7d4c22228e6de721

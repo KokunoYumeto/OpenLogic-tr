@@ -1,0 +1,246 @@
+{
+  "language": "tr",
+  "bindings": [
+    {
+      "helper": "stageshier",
+      "english": "Stages-are-key",
+      "translation": "Aşamalar esastır",
+      "macro_body": "\\emph{Aşamalar esastır}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "bb08150bcc22ec3ef84dc334af6a632b97ee07becf35adb06fbdbc0c141992db",
+        "line": 12,
+        "excerpt": "\\item[] \\stageshier. Her küme bir evrede oluşturulur.\r\n",
+        "origin": "source/locale/tr/content/set-theory/z/story.tex",
+        "origin_sha256": "bb08150bcc22ec3ef84dc334af6a632b97ee07becf35adb06fbdbc0c141992db"
+      },
+      "components": {
+        "stage_noun": "aşama",
+        "source_phrase_components": "stage(s); foundational role in the displayed account of set formation",
+        "native_label": "Aşamalar esastır"
+      },
+      "mapping": "The same \\stageshier control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesord",
+      "english": "Stages-are-ordered",
+      "translation": "Aşamalar sıralıdır",
+      "macro_body": "\\emph{Aşamalar sıralıdır}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "bb08150bcc22ec3ef84dc334af6a632b97ee07becf35adb06fbdbc0c141992db",
+        "line": 13,
+        "excerpt": "\\item[] \\stagesord. Evreler sıralıdır: Bazıları diğerlerinden \\emph{önce}\r\ngelir.\\footnote{Aslında evrelerin \\emph{iyi sıralı} olduğunu örtük olarak\r\nvarsayacağız. Bunun ne anlama geldiği \\olref[ordinals][]{chap} içinde\r\naçıklanır. Bu önemli bir varsayımdır. Hatta \\citet{Scott1974}'e ait çok\r\nzekice bir teknik kullanılarak bu varsayımdan \\emph{kaçınılabilir}, ardından\r\nvarsayım \\emph{türetilebilir}. (Bu aynı zamanda neden bir başlangıç evresi\r\nolduğunu düşünmemiz gerektiğini de açıklar.) Burada buna giremeyiz; daha\r\nfazlası için bkz. \\citet{ButtonLT1}.}\r\n",
+        "origin": "source/locale/tr/content/set-theory/z/story.tex",
+        "origin_sha256": "bb08150bcc22ec3ef84dc334af6a632b97ee07becf35adb06fbdbc0c141992db"
+      },
+      "components": {
+        "stage_noun": "aşama",
+        "source_phrase_components": "stage(s); ordered, with the displayed before/after relation",
+        "native_label": "Aşamalar sıralıdır"
+      },
+      "mapping": "The same \\stagesord control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesacc",
+      "english": "Stages-accumulate",
+      "translation": "Aşamalar birikimlidir",
+      "macro_body": "\\emph{Aşamalar birikimlidir}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "bb08150bcc22ec3ef84dc334af6a632b97ee07becf35adb06fbdbc0c141992db",
+        "line": 21,
+        "excerpt": "\\item[] \\stagesacc. Her $S$ evresi ve $S$ evresinden \\emph{önce}\r\noluşturulmuş gelişigüzel kümeler için: $S$ evresinde, elemanları tam olarak\r\nbu kümeler olan bir küme oluşturulur. $S$ evresinde başka hiçbir şey\r\noluşturulmaz.\r\n",
+        "origin": "source/locale/tr/content/set-theory/z/story.tex",
+        "origin_sha256": "bb08150bcc22ec3ef84dc334af6a632b97ee07becf35adb06fbdbc0c141992db"
+      },
+      "components": {
+        "stage_noun": "aşama",
+        "source_phrase_components": "stage(s); accumulation of the displayed collections of earlier sets",
+        "native_label": "Aşamalar birikimlidir"
+      },
+      "mapping": "The same \\stagesacc control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagessucc",
+      "english": "Stages-keep-going",
+      "translation": "Aşamalar sürer",
+      "macro_body": "\\emph{Aşamalar sürer}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/pairs.tex",
+        "sha256": "1a4f6f6d1e1ab1cd6f1bac43caa52f029630043800aa3d71a0dcd645c816b449",
+        "line": 29,
+        "excerpt": "\\item[] \\stagessucc. Son aşama yoktur.\r\n",
+        "origin": "source/locale/tr/content/set-theory/z/pairs.tex",
+        "origin_sha256": "1a4f6f6d1e1ab1cd6f1bac43caa52f029630043800aa3d71a0dcd645c816b449"
+      },
+      "components": {
+        "stage_noun": "aşama",
+        "source_phrase_components": "stage(s); continuation, expressed by the source as absence of a last stage",
+        "native_label": "Aşamalar sürer"
+      },
+      "mapping": "The same \\stagessucc control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesinf",
+      "english": "Stages-hit-infinity",
+      "translation": "Aşamalar sonsuzluğa ulaşır",
+      "macro_body": "\\emph{Aşamalar sonsuzluğa ulaşır}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/infinity-again.tex",
+        "sha256": "e131c42f23f9667a86de2491138a3bdd76b30226709311628e6df804ff17e389",
+        "line": 108,
+        "excerpt": "\\item[] \\stagesinf. Sonsuz bir aşama vardır. Başka bir deyişle,\r\n\t(a) ilk aşama olmayan, (b) kendisinden önce bazı aşamalar bulunan, fakat\r\n\t(c) hemen önce gelen bir aşaması bulunmayan bir aşama vardır.\r\n",
+        "origin": "source/locale/tr/content/set-theory/z/infinity-again.tex",
+        "origin_sha256": "e131c42f23f9667a86de2491138a3bdd76b30226709311628e6df804ff17e389"
+      },
+      "components": {
+        "stage_noun": "aşama",
+        "source_phrase_components": "stage(s); reaching infinity, with the displayed definition of an infinite stage",
+        "native_label": "Aşamalar sonsuzluğa ulaşır"
+      },
+      "mapping": "The same \\stagesinf control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "limofsize",
+      "english": "Limitation-of-size",
+      "translation": "Büyüklük Sınırlaması",
+      "macro_body": "\\emph{Büyüklük Sınırlaması}",
+      "status": "exact_native_section_title",
+      "source": {
+        "path": "content/set-theory/replacement/limofsize.tex",
+        "sha256": "7f5ca309916a15f31b02808b55bf575b942c5761b27a066322d6aa96df990d77",
+        "line": 6,
+        "excerpt": "\\olsection{Büyüklük Sınırlaması}",
+        "origin": "source/locale/tr/content/set-theory/replacement/limofsize.tex",
+        "origin_sha256": "7f5ca309916a15f31b02808b55bf575b942c5761b27a066322d6aa96df990d77"
+      },
+      "definition": {
+        "path": "content/set-theory/replacement/limofsize.tex",
+        "sha256": "7f5ca309916a15f31b02808b55bf575b942c5761b27a066322d6aa96df990d77",
+        "line": 6,
+        "excerpt": "\\olsection{Büyüklük Sınırlaması}",
+        "origin": "source/locale/tr/content/set-theory/replacement/limofsize.tex",
+        "origin_sha256": "7f5ca309916a15f31b02808b55bf575b942c5761b27a066322d6aa96df990d77"
+      },
+      "components": {
+        "stage_noun": "aşama",
+        "source_phrase_components": "size; limitation; exact native section heading",
+        "native_label": "Büyüklük Sınırlaması"
+      },
+      "mapping": "The same \\limofsize control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesinex",
+      "english": "Stages-are-inexhaustible",
+      "translation": "Aşamalar tükenmez",
+      "macro_body": "\\emph{Aşamalar tükenmez}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/replacement/absinf.tex",
+        "sha256": "d1c8b128b90f40cfbefca15d7de3c7aaae6be20d0ef04d029e97e77e22545ed8",
+        "line": 22,
+        "excerpt": "\\item[] \\stagesinex. Mutlak olarak sonsuz sayıda aşama vardır;\r\n\thiyerarşi olabileceği kadar yüksektir.\r\n",
+        "origin": "source/locale/tr/content/set-theory/replacement/absinf.tex",
+        "origin_sha256": "d1c8b128b90f40cfbefca15d7de3c7aaae6be20d0ef04d029e97e77e22545ed8"
+      },
+      "components": {
+        "stage_noun": "aşama",
+        "source_phrase_components": "stage(s); inexhaustibility, retaining the source statement about absolute infinity",
+        "native_label": "Aşamalar tükenmez"
+      },
+      "mapping": "The same \\stagesinex control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagescofin",
+      "english": "Stages-are-super-cofinal",
+      "translation": "Aşamalar küme ile indislenen her aşama ailesinin ötesine uzanır",
+      "macro_body": "\\emph{Aşamalar küme ile indislenen her aşama ailesinin ötesine uzanır}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/replacement/absinf.tex",
+        "sha256": "d1c8b128b90f40cfbefca15d7de3c7aaae6be20d0ef04d029e97e77e22545ed8",
+        "line": 72,
+        "excerpt": "\\item[] \\stagescofin. $A$ bir kümeyse ve her $x \\in A$ için $\\tau(x)$\r\n\tbir aşamaysa, her $x \\in A$ için $\\tau(x)$'ten sonra gelen bir aşama vardır.\r\n",
+        "origin": "source/locale/tr/content/set-theory/replacement/absinf.tex",
+        "origin_sha256": "d1c8b128b90f40cfbefca15d7de3c7aaae6be20d0ef04d029e97e77e22545ed8"
+      },
+      "components": {
+        "stage_noun": "aşama",
+        "source_phrase_components": "stage(s); beyond every family of stages indexed by a set, retaining the exact displayed A/tau(x) statement",
+        "native_label": "Aşamalar küme ile indislenen her aşama ailesinin ötesine uzanır"
+      },
+      "mapping": "The same \\stagescofin control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "indcase*",
+      "english": "is atomic",
+      "translation": "$#3$ atomiktir: ",
+      "status": "exact_source_phrase_parameterized",
+      "source": {
+        "path": "content/first-order-logic/syntax-and-semantics/free-vars-sentences.tex",
+        "sha256": "a500ca937d1354d5fe4ac23489bb9e8b78ae77e80c05e8b717e76d6644570b8c",
+        "line": 18,
+        "excerpt": "\\indcase*{!A}{$!A$ atomiktir}",
+        "origin": "source/locale/tr/content/first-order-logic/syntax-and-semantics/free-vars-sentences.tex",
+        "origin_sha256": "a500ca937d1354d5fe4ac23489bb9e8b78ae77e80c05e8b717e76d6644570b8c"
+      },
+      "components": "The one exact !A occurrence in the supplied unused atomic-case argument maps to #3. All other phrase characters are retained; colon and space match the inherited interface."
+    },
+    {
+      "helper": "indcase!",
+      "english": "exercise.",
+      "translation": "alıştırma.",
+      "status": "native_reference_name_with_punctuation",
+      "source": {
+        "path": "open-logic-reference-ui.sty",
+        "sha256": "9572e6685a6966e82792dd2d38752d41cd51f7e8b5c4734ca38901fe8e441b51",
+        "line": 1,
+        "excerpt": "",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "components": "Exact native lowercase prob reference name alıştırma plus punctuation .. The original #2 boolean selects it and #5 remains the ordinary body."
+    },
+    {
+      "helper": "equation",
+      "english": "equation",
+      "translation": "denklem",
+      "forms": {
+        "singular": "denklem",
+        "plural": "denklemler",
+        "capital_singular": "Denklem",
+        "capital_plural": "Denklemler"
+      },
+      "status": "attested_noun_with_editorial_reference_forms",
+      "source": {
+        "path": "content/computability/computability-theory/def-functions-self-reference.tex",
+        "sha256": "4819cf0c1fb27b341b9a34da92f6451dbc9ab3beb16a475ddc33d36c14ff610b",
+        "line": 21,
+        "excerpt": "denklemini sağlayan kısmi hesaplanabilir bir $f$ fonksiyonunun bulunduğunu\r",
+        "origin": "source/locale/tr/content/computability/computability-theory/def-functions-self-reference.tex",
+        "origin_sha256": "4819cf0c1fb27b341b9a34da92f6451dbc9ab3beb16a475ddc33d36c14ff610b"
+      },
+      "components": "denklem + plural -ler",
+      "mapping": "Only cleveref equation name strings change. Existing equation labels, equation counter values and reference targets retain their exact bytes."
+    }
+  ],
+  "indcase_signature": "s t{!} m m +m",
+  "content_files": 722,
+  "content_hash_mapping_identity": true,
+  "content_manifest_sha256": "1ecf56a84946970485bf191f43591171f6650fab4ebf5588505ee1d4dc84ed6f",
+  "scope": "Configuration-only bindings. Native labels are preserved where supplied. Newly authored labels are identified individually and map to the exact same displayed source principle and macro. No assertion about a different theorem or about unexecuted native rendering is made.",
+  "validation": "Pending native fixture execution; this report records construction and exact source evidence."
+}

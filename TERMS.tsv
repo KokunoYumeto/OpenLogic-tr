@@ -1,0 +1,269 @@
+english	translation	forms	token	set_in	uses	decision
+height	yükseklik	"{""singular"": ""yükseklik"", ""plural"": ""yükseklikler"", ""capital singular"": ""Yükseklik"", ""capital plural"": ""Yükseklikler"", ""article"": """", ""capital article"": """"}"	height	open-logic-config.sty:51	11	
+hp	yk	"{""singular"": ""yk"", ""plural"": ""yk"", ""capital singular"": ""YK"", ""capital plural"": ""YK"", ""article"": """", ""capital article"": """"}"	hp	open-logic-config.sty:53	2	
+depth	derinlik	"{""singular"": ""derinlik"", ""plural"": ""derinlikler"", ""capital singular"": ""Derinlik"", ""capital plural"": ""Derinlikler"", ""article"": """", ""capital article"": """"}"	depth	open-logic-config.sty:52	1	
+language	dil	"{""singular"": ""dil"", ""plural"": ""diller"", ""article"": """", ""capital article"": """"}"	language	open-logic-config.sty:23	16	
+formula	formül	"{""singular"": ""formül"", ""plural"": ""formüller"", ""article"": """", ""capital article"": """"}"	formula	open-logic-config.sty:6	246	source/locale/tr/TERMINOLOGY.csv:13
+subformula	alt formül	"{""singular"": ""alt formül"", ""plural"": ""alt formüller"", ""capital singular"": ""Alt formül"", ""capital plural"": ""Alt formüller"", ""article"": """", ""capital article"": """"}"	subformula	open-logic-config.sty:7	3	
+sentence	tümce	"{""singular"": ""tümce"", ""plural"": ""tümceler"", ""capital singular"": ""Tümce"", ""capital plural"": ""Tümceler"", ""article"": """", ""capital article"": """"}"	sentence	open-logic-config.sty:25	119	
+variable	değişken	"{""singular"": ""değişken"", ""plural"": ""değişkenler"", ""capital singular"": ""Değişken"", ""capital plural"": ""Değişkenler"", ""article"": """", ""capital article"": """"}"	variable	open-logic-config.sty:18	42	
+propositional variable	önerme değişkeni	"{""singular"": ""önerme değişkeni"", ""plural"": ""önerme değişkenleri"", ""capital singular"": ""Önerme değişkeni"", ""capital plural"": ""Önerme değişkenleri"", ""article"": """", ""capital article"": """"}"	propositional variable	open-logic-config.sty:15	36	source/locale/tr/TERMINOLOGY.csv:144
+constant symbol	sabit	"{""singular"": ""sabit"", ""plural"": ""sabitler"", ""capital singular"": ""Sabit"", ""capital plural"": ""Sabitler"", ""article"": """", ""capital article"": """"}"	constant	open-logic-config.sty:30	76	
+predicate symbol	yüklem	"{""singular"": ""yüklem"", ""plural"": ""yüklemler"", ""capital singular"": ""Yüklem"", ""capital plural"": ""Yüklemler"", ""article"": """", ""capital article"": """"}"	predicate	open-logic-config.sty:10	50	
+function symbol	fonksiyon	"{""singular"": ""fonksiyon"", ""plural"": ""fonksiyonlar"", ""capital singular"": ""Fonksiyon"", ""capital plural"": ""Fonksiyonlar"", ""article"": """", ""capital article"": """"}"	function	open-logic-config.sty:11	46	
+logical operator	işleç	"{""singular"": ""işleç"", ""plural"": ""işleçler"", ""capital singular"": ""İşleç"", ""capital plural"": ""İşleçler"", ""article"": """", ""capital article"": """"}"	operator	open-logic-config.sty:16	5	
+main operator	ana işleç	"{""singular"": ""ana işleç"", ""plural"": ""ana işleçler"", ""capital singular"": ""Ana işleç"", ""capital plural"": ""Ana işleçler"", ""article"": """", ""capital article"": """"}"	main operator	open-logic-config.sty:17	10	
+free for	yerine koymaya elverişli	"{""singular"": ""yerine koymaya elverişli"", ""plural"": ""yerine koymaya elverişli"", ""capital singular"": ""Yerine koymaya elverişli"", ""capital plural"": ""Yerine koymaya elverişli"", ""article"": """", ""capital article"": """"}"	free for	open-logic-config.sty:31	4	
+identity predicate	özdeşlik	"{""singular"": ""özdeşlik"", ""plural"": ""özdeşlikler"", ""capital singular"": ""Özdeşlik"", ""capital plural"": ""Özdeşlikler"", ""article"": """", ""capital article"": """"}"	identity	open-logic-config.sty:32	13	
+conditional	maddi koşul	"{""singular"": ""maddi koşul"", ""plural"": ""maddi koşullar"", ""capital singular"": ""Maddi koşul"", ""capital plural"": ""Maddi koşullar"", ""article"": """", ""capital article"": """"}"	conditional	open-logic-config.sty:19	8	
+biconditional	iki yönlü koşul	"{""singular"": ""iki yönlü koşul"", ""plural"": ""iki yönlü koşullar"", ""capital singular"": ""İki yönlü koşul"", ""capital plural"": ""İki yönlü koşullar"", ""article"": """", ""capital article"": """"}"	biconditional	open-logic-config.sty:20	10	source/locale/tr/TERMINOLOGY.csv:156
+falsity	yanlışlık	"{""singular"": ""yanlışlık"", ""plural"": ""yanlışlık"", ""capital singular"": ""Yanlışlık"", ""capital plural"": ""Yanlışlık"", ""article"": """", ""capital article"": """"}"	falsity	open-logic-config.sty:22	8	source/locale/tr/TERMINOLOGY.csv:172
+truth	doğruluk	"{""singular"": ""doğruluk"", ""plural"": ""doğruluk"", ""capital singular"": ""Doğruluk"", ""capital plural"": ""Doğruluk"", ""article"": """", ""capital article"": """"}"	truth	open-logic-config.sty:21	7	source/locale/tr/TERMINOLOGY.csv:171
+structure	yapı	"{""singular"": ""yapı"", ""plural"": ""yapılar"", ""capital singular"": ""Yapı"", ""capital plural"": ""Yapılar"", ""article"": """", ""capital article"": """"}"	structure	open-logic-config.sty:8	91	source/locale/tr/TERMINOLOGY.csv:170
+valuation	değerleme	"{""singular"": ""değerleme"", ""plural"": ""değerlemeler"", ""capital singular"": ""Değerleme"", ""capital plural"": ""Değerlemeler"", ""article"": """", ""capital article"": """"}"	valuation	open-logic-config.sty:14	25	source/locale/tr/TERMINOLOGY.csv:149
+domain	evren	"{""singular"": ""evren"", ""plural"": ""evrenler"", ""capital singular"": ""Evren"", ""capital plural"": ""Evrenler"", ""article"": """", ""capital article"": """"}"	domain	open-logic-config.sty:9	32	
+value	değer	"{""singular"": ""değer"", ""plural"": ""değerler"", ""capital singular"": ""Değer"", ""capital plural"": ""Değerler"", ""article"": """", ""capital article"": """"}"	value	open-logic-config.sty:12	4	
+relational model	bağıntısal model	"{""singular"": ""bağıntısal model"", ""plural"": ""bağıntısal modeller"", ""capital singular"": ""Bağıntısal model"", ""capital plural"": ""Bağıntısal modeller"", ""article"": """", ""capital article"": """"}"	relational model	open-logic-config.sty:60	4	
+derivation	türetim	"{""singular"": ""türetim"", ""plural"": ""türetimler"", ""article"": """", ""capital article"": """"}"	derivation	open-logic-config.sty:24	120	
+derive	türetmek	"{""singular"": ""türetmek"", ""plural"": ""türetmek"", ""capital singular"": ""Türetmek"", ""capital plural"": ""Türetmek"", ""article"": """", ""capital article"": """"}"	derive	open-logic-config.sty:26	36	
+derivable	türetilebilir	"{""singular"": ""türetilebilir"", ""plural"": ""türetilebilir"", ""capital singular"": ""Türetilebilir"", ""capital plural"": ""Türetilebilir"", ""article"": """", ""capital article"": """"}"	derivable	open-logic-config.sty:27	40	
+derivability	türetilebilirlik	"{""singular"": ""türetilebilirlik"", ""plural"": ""türetilebilirlik"", ""capital singular"": ""Türetilebilirlik"", ""capital plural"": ""Türetilebilirlik"", ""article"": """", ""capital article"": """"}"	derivability	open-logic-config.sty:28	31	
+non-derivability	türetilemezlik	"{""singular"": ""türetilemezlik"", ""plural"": ""türetilemezlik"", ""capital singular"": ""Türetilemezlik"", ""capital plural"": ""Türetilemezlik"", ""article"": """", ""capital article"": """"}"	nonderivability	open-logic-config.sty:29	4	
+derivation	ispat	"{""singular"": ""ispat"", ""plural"": ""ispatlar"", ""capital singular"": ""İspat"", ""capital plural"": ""İspatlar"", ""article"": """", ""capital article"": """"}"	proof	open-logic-config.sty:47	37	
+derive	ispatla	"{""singular"": ""ispatla"", ""plural"": ""ispatla"", ""capital singular"": ""İspatla"", ""capital plural"": ""İspatla"", ""article"": """", ""capital article"": """"}"	prove	open-logic-config.sty:48	13	
+deriving	ispatlama	"{""singular"": ""ispatlama"", ""plural"": ""ispatlama"", ""capital singular"": ""İspatlama"", ""capital plural"": ""İspatlama"", ""article"": """", ""capital article"": """"}"	proving	open-logic-config.sty:49	3	
+derivable	ispatlanabilir	"{""singular"": ""ispatlanabilir"", ""plural"": ""ispatlanabilir"", ""capital singular"": ""İspatlanabilir"", ""capital plural"": ""İspatlanabilir"", ""article"": """", ""capital article"": """"}"	provable	open-logic-config.sty:50	5	
+derivability		"{""singular"": ""derivability"", ""plural"": ""derivabilities""}"	provability		0	Inherited English definition; current token occurrence count is in uses
+non-derivability		"{""singular"": ""non-derivability"", ""plural"": ""non-derivabilities""}"	nonprovability		0	Inherited English definition; current token occurrence count is in uses
+introduction	tanıtma	"{""singular"": ""tanıtma"", ""plural"": ""tanıtmalar"", ""capital singular"": ""Tanıtma"", ""capital plural"": ""Tanıtmalar"", ""article"": """", ""capital article"": """"}"	introduction	open-logic-config.sty:61	7	
+elimination	giderme	"{""singular"": ""giderme"", ""plural"": ""gidermeler"", ""capital singular"": ""Giderme"", ""capital plural"": ""Gidermeler"", ""article"": """", ""capital article"": """"}"	elimination	open-logic-config.sty:62	9	
+tableau	tableau	"{""singular"": ""tableau"", ""plural"": ""tableau ağaçları"", ""capital singular"": ""Tableau"", ""capital plural"": ""Tableau Ağaçları"", ""article"": """", ""capital article"": """"}"	tableau	open-logic-config.sty:33	27	
+signed formula	işaretli formül	"{""singular"": ""işaretli formül"", ""plural"": ""işaretli formüller"", ""capital singular"": ""İşaretli formül"", ""capital plural"": ""İşaretli formüller"", ""article"": """", ""capital article"": """"}"	signed formula	open-logic-config.sty:34	13	source/locale/tr/TERMINOLOGY.csv:190
+complete	tam	"{""singular"": ""tam"", ""plural"": ""tam"", ""capital singular"": ""Tam"", ""capital plural"": ""Tam"", ""article"": """", ""capital article"": """"}"	complete	open-logic-config.sty:13	10	
+axiomatizable	aksiyomlaştırılabilir	"{""singular"": ""aksiyomlaştırılabilir"", ""plural"": ""aksiyomlaştırılabilir"", ""capital singular"": ""Aksiyomlaştırılabilir"", ""capital plural"": ""Aksiyomlaştırılabilir"", ""article"": """", ""capital article"": """"}"	axiomatizable	open-logic-config.sty:55	12	
+axiomatized		"{""singular"": ""axiomatized"", ""plural"": ""axiomatized""}"	axiomatized		0	Inherited English definition; current token occurrence count is in uses
+axiomatizability	aksiyomlaştırılabilirlik	"{""singular"": ""aksiyomlaştırılabilirlik"", ""plural"": ""aksiyomlaştırılabilirlik"", ""capital singular"": ""Aksiyomlaştırılabilirlik"", ""capital plural"": ""Aksiyomlaştırılabilirlik"", ""article"": """", ""capital article"": """"}"	axiomatizability	open-logic-config.sty:56	2	
+represents	temsil eder	"{""singular"": ""temsil eder"", ""plural"": ""temsil eder"", ""capital singular"": ""Temsil eder"", ""capital plural"": ""Temsil eder"", ""article"": """", ""capital article"": """"}"	represents	open-logic-config.sty:57	3	
+representable		"{""singular"": ""representable"", ""plural"": ""representable""}"	representable		0	Inherited English definition; current token occurrence count is in uses
+discharge	varsayımı kapatma	"{""singular"": ""varsayımı kapatma"", ""plural"": ""varsayımları kapatma"", ""capital singular"": ""Varsayımı kapatma"", ""capital plural"": ""Varsayımları kapatma"", ""article"": """", ""capital article"": """"}"	discharge	open-logic-config.sty:35	5	
+discharged	kapatılmış	"{""singular"": ""kapatılmış"", ""plural"": ""kapatılmış"", ""capital singular"": ""Kapatılmış"", ""capital plural"": ""Kapatılmış"", ""article"": """", ""capital article"": """"}"	discharged	open-logic-config.sty:36	8	
+undischarged	kapatılmamış	"{""singular"": ""kapatılmamış"", ""plural"": ""kapatılmamış"", ""capital singular"": ""Kapatılmamış"", ""capital plural"": ""Kapatılmamış"", ""article"": """", ""capital article"": """"}"	undischarged	open-logic-config.sty:37	13	
+enumerable	sayılabilir	"{""singular"": ""sayılabilir"", ""plural"": ""sayılabilir"", ""capital singular"": ""Sayılabilir"", ""capital plural"": ""Sayılabilir"", ""article"": """", ""capital article"": """"}"	enumerable	open-logic-config.sty:38	35	
+non-enumerable	sayılamaz	"{""singular"": ""sayılamaz"", ""plural"": ""sayılamaz"", ""capital singular"": ""Sayılamaz"", ""capital plural"": ""Sayılamaz"", ""article"": """", ""capital article"": """"}"	nonenumerable	open-logic-config.sty:39	18	
+denumerable	sayılabilir sonsuz	"{""singular"": ""sayılabilir sonsuz"", ""plural"": ""sayılabilir sonsuz"", ""capital singular"": ""Sayılabilir sonsuz"", ""capital plural"": ""Sayılabilir sonsuz"", ""article"": """", ""capital article"": """"}"	denumerable	open-logic-config.sty:40	23	
+element	eleman	"{""singular"": ""eleman"", ""plural"": ""elemanlar"", ""capital singular"": ""Eleman"", ""capital plural"": ""Elemanlar"", ""article"": """", ""capital article"": """"}"	element	open-logic-config.sty:5	94	
+injective	bire bir	"{""singular"": ""bire bir"", ""plural"": ""bire bir"", ""capital singular"": ""Bire bir"", ""capital plural"": ""Bire bir"", ""article"": """", ""capital article"": """"}"	injective	open-logic-config.sty:41	17	
+injection	bire bir fonksiyon	"{""singular"": ""bire bir fonksiyon"", ""plural"": ""bire bir fonksiyonlar"", ""capital singular"": ""Bire bir fonksiyon"", ""capital plural"": ""Bire bir fonksiyonlar"", ""article"": """", ""capital article"": """"}"	injection	open-logic-config.sty:42	14	
+surjective	örten	"{""singular"": ""örten"", ""plural"": ""örten"", ""capital singular"": ""Örten"", ""capital plural"": ""Örten"", ""article"": """", ""capital article"": """"}"	surjective	open-logic-config.sty:43	15	
+surjection	örten fonksiyon	"{""singular"": ""örten fonksiyon"", ""plural"": ""örten fonksiyonlar"", ""capital singular"": ""Örten fonksiyon"", ""capital plural"": ""Örten fonksiyonlar"", ""article"": """", ""capital article"": """"}"	surjection	open-logic-config.sty:44	5	
+bijective	bire bir örten	"{""singular"": ""bire bir örten"", ""plural"": ""bire bir örten"", ""capital singular"": ""Bire bir örten"", ""capital plural"": ""Bire bir örten"", ""article"": """", ""capital article"": """"}"	bijective	open-logic-config.sty:45	5	
+bijection	bire bir örten fonksiyon	"{""singular"": ""bire bir örten fonksiyon"", ""plural"": ""bire bir örten fonksiyonlar"", ""capital singular"": ""Bire bir örten fonksiyon"", ""capital plural"": ""Bire bir örten fonksiyonlar"", ""article"": """", ""capital article"": """"}"	bijection	open-logic-config.sty:46	20	
+decidable	karar verilebilir	"{""singular"": ""karar verilebilir"", ""plural"": ""karar verilebilir"", ""capital singular"": ""Karar verilebilir"", ""capital plural"": ""Karar verilebilir"", ""article"": """", ""capital article"": """"}"	decidable	open-logic-config.sty:54	4	
+computably enumerable	hesaplanabilir biçimde sayılabilir	"{""singular"": ""hesaplanabilir biçimde sayılabilir"", ""plural"": ""hesaplanabilir biçimde sayılabilir"", ""capital singular"": ""Hesaplanabilir biçimde sayılabilir"", ""capital plural"": ""Hesaplanabilir biçimde sayılabilir"", ""article"": """", ""capital article"": """"}"	computably enumerable	open-logic-config.sty:58	4	
+c.e.\@	h.b.s.	"{""singular"": ""h.b.s."", ""plural"": ""h.b.s."", ""capital singular"": ""H.B.S."", ""capital plural"": ""H.B.S."", ""article"": """", ""capital article"": """"}"	c.e.	open-logic-config.sty:59	5	
+argument		"{""singular"": ""argument"", ""plural"": ""arguments""}"	argument		0	Inherited English definition; current token occurrence count is in uses
+parameter	parametre	"{""singular"": ""parametre"", ""plural"": ""parametreler"", ""capital singular"": ""Parametre"", ""capital plural"": ""Parametreler"", ""article"": """", ""capital article"": """"}"	parameter	open-logic-config.sty:63	1	
+$\lambd$-define	$\lambd$ ile tanımlar	"{""singular"": ""$\\lambd$ ile tanımlar"", ""plural"": ""$\\lambd$ ile tanımlar"", ""capital singular"": ""$\\lambd$ ile Tanımlar"", ""capital plural"": ""$\\lambd$ ile Tanımlar"", ""article"": """", ""capital article"": """"}"	lambda define	open-logic-config.sty:202	11	
+$\lambd$-defined	$\lambd$ ile tanımlanmış	"{""singular"": ""$\\lambd$ ile tanımlanmış"", ""plural"": ""$\\lambd$ ile tanımlanmış"", ""capital singular"": ""$\\lambd$ ile Tanımlanmış"", ""capital plural"": ""$\\lambd$ ile Tanımlanmış"", ""article"": """", ""capital article"": """"}"	lambda defined	open-logic-config.sty:203	6	
+$\lambd$-definable	$\lambd$ ile tanımlanabilir	"{""singular"": ""$\\lambd$ ile tanımlanabilir"", ""plural"": ""$\\lambd$ ile tanımlanabilir"", ""capital singular"": ""$\\lambd$ ile Tanımlanabilir"", ""capital plural"": ""$\\lambd$ ile Tanımlanabilir"", ""article"": """", ""capital article"": """"}"	lambda definable	open-logic-config.sty:204	12	
+red	kırmızı	"{""singular"": ""kırmızı"", ""plural"": ""kırmızı"", ""capital singular"": ""Kırmızı"", ""capital plural"": ""Kırmızı"", ""article"": """", ""capital article"": """"}"	colorC	open-logic-config.sty:65	3	
+blue	mavi	"{""singular"": ""mavi"", ""plural"": ""mavi"", ""capital singular"": ""Mavi"", ""capital plural"": ""Mavi"", ""article"": """", ""capital article"": """"}"	colorD	open-logic-config.sty:66	1	
+green	yeşil	"{""singular"": ""yeşil"", ""plural"": ""yeşil"", ""capital singular"": ""Yeşil"", ""capital plural"": ""Yeşil"", ""article"": """", ""capital article"": """"}"	colorE	open-logic-config.sty:67	2	
+derivable from	türetilebilir	"{""singular"": ""türetilebilir"", ""plural"": ""türetilebilir"", ""capital singular"": ""Türetilebilir"", ""capital plural"": ""Türetilebilir"", ""article"": """", ""capital article"": """"}"	derivable from	open-logic-config.sty:64	1	
+Open Logic Project	Açık Mantık Projesi				1	source/locale/tr/TERMINOLOGY.csv:2
+The Open Logic Text	Açık Mantık Metni				1	source/locale/tr/TERMINOLOGY.csv:3
+theorem	teorem				161	source/locale/tr/TERMINOLOGY.csv:4
+definition	tanım				432	source/locale/tr/TERMINOLOGY.csv:5
+lemma	lemma				34	source/locale/tr/TERMINOLOGY.csv:6
+proposition	önerme				158	source/locale/tr/TERMINOLOGY.csv:7
+corollary	sonuç				201	source/locale/tr/TERMINOLOGY.csv:8
+proof	ispat				348	source/locale/tr/TERMINOLOGY.csv:9
+set	küme				404	source/locale/tr/TERMINOLOGY.csv:10
+relation	bağıntı				231	source/locale/tr/TERMINOLOGY.csv:11
+function	fonksiyon				251	source/locale/tr/TERMINOLOGY.csv:12
+satisfaction	sağlama				65	source/locale/tr/TERMINOLOGY.csv:14
+soundness	sağlamlık				22	source/locale/tr/TERMINOLOGY.csv:15
+completeness	tamlık				45	source/locale/tr/TERMINOLOGY.csv:16
+naive set theory	naif küme teorisi				4	source/locale/tr/TERMINOLOGY.csv:17
+extensionality	kaplamsallık				10	source/locale/tr/TERMINOLOGY.csv:18
+empty set	boş küme				11	source/locale/tr/TERMINOLOGY.csv:19
+subset	alt küme				64	source/locale/tr/TERMINOLOGY.csv:20
+proper subset	öz alt küme				3	source/locale/tr/TERMINOLOGY.csv:21
+power set	kuvvet kümesi				7	source/locale/tr/TERMINOLOGY.csv:22
+union	birleşim				52	source/locale/tr/TERMINOLOGY.csv:23
+intersection	kesişim				18	source/locale/tr/TERMINOLOGY.csv:24
+disjoint	ayrık				15	source/locale/tr/TERMINOLOGY.csv:25
+set difference	küme farkı				1	source/locale/tr/TERMINOLOGY.csv:26
+ordered pair	sıralı ikili				14	source/locale/tr/TERMINOLOGY.csv:27
+ordered n-tuple	sıralı n-li				0	source/locale/tr/TERMINOLOGY.csv:28
+Cartesian product	Kartezyen çarpım				5	source/locale/tr/TERMINOLOGY.csv:29
+Russell's paradox	Russell paradoksu				7	source/locale/tr/TERMINOLOGY.csv:30
+comprehension	küme oluşturma				5	source/locale/tr/TERMINOLOGY.csv:31
+set-builder notation	ortak özellik yöntemiyle küme gösterimi				0	source/locale/tr/TERMINOLOGY.csv:32
+binary relation	ikili bağıntı				4	source/locale/tr/TERMINOLOGY.csv:33
+identity relation	özdeşlik bağıntısı				6	source/locale/tr/TERMINOLOGY.csv:34
+empty relation	boş bağıntı				1	source/locale/tr/TERMINOLOGY.csv:35
+universal relation	evrensel bağıntı				3	source/locale/tr/TERMINOLOGY.csv:36
+reflexive	yansımalı				54	source/locale/tr/TERMINOLOGY.csv:37
+irreflexive	yansımasız				8	source/locale/tr/TERMINOLOGY.csv:38
+transitive	geçişli				73	source/locale/tr/TERMINOLOGY.csv:39
+symmetric	simetrik				38	source/locale/tr/TERMINOLOGY.csv:40
+antisymmetric	ters simetrik				5	source/locale/tr/TERMINOLOGY.csv:41
+asymmetric	asimetrik				3	source/locale/tr/TERMINOLOGY.csv:42
+connected (relation)	bağlantılı				14	source/locale/tr/TERMINOLOGY.csv:43
+equivalence relation	denklik bağıntısı				17	source/locale/tr/TERMINOLOGY.csv:44
+equivalence class	denklik sınıfı				9	source/locale/tr/TERMINOLOGY.csv:45
+quotient set	bölüm kümesi				1	source/locale/tr/TERMINOLOGY.csv:46
+preorder	ön sıralama				1	source/locale/tr/TERMINOLOGY.csv:47
+partial order	kısmi sıralama				7	source/locale/tr/TERMINOLOGY.csv:48
+total order	tam sıralama				3	source/locale/tr/TERMINOLOGY.csv:49
+linear order	doğrusal sıralama				6	source/locale/tr/TERMINOLOGY.csv:50
+strict order	sıkı sıralama				1	source/locale/tr/TERMINOLOGY.csv:51
+directed graph	yönlü çizge				1	source/locale/tr/TERMINOLOGY.csv:52
+vertex	köşe				16	source/locale/tr/TERMINOLOGY.csv:53
+edge	kenar				4	source/locale/tr/TERMINOLOGY.csv:54
+tree	ağaç				33	source/locale/tr/TERMINOLOGY.csv:55
+root	kök				11	source/locale/tr/TERMINOLOGY.csv:56
+branch	dal				101	source/locale/tr/TERMINOLOGY.csv:57
+well-order	iyi sıralama				20	source/locale/tr/TERMINOLOGY.csv:58
+successor	ardıl				57	source/locale/tr/TERMINOLOGY.csv:59
+predecessor	öncül				85	source/locale/tr/TERMINOLOGY.csv:60
+finitely branching	sonlu dallanan				3	source/locale/tr/TERMINOLOGY.csv:61
+inverse relation	ters bağıntı				0	source/locale/tr/TERMINOLOGY.csv:62
+relative product / relation composition	bağıntı bileşkesi				2	source/locale/tr/TERMINOLOGY.csv:63
+restriction (of a relation)	kısıtlama				20	source/locale/tr/TERMINOLOGY.csv:64
+application/image of a relation	bağıntının kümeye uygulanması				0	source/locale/tr/TERMINOLOGY.csv:65
+transitive closure	geçişli kapanış				6	source/locale/tr/TERMINOLOGY.csv:66
+reflexive transitive closure	yansımalı geçişli kapanış				2	source/locale/tr/TERMINOLOGY.csv:67
+map / mapping	eşleme				20	source/locale/tr/TERMINOLOGY.csv:68
+domain (function)	tanım kümesi				28	source/locale/tr/TERMINOLOGY.csv:69
+codomain	değer kümesi				4	source/locale/tr/TERMINOLOGY.csv:70
+range (function)	görüntü kümesi				19	source/locale/tr/TERMINOLOGY.csv:71
+argument / input	argüman / girdi				0	source/locale/tr/TERMINOLOGY.csv:72
+function value	fonksiyon değeri				0	source/locale/tr/TERMINOLOGY.csv:73
+injective / injection	bire bir / bire bir fonksiyon				0	source/locale/tr/TERMINOLOGY.csv:74
+surjective / surjection	örten / örten fonksiyon				0	source/locale/tr/TERMINOLOGY.csv:75
+bijective / bijection	bire bir örten / bire bir örten fonksiyon				0	source/locale/tr/TERMINOLOGY.csv:76
+one-to-one correspondence	bire bir eşleme				2	source/locale/tr/TERMINOLOGY.csv:77
+graph of a function	fonksiyonun grafiği				2	source/locale/tr/TERMINOLOGY.csv:78
+restriction (of a function)	fonksiyonun kısıtlaması				0	source/locale/tr/TERMINOLOGY.csv:79
+image under a function	fonksiyon altındaki görüntü				1	source/locale/tr/TERMINOLOGY.csv:80
+inverse function	ters fonksiyon / fonksiyonun tersi				0	source/locale/tr/TERMINOLOGY.csv:81
+left inverse	sol ters				1	source/locale/tr/TERMINOLOGY.csv:82
+right inverse	sağ ters				2	source/locale/tr/TERMINOLOGY.csv:83
+function composition	fonksiyon bileşkesi				1	source/locale/tr/TERMINOLOGY.csv:84
+partial function	kısmi fonksiyon				10	source/locale/tr/TERMINOLOGY.csv:85
+total / everywhere-defined function	tümel fonksiyon / her yerde tanımlı fonksiyon				0	source/locale/tr/TERMINOLOGY.csv:86
+serial relation	seri bağıntı				0	source/locale/tr/TERMINOLOGY.csv:87
+Axiom of Choice	Seçim Aksiyomu				6	source/locale/tr/TERMINOLOGY.csv:88
+enumeration	numaralandırma				30	source/locale/tr/TERMINOLOGY.csv:89
+enumerable / countable	sayılabilir				22	source/locale/tr/TERMINOLOGY.csv:90
+non-enumerable / uncountable	sayılamaz				8	source/locale/tr/TERMINOLOGY.csv:91
+denumerable / countably infinite	sayılabilir sonsuz				3	source/locale/tr/TERMINOLOGY.csv:92
+equinumerous	eş güçlü				11	source/locale/tr/TERMINOLOGY.csv:93
+equinumerosity	eş güçlülük				1	source/locale/tr/TERMINOLOGY.csv:94
+cardinality / size of a set	kardinalite / kümenin büyüklüğü				0	source/locale/tr/TERMINOLOGY.csv:95
+Cantor's diagonal method	Cantor'un köşegen yöntemi				0	source/locale/tr/TERMINOLOGY.csv:96
+diagonalization	köşegenleştirme				7	source/locale/tr/TERMINOLOGY.csv:97
+reduction	indirgeme				37	source/locale/tr/TERMINOLOGY.csv:98
+pairing function	ikileme fonksiyonu				2	source/locale/tr/TERMINOLOGY.csv:99
+cofinite	tümleyeni sonlu				3	source/locale/tr/TERMINOLOGY.csv:100
+Schröder-Bernstein theorem	Schröder-Bernstein Teoremi				0	source/locale/tr/TERMINOLOGY.csv:101
+arithmetization	aritmetikleştirme				6	source/locale/tr/TERMINOLOGY.csv:102
+integer	tam sayı				26	source/locale/tr/TERMINOLOGY.csv:103
+rational number	rasyonel sayı				16	source/locale/tr/TERMINOLOGY.csv:104
+real number	gerçel sayı				14	source/locale/tr/TERMINOLOGY.csv:105
+embedding / embed	gömme / gömmek				0	source/locale/tr/TERMINOLOGY.csv:106
+cut / Dedekind cut	kesim / Dedekind kesimi				0	source/locale/tr/TERMINOLOGY.csv:107
+initial segment (order-theoretic downward-closed subset)	başlangıç kesiti				7	source/locale/tr/TERMINOLOGY.csv:108
+finite initial segment / initial part (prefix sense)	başlangıç parçası				10	source/locale/tr/TERMINOLOGY.csv:109
+Completeness Property (least-upper-bound property)	Tamlık Özelliği				5	source/locale/tr/TERMINOLOGY.csv:110
+upper bound	üst sınır				4	source/locale/tr/TERMINOLOGY.csv:111
+lower bound	alt sınır				2	source/locale/tr/TERMINOLOGY.csv:112
+least upper bound	en küçük üst sınır				2	source/locale/tr/TERMINOLOGY.csv:113
+greatest lower bound	en büyük alt sınır				1	source/locale/tr/TERMINOLOGY.csv:114
+irrational number	irrasyonel sayı				2	source/locale/tr/TERMINOLOGY.csv:115
+decimal expansion	ondalık açılım				3	source/locale/tr/TERMINOLOGY.csv:116
+commutative ring	değişmeli halka				1	source/locale/tr/TERMINOLOGY.csv:117
+ordered ring	sıralı halka				1	source/locale/tr/TERMINOLOGY.csv:118
+ordered field	sıralı cisim				3	source/locale/tr/TERMINOLOGY.csv:119
+complete ordered field	tam sıralı cisim				0	source/locale/tr/TERMINOLOGY.csv:120
+Cauchy sequence	Cauchy dizisi				2	source/locale/tr/TERMINOLOGY.csv:121
+tends / converges to zero	sıfıra yakınsar				0	source/locale/tr/TERMINOLOGY.csv:122
+additive inverse	toplamsal ters				0	source/locale/tr/TERMINOLOGY.csv:123
+multiplicative inverse	çarpımsal ters				0	source/locale/tr/TERMINOLOGY.csv:124
+associativity	birleşme				4	source/locale/tr/TERMINOLOGY.csv:125
+commutativity	değişme				25	source/locale/tr/TERMINOLOGY.csv:126
+distributivity	dağılma				1	source/locale/tr/TERMINOLOGY.csv:127
+trichotomy	üçleme				1	source/locale/tr/TERMINOLOGY.csv:128
+proper initial segment (order-theoretic)	öz başlangıç kesiti				4	source/locale/tr/TERMINOLOGY.csv:129
+infinite / infinite set	sonsuz / sonsuz küme				0	source/locale/tr/TERMINOLOGY.csv:130
+Dedekind-infinite	Dedekind-sonsuz				7	source/locale/tr/TERMINOLOGY.csv:131
+Dedekind algebra	Dedekind cebiri				5	source/locale/tr/TERMINOLOGY.csv:132
+successor function	ardıl fonksiyonu				13	source/locale/tr/TERMINOLOGY.csv:133
+closed under f / f-closed	f altında kapalı				0	source/locale/tr/TERMINOLOGY.csv:134
+closure under f	f altındaki kapanış				0	source/locale/tr/TERMINOLOGY.csv:135
+arithmetical induction	aritmetik tümevarım				0	source/locale/tr/TERMINOLOGY.csv:136
+induction schema	tümevarım şeması				3	source/locale/tr/TERMINOLOGY.csv:137
+recursive definition	özyinelemeli tanım				13	source/locale/tr/TERMINOLOGY.csv:138
+isomorphic / isomorphism	izomorf / izomorfizm				0	source/locale/tr/TERMINOLOGY.csv:139
+Hilbert's Hotel	Hilbert'in Oteli				1	source/locale/tr/TERMINOLOGY.csv:140
+propositional logic	önerme mantığı				20	source/locale/tr/TERMINOLOGY.csv:141
+syntax	sözdizim				34	source/locale/tr/TERMINOLOGY.csv:142
+semantics	semantik				48	source/locale/tr/TERMINOLOGY.csv:143
+logical / propositional connective	mantıksal bağlaç				11	source/locale/tr/TERMINOLOGY.csv:145
+logical operator	mantıksal işleç				2	source/locale/tr/TERMINOLOGY.csv:146
+truth value	doğruluk değeri				23	source/locale/tr/TERMINOLOGY.csv:147
+truth-functional	doğruluk fonksiyonlarına dayalı				0	source/locale/tr/TERMINOLOGY.csv:148
+evaluation function	değerlendirme fonksiyonu				2	source/locale/tr/TERMINOLOGY.csv:150
+atomic formula	atomik formül				4	source/locale/tr/TERMINOLOGY.csv:151
+negation	değilleme				31	source/locale/tr/TERMINOLOGY.csv:152
+conjunction	ve bağlacı				7	source/locale/tr/TERMINOLOGY.csv:153
+disjunction	veya bağlacı				5	source/locale/tr/TERMINOLOGY.csv:154
+material conditional / conditional	maddi koşul / koşul				0	source/locale/tr/TERMINOLOGY.csv:155
+syntactic identity	sözdizimsel özdeşlik				0	source/locale/tr/TERMINOLOGY.csv:157
+unique readability	tek türlü okunabilirlik				1	source/locale/tr/TERMINOLOGY.csv:158
+induction on formulas	formüller üzerinde tümevarım				0	source/locale/tr/TERMINOLOGY.csv:159
+uniform substitution	düzgün yerine koyma				2	source/locale/tr/TERMINOLOGY.csv:160
+simultaneous substitution	eşzamanlı yerine koyma				0	source/locale/tr/TERMINOLOGY.csv:161
+formation sequence	oluşum dizisi				2	source/locale/tr/TERMINOLOGY.csv:162
+satisfiable / unsatisfiable	sağlanabilir / sağlanamaz				0	source/locale/tr/TERMINOLOGY.csv:163
+tautology	totoloji				31	source/locale/tr/TERMINOLOGY.csv:164
+contingent	olumsal				7	source/locale/tr/TERMINOLOGY.csv:165
+entailment / semantic consequence	mantıksal gerektirme				19	source/locale/tr/TERMINOLOGY.csv:166
+truth table	doğruluk tablosu				8	source/locale/tr/TERMINOLOGY.csv:167
+Local Determination	Yerel Belirlenim				1	source/locale/tr/TERMINOLOGY.csv:168
+Semantic Deduction Theorem	Semantik Tümdengelim Teoremi				1	source/locale/tr/TERMINOLOGY.csv:169
+derivation / derivation system	türetim / türetim sistemi				0	source/locale/tr/TERMINOLOGY.csv:173
+derive / derivable / derivability	türetmek / türetilebilir / türetilebilirlik				0	source/locale/tr/TERMINOLOGY.csv:174
+sentence (closed formula)	tümce (kapalı formül)				0	source/locale/tr/TERMINOLOGY.csv:175
+validity	geçerlilik				20	source/locale/tr/TERMINOLOGY.csv:176
+consistency / inconsistency	tutarlılık / tutarsızlık				0	source/locale/tr/TERMINOLOGY.csv:177
+inference rule	çıkarım kuralı				28	source/locale/tr/TERMINOLOGY.csv:178
+axiom / axiom schema	aksiyom / aksiyom şeması				0	source/locale/tr/TERMINOLOGY.csv:179
+sequent	sekant				65	source/locale/tr/TERMINOLOGY.csv:180
+sequent calculus	sekant hesabı				20	source/locale/tr/TERMINOLOGY.csv:181
+natural deduction	doğal tümdengelim				24	source/locale/tr/TERMINOLOGY.csv:182
+assumption	varsayım				172	source/locale/tr/TERMINOLOGY.csv:183
+discharge / discharged / undischarged assumption	varsayımı kapatmak / kapatılmış / kapatılmamış varsayım				0	source/locale/tr/TERMINOLOGY.csv:184
+proof by cases	durumlara ayırarak ispat				3	source/locale/tr/TERMINOLOGY.csv:185
+indirect proof / conditional proof	dolaylı ispat / koşullu ispat				0	source/locale/tr/TERMINOLOGY.csv:186
+antecedent / consequent	önbileşen / artbileşen				0	source/locale/tr/TERMINOLOGY.csv:187
+tableau / tableaux	tableau / tableau ağaçları				0	source/locale/tr/TERMINOLOGY.csv:188
+truth tree	doğruluk ağacı				0	source/locale/tr/TERMINOLOGY.csv:189
+resolution method / resolution refutation	çözümleme yöntemi / çözümlemeyle çürütme				0	source/locale/tr/TERMINOLOGY.csv:191
+initial sequent / weakening	başlangıç sekantı / zayıflatma				0	source/locale/tr/TERMINOLOGY.csv:192
+modus ponens	modus ponens				24	source/locale/tr/TERMINOLOGY.csv:193
+proof-theoretic semantics	ispat kuramsal semantik				1	source/locale/tr/TERMINOLOGY.csv:194
+contradiction	çelişki				53	source/locale/tr/TERMINOLOGY.csv:195
+Stages-are-key	Aşamalar esastır	"{""macro_body"": ""\\emph{Aşamalar esastır}""}"	\stageshier	open-logic-native-helpers.sty	6	NATIVE_HELPERS.json:stageshier; new_editorial_rendering
+Stages-are-ordered	Aşamalar sıralıdır	"{""macro_body"": ""\\emph{Aşamalar sıralıdır}""}"	\stagesord	open-logic-native-helpers.sty	3	NATIVE_HELPERS.json:stagesord; new_editorial_rendering
+Stages-accumulate	Aşamalar birikimlidir	"{""macro_body"": ""\\emph{Aşamalar birikimlidir}""}"	\stagesacc	open-logic-native-helpers.sty	7	NATIVE_HELPERS.json:stagesacc; new_editorial_rendering
+Stages-keep-going	Aşamalar sürer	"{""macro_body"": ""\\emph{Aşamalar sürer}""}"	\stagessucc	open-logic-native-helpers.sty	5	NATIVE_HELPERS.json:stagessucc; new_editorial_rendering
+Stages-hit-infinity	Aşamalar sonsuzluğa ulaşır	"{""macro_body"": ""\\emph{Aşamalar sonsuzluğa ulaşır}""}"	\stagesinf	open-logic-native-helpers.sty	4	NATIVE_HELPERS.json:stagesinf; new_editorial_rendering
+Limitation-of-size	Büyüklük Sınırlaması	"{""macro_body"": ""\\emph{Büyüklük Sınırlaması}""}"	\limofsize	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:limofsize; exact_native_section_title
+Stages-are-inexhaustible	Aşamalar tükenmez	"{""macro_body"": ""\\emph{Aşamalar tükenmez}""}"	\stagesinex	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:stagesinex; new_editorial_rendering
+Stages-are-super-cofinal	Aşamalar küme ile indislenen her aşama ailesinin ötesine uzanır	"{""macro_body"": ""\\emph{Aşamalar küme ile indislenen her aşama ailesinin ötesine uzanır}""}"	\stagescofin	open-logic-native-helpers.sty	1	NATIVE_HELPERS.json:stagescofin; new_editorial_rendering
+is atomic	$#3$ atomiktir: 	"{""macro_body"": ""$#3$ atomiktir: ""}"	\indcase*	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:indcase*; exact_source_phrase_parameterized
+exercise.	alıştırma.	"{""macro_body"": ""alıştırma.""}"	\indcase!	open-logic-native-helpers.sty	3	NATIVE_HELPERS.json:indcase!; native_reference_name_with_punctuation
+equation	denklem	"{""singular"": ""denklem"", ""plural"": ""denklemler"", ""capital_singular"": ""Denklem"", ""capital_plural"": ""Denklemler""}"	\equation	open-logic-native-helpers.sty	7	NATIVE_HELPERS.json:equation; attested_noun_with_editorial_reference_forms

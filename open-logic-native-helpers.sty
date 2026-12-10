@@ -1,0 +1,22 @@
+% Native helper names; new adapter code MIT. Existing native words retain their source licence.
+\providecommand*\OLPNativeHelperNames{}
+\renewcommand*\OLPNativeHelperNames{%
+\renewcommand*\stageshier{\emph{Aşamalar esastır}}%
+\renewcommand*\stagesord{\emph{Aşamalar sıralıdır}}%
+\renewcommand*\stagesacc{\emph{Aşamalar birikimlidir}}%
+\renewcommand*\stagessucc{\emph{Aşamalar sürer}}%
+\renewcommand*\stagesinf{\emph{Aşamalar sonsuzluğa ulaşır}}%
+\renewcommand*\limofsize{\emph{Büyüklük Sınırlaması}}%
+\renewcommand*\stagesinex{\emph{Aşamalar tükenmez}}%
+\renewcommand*\stagescofin{\emph{Aşamalar küme ile indislenen her aşama ailesinin ötesine uzanır}}%
+\crefname{equation}{denklem}{denklemler}%
+\Crefname{equation}{Denklem}{Denklemler}%
+}
+\RenewDocumentCommand\indcase{s t{!} m m +m}{%
+ \DeclareDocumentMacro\indfrm{#3}%
+ \DeclareDocumentMacro\indfrmp{#3}%
+ \DeclareDocumentMacro\indcomplex{#4}%
+ \IfBooleanTF{#1}{$#3$ atomiktir: }{$#3 \ident #4$: }%
+ \IfBooleanTF{#2}{alıştırma.}{#5}}
+\AddToHook{begindocument/end}[olp-native-helper-names]{\OLPNativeHelperNames}
+\expandafter\addto\csname extrasturkish\endcsname{\OLPNativeHelperNames}

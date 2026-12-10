@@ -1,0 +1,10 @@
+% Turkish debug boundary reserves (calibrated to OpenLogic@a699128f). New code MIT.
+\ProvidesFile{open-logic-debug-boundaries.sty}[2026/12/10 OLP Turkish debug boundary reserves]
+% Keep top-of-section horizontal rule and GitHub source banner attached to its section heading
+% (including biography sections whose portrait figure immediately follows the heading).
+\setsechook{\Needspace*{11\baselineskip}\noindent
+  \hrulefill\par\nobreak{\hfill
+    \href{\OLTlinkname/blob/master/\olfilebase\olfilename.tex}{\texttt{\olfilebase\olfilename.tex}}}\par\nobreak}
+% Prevent non-clearing debug chapters from firing \thispagestyle{plain} on the preceding page
+% or stranding an orphaned chapter heading at the bottom of a page.
+\renewcommand*{\clearforchapter}{\Needspace*{15\baselineskip}}

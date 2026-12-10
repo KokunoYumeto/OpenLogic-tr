@@ -1,0 +1,49 @@
+% part: intuitionistic-logic
+% chapter: soundness-completeness
+% section: decidability
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[tr]{int}{sc}{dec}
+
+\olsection{Karar Verilebilirlik}
+Tamlık teoreminin ispatının, her $\Gamma\Proves/ !A$ için
+$\Gamma\Entails/ !A$ olgusuna tanıklık eden sonsuz sayıda dünyalı bir model
+verdiğine dikkat edin. Aşağıdaki önerme, $\Entails !A$'yı ispatlamak için
+bütün sonlu modeller (yani sonlu dünya kümeli modeller) için
+$\mSat{M}{!A}$ olduğunu göstermenin yeterli olduğunu ortaya koyar.
+
+\begin{thm}\ollabel{thm:decidability}
+  $\Entails/ !A$ ise $\mSat/{M'}{!A}$ olan sonlu bir model vardır.
+\end{thm}
+
+\begin{proof}
+  $\mModel{M}=\tuple{W, R, V}$, $\mSat/{M}{!A}$ olacak biçimde bir model ve
+  $P$, $!A$ içinde geçen !!{propositional variable}s{}nin kümesi olsun.
+  $[w] = \Setabs{p \in P}{w \in V(p)}$ olmak üzere
+  $W' = \Setabs{[w]}{w \in W}$, $R'$ altküme bağıntısı ve
+  $V'(p) = \Setabs{[w]}{p \in [w]}$ alarak $\mModel{M'}=\tuple{W', R', V'}$
+  modelini tanımlayın. $W'$'nün sonlu bir küme ve $\mModel{M'}$'nün
+  !!a{relational model} olduğu açık olmalıdır.
+
+  $!A$ üzerine tümevarımla, yalnızca $P$'den !!{propositional variable}s
+  içeren bütün $!A$ !!{formula}s{}i için
+  \[
+    \mSat{M}{!A}[w] \text{ ancak ve ancak } \mSat{M'}{!A}[{[w]}]
+  \]
+  olduğu gösterilebilir. Bu, okura alıştırma olarak bırakılmıştır.
+\end{proof}
+
+\begin{prob}
+\Olref[int][sc][dec]{thm:decidability}'in ispatını, yalnızca
+$P$'den önerme değişkenleri içeren bütün $!A$ !!{formula}s{}i için
+$\mSat{M,w}{!A}$ ancak ve ancak $\mSat{M',[w]}{!A}$ olduğunu göstererek
+tamamlayın.
+\end{prob}
+
+\Olref{thm:decidability}'den $\Entails !A$ olup olmadığına karar veren
+bir algoritmanın varlığı çıkar.
+
+\end{document}

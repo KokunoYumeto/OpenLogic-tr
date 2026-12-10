@@ -1,0 +1,50 @@
+% Part: first-order-logic
+% Chapter: axiomatic-deduction
+% Section: provability-quantifiers
+
+% verification of properties of provability needed for maximally
+% consistent sets in the completeness chapter.
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[tr]{fol}{axd}{qpr}
+
+\olsection{\usetoken{S}{derivability} ve Niceleyiciler}
+
+\begin{explain}
+  Tamlık teoremi ayrıca, aksiyomatik türetimlerin bu bölümde $\Proves$
+  hakkında gösterilen olguları vermesini gerektirir.
+\end{explain}
+
+\begin{thm}
+\ollabel{thm:strong-generalization} $c$, $\Gamma$ veya $!A(x)$ içinde
+geçmeyen bir !!a{constant} ise ve $\Gamma \Proves !A(c)$ ise
+$\Gamma \Proves \lforall[x][!A(x)]$.
+\end{thm}
+
+\begin{proof}
+Tümdengelim teoremiyle $\Gamma \Proves \ltrue \lif !A(c)$. $c$, $\Gamma$
+ya da~$\top$ içinde geçmediğinden $\Gamma \Proves
+\ltrue \lif \lforall[x][!A(x)]$ elde ederiz. Yine tümdengelim teoremiyle,
+$\Gamma \Proves \lforall[x][!A(x)]$.
+\end{proof}
+
+\begin{prop}
+\ollabel{prop:provability-quantifiers}
+\begin{tagenumerate}{prvEx,prvAll}
+\tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$.}{}
+
+\tagitem{prvAll}{$\lforall[x][!A(x)] \Proves !A(t)$.}{}
+\end{tagenumerate}
+\end{prop}
+
+\begin{proof}
+\begin{tagenumerate}{prvEx,prvAll}
+\tagitem{prvEx}{\olref[qua]{ax:q2} ve tümdengelim teoremiyle.}{}
+\tagitem{prvAll}{\olref[qua]{ax:q1} ve tümdengelim teoremiyle.}{}
+\end{tagenumerate}
+\end{proof}
+
+\end{document}

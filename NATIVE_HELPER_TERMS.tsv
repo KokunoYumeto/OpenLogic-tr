@@ -1,0 +1,12 @@
+english	translation	forms	token	set_in	uses	decision
+Stages-are-key	Aşamalar esastır	"{""macro_body"": ""\\emph{Aşamalar esastır}""}"	\stageshier	open-logic-native-helpers.sty	6	NATIVE_HELPERS.json:stageshier; new_editorial_rendering
+Stages-are-ordered	Aşamalar sıralıdır	"{""macro_body"": ""\\emph{Aşamalar sıralıdır}""}"	\stagesord	open-logic-native-helpers.sty	3	NATIVE_HELPERS.json:stagesord; new_editorial_rendering
+Stages-accumulate	Aşamalar birikimlidir	"{""macro_body"": ""\\emph{Aşamalar birikimlidir}""}"	\stagesacc	open-logic-native-helpers.sty	7	NATIVE_HELPERS.json:stagesacc; new_editorial_rendering
+Stages-keep-going	Aşamalar sürer	"{""macro_body"": ""\\emph{Aşamalar sürer}""}"	\stagessucc	open-logic-native-helpers.sty	5	NATIVE_HELPERS.json:stagessucc; new_editorial_rendering
+Stages-hit-infinity	Aşamalar sonsuzluğa ulaşır	"{""macro_body"": ""\\emph{Aşamalar sonsuzluğa ulaşır}""}"	\stagesinf	open-logic-native-helpers.sty	5	NATIVE_HELPERS.json:stagesinf; new_editorial_rendering
+Limitation-of-size	Büyüklük Sınırlaması	"{""macro_body"": ""\\emph{Büyüklük Sınırlaması}""}"	\limofsize	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:limofsize; exact_native_section_title
+Stages-are-inexhaustible	Aşamalar tükenmez	"{""macro_body"": ""\\emph{Aşamalar tükenmez}""}"	\stagesinex	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:stagesinex; new_editorial_rendering
+Stages-are-super-cofinal	Aşamalar küme ile indislenen her aşama ailesinin ötesine uzanır	"{""macro_body"": ""\\emph{Aşamalar küme ile indislenen her aşama ailesinin ötesine uzanır}""}"	\stagescofin	open-logic-native-helpers.sty	1	NATIVE_HELPERS.json:stagescofin; new_editorial_rendering
+is atomic	$#3$ atomiktir: 	"{""macro_body"": ""$#3$ atomiktir: ""}"	\indcase*	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:indcase*; exact_source_phrase_parameterized
+exercise.	alıştırma.	"{""macro_body"": ""alıştırma.""}"	\indcase!	open-logic-native-helpers.sty	3	NATIVE_HELPERS.json:indcase!; native_reference_name_with_punctuation
+equation	denklem	"{""singular"": ""denklem"", ""plural"": ""denklemler"", ""capital_singular"": ""Denklem"", ""capital_plural"": ""Denklemler""}"	\equation	open-logic-native-helpers.sty	7	NATIVE_HELPERS.json:equation; attested_noun_with_editorial_reference_forms

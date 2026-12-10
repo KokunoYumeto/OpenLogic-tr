@@ -1,0 +1,52 @@
+% Native reference UI; new adapter code MIT. Original names retain edition licence.
+\newcommand*\OLPLocaleReferenceNames{%
+\Crefname{axiom}{Aksiyom}{Aksiyomlar}%
+\Crefname{case}{Durum}{Durumlar}%
+\Crefname{chapter}{Bölüm}{Bölümler}%
+\Crefname{conv}{Uzlaşım}{Uzlaşımlar}%
+\Crefname{cor}{Sonuç}{Sonuçlar}%
+\Crefname{defn}{Tanım}{Tanımlar}%
+\Crefname{ex}{Örnek}{Örnekler}%
+\Crefname{figure}{Şekil}{Şekiller}%
+\Crefname{lem}{Lemma}{Lemmalar}%
+\Crefname{note}{Not}{Notlar}%
+\Crefname{page}{S.}{S.}%
+\Crefname{part}{Kısım}{Kısımlar}%
+\Crefname{prob}{Alıştırma}{Alıştırmalar}%
+\Crefname{probd}{Alıştırma}{Alıştırmalar}%
+\Crefname{prop}{Önerme}{Önermeler}%
+\Crefname{rem}{Not}{Notlar}%
+\Crefname{section}{Kesim}{Kesimler}%
+\Crefname{table}{Tablo}{Tablolar}%
+\Crefname{thm}{Teorem}{Teoremler}%
+\crefname{axiom}{aksiyom}{aksiyomlar}%
+\crefname{case}{durum}{durumlar}%
+\crefname{chapter}{bölüm}{bölümler}%
+\crefname{conv}{uzlaşım}{uzlaşımlar}%
+\crefname{cor}{sonuç}{sonuçlar}%
+\crefname{defn}{tanım}{tanımlar}%
+\crefname{ex}{örnek}{örnekler}%
+\crefname{figure}{şekil}{şekiller}%
+\crefname{lem}{lemma}{lemmalar}%
+\crefname{note}{not}{notlar}%
+\crefname{page}{s.}{s.}%
+\crefname{part}{kısım}{kısımlar}%
+\crefname{prob}{alıştırma}{alıştırmalar}%
+\crefname{probd}{alıştırma}{alıştırmalar}%
+\crefname{prop}{önerme}{önermeler}%
+\crefname{rem}{not}{notlar}%
+\crefname{section}{kesim}{kesimler}%
+\crefname{table}{tablo}{tablolar}%
+\crefname{thm}{teorem}{teoremler}%
+\def\crefpairconjunction{ ve }%
+\def\crefmiddleconjunction{, }%
+\def\creflastconjunction{ ve }%
+\def\crefpairgroupconjunction{ ve }%
+\def\crefmiddlegroupconjunction{, }%
+\def\creflastgroupconjunction{ ve }%
+\def\crefrangeconjunction{--}%
+\Crefformat{enumi}{##2(##1)##3}%
+\Crefformat{enumii}{##2(##1)##3}%
+}
+\AddToHook{begindocument/end}{\OLPLocaleReferenceNames}
+\expandafter\addto\csname extrasturkish\endcsname{\OLPLocaleReferenceNames}

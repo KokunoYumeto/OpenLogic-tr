@@ -1,0 +1,4 @@
+langid	name	language_tag	repository	newest_release	format	file	url
+tr	Türkçe	tr	https://github.com/KokunoYumeto/OpenLogic-tr	tr-olp-0722-english-errata-20261130	PDF	00_OPENLOGIC_tr_COMPLETE_LINKED_READER_OLP-0722.pdf	https://github.com/KokunoYumeto/OpenLogic-tr/releases/download/tr-olp-0722-english-errata-20261130/00_OPENLOGIC_tr_COMPLETE_LINKED_READER_OLP-0722.pdf
+tr	Türkçe	tr	https://github.com/KokunoYumeto/OpenLogic-tr	tr-olp-0722-english-errata-20261130	ZIP	01_OPENLOGIC_tr_EDITABLE_SOURCES_OLP-0722.zip	https://github.com/KokunoYumeto/OpenLogic-tr/releases/download/tr-olp-0722-english-errata-20261130/01_OPENLOGIC_tr_EDITABLE_SOURCES_OLP-0722.zip
+tr	Türkçe	tr	https://github.com/KokunoYumeto/OpenLogic-tr	tr-olp-0722-english-errata-20261130	ZIP	04_OPENLOGIC_tr_READER_CORRECTION_OLP-0722.zip	https://github.com/KokunoYumeto/OpenLogic-tr/releases/download/tr-olp-0722-english-errata-20261130/04_OPENLOGIC_tr_READER_CORRECTION_OLP-0722.zip

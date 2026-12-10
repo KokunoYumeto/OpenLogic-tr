@@ -1,0 +1,5 @@
+inventory	old_path	new_path	disposition	sha256_before	sha256_after	edits	detail
+additional-live-reference-or-driver	validate_scaffold.ps1	validate_scaffold.ps1	live-script	74a4047bbaf360c10197349988d70b440d5996785b798acccef0851f69c31071	e920434ab4b37d4d17abbe7e001fa5cc9415c4f102cbb343799c40dc581231d6	7	Executable build, package, conversion or verification tool
+readme-migration	README.md	edition/README.original.md	archived-original-documentation	3fe141f106fe0a3013d80a7376db94bafb1c6c075547486a7d4c22228e6de721	3fe141f106fe0a3013d80a7376db94bafb1c6c075547486a7d4c22228e6de721	0	Exact original bytes moved; README_MIGRATION.json records the independent prior modified witness
+readme-migration	new	README.en.md	live-documentation		c49b9d6c3af00741c60d54d2a2d17f6db7fae442d1a00dbb607ee916fc6fab6f	1	Current guidance or documentation URL entry; historical commands are linked from the exact original archive
+readme-migration	new	README.md	live-documentation		050a3219df86f54159db8dd55b7f16066f654f5e362b5f020f4257ca7d250165	1	Current guidance or documentation URL entry; historical commands are linked from the exact original archive
