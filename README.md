@@ -1,58 +1,42 @@
-# Open Logic — Türkçe
+# Türkçe Open Logic Text
 
-## Derleme ve düzeltme
+[Open Logic Text](https://openlogicproject.org/) kitabının Türkçe çevirisi. Özgün metin, biçimsel mantığa giriş dersi almış öğrenciler için yazılmış, özgürce kullanılabilen modüler bir mantık kitabıdır. Konuları: kümeler, bağıntılar ve fonksiyonlar; önermeler mantığı ve birinci dereceden mantık; model kuramı; hesaplanabilirlik; Turing makineleri; eksiklik; ikinci dereceden mantık; lambda kalkülüsü; çok değerli mantıklar, modal mantıklar, sezgici mantık ve karşıolgusallar; ispat kuramı; küme kuramı; ispat yöntemleri ve mantık tarihi.
 
-Bu depoyu OpenLogic içinde locale/tr olarak klonlayın. Aşağıdaki komutlar tam metni, hata ayıklama sürümünü ve bir bölümü derler. content/ içindeki dosyalara düzeltme için çekme isteği gönderin. Bir terim için TERMS.tsv dosyasına bakın ve “X terimi Y olarak çevrilmeli” başlıklı bir konu açın.
+**[Tam metni indirin (PDF)](https://github.com/KokunoYumeto/OpenLogic-tr/releases/latest/download/open-logic-complete-tr.pdf)**
 
-```sh
-latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -pdf sets
-latexmk -pdf basics
-```
+## Derleme
 
-
-# Open Logic — Turkish
-
-Clone upstream OpenLogic, then clone this repository as `OpenLogic/locale/tr`. Start the following commands in `locale/tr`. The root `latexmkrc` selects pdf; a command started in a content subdirectory names its engine explicitly. Install TeX Live with the packages and fonts in BUILD.md.
+Bu depo, OpenLogic yerelleştirmelerinin düzenindedir ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): bir OpenLogic deposunun içine `locale/tr` olarak klonlanır. latexmk içeren güncel bir TeX dağıtımı gerekir. `latexmkrc` dosyası pdfLaTeX'i seçer ve PDF adlarına `-tr` ekler.
 
 ```sh
+git clone https://github.com/OpenLogicProject/OpenLogic
+cd OpenLogic/assets
+git clone https://github.com/OpenLogicProject/photos
+git clone https://github.com/OpenLogicProject/portraits
+cd ../locale
+git clone https://github.com/KokunoYumeto/OpenLogic-tr tr
+cd tr
 latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -pdf sets
-latexmk -pdf basics
+cd content/first-order-logic/completeness
+latexmk -r ../../../latexmkrc completeness
 ```
 
-Use the corresponding filename for any part, chapter, or standalone section. The files in `include/` are templates loaded by content files.
+Son iki satır tek bir bölümü derler. Bir kesim ya da kısım da aynı biçimde derlenir.
 
-Send a pull request changing a file under `content/`. For a terminology correction, consult `TERMS.tsv`, identify the token and its `set_in` location, and open an issue saying “term X should be translated as Y”. `STATUS.tsv` records the source revision and hashes (accepted upstream English baseline: `a699128f`).
+*In English:* this repository has the layout of an OpenLogic localization. Clone it as `locale/tr` of an OpenLogic checkout and run `latexmk` (pdfLaTeX) as above, on the complete text or on any section, chapter or part. It compiles with the version of OpenLogic that uses `cleveref` and with the one that uses `zref-clever`. Corrections are welcome as pull requests to the files in `content/`, or as remarks on a term (“X should be translated as Y”) in an issue. This text still contains corrections of ours that the English text does not have yet (pull requests 470 to 484 and others). They are being taken out.
 
-The original credits and licenses remain in this repository. This Turkish edition is AI-translated (yapay zekâ tarafından çevrilmiştir): initial translation by GPT-5.6 Sol and catalogue/documentation work by GPT-6 Astra (OpenAI Codex), at reasoning effort ultra; 30 November 2026 update and common-layout migration by GPT-6 Astra (ChatGPT Pro mode); `a699128f` restoration, typography/morphology fixes, 100% visual verification, and packaging by Gemini 4 Neon (Google) at extra high effort; coordination, review, and build verification by Claude Opus 5.5 (Anthropic) at effort max. No independent human or native-speaker review is claimed (bağımsız insan veya anadil uzmanı incelemesi iddia edilmez).
+## Düzeltme önerileri
 
-## Provenance and earlier instructions
+Metin düzeltmelerini `content/` klasöründeki dosyalar için *pull request* olarak gönderin. Bir terim başka türlü çevrilmeliyse bir *issue* açın: “X, Y olarak çevrilmeli”. Terimler `open-logic-config.sty` ve [TERMS.tsv](TERMS.tsv) dosyalarındadır.
 
-The supplied release instructions and credits are preserved byte for byte:
+Bu çeviride, İngilizce metin için önerdiğimiz ama orada henüz bulunmayan bazı düzeltmeler hâlâ yer alıyor (470–484 numaralı *pull request*'ler). Bunlar metinden çıkarılıyor.
 
-- [README.md](edition/README.original.md)
+## Katkıda bulunanlar ve lisans
 
-The commands above use the current common layout. Historical release and packaging commands remain in those linked originals.
+Özgün metin [Open Logic Project](https://openlogicproject.org/) ile katkıda bulunanların eseridir. Her parçanın kaynağı `content/` klasöründeki dosyalarda belirtilir.
 
-[Contribution guide](CONTRIBUTING.md) · [Terminology](TERMS.tsv) · [Source status](STATUS.tsv) · [Exact migration record](README_MIGRATION.json)
+Çeviri, gözden geçirme ve dizgi yapay zekâ tarafından yapılmıştır (KokunoYumeto koleksiyonu); metin bir insan tarafından gözden geçirilmemiştir. Çeviri: OpenAI 5.6 Sol, Ultra kipi. İngilizce metnin Aralık 2026 sürümüne uyarlama: GPT-6 Astra (ChatGPT Pro kipi). Bugünkü düzen: Claude Opus 5.5 (Anthropic, effort max). Önceki sürümler, notları ve kayıtlarıyla birlikte [archive/edition-2026-12](https://github.com/KokunoYumeto/OpenLogic-tr/tree/archive/edition-2026-12) dalında ve [yayınlar](https://github.com/KokunoYumeto/OpenLogic-tr/releases) sayfasındadır.
 
-[Published editions](EDITIONS.tsv)
+Metin, [Creative Commons Atıf 4.0 Uluslararası Lisansı](https://creativecommons.org/licenses/by/4.0/deed.tr) ile dağıtılır. [Fotoğrafların](https://github.com/OpenLogicProject/photos) koşulları ayrıdır ve cildin sonundaki fotoğraf bilgilerinde belirtilir.
 
-[CITATION.cff](CITATION.cff) · [LICENSE](LICENSE)
-
-[Earlier migrated README, preserved exactly](edition/README.before-instruction-migration.md)
-
-This documentation was migrated by GPT-6 Astra (ChatGPT Pro mode) and updated for the `a699128f` release by Gemini 4 Neon (Google) at extra high effort with Claude Opus 5.5 (Anthropic) at effort max. AI-produced; no independent human or native-speaker review is claimed. New documentation: CC BY 4.0.
-
-
-## Çıktılar / Output filenames (26.12)
-
-- `open-logic-complete-tr.pdf`
-- `open-logic-debug-tr.pdf`
-
-The source filenames stay unchanged. `latexmk` writes `<source>-tr.pdf`, including commands run in `content/`. The matching auxiliary files use the same suffix. Each driver supplies its original basename as `\oljobname`, so the complete-text tags are loaded.
+[Öteki çeviriler](https://kokunoyumeto.github.io/OpenLogic-translations/)

@@ -1,7 +1,5 @@
-% Turkish token and notation overrides.
-% Turkish morphology is not captured by English singular/plural templates;
-% add only reviewed overrides here and retain context-specific prose in files.
-
+% Türkçe çevirinin terimleri. Bu dosya, projenin open-logic-config.sty
+% dosyasından sonra yüklenir ve yalnızca farklı olanları içerir.
 \settexttoken{element}{eleman}{elemanlar}[Eleman][Elemanlar]
 \settexttoken{formula}*{formül}{formüller}
 \settexttoken{subformula}{alt formül}{alt formüller}[Alt formül][Alt formüller]
@@ -61,13 +59,14 @@
 \settexttoken{introduction}{tanıtma}{tanıtmalar}[Tanıtma][Tanıtmalar]
 \settexttoken{elimination}{giderme}{gidermeler}[Giderme][Gidermeler]
 \settexttoken{parameter}{parametre}{parametreler}[Parametre][Parametreler]
-\settexttoken{derivable from}{türetilebilir}{türetilebilir}[Türetilebilir][Türetilebilir]
 \settexttoken{colorC}{kırmızı}{kırmızı}[Kırmızı][Kırmızı]
 \settexttoken{colorD}{mavi}{mavi}[Mavi][Mavi]
 \settexttoken{colorE}{yeşil}{yeşil}[Yeşil][Yeşil]
+\settexttoken{lambda define}{$\lambd$ ile tanımlar}{$\lambd$ ile tanımlar}[$\lambd$ ile Tanımlar][$\lambd$ ile Tanımlar]
+\settexttoken{lambda defined}{$\lambd$ ile tanımlanmış}{$\lambd$ ile tanımlanmış}[$\lambd$ ile Tanımlanmış][$\lambd$ ile Tanımlanmış]
+\settexttoken{lambda definable}{$\lambd$ ile tanımlanabilir}{$\lambd$ ile tanımlanabilir}[$\lambd$ ile Tanımlanabilir][$\lambd$ ile Tanımlanabilir]
 
-% Turkish has no indefinite article. Keep upstream token calls structurally
-% intact while suppressing English a/an output for admitted tokens.
+% Türkçede belirsiz tanımlık yoktur.
 \definetoken{a}{element}{}
 \definetoken{A}{element}{}
 \definetoken{a}{formula}{}
@@ -134,9 +133,6 @@
 \definetoken{A}{discharged}{}
 \definetoken{a}{undischarged}{}
 \definetoken{A}{undischarged}{}
-
-% Reader-visible rule label used inside tableau diagrams.
-\RenewDocumentCommand{\TAss}{}{Varsayım}
 \definetoken{a}{enumerable}{}
 \definetoken{A}{enumerable}{}
 \definetoken{a}{nonenumerable}{}
@@ -189,43 +185,18 @@
 \definetoken{A}{elimination}{}
 \definetoken{a}{parameter}{}
 \definetoken{A}{parameter}{}
-\definetoken{a}{derivable from}{}
-\definetoken{A}{derivable from}{}
 \definetoken{a}{colorC}{}
 \definetoken{A}{colorC}{}
 \definetoken{a}{colorD}{}
 \definetoken{A}{colorD}{}
 \definetoken{a}{colorE}{}
 \definetoken{A}{colorE}{}
-
-% Lambda-kalkülüsü bölümlerinin eylem ve sıfat yüzeyleri.
-\settexttoken{lambda define}{$\lambd$ ile tanımlar}{$\lambd$ ile tanımlar}[$\lambd$ ile Tanımlar][$\lambd$ ile Tanımlar]
-\settexttoken{lambda defined}{$\lambd$ ile tanımlanmış}{$\lambd$ ile tanımlanmış}[$\lambd$ ile Tanımlanmış][$\lambd$ ile Tanımlanmış]
-\settexttoken{lambda definable}{$\lambd$ ile tanımlanabilir}{$\lambd$ ile tanımlanabilir}[$\lambd$ ile Tanımlanabilir][$\lambd$ ile Tanımlanabilir]
 \definetoken{a}{lambda define}{}
 \definetoken{A}{lambda define}{}
 \definetoken{a}{lambda defined}{}
 \definetoken{A}{lambda defined}{}
 \definetoken{a}{lambda definable}{}
 \definetoken{A}{lambda definable}{}
-
-% Open Logic 2e19d095 (sty/open-logic.sty) adds the maxwidth environment (a centred adjustbox no wider than the
-% text), used by units synced on 30 November 2026. The same result through an lrbox, which sets its body normally:
-% the adjustbox form breaks where babel makes ! an active character (French, 30 Nov 2026).
-\ifcsname maxwidth\endcsname\else
-\newsavebox{\OLmaxwidthbox}
-\newenvironment{maxwidth}
-  {\begin{center}\begin{lrbox}{\OLmaxwidthbox}}
-  {\end{lrbox}\ifdim\wd\OLmaxwidthbox>\textwidth
-     \resizebox{\textwidth}{!}{\usebox{\OLmaxwidthbox}}\else\usebox{\OLmaxwidthbox}\fi
-   \end{center}}
-\fi
-
-% Layout settings apply to complete, debug and standalone drivers.
-\setlength{\emergencystretch}{3em}
-\ifdefined\setpnumwidth\setpnumwidth{3em}\setrmarg{4em}\fi
-% Suppress spurious ~ after empty Turkish indefinite articles (a/A) and
-% properly capitalize sentence-initial !!^a{...} calls.
 \makeatletter
 \RenewDocumentCommand \@printtoken { t^ ta m !ts } {%
   \IfBooleanTF {#1}%
@@ -240,13 +211,40 @@
      \IfBooleanTF {#4}{\printtoken{p}{#3}}{\printtoken{s}{#3}}}%
 }
 \makeatother
-\makeatletter
-\AtBeginDocument{\@ifpackageloaded{tikz}{\tikzset{initial text/.try=başla}}{}}
-\makeatother
+
+% Kurallarda ve durum ayrımlarında geçen sözcükler
+\RenewDocumentCommand{\TAss}{}{Varsayım}
+\RenewDocumentCommand \indcase { s t{!} m m +m }{%
+  \DeclareDocumentMacro \indfrm {#3}%
+  \DeclareDocumentMacro \indfrmp {#3}%
+  \DeclareDocumentMacro \indcomplex {#4}%
+  \IfBooleanTF{#1}{$#3$ atomiktir: }{$#3 \ident #4$: }%
+  \IfBooleanTF{#2}{alıştırma.}{#5}}
+
+% Küme hiyerarşisinin aşamalarına ilişkin ilkeler
+\renewcommand\stageshier{\emph{Aşamalar esastır}}
+\renewcommand\stagesord{\emph{Aşamalar sıralıdır}}
+\renewcommand\stagesacc{\emph{Aşamalar birikimlidir}}
+\renewcommand\stagessucc{\emph{Aşamalar sürer}}
+\renewcommand\stagesinf{\emph{Aşamalar sonsuzluğa ulaşır}}
+\renewcommand\limofsize{\emph{Büyüklük Sınırlaması}}
+\renewcommand\stagesinex{\emph{Aşamalar tükenmez}}
+\renewcommand\stagescofin{\emph{Aşamalar küme ile indislenen her aşama ailesinin ötesine uzanır}}
+
+% Durum makinelerinin başlangıç oku
+\AtBeginDocument{\tikzset{initial text/.try=başla}}
+
+% \Tagrefs: cümle başında \tagrefs
 \makeatletter
 \newcommand{\Tagrefs}[1]{\startcsvcomma%
   \def\taglist@input{#1}%
   \def\taglist@result{}%
   \def\do##1{\tagpair##1}%
-  \docsvlist{#1}\Cref{\taglist@result}}
+  \docsvlist{#1}\zcref[S]{\taglist@result}}
 \makeatother
+
+% Sayfa başlıklarında mantık adları değişmesin (G2i, G2İ değil)
+\AddToNoCaseChangeList{\Log}
+
+% Dizgi: daha esnek satırlar
+\setlength{\emergencystretch}{3em}

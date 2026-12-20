@@ -1,9 +1,4 @@
-% Open Logic Project Turkish localization (tr-Latn).
-% Upstream's current loader initializes cleveref in English because the
-% installed cleveref has no Turkish module. Turkish Babel data is imported
-% separately by each driver for captions and hyphenation. The names below are
-% explicit so cleveref remains usable without pretending it has a Turkish
-% module.
+% Türkçe çevirinin sabit metinleri.
 
 \setlocalecaption{turkish}{photocredits}{Fotoğraf Bilgileri}
 \setlocalecaption{turkish}{history}{Tarihsel Notlar}
@@ -25,9 +20,7 @@
 \setlocalecaption{turkish}{case}{Durum}
 \setlocalecaption{turkish}{convention}{Uzlaşım}
 
-% ntheorem's proof environment uses \proofname independently of the locale
-% caption table.
-\AtBeginDocument{\renewcommand*{\proofname}{İspat}}
+\setlocalecaption{turkish}{proof}{İspat}
 
 \setlocalecaption{turkish}{OLP}{Açık Mantık Projesi}
 \setlocalecaption{turkish}{OLT}{Açık Mantık Metni}
@@ -37,45 +30,230 @@
 \setlocalecaption{turkish}{editorialboard}{Yayın Kurulu}
 \setlocalecaption{turkish}{contributors}{Katkıda Bulunanlar}
 
-% cleveref does not ship Turkish localization names in every installed
-% version, so define them explicitly after the package is loaded.
-\crefname{page}{s.}{s.}
-\crefname{part}{kısım}{kısımlar}
-\crefname{chapter}{bölüm}{bölümler}
-\crefname{section}{kesim}{kesimler}
-\crefname{thm}{teorem}{teoremler}
-\crefname{ex}{örnek}{örnekler}
-\crefname{defn}{tanım}{tanımlar}
-\crefname{lem}{lemma}{lemmalar}
-\crefname{prop}{önerme}{önermeler}
-\crefname{prob}{alıştırma}{alıştırmalar}
-\crefname{rem}{not}{notlar}
-\crefname{cor}{sonuç}{sonuçlar}
-\crefname{axiom}{aksiyom}{aksiyomlar}
-\crefname{note}{not}{notlar}
-\crefname{case}{durum}{durumlar}
-\crefname{conv}{uzlaşım}{uzlaşımlar}
-\crefname{figure}{şekil}{şekiller}
-\crefname{table}{tablo}{tablolar}
-\Crefname{page}{S.}{S.}
-\Crefname{part}{Kısım}{Kısımlar}
-\Crefname{chapter}{Bölüm}{Bölümler}
-\Crefname{section}{Kesim}{Kesimler}
-\Crefname{thm}{Teorem}{Teoremler}
-\Crefname{ex}{Örnek}{Örnekler}
-\Crefname{defn}{Tanım}{Tanımlar}
-\Crefname{lem}{Lemma}{Lemmalar}
-\Crefname{prop}{Önerme}{Önermeler}
-\Crefname{prob}{Alıştırma}{Alıştırmalar}
-\Crefname{rem}{Not}{Notlar}
-\Crefname{cor}{Sonuç}{Sonuçlar}
-\Crefname{axiom}{Aksiyom}{Aksiyomlar}
-\Crefname{note}{Not}{Notlar}
-\Crefname{case}{Durum}{Durumlar}
-\Crefname{conv}{Uzlaşım}{Uzlaşımlar}
-\Crefname{figure}{Şekil}{Şekiller}
-\Crefname{table}{Tablo}{Tablolar}
+% babel sets the fixed texts of a language that it loads from its locale files
+% inside a language switch. The address of the source has to stay without it.
+\babelensure[exclude=\OLTlinkname]{turkish}
 
+% Names for cross-references. The texts use \zcref and \zcpageref.
+\ifdefined\zcsetup
+% sty/open-logic.sty loads zref-clever.
+% Examples, lemmas, propositions, corollaries and definitions share the theorem
+% counter, and exercises restart in every chapter. Without this line, lists of
+% references to several chapters come out in the wrong order.
+\zcsetup{counterresetby={ex=chapter,lem=chapter,prop=chapter,cor=chapter,defn=chapter,probd=chapter}}
+% In an appendix, a section keeps the name of a section.
+\AddToHook{cmd/appendix/after}{\zcsetup{countertype={section=section,subsection=section,subsubsection=section}}}
+\zcDeclareLanguage[variants={nom,acc,dat,loc,abl,gen,ins}]{turkish}
+\zcsetup{cap=false,lang=turkish}
+\zcLanguageSetup{turkish}{
+  namesep={\nobreakspace},
+  pairsep={ ve },
+  listsep={, },
+  lastsep={ ve },
+  tpairsep={ ve },
+  tlistsep={, },
+  tlastsep={ ve },
+  rangesep={--},
+  type=appendix,
+    variant=nom,
+    name-sg={ek},
+    name-pl={ekler},
+    Name-sg={Ek},
+    Name-pl={Ekler},
+  type=axiom,
+    variant=nom,
+    name-sg={aksiyom},
+    name-pl={aksiyomlar},
+    Name-sg={Aksiyom},
+    Name-pl={Aksiyomlar},
+  type=case,
+    variant=nom,
+    name-sg={durum},
+    name-pl={durumlar},
+    Name-sg={Durum},
+    Name-pl={Durumlar},
+  type=chapter,
+    variant=nom,
+    name-sg={bölüm},
+    name-pl={bölümler},
+    Name-sg={Bölüm},
+    Name-pl={Bölümler},
+  type=conv,
+    variant=nom,
+    name-sg={uzlaşım},
+    name-pl={uzlaşımlar},
+    Name-sg={Uzlaşım},
+    Name-pl={Uzlaşımlar},
+  type=corollary,
+    variant=nom,
+    name-sg={sonuç},
+    name-pl={sonuçlar},
+    Name-sg={Sonuç},
+    Name-pl={Sonuçlar},
+  type=definition,
+    variant=nom,
+    name-sg={tanım},
+    name-pl={tanımlar},
+    Name-sg={Tanım},
+    Name-pl={Tanımlar},
+  type=equation,
+    variant=nom,
+    name-sg={denklem},
+    name-pl={denklemler},
+    Name-sg={Denklem},
+    Name-pl={Denklemler},
+    refbounds-first-sg={,(,),},
+    refbounds={(,,,)},
+  type=example,
+    variant=nom,
+    name-sg={örnek},
+    name-pl={örnekler},
+    Name-sg={Örnek},
+    Name-pl={Örnekler},
+  type=figure,
+    variant=nom,
+    name-sg={şekil},
+    name-pl={şekiller},
+    Name-sg={Şekil},
+    Name-pl={Şekiller},
+  type=lemma,
+    variant=nom,
+    name-sg={lemma},
+    name-pl={lemmalar},
+    Name-sg={Lemma},
+    Name-pl={Lemmalar},
+  type=note,
+    variant=nom,
+    name-sg={not},
+    name-pl={notlar},
+    Name-sg={Not},
+    Name-pl={Notlar},
+  type=page,
+    variant=nom,
+    name-sg={s.},
+    name-pl={s.},
+    Name-sg={S.},
+    Name-pl={S.},
+  type=part,
+    variant=nom,
+    name-sg={kısım},
+    name-pl={kısımlar},
+    Name-sg={Kısım},
+    Name-pl={Kısımlar},
+  type=problem,
+    variant=nom,
+    name-sg={alıştırma},
+    name-pl={alıştırmalar},
+    Name-sg={Alıştırma},
+    Name-pl={Alıştırmalar},
+  type=proposition,
+    variant=nom,
+    name-sg={önerme},
+    name-pl={önermeler},
+    Name-sg={Önerme},
+    Name-pl={Önermeler},
+  type=remark,
+    variant=nom,
+    name-sg={not},
+    name-pl={notlar},
+    Name-sg={Not},
+    Name-pl={Notlar},
+  type=section,
+    variant=nom,
+    name-sg={kesim},
+    name-pl={kesimler},
+    Name-sg={Kesim},
+    Name-pl={Kesimler},
+  type=table,
+    variant=nom,
+    name-sg={tablo},
+    name-pl={tablolar},
+    Name-sg={Tablo},
+    Name-pl={Tablolar},
+  type=theorem,
+    variant=nom,
+    name-sg={teorem},
+    name-pl={teoremler},
+    Name-sg={Teorem},
+    Name-pl={Teoremler},
+}
+% keep the names declared here for the types that the style files set up without a name
+\AddToHook{begindocument/end}[olp-locale-reference-names]{%
+ \zcRefTypeSetup{equation}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{axiom}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{case}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{conv}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{note}{name-sg,name-pl,Name-sg,Name-pl}%
+}
+\else
+% sty/open-logic.sty loads cleveref: pass \zcref on to it.
+\makeatletter
+\DeclareRobustCommand*\zcref[2][]{%
+  \def\olzcreftype{#1}\def\olzcrefS{S}\def\olzcrefrange{range}%
+  \ifx\olzcreftype\olzcrefS \Cref{#2}%
+  \else\ifx\olzcreftype\olzcrefrange \olzcrefranges#2\@nil
+  \else \cref{#2}\fi\fi}
+\def\olzcrefranges#1,#2\@nil{\crefrange{#1}{#2}}
+\DeclareRobustCommand*\zcpageref[1]{\cpageref{#1}}
+\makeatother
+\newcommand*\olreferencenames{%
+  \Crefname{axiom}{Aksiyom}{Aksiyomlar}%
+  \Crefname{case}{Durum}{Durumlar}%
+  \Crefname{chapter}{Bölüm}{Bölümler}%
+  \Crefname{conv}{Uzlaşım}{Uzlaşımlar}%
+  \Crefname{cor}{Sonuç}{Sonuçlar}%
+  \Crefname{defn}{Tanım}{Tanımlar}%
+  \Crefname{ex}{Örnek}{Örnekler}%
+  \Crefname{figure}{Şekil}{Şekiller}%
+  \Crefname{lem}{Lemma}{Lemmalar}%
+  \Crefname{note}{Not}{Notlar}%
+  \Crefname{page}{S.}{S.}%
+  \Crefname{part}{Kısım}{Kısımlar}%
+  \Crefname{prob}{Alıştırma}{Alıştırmalar}%
+  \Crefname{probd}{Alıştırma}{Alıştırmalar}%
+  \Crefname{prop}{Önerme}{Önermeler}%
+  \Crefname{rem}{Not}{Notlar}%
+  \Crefname{section}{Kesim}{Kesimler}%
+  \Crefname{table}{Tablo}{Tablolar}%
+  \Crefname{thm}{Teorem}{Teoremler}%
+  \crefname{axiom}{aksiyom}{aksiyomlar}%
+  \crefname{case}{durum}{durumlar}%
+  \crefname{chapter}{bölüm}{bölümler}%
+  \crefname{conv}{uzlaşım}{uzlaşımlar}%
+  \crefname{cor}{sonuç}{sonuçlar}%
+  \crefname{defn}{tanım}{tanımlar}%
+  \crefname{ex}{örnek}{örnekler}%
+  \crefname{figure}{şekil}{şekiller}%
+  \crefname{lem}{lemma}{lemmalar}%
+  \crefname{note}{not}{notlar}%
+  \crefname{page}{s.}{s.}%
+  \crefname{part}{kısım}{kısımlar}%
+  \crefname{prob}{alıştırma}{alıştırmalar}%
+  \crefname{probd}{alıştırma}{alıştırmalar}%
+  \crefname{prop}{önerme}{önermeler}%
+  \crefname{rem}{not}{notlar}%
+  \crefname{section}{kesim}{kesimler}%
+  \crefname{table}{tablo}{tablolar}%
+  \crefname{thm}{teorem}{teoremler}%
+  \def\crefpairconjunction{ ve }%
+  \def\crefmiddleconjunction{, }%
+  \def\creflastconjunction{ ve }%
+  \def\crefpairgroupconjunction{ ve }%
+  \def\crefmiddlegroupconjunction{, }%
+  \def\creflastgroupconjunction{ ve }%
+  \def\crefrangeconjunction{--}%
+  \Crefformat{enumi}{##2(##1)##3}%
+  \Crefformat{enumii}{##2(##1)##3}%
+  \crefname{appendix}{ek}{ekler}\Crefname{appendix}{Ek}{Ekler}%
+  \crefname{subappendix}{ek}{ekler}\Crefname{subappendix}{Ek}{Ekler}%
+}
+% here, so that cleveref prepares its formats for lists, and again after babel
+% has switched the language
+\olreferencenames
+\AddToHook{begindocument/end}{\olreferencenames}
+\fi
+
+% Lisans metinleri, kapak ve ön sayfalar
 \renewcommand*{\ollicensetext}[3]
   {\textit{#1}, #2 tarafından hazırlanmış ve #3 ile lisanslanmıştır.}
 \renewcommand*{\olshortlicensetext}[1]
@@ -101,14 +279,9 @@
   Commons Atıf--GayriTicari 4.0 Uluslararası Lisansı kapsamında kullanılmıştır.}
 \renewcommand*{\olcolophon}{\LaTeX{} ile dizilmiştir.}
 \renewcommand*{\olbookrevision}
-  {\emph{\OLPbooktitle} adlı bu sürüm, \gitAbbrevHash{} (\gitAuthorDate)
-  revizyonudur ve \emph{Open Logic Text} \OLPrevision revizyonundan
-  üretilmiştir. Ücretsiz indirme: \url{\OLPsourcelink}}
+  {\emph{\OLPbooktitle} adlı kitabın bu sürümü, Türkçe çevirinin
+  \gitAbbrevHash{} (\gitAuthorDate) revizyonundan üretilmiştir. Ücretsiz
+  indirme:\\[.5ex]
+  \url{\OLPsourcelink}}
 
-% The imported Turkish data preserves OLP exclamation shorthands.
-\AddToHook{begindocument/end}{\selectlanguage{turkish}}
-
-% Keep the repository URL directly expandable in footer hyperlinks.
 \usetikzlibrary{babel}
-\AddToHook{begindocument/end}{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
-\expandafter\addto\csname extrasturkish\endcsname{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}

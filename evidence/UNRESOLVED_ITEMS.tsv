@@ -1,3 +1,0 @@
-item_id	location	type	current_reading	alternatives	evidence	impact	status
-HUB-0001	DataCite relation graph	global collection DOI	no genuine global Open Logic multilingual concept DOI exists	add IsPartOf only if a real hub is minted	DATACITE_RELATIONS.json	no active IsPartOf relation asserted	metadata_deferred
-UPSTREAM-0001	frozen English authority	source findings	credible source-backed Turkish emendations remain documented	prepare the smallest actionable upstream issue after release	SOURCE_ADVERSE_0722.md	upstream bytes remain untouched	open_nonblocking

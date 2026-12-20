@@ -15,15 +15,21 @@
 % <langid> by the two-character language code and <language> by the
 % babel language name of your translation
 \newcommand*{\ollangid}{tr}
-\newcommand*{\ollanguage}{english}
+\newcommand*{\ollanguage}{turkish}
+% cleveref has no names for Turkish. They are in open-logic-locale.sty.
+\newcommand*{\olreferencelanguage}{english}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+% Take the settings for Turkish from babel's locale files: turkish.ldf makes
+% the characters : = and ! active, and the style files need them as they are.
+\PassOptionsToPackage{provide=*}{babel}
+
+\newcommand*{\oljobname}{open-logic-debug}
 
 \usepackage{gitinfo2}
 
-\newcommand*{\olreferencelanguage}{english}
-\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
-\providecommand*{\oljobname}{open-logic-debug}
 \input{\olpath/sty/open-logic.sty}
-\input{\olpath/locale/\ollangid/open-logic-page-layout.sty}
 \input{\olpath/sty/open-logic-debug.sty}
 
 % all sections have filename & link to GitHub printed
@@ -40,8 +46,6 @@
 
 \pagestyle{openlogic}
 
-\input{\olpath/locale/\ollangid/open-logic-debug-boundaries.sty}
-
 \begin{document}
 
 \begin{titlingpage}
@@ -51,15 +55,16 @@
 \MakeUppercase{\OLTname}
 \vskip 3ex
 \normalfont\huge
-Türkçe — Hata ayıklama sürümü
+Hata ayıklama sürümü
 \ifdefined\ollangid
-  \quad (\texttt{\ollangid})
+  \quad (Türkçe~/ \ollangid)
 \fi
 \vskip 4ex
 \textbf{\href{http://openlogicproject.org/}{\OLPname}}
 \vskip 4ex
 \Large
-\today
+Revizyon\gitRel: \gitAbbrevHash{} (\gitBranch)\\
+\gitAuthorDate
 
 \end{raggedleft}
 
@@ -72,7 +77,7 @@ Türkçe — Hata ayıklama sürümü
 % make links red green
 \hypersetup{urlcolor=[rgb]{0.5,0,0}}
 
-\pagestyle{headings}
+\pagestyle{giheadings}
 
 \tableofcontents*
 

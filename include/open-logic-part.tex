@@ -13,13 +13,16 @@
 % <langid> by the two-character language code and <language> by the
 % babel language name of your translation
 \newcommand*{\ollangid}{tr}
-\newcommand*{\ollanguage}{english}
-
+\newcommand*{\ollanguage}{turkish}
+% cleveref has no names for Turkish. They are in open-logic-locale.sty.
 \newcommand*{\olreferencelanguage}{english}
-\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
-\input{\olpath/locale/\ollangid/open-logic-jobname.sty}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+% Take the settings for Turkish from babel's locale files: turkish.ldf makes
+% the characters : = and ! active, and the style files need them as they are.
+\PassOptionsToPackage{provide=*}{babel}
 \input{\olpath/sty/open-logic.sty}
-\input{\olpath/locale/\ollangid/open-logic-page-layout.sty}
 \input{\olpath/sty/open-logic-debug.sty}
 
 \pagestyle{openlogic}
