@@ -33,7 +33,7 @@ latexmk -r ../../../latexmkrc completeness
 
 Son iki satır tek bir bölümü derler. Bir kesim ya da kısım da aynı biçimde derlenir.
 
-*In English:* this repository has the layout of an OpenLogic localization. Clone it as `locale/tr` of an OpenLogic checkout and run `latexmk` (pdfLaTeX) as above, on the complete text or on any section, chapter or part. It compiles with the version of OpenLogic that uses `cleveref` and with the one that uses `zref-clever`. Corrections are welcome as pull requests to the files in `content/`, or as remarks on a term (“X should be translated as Y”) in an issue. This text still contains corrections of ours that the English text does not have yet (pull requests 470 to 484 and others). They are being taken out.
+*In English:* this repository has the layout of an OpenLogic localization. Clone it as `locale/tr` of an OpenLogic checkout and run `latexmk` (pdfLaTeX) as above, on the complete text or on any section, chapter or part. It compiles with the version of OpenLogic that uses `cleveref` and with the one that uses `zref-clever`. Corrections are welcome as pull requests to the files in `content/`, or as remarks on a term (“X should be translated as Y”) in an issue.
 
 ## Düzeltme önerileri
 

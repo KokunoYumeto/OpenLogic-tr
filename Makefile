@@ -20,7 +20,7 @@ all: open-logic-debug-tr.pdf open-logic-complete-tr.pdf index.html
 
 everything: $(ALLPDFFILES) index.html
 
-TEXTBOOKS = sets-logic-computation
+TEXTBOOKS = sets-logic-computation incompleteness-computability boxes-and-diamonds set-theory intermediate-logic what-if sequents-proofs-types
 
 textbooks: FORCE_MAKE
 	for text in $(TEXTBOOKS) ; do \
