@@ -94,7 +94,7 @@ $\Th{Q}$'nun aksiyomlarından nasıl ispatlarız? Bunun gibi değillenmiş bir i
   \end{prooftree}
 Varlıksal bir iddiadan çelişki elde etmek için
 bir~$b$ sabitini varlıksal olarak nicelenmiş~$z$ değişkeni yerine koyar ve
-\Elim\lexists kuralını kullanırız:
+\Elim\lexists{} kuralını kullanırız:
 \begin{prooftree}
   \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
   \AxiomC{$\Discharge{(b'+a) = \Obj 0}{3}$}
@@ -113,12 +113,12 @@ Bu ifadenin kendisi bir toplam olduğundan toplama aksiyomlarının
 devreye girmesi gerekir. $\eq[a][\Obj 0]$ ise $Q_5$ bize $\eq[(b'
 + a)][b']$ olduğunu, yani $b' + a$ teriminin bir sayının, adıyla
 $b$'nin ardılı olduğunu söylerdi. Öte yandan $\eq[a][c']$ olacak biçimde bir $c$ varsa
-\Elim\eq ile $\eq[(b'+a)][(b'+c')]$ olur ve $\eq[(b'+c')][(b'+c)']$ de
+\Elim\eq{} ile $\eq[(b'+a)][(b'+c')]$ olur ve $\eq[(b'+c')][(b'+c)']$ de
 $Q_6$ ile elde edilir. Böylece yine $b'+a$ bir sayının ardılıdır---bu
 durumda $b'+c$ teriminin. Dolayısıyla strateji, işi bu iki duruma
 ayırmaktır. Ayrıca $\Th{Q}$'nun bu durumlardan birinin geçerli olduğunu
 ispatladığını, yani $\Th{Q} \Proves a = 0 \lor \lexists[y][(a = y')]$ olduğunu doğrulamamız gerekir;
-fakat bu, $Q_3$ aksiyomundan \Elim\lforall ile doğrudan çıkar. İşte
+fakat bu, $Q_3$ aksiyomundan \Elim\lforall{} ile doğrudan çıkar. İşte
 iki durum:
 
 Durum 1: $\lfalse$ formülünü $\eq[a][\Obj 0]$ ve $\eq[(b'+a)][\Obj
