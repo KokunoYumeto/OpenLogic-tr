@@ -1,0 +1,26 @@
+$\Th{Q}$ gibi kuramların hesaplanabilir fonksiyonlar hakkında---ve özellikle
+(G\"odel sayıları aracılığıyla) ispatlanabilirlik hakkında---nasıl
+``konuşabildiğini'' göstermek için $\Th{Q}$'nun bütün hesaplanabilir fonksiyonları
+\textbf{temsil ettiğini} ortaya koyduk. ``$\Th{Q}$, $f(n)$'yi temsil eder'' derken
+şunu kastediyoruz: bir !!a{formula}~$!A_f(x, y)$ vardır; bu formül~$\Lang{L_A}$ dilindedir ve
+$f(x) = y$ olduğunu ifade eder; $\Th{Q}$ de bunu ispatlayabilir. Bu da
+şu anlama gelir: $f(n) = m$ olduğunda $\Th{Q} \Proves !A_f(\num{n},
+\num{m})$ ve $\Th{Q} \Proves \lforall[y][(!A_f(\num{n}, y) \lif y =
+\num{m})]$ olur. (Burada $\num{n}$,~$n$ için \textbf{standart rakamdır},
+yani $\Obj 0^{\prime\dots\prime}$ terimidir; bu terimde $n$~tane $\prime$ bulunur.
+$\num{n}$ terimi~$n$ sayısını standart
+$\Struct{N}$ modelinde belirler; dolayısıyla
+$n$ sayısını $\Lang{L_A}$ içinde temsil etmenin elverişli bir yoludur.) $\Th{Q}$'nun bütün
+hesaplanabilir fonksiyonları temsil ettiğini ispatlamak için, hesaplanabilir
+fonksiyonların $\Zero$, $\Succ$ ve
+izdüşüm fonksiyonlarından bileşke, ilkel özyineleme ve düzenli
+minimizasyonla tanımlanabilen fonksiyonlar olarak nitelenmesine geri döneriz. Temel
+fonksiyonların temsil edilebilir olduğunu ve temsil edilebilir fonksiyonlardan
+bileşke ve düzenli minimizasyonla tanımlanan fonksiyonların da temsil
+edilebilir olduğunu ispatlamak görece kolayken, ilkel özyineleme daha zordur. İlkel özyinelemeyle tanımdan, birkaç ek temel
+fonksiyona izin verirsek, aslında kaçınabileceğimizi gösterdik; bu ek
+fonksiyonlar toplama, çarpma ve
+$=$'in karakteristik fonksiyonudur. Bunun için bir \textbf{beta
+fonksiyonu} gerekti; bu fonksiyon sayı dizileriyle ilkel bir biçimde
+başa çıkmamızı sağlar ve ilkel özyineleme kullanılmadan
+tanımlanabilir.

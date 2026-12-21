@@ -1,0 +1,90 @@
+% !TeX root = ../bd-screen.tex
+
+\chapter{Giriş}
+
+Kiplik mantıkları, klasik mantığın $\Box$
+(``kutu'') ve $\Diamond$ (``elmas'') işleçleriyle genişletilmesidir; bu işleçler !!{formula}s{}e eklenir.
+Sezgisel olarak $\Box$ ``zorunlu olarak'', $\Diamond$ ise
+``olanaklı olarak'' diye okunabilir; dolayısıyla $\Box p$, ``$p$ zorunlu olarak doğrudur'' ve $\Diamond
+p$, ``$p$ olanaklı olarak doğrudur'' demektir. Zorunluluk ve olanaklılık
+temel metafizik kavramlar olduğundan kiplik mantığının büyük
+felsefi ilgi taşıdığı açıktır. Kiplik mantığı, metafizik ilkelerin
+biçimselleştirilmesini sağlar; örneğin ``$\Box p \lif p$'' ($p$ zorunluysa
+doğrudur) ya da ``$\Diamond p \lif \Box\Diamond p$'' ($p$ olanaklıysa
+zorunlu olarak olanaklıdır).
+
+$\Box$ ve $\Diamond$ işleçleri \emph{içlemseldir}. Bu,
+$\Box !A$ ya da $\Diamond !A$ formülünün geçerli olup olmadığının yalnızca
+$!A$ formülünün geçerli olup olmamasına bağlı olmadığı anlamına gelir. İçlemsel olmayan bir işleç
+\emph{kaplamsaldır}. Değilleme kaplamsaldır: $\lnot !A$ ancak ve ancak
+$!A$ geçerli değilse geçerlidir; dolayısıyla $\lnot !A$ formülünün geçerli olup olmadığı yalnızca
+$!A$ formülünün geçerli olup olmamasına bağlıdır. $\Box$ ve $\Diamond$ böyle değildir:
+$\Box !A$ ya da $\Diamond !A$ formülünün geçerli olup olmadığı
+$!A$ formülünün anlamına da bağlıdır. Sıradan doğruluk fonksiyonlu semantik
+kaplamsal işleçlerle başa çıkmaya yeterken, $\Box$ ve
+$\Diamond$ gibi içlemsel işleçler farklı türden bir semantik gerektirir. Bu kitapta
+merkezî yer alan böyle bir semantik, bağıntısal semantiktir (buna
+olanaklı dünyalar semantiği ya da Kripke semantiği de denir).
+
+$\Box$ işlecinin ``zorunlu olarak'' diye yorumlanmasına karşılık gelen mantık için
+bu semantik görece basittir:
+!!{propositional variable}s{}ne doğruluk değerleri atamak yerine bir
+$\mModel{M}$ yorumu onlara bir ``dünyalar'' kümesi atar---sezgisel olarak,
+$w$ dünyaları, yani $p$'nin doğru olarak yorumlandığı dünyalar.
+Böyle bir yorum temelinde bir sağlama
+bağıntısı tanımlayabiliriz. Bu sağlama bağıntısının tanımı, $\Box !A$ formülünü bir~$w$ dünyasında ancak ve ancak $!A$ formülü
+\emph{bütün} dünyalarda sağlanıyorsa sağlanmış kılar: $\mSat{M}{\Box !A}[w]$ ancak ve ancak
+$\mSat{M}{!A}[v]$, bütün~$v$ dünyaları için. Bu, Leibniz'in, zorunlu olarak doğru olanın
+her olanaklı dünyada doğru olan olduğu fikrine karşılık gelir.
+
+``Zorunlu olarak'', $\Box$ işlecini yorumlamanın tek yolu değildir,
+ama standart olanıdır---``zorunlu olarak'' ve ``olanaklı olarak'' sözde
+\emph{aletik} kipliklerdir. Başka yorumlar $\Box$ işlecini
+``(bir~$A$ kişisi tarafından) şu bilinir ki'', ``bir $A$ kişisi şuna
+inanır ki'', ``şu olmalıdır ki'' ya da ``şu her zaman
+doğru olacaktır ki'' diye okur. Bunlar sırasıyla epistemik, doksastik, deontik ve zamansal
+kipliklerdir. $\Box$ işlecinin farklı yorumları
+farklı !!{formula}s{}i mantıksal olarak doğru kılar ve farklı
+çıkarımları geçerli ilan eder. Örneğin zorunlu olan her şey ve bilinen her şey
+doğrudur; dolayısıyla $\Box !A \lif !A$, aletik
+ve epistemik yorumlarda bir mantıksal doğrudur. Buna karşılık inanılan her şey
+ve olması gereken her şey gerçekten de öyle değildir; dolayısıyla
+$\Box !A \lif !A$, doksastik ya da deontik
+yorumlarda bir mantıksal doğru değildir.
+
+Kiplik işleçlerinin farklı yorumlarıyla başa çıkmak için semantik,
+dünyalar arasındaki bir bağıntıyla, yani sözde
+erişilebilirlik bağıntısıyla genişletilir. O zaman $\mSat{M}{\Box !A}[w]$ geçerlidir ancak ve ancak
+$\mSat{M}{!A}[v]$ bütün~$v$ dünyaları için geçerliyse; burada söz konusu dünyalar~$w$'den erişilebilir olanlardır.
+Ortaya çıkan semantik çok yönlü ve güçlüdür ve temel
+fikir, başka içlemsel işleçlere dayanan mantıklara semantik yorumlar
+sağlamak için kullanılabilir. Böyle bir mantık sezgici
+mantıktır; L. E. J. Brouwer'in yapıcı matematik dalına dayanan yapıcı bir mantık.
+Sezgici mantık bu nedenle felsefi açıdan
+ilginçtir---matematiğin yapıcı açıklamalarında önemli bir rol
+oynar---ama aynı zamanda etkili İngiliz filozof Michael Dummett tarafından
+klasik mantıktan üstün bir mantık olarak
+20. yüzyılda önerilmiştir. Bağıntısal modellerin bir başka uygulaması da
+dilek kipli ya da karşıolgusal koşullar için bir semantik olarak kullanılmalarıdır;
+bu yaklaşımın öncüleri Robert Stalnaker ve David K.
+Lewis'tir.
+
+Bu kitap, içlemsel mantıkların sözdizimine, semantiğine ve ispat
+kuramına bir giriştir. Yalnızca önerme mantıklarını ele alır;
+gelecek basımlar yüklem mantıklarını da işleyecektir. Malzeme
+üç kısma ayrılmıştır: Birinci kısım normal
+kiplik mantıklarını ele alır. Bunlar $\Box$
+ve~$\Diamond$ işleçlerine sahip mantıklardır. Sözdizimlerini, bağıntısal modellerini,
+bunlara dayanan semantik kavramları (geçerlilik ve sonuç gibi) ve
+!!{derivation} sistemlerini (hem aksiyomatik sistemleri hem tableau ağaçlarını) ele alıyoruz. Bu mantıklar hakkında,
+ele alınan !!{derivation} sistemlerinin sağlamlığı ve
+tamlığı gibi bazı temel sonuçlar ortaya koyuyor ve süzmeler gibi bazı
+model kuramsal kuruluşları ele alıyoruz. İkinci kısım
+sezgici mantığı ele alır. Burada doğal tümdengelimi ve
+aksiyomatik !!{derivation}s{}i, bağıntısal ve topolojik semantiği ve
+!!{derivation} sistemlerinin sağlamlığını ve tamlığını ele alıyoruz. Üçüncü kısım
+karşıolgusal koşulların Lewis-Stalnaker semantiğini ele alır.
+Ekler, bağıntısal semantik için can alıcı olan, küme teorisinden ve
+bağıntılar kuramından bazı fikirleri ve sonuçları ele alır ve
+klasik önerme mantığının sözdizimini, semantiğini ve !!{derivation} kuramını
+gözden geçirir.

@@ -1,0 +1,41 @@
+\textbf{Lambda hesabı} erken bir hesaplama modelidir.
+Sözdizimi çok basittir: $\lambd$-terimleri,
+$x$, $y$, \dots{} değişkenlerinden ve $f$, $g$, \dots{} sabitlerinden
+\textbf{uygulama} ve \textbf{lambda soyutlaması} işlemleriyle tümevarımlı olarak üretilir.
+$M$ ve~$N$ $\lambd$-terimleriyse $M$'nin~$N$'ye uygulaması,
+$(MN)$, bir terimdir. Ve $N$ bir terim, $x$ bir değişkense
+$\lambd[x][M]$ bir terimdir. Sezgisel olarak lambda hesabının terimleri
+fonksiyonları temsil eder. Bir uygulama terimi ($MN)$,
+$M$ fonksiyonunu~$N$'ye uygulamanın sonucunu temsil eder. Ve $M$ bir terimse
+$\lambd[x][M]$,~$x$'in~$M$ tarafından belirtilen fonksiyonudur.
+$\lambd[x][M]$ içinde~$x$'in her geçişi, $\lambd[x]$ tarafından,
+örneğin $\lforall[x][A]$ içindekiyle hemen hemen aynı biçimde bağlanır.
+
+$(\lambd[x][M])N$ biçimindeki lambda terimleri
+$\Subst{M}{N}{x}$ terimine sadeleştirilebilir; bunun için~$x$'in~$M$ içindeki her serbest geçişi
+$N$ ile değiştirilir. Art arda sadeleştirme adımları
+(\textbf{$\beta$-indirgeme}) kavramını üretir. $M \red N$ yazarak $M$'nin
+sonlu sayıda adımda~$N$'ye sadeleştirilebildiğini kastederiz. Başka bir terime
+$\beta$-indirgenemeyen bir terime \textbf{normal biçim} denir.
+Bir terimin \textbf{normal biçimi}, varsa, tektir. (Bu,
+\textbf{Church-Rosser özelliğinden} çıkar.) Her terim
+bir normal biçime indirgenmez.
+
+Doğal sayıları temsil etmek için özel $\lambd$-terimleri alabiliriz.
+\textbf{Church sayısı}~$\num{n}$, $n$ sayısı için
+$\lambd[x][f^n(x)]$ terimidir; burada $f^n(x)$ ifadesi $(f(f(\dots(f x))))$ yerine geçer ve bu ifadede
+$n$ tane~$f$ geçişi vardır. Bu sayıları kullanarak bir
+$h\colon \Nat \to \Nat$ fonksiyonunun ne zaman \textbf{$\lambd$-tanımlanabilir} olduğunu tanımlayabiliriz:
+bunun için öyle bir~$H$ terimi bulunmalıdır ki $(H\, \num{n})$,
+$\beta$-indirgemeyle normal biçim~$\num{m}$'ye indirgensin; $h(n) = m$ olduğu her durumda.
+\textbf{Currying} kullanarak bu tanımı birden çok argümanlı
+fonksiyonlara genişletmek mümkündür.
+
+$\lambd$-tanımlanabilir fonksiyonların tam olarak kısmi özyinelemeli
+fonksiyonlar olduğu ortaya çıkar. Bu,
+$\Zero$, $\Succ$ ve~$\Proj{i}{j}$ başlangıç fonksiyonlarının
+$\lambd$-tanımlanabilir olduğu ve ayrıca $\lambd$-tanımlanabilir
+fonksiyonların bileşke, ilkel özyineleme ve
+sınırsız minimizasyon altında kapalı olduğu gösterilerek ispatlanır. Bu, bütün kısmi özyinelemeli fonksiyonların
+$\lambd$-tanımlanabilir olduğunu gösterir. $\lambd$-terimlerinin kodlanmasını kullanarak
+tersini, yani her $\lambd$-hesaplanabilir fonksiyonun kısmi özyinelemeli olduğunu gösterebiliriz.

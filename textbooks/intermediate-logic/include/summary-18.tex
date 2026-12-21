@@ -1,0 +1,55 @@
+\textbf{Birinci eksiklik teoremi} şunu söyler:
+tutarlı, !!{axiomatizable} herhangi bir~$\Th{T}$ kuramı $\Th{Q}$'yu genişletiyorsa,
+öyle bir !!a{sentence}~$!G_\Th{T}$ vardır ki $\Th{T} \Proves/
+!G_\Th{T}$ olur. $!G_\Th{T}$ öyle kurulur ki $!G_\Th{T}$,
+dolambaçlı bir yoldan ``$\Th{T}$, $!G_\Th{T}$'yi ispatlamaz'' der.
+$\Th{T}$ onu gerçekten de ispatlamadığından söylediği şey doğrudur.
+$\Sat{N}{\Th{T}}$ ise $\Th{T}$ hiçbir yanlış iddiayı ispatlamaz; dolayısıyla
+$\Th{T} \Proves/ \lnot !G_\Th{T}$ olur. Böyle bir !!a{sentence}
+$\Th{T}$ içinde \textbf{bağımsızdır} ya da \textbf{karar verilemezdir}. G\"odel'in
+özgün ispatı, $!G_\Th{T}$ tümcesinin bağımsız olduğunu,
+$\Th{T}$'nin \textbf{$\omega$-tutarlı} olduğu varsayımı altında ortaya koydu. Rosser
+sonucu, farklı bir~$!R_\Th{T}$ tümcesi bularak geliştirdi; bu tümce
+$\Th{T}$ içinde ne ispatlanabilir ne de çürütülebilirdir, yeter ki $\Th{T}$
+basitçe tutarlı olsun.
+
+$!G_\Th{T}$ tümcesinin kuruluşu etkindir:
+$\Th{T}$'nin bir aksiyomlaştırması verildiğinde, ilkece~$!G_\Th{T}$'yi yazabiliriz.
+$!G_\Th{T}$ tümcesinin kendi ispatlanamazlığını ifade ettiği ``dolambaçlı yol'',
+genel bir sonucun, \textbf{sabit nokta
+  lemmasının} özel bir durumudur. Lemma şunu söyler: herhangi bir !!{formula}~$!B(y)$, $\Lang{L_A}$ dilinde verildiğinde,
+öyle bir !!a{sentence}~$!A$ vardır ki $\Th{Q} \Proves !A \liff
+!B(\gn{!A})$ olur. (Burada $\gn{!A}$, $!A$'nın G\"odel sayısının
+standart rakamıdır, yani $\num{\Gn{!A}}$.) $!G_\Th{T}$'yi elde etmek için
+$\lnot\OProv[\Th{T}](y)$ !!{formula}{}ünü~$!B(y)$ olarak kullanırız.
+$\OProv[\Th{T}]$ yüklemini önceki çabalarımızın doruk noktası olarak elde ederiz: Şunu biliyoruz:
+$\Prf[\Th{T}](n, m)$ bağıntısı---$n$, G\"odel sayısı
+$m$ olan !!{sentence}{}nin
+$\Th{T}$'den bir !!a{derivation}{}inin G\"odel sayısıysa geçerli olan bağıntı---ilkel özyinelemelidir. Ayrıca $\Th{Q}$'nun
+bütün ilkel özyinelemeli bağıntıları temsil ettiğini de biliyoruz; dolayısıyla bir
+$\OPrf[\Th{T}](x,y)$ !!{formula}{}ü vardır ve bu formül~$\Prf[\Th{T}]$ bağıntısını
+$\Th{Q}$ içinde temsil eder. $\Th{T}$ için \textbf{ispatlanabilirlik yüklemi}
+$\Prov[\Th{T}](y)$'dir, $\lexists[x][\Prf[\Th{T}](x, y)]$'dir; o zaman bu yüklem
+$\Th{T}$ içindeki ispatlanabilirliği ifade eder. (Gerçi onu temsil etmez: $\Th{T}
+\Proves !A$ ise $\Th{Q} \Proves \OProv[\Th{T}](\gn{!A})$ olur; fakat
+$\Th{T} \Proves/ !A$ ise $\Th{Q}$ genel olarak $\lnot
+\OProv[\Th{T}](\gn{!A})$ ifadesini ispatlamaz.)
+
+\textbf{İkinci eksiklik teoremi} şunu ortaya koyar:
+$\OCon[\Th{T}]$ !!{sentence}{}si---bu tümce $\Th{T}$'nin
+tutarlı olduğunu ifade eder---, yani $\Th{T}$ şunu da ispatlamaz: $\lnot
+\OProv[\Th{T}](\gn{\lfalse})$. İkinci eksiklik
+teoreminin ispatı $\Th{T}$ üzerinde bazı ek koşullar gerektirir:
+\textbf{ispatlanabilirlik koşulları}. $\Th{PA}$ bunları sağlar,
+$\Th{Q}$ ise sağlamaz. İspatlanabilirlik
+koşullarını sağlayan kuramlar \textbf{L\"ob teoremini} de sağlar: $\Th{T} \Proves
+\OProv[\Th{T}](\gn{!A}) \lif !A$ ancak ve ancak $\Th{T} \Proves !A$.
+
+Sabit nokta teoreminin bir başka önemli sonucu daha vardır.
+Bir $R(n)$ bağıntısına, $\Lang{L_A}$ içinde aşağıdaki gibi bir
+!!a{formula}~$!A_R(x)$ varsa \textbf{tanımlanabilir} deriz: $\Sat{N}{!A_R(\num{n})}$ ancak ve ancak $R(n)$
+geçerlidir. Örneğin $\Prov[\Th{T}]$ tanımlanabilirdir, çünkü
+$\OProv[\Th{T}]$ onu tanımlar. Buna karşılık $n$~sayısının, ancak ve ancak
+$\Struct{N}$ içinde doğru bir !!a{sentence}{}nin G\"odel sayısı olduğunda sahip olduğu özellik
+tanımlanabilir değildir. Bu, doğruluğun tanımlanamazlığına ilişkin
+\textbf{Tarski teoremidir}.

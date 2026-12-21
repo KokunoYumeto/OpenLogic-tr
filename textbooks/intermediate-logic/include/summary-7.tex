@@ -1,0 +1,21 @@
+Birinci dereceden bir dilin \emph{semantiği}, o dil için bir
+\emph{yapı} tarafından verilir. Bu yapı bir \emph{evren}den oluşur ve her
+sabit simgesine bu evrenin elemanları atanır. Fonksiyon simgeleri
+fonksiyonlarla, bağıntı simgeleri ise evren üzerindeki bağıntılarla
+yorumlanır. Değişkenler kümesinden evrene giden bir fonksiyona \emph{değişken
+ataması} denir. \emph{Sağlama} bağıntısı yapıları, değişken atamalarını ve
+formülleri ilişkilendirir; $\Sat{M}{!A}[s]$,~$!A$'nın yapısı üzerinde
+tümevarımla tanımlanır. $\Sat{M}{!A}[s]$ yalnızca~$!A$ içinde gerçekten geçen
+simgelerin yorumuna bağlıdır ve özellikle $!A$ hiç serbest değişken
+içermiyorsa $s$'ye bağlı değildir. Dolayısıyla $!A$ bir tümceyse, herhangi
+bir (ya da her)~$s$ için $\Sat{M}{!A}[s]$ olduğunda $\Sat{M}{!A}$ olur.
+
+Sağlama bağıntısı bütün semantik kavramların temelidir. Bir tümce, her yapıda
+sağlanıyorsa \emph{geçerlidir}, $\Sat{{}}{!A}$. Bir $!A$ tümcesi, ancak ve
+ancak~$\Gamma$'daki her tümceyi sağlayan bütün $\Struct{M}$ yapıları için
+$\Sat{M}{!A}$ ise bir tümceler kümesi~$\Gamma$ tarafından \emph{mantıksal
+olarak gerektirilir}, $\Gamma \Entails !A$. Bir~$\Gamma$ kümesi, ancak ve
+ancak~$\Gamma$'daki her tümceyi sağlayan bir yapı varsa \emph{sağlanabilirdir},
+aksi hâlde \emph{sağlanamazdır}. Bu kavramlar birbirleriyle ilişkilidir;
+örneğin $\Gamma \Entails !A$ ancak ve ancak $\Gamma \cup \{\lnot !A\}$
+sağlanamaz ise.

@@ -1,0 +1,38 @@
+\textbf{Kısmi özyinelemeli fonksiyonlar}, temel fonksiyonlar
+$\Zero$, $\Succ$, $\Proj{i}{j}$ fonksiyonlarından
+bileşke, ilkel özyineleme ve sınırsız arama kullanılarak tanımlanabilen fonksiyonlardır. Bu tür
+tanımların kendileri de sayılar olarak kodlanabilir. Uygun bir
+kodlama sabitlendiğinde ve kısmi özyinelemeli bir~$f$ fonksiyonunun kodu~$e$ olduğunda
+$e$'ye $f$'nin bir \textbf{indisi} der ve $f$'yi~$\cfind{e}$ ile de gösteririz.
+Yalnızca fonksiyonların tanımları değil, fonksiyonların argümanlara uygulanan
+hesaplamaları da sayılar olarak kodlanabilir.
+$s$'nin, $\cfind{e}$ fonksiyonunun argüman
+$x$'e uygulanmasının hesaplamasını kodlayıp kodlamadığına karar verme özelliği, $T(e, x, s)$, ve bir hesaplamanın~$s$ kodu
+girdi olarak verildiğinde o hesaplamanın çıktısını döndüren fonksiyon, $U(s)$,
+her ikisi de ilkel özyinelemelidir. Dolayısıyla $\cfind{e}(x) \simeq
+U(\umin{s}{T(e,x,s)})$ olur. Bu, \textbf{Kleene normal biçim
+teoremidir}.
+
+Kleene normal biçim teoremi aslında yalnızca kısmi
+özyinelemeli fonksiyonlara değil, bilinen her hesaplanabilirlik modeline uygulanır. Örneğin
+Turing makineleri için de, tanımlarının ve
+hesaplamalarının Kleene
+normal biçim teoremi geçerli olacak biçimde sayılar olarak kodlanabileceği doğrudur. Kısmi hesaplanabilir
+fonksiyonların Kleene normal biçim teoremi yoluyla indislenmesi böylece hesaplanabilir
+fonksiyonların çok genel bir incelemesini olanaklı kılar. Bu araştırma alanına
+\textbf{hesaplanabilirlik kuramı} denir. Sonuçları arasında şunlar vardır:
+iki yerli, evrensel, kısmi özyinelemeli bir~$\fn{Un}$ fonksiyonu vardır ki
+$\fn{Un}(e,x) \simeq \cfind{e}(x)$ olur; tümel ve
+evrensel hesaplanabilir bir fonksiyon yoktur; ve
+$\cfind{e}(x)$ değerinin tanımlı olup olmadığı sorusu karar verilemezdir (\textbf{Durma
+problemi}). \textbf{Kendi üzerinde durma kümesi}~$K = \Setabs{e}{\cfind{e}(e)
+\text{ tanımlı}}$, karar verilemez bir doğal sayı kümesinin bir başka
+örneğidir. Bununla birlikte bu küme \textbf{hesaplanabilir biçimde sayılabilirdir},
+yani hesaplanabilir bir fonksiyonun görüntü kümesidir.
+
+G\"odel numaralandırması yoluyla hesaplanabilirlik kuramı, G\"odel'in
+kuramların karar verilemezliği ve eksikliği hakkındaki teoremlerinin çok
+genel formülasyonlarını vermek için kullanılabilir. Hesaplanabilirlik
+kuramının sonuçlarını kullanarak, bütün ilkel özyinelemeli bağıntıları temsil eden her $\omega$-tutarlı kuramın
+karar verilemez olduğunu ve böyle bir kuram
+hesaplanabilir biçimde sayılabilir olduğunda eksik olmak zorunda olduğunu ispatlayabiliriz.

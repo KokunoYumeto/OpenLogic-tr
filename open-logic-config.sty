@@ -248,3 +248,9 @@
 
 % Dizgi: daha esnek satırlar
 \setlength{\emergencystretch}{3em}
+
+% Bölüm başlıkları: başlığın ilk sözcüğü Türkçe heceleme kalıplarıyla bölünebilir;
+% bu olmadan «Hesaplanabilirlik» (44pt) sağ kenardan taşar.
+\ifdefined\chaptitlefont\expandafter\def\expandafter\chaptitlefont\expandafter{\chaptitlefont\hskip 0pt\relax}\fi
+% Kısım başlıkları da: «İspatlayamıyorsanız» (54pt) sağ kenardan taşar.
+\ifdefined\parttitlefont\expandafter\def\expandafter\parttitlefont\expandafter{\parttitlefont\hskip 0pt\relax}\fi

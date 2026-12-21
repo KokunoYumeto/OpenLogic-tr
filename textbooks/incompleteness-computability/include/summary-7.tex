@@ -1,0 +1,53 @@
+Bir \textbf{aritmetik modeli}, aritmetik
+dili~$\Lang{L_A}$ için bir !!a{structure}{}dır. Bu türden ayrıcalıklı bir model vardır:
+\textbf{standart model}~$\Struct{N}$; bu modelde $\Domain{N}
+= \Nat$ olur ve $\Obj 0$, $\prime$, $+$, $\times$ ve
+$<$ yorumları $0$, ardıl, toplama ve çarpma
+fonksiyonları ve $\Nat$ üzerindeki küçüktür bağıntısı tarafından verilir. $\Struct{N}$,
+$\Th{Q}$ ve~$\Th{PA}$ kuramlarının bir modelidir.
+
+Daha genel olarak, $\Lang{L_A}$ için bir !!a{structure},
+ancak ve ancak~$\Struct{N}$'ye izomorfsa \textbf{standart} olarak adlandırılır. İki
+!!{structure} arasında bir \textbf{izomorfizm}, yani
+!!{constant}s{}in, !!{function}s{}ın ve !!{predicate}s{}in yorumlarını koruyan
+!!a{bijective} bir fonksiyon varsa bu yapılar izomorftur.
+\textbf{İzomorfizm teoremi} uyarınca izomorf yapılar
+\textbf{temel denktir}, yani aynı
+tümceleri doğru kılarlar. Standart modellerde evren, bütün
+$\num{n}$ rakamlarının değerlerinin kümesinden ibarettir.
+
+$\Th{Q}$ ve $\Th{PA}$ kuramlarının
+$\Struct{N}$'ye izomorf olmayan modellerine \textbf{standart olmayan} modeller denir. Standart olmayan
+modellerde evren, rakamların değerleriyle tükenmez.
+Bir $x \in \Domain{M}$ elemanı, $x \neq \Value{\num{n}}{M}$ koşulunu
+bütün~$n \in \Nat$ için sağlıyorsa ona
+$\Struct{M}$'nin \textbf{standart olmayan bir elemanı} denir. $\Sat{M}{\Th{Q}}$ ise standart olmayan elemanlar
+$\Th{Q}$'nun aksiyomlarına uymak zorundadır; örneğin tek ardılları vardır,
+toplanabilir, çarpılabilir ve~$<$ kullanılarak karşılaştırılabilirler.
+$\Struct{M}$'nin standart elemanlarının hepsi, standart olmayan bütün elemanlardan $\Assign{<}{M}$ bakımından küçüktür.
+Standart olmayan modeller tıkızlık teoremi sayesinde vardır ve
+$\Th{Q}$ için görece kolay biçimde
+açıkça verilebilirler. Bu tür modeller, örneğin $\Th{Q}$'nun
+bazı !!{sentence}s{}i ispatlayacak kadar güçlü olmadığını göstermek için kullanılabilir; örneğin
+$\Th{Q} \Proves/ \lforall[x][\lforall[y][\eq[(x+y)][(y+x)]]]$. Bu,
+standart olmayan bir $\Struct{M}$ tanımlanarak yapılır; bu modelde standart olmayan
+elemanlar değişme yasasına uymaz.
+
+$\Struct{PA}$'nin standart olmayan modelleri bu kadar kolay
+açıkça belirtilemez. $\Th{PA}$'nin belirli tümceleri ispatladığını göstererek
+standart olmayan bir
+$\Th{PA}$ modelinin standart olmayan kısmının yapısını inceleyebiliriz. $\Struct{M}$, $\Th{PA}$'nin standart olmayan bir modeliyse ve
+!!{enumerable} ise standart olmayan her eleman, standart olmayan elemanlardan oluşan ve
+$\Int$ gibi sıralanmış bir ``blok''un parçasıdır; sıralama
+$\Assign{<}{M}$ ile yapılır. Bu blokların kendileri de~$\Rat$ gibi dizilmiştir;
+yani en küçük ya da en büyük blok yoktur ve herhangi iki blok arasında her zaman
+bir blok vardır.
+
+Her !!{enumerable} model, evreni~$\Nat$ olan bir modele izomorftur. Böyle bir
+modelde $\prime$, $+$, $\times$ ve $<$ yorumları
+hesaplanabilir fonksiyonlarsa ona \textbf{hesaplanabilir
+model} deriz. Standart model~$\Struct{N}$ hesaplanabilirdir, çünkü
+ardıl, toplama ve çarpma fonksiyonları ve küçüktür
+bağıntısı~$\Nat$ üzerinde hesaplanabilirdir.
+$\Th{Q}$'nun hesaplanabilir standart olmayan modellerini tanımlamak mümkündür, fakat $\Struct{N}$,
+$\Th{PA}$'nin tek hesaplanabilir modelidir. Bu, \textbf{Tannenbaum Teoremidir}.

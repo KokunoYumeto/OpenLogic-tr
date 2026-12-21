@@ -1,0 +1,134 @@
+% Part: incompleteness
+% Chapter: computability-incompleteness
+% Section: introduction
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[tr]{inc}{cpi}{int}
+\olsection{Hesaplanabilir Biçimde Sayılabilirlik ve Aksiyomlaştırılabilir Kuramlar}
+
+Eksiklik teoremleri ile hesaplanabilirlik arasında yakın bir bağlantı
+vardır. Bu, şu olgudan anlaşılıyor olmalıdır: Birinci ve ikinci
+eksiklik teoremlerinin ispat kuramsal sürümlerini elde etmek için önce
+hesaplanabilir fonksiyonlar kuramının hatırı sayılır bir kısmını
+geliştirmemiz gerekti. İlkel özyinelemeli fonksiyonları tanımlamamız,
+ispatlanabilirliği ilkel özyinelemeli fonksiyonlar kullanarak
+aritmetikleştirebileceğimizi göstermemiz ve $\Th{Q}$'nun bütün ilkel
+özyinelemeli fonksiyonları ve bağıntıları, özellikle de ispat
+bağıntısını~$\Prf[\Th{T}]$, aksiyomlaştırılabilir herhangi bir~$\Th{T}$ kuramı için, temsil ettiğini göstermemiz gerekti. Eksiklik teoreminin
+varsayımlarından ikisi özünde hesaplanabilirlik hakkındaki varsayımlardır.
+$\Th{T}$'nin aksiyomlaştırılabilir olduğu varsayımı,
+$\Th{T}$'nin \emph{karar verilebilir} bir aksiyom kümesiyle aksiyomlaştırıldığı
+anlamına gelir. $\Th{T}$'nin $\Th{Q}$'yu genişlettiği varsayımı,
+$\Th{T}$'nin bütün ilkel özyinelemeli fonksiyonları
+ve bağıntıları temsil ettiğini güvence altına almak için gerekliydi.
+
+Aslında hesaplanabilirlik kuramındaki fikirlerden yararlanarak eksiklik
+teoremlerini genelleştirebiliriz. Bu, yalnızca hesaplama modelimizin
+!!{formula}s ve ispatlarla başa çıkabilmesini gerektirir. İspatlanabilirliğin
+aritmetikleştirilmesi, doğrudan yalnızca sayılara uygulanan hesaplama
+modellerinin bunu yapabildiğini gösterir---G\"odel numaralandırması yoluyla. Başka
+hesaplanabilirlik modelleri bu kadar çok çalışma gerektirmeyebilir ve
+dizileri, !!{formula}s{}i ve !!{derivation}s{}i kodlarken
+$\Prf[\Th{T}]$'nin ilkel özyinelemeli olduğunu göstermek için katlandığımız bütün zahmetten kaçınabilir. Örneğin
+uygun ölçüde genel bir Turing makinesi kavramı,
+!!{formula}s{}i ve ispatları doğrudan simge dizileri olarak temsil etmemize olanak tanırdı; bunu, mantıksal bağlaçlar ve niceleyiciler,
+!!{variable}s, !!{predicate}s vb. için simgeleri şeritte izin verilen simgelere
+katarak yapardık.
+\emph{Bir miktar} kodlama yine de gerekli olacaktır; çünkü Turing makineleri
+alfabelerinde yalnızca sonlu sayıda simgeye izin verir, oysa
+!!{variable}s, !!{constant}s vb. sonsuz sayıdadır. Aslında ispat
+bağıntısına karar veren bir Turing makinesinin var olduğunu göstermek için gereken
+bütün ayrıntıları doğrulamak, bu bağıntının (G\"odel sayıları arasında bir bağıntı
+olarak anlaşıldığında) ilkel özyinelemeli olduğunu göstermekten çok daha
+karmaşık olurdu.
+
+$\Th{T}$'nin aksiyomlaştırılabilir olduğu varsayımı,
+$\Th{T}$'nin teoremlerinin kümesinin !!{computably
+enumerable} olduğu varsayımına genelleştirilebilir. Hesaplanabilirlik modelimiz G\"odel numaralandırmasını
+gerektiriyorsa (örneğin kısmi özyinelemeli fonksiyonlar), bu,
+şu kümenin
+\[
+  \Gn{\Th{T}} = \Setabs{\Gn{!A}}{\Th{T} \Proves !A}
+\]
+!!{c.e.} olduğunu söylemeye varır. Bu, $\Th{T}$'nin
+aksiyomlaştırılabilir olduğu varsayımından çıkar.
+
+\begin{prop}\ollabel{prop:ax-theory-ce} $\Th{T}$ kuramı, karar verilebilir bir
+aksiyom kümesi~$\Gamma$ ile aksiyomlaştırılmış olsun. O zaman $\Th{T}$
+!!{c.e.} olur.
+\end{prop}
+
+\begin{proof}
+  Biçimsel olmayan biçimde söylersek, $\Th{T}$'nin bütün teoremlerini, tercih ettiğimiz
+  herhangi bir ispat sisteminde olası bütün ispatları
+  $\Th{T}$'nin dilinde tarayarak hesaplanabilir biçimde numaralandırabiliriz. Kabul edilebilir ispat
+  sistemleri şu özelliğe sahiptir: simgelerden ve
+  !!{formula}s{}den oluşan bir düzenlemenin doğru bir ispat olup olmadığına karar verilebilir; örneğin
+  doğal tümdengelimde bir çıkarım kuralının verilen, sözde bir uygulamasının
+  doğru olup olmadığını sınamak karar verilebilirdir. $\Gamma$'nın karar verilebilir olduğu varsayımı,
+  doğru bir !!{derivation}{}in
+  $\Gamma$'\emph{dan} gelen !!a{derivation} olup olmadığını denetlememizi sağlar. Örneğin bir doğal tümdengelim
+  !!{derivation}{}inin her açık varsayımı için onun~$\Gamma$ içindeki bir aksiyom olup olmadığını denetleyebiliriz.
+  Bir !!a{derivation} bu denetimlerden geçerse son !!{formula}{}ünü çıktı olarak veririz;
+  bu formül~$\Th{T}$'nin bir teoremidir.
+
+  Daha biçimsel olarak şöyle ilerleyebiliriz. $\Gn{\Gamma}$
+  ilkel özyinelemeliyse \tagrefs{prfAX/{inc:art:pax:prop:prf-prim-rec},
+  prfSC/{inc:art:plk:prop:prf-prim-rec},
+  prfND/{inc:art:pnd:prop:prf-prim-rec}}, ispat
+  yüklemi~$\Prf[\Gamma]$'nın ilkel özyinelemeli olduğunu gösterir.
+  Aynı ispatın şunu da gösterdiğini doğrulamak çok az çaba gerektirir:
+  $\Gn{\Gamma}$ hesaplanabilirse $\Prf[\Gamma]$ de hesaplanabilirdir.
+  $f(y) = \umin{x}{\Prf[\Gamma](x,y)}$ olsun. Açıkça, $f(y)\fdefined$ ancak ve ancak
+  $y$, $\Th{T}$'nin bir teoreminin G\"odel sayısıysa geçerlidir. Dolayısıyla
+  $\Gn{\Th{T}}$ kısmi hesaplanabilir bir fonksiyonun tanım kümesidir ve bu nedenle
+  \olref[cmp][thy][eqc]{thm:ce-equiv} uyarınca !!{c.e.}'dir.
+\end{proof}
+
+\olref{prop:ax-theory-ce} önermesinin tersinin de doğru olması
+belki şaşırtıcıdır: her !!{c.e.} kuram
+aksiyomlaştırılabilirdir. Bu, ``Craig'in hilesi'' olarak bilinen yöntemle ispatlanır.
+
+\begin{prop}\ollabel{prop:ce-ax}
+$\Th{T}$, !!a{c.e.} bir kuramsa $\Th{T}$, karar verilebilir
+(hatta ilkel özyinelemeli) bir aksiyom kümesiyle aksiyomlaştırılabilir.
+\end{prop}
+
+\begin{proof}
+  $\Th{T}$ !!{c.e.} olduğundan onun hesaplanabilir bir~$f$ numaralandırması
+  vardır. Bu numaralandırmanın ilkel özyinelemeli olduğunu,
+  \olref[cmp][thy][eqc]{thm:ce-equiv} teoreminin
+  \olref[cmp][thy][eqc]{case:ran-prim}~durumu uyarınca varsayabiliriz. $!A_n$, bu numaralandırmanın $n$'inci
+  elemanı olsun. Şu
+  kümeyi ele alalım:
+  \[
+  \Gamma = \{!A_0, !A_1 \land !A_1, !A_2 \land (!A_2 \land !A_2), \dots\}
+  \]
+  $\Gamma$ açıkça~$\Th{T}$'yi aksiyomlaştırır; çünkü
+  $\Th{T}$'nin her teoremi numaralandırmada bir $!A_n$ olarak ortaya çıkar ve
+  $!A_n \land \dots \land !A_n$ ifadesinden ($n+1$ adet $!A_n$ kopyası) çıkar;
+  bu ifade, $(n+1)$'inci sırada olmak üzere $\Gamma$ kümesinin bir elemanıdır. $\Gamma$ ayrıca karar verilebilirdir:
+  $!A \in \Gamma$ olup olmadığını sınamak için onun $!B \land
+  (!B \land \dots \land !B)\dots)$ biçiminde olup olmadığını ve öyleyse kaç tane
+  $!B$ ve bileşeni içerdiğini belirleyin. $n$ bu sayı olsun. $!A$ özdeş
+  ve bileşenlerinden oluşan bir ve bağlacı değilse, $n=0$ ve $!B \ident !A$ olsun.
+  O zaman $!A \in \Gamma$ ancak ve ancak $!B \ident !A_{n}$
+
+  Daha biçimsel olarak şöyle ilerleyebiliriz. $f(n) = \Gn{!A_n}$,
+  $\Th{T}$'nin ilkel özyinelemeli bir numaralandırması olsun.
+  $i$ ve $b$ fonksiyonlarının, ki bunlar için $i(\Gn{A}) = n$ ve $b(\Gn{A}) =
+  \Gn{B}$ olur, ilkel özyinelemeli olduğunu doğrulayın. $!A \in \Gamma$ ancak ve ancak $b(\Gn{A}) =
+  f(i(\Gn{A}))$. Son ifade ilkel özyinelemeli bir
+  yüklem tanımlar.
+\end{proof}
+
+\begin{prob}
+  $f$, !!{formula}s{}den oluşan bir
+  $\Gamma$ kümesinin G\"odel sayılarının ilkel özyinelemeli bir numaralandırması olsun. \olref{prop:ce-ax} ispatındaki $b$
+  ve~$i$ fonksiyonlarının ilkel özyinelemeli olduğunu doğrulayın.
+\end{prob}
+
+\end{document}

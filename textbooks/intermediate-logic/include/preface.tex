@@ -1,0 +1,296 @@
+% !TeX root = ../il-screen.tex
+
+\chapter{Bu Kitap Hakkında}
+
+Bu kitap, özellikle bilgisayar bilimi ve felsefe öğrencilerine yönelik bir
+metamantık girişidir. ``Metamantık'' bu adı, mantığın kendisini
+inceleyen disiplin olduğu için alır.
+Asıl mantık geçerli çıkarımın kurallarıyla ilgilenir; mantığın
+simgesel ya da biçimsel sürümü bu kuralları biçimsel
+diller kullanarak, örneğin önerme mantığının ve yüklem mantığının (diğer adıyla
+birinci dereceden mantığın) dilleri gibi dillerle sunar. Metamantık bu
+dillerin ve onları kullanan doğru çıkarım kurallarının özelliklerini inceler.
+Bu biçimsel dillerin ifadelerine nasıl kesin anlam verileceği,
+geçerli çıkarım kurallarının nasıl gerekçelendirileceği ve çeşitli
+!!{derivation} sistemlerinin, hesaplamaya ilişkin özellikleri de dahil
+olmak üzere, hangi özelliklere sahip olduğu gibi konuları inceler. Bu sorular kendi başlarına önemli ve
+ilginçtir; çünkü incelenen diller ve ispat
+sistemleri pek çok farklı alanda---özellikle
+matematikte, felsefede, bilgisayar biliminde ve dilbilimde---uygulanır;
+fakat aynı zamanda genel olarak biçimsel sistemlerin nasıl
+incelenebileceğinin örnekleri olarak da işe yararlar. Burada incelediğimiz mantık dilleri,
+insanların ilgilendiği tek diller değildir. Örneğin dilbilimciler ve
+filozoflar, önerme mantığının ve birinci dereceden mantığın dillerinden çok daha
+karmaşık dillerle ilgilenir;
+bilgisayar bilimciler ise programlama dilleri gibi bütünüyle başka \emph{türden}
+dillerle ilgilenir. Burada ele aldığımız yöntemler de
+---biçimsel dillere nasıl semantik verileceği, biçimsel diller hakkında
+sonuçların nasıl ispatlanacağı, biçimsel dillerin özelliklerinin nasıl
+inceleneceği---bu durumlarda da uygulanabilir.
+
+Her disiplin gibi metamantığın da hem bir sonuçlar ya da olgular kümesi
+hem de bir yöntemler ve teknikler dağarcığı vardır; bu metin her ikisini de kapsar.
+Bazı öğrencilerin ele aldığımız sonuçların bazılarını bu dersin dışında
+bilmeleri gerekmeyecektir; ama bu sonuçları ortaya koymak için kullandığımız yöntemlere
+gereksinim duyacak ve onları kullanacaklardır. Örneğin L\"owenheim-Skolem teoremi
+bilgisayar biliminde pek sık karşımıza çıkmaz, ama onu ispatlamak için
+kullandığımız yöntemler çıkar. Öte yandan ele aldığımız sonuçların pek çoğu
+örneğin bilim felsefesindeki ve metafizikteki belirli tartışmalar için
+önem taşır. Felsefe öğrencilerinin bu sonuçları bu dersin dışında
+ispatlayabilmeleri gerekmeyebilir, ama sonuçların ne olduğunu
+anlamaları gerekir---ve bu sonuçları ancak onları ortaya koymak için gereken
+tanımları ve ispatları baştan sona düşünmüşseniz gerçekten \emph{anlarsınız}.
+Bunlar, kısmen, bu metinde ele alınan sonuçların ve yöntemlerin
+bilgisayar bilimi ve felsefe öğrencileri için önerilen---hatta bazı
+durumlarda zorunlu tutulan---çalışma konuları olmasının
+nedenleridir.
+
+Malzeme üç kısma ayrılmıştır. \Olref[sfr][][]{part} kümeler
+teorisiyle ilgilenir. Mantık ve metamantık tarihsel olarak ``matematiğin
+temelleri'' denen alanla çok yakından
+bağlantılıdır. Matematiğin temelleri, tam sayılar, rasyonel ve gerçel sayılar,
+fonksiyonlar, uzaylar vb. gibi matematiksel nesnelerin en nihayetinde
+nasıl anlaşılması gerektiğiyle ilgilenir. Küme teorisi
+bir yanıt sunar (başkaları da vardır); bu nedenle küme teorisi ve mantık uzun zamandır
+yan yana incelenmektedir. Kümeler, bağıntılar ve fonksiyonlar da yalnızca
+matematikte değil, bilgisayar biliminde ve felsefenin daha teknik bazı
+köşelerinde de her türden biçimsel incelemede
+her yerde karşımıza çıkar. Mantığın semantiği ve ispat kuramı ile hesaplanabilirliğin temelleri
+hakkında sonuçları formüle etmek ve ispatlamak amacıyla
+bunu yapabileceğimiz bir dile sahip olmak kesinlikle
+zorunludur. Örneğin ifade kümelerinden,
+sonuç ve ispatlanabilirlik bağıntılarından,
+yüklem simgelerinin yorumlarından (bunların bağıntı olduğu ortaya çıkar),
+hesaplanabilir fonksiyonlardan ve bunlar arasındaki çeşitli bağıntılardan ve bunları
+kullanan kuruluşlardan söz edeceğiz. Bunlar için kısaltma simgelerine sahip olmak
+iyi olacaktır; bunu yapabilmek için de kümelerin, bağıntıların
+ve fonksiyonların genel özelliklerini baştan sona düşünmek gerekir. Matematiksel düşünmeye ve
+matematiksel ispatlar formüle etmeye alışkın değilseniz,
+küme teorisi üzerine olan ilk kısmı bir alıştırma alanı olarak düşünün: bütün temel
+tanımlar verilecek ve bunları kullanarak giderek daha karmaşık
+ispatlar vereceğiz. Bu ispatları anlamanın---ve onları kendiniz bulup
+formüle edebilmenin---sonuçları anlamaktan belki de daha
+önemli olduğuna dikkat edin; özellikle ilk kısımda ve
+özellikle matematiksel düşünmeye yeniyseniz, örnekleri ve problemleri
+baştan sona düşünmeniz önemlidir.
+
+Bununla birlikte ilk kısımda önemli bir sonucu ortaya koyacağız.
+Bu sonuç---Cantor teoremi---bilimlerin herhangi bir alanında bulunabilecek en çarpıcı
+kavramsal çözümleme örneklerinden birine,
+yani Cantor'un sonsuzluk çözümlemesine dayanır. Sonsuzluk yüzyıllar boyunca
+matematikçileri ve filozofları aynı ölçüde şaşırtmıştır. Hiç kimse onun hakkında
+doğru biçimde nasıl düşüneceğini bilmiyordu. Pek çok kişi onun hakkında
+düşünmenin bile bir hata olduğunu, sonsuz bir nesne ya da
+sonsuz bir topluluk kavramının kendisinin tutarsız olduğunu düşünüyordu. Cantor sonsuzluğu
+tutarlı biçimde üzerinde çalışabileceğimiz bir konuya dönüştürdü ve sonsuz
+topluluklar---ve sonsuz toplulukların büyüklüklerini ölçebileceğimiz
+sonsuz sayılar---hakkında bütün bir kuram geliştirdi ve farklı sonsuzluk
+düzeyleri olduğunu gösterdi. Bu ``sonlu ötesi'' sayılar kuramı
+güzel ve inceliklidir; bu kuramda çok fazla ilerlemeyeceğiz, ama
+farklı sonsuzluk düzeyleri olduğunu,
+özellikle de ``sayılabilir'' ve ``sayılamaz'' sonsuzluk düzeylerinin
+bulunduğunu gösterebileceğiz. Bu sonucun önemli uygulamaları vardır, ama
+aynı zamanda kendine saygısı olan her matematikçinin,
+bilgisayar bilimcisinin ya da filozofun bilmesi gereken türden bir sonuçtur.
+
+\olref[fol][][]{part} içinde birinci dereceden mantığa geçiyoruz. Birinci
+dereceden mantığın dilini ve semantiğini, yani
+birinci dereceden yapıların ne olduğunu ve birinci dereceden mantığın bir tümcesinin
+bir yapıda ne zaman doğru olduğunu tanımlayacağız. Bu, iki önemli şey yapmamızı sağlayacak:
+(1)~Bir tümcenin ne zaman bir başkasının mantıksal sonucu olduğunu matematiksel
+kesinlikle tanımlayabiliriz. (2)~Ayrıca birinci dereceden bir yapıyı oluşturan
+bağıntıların, bu yapılarda doğru olan tümceler tarafından nasıl
+betimlendiğini---nitelendiğini---ele alabiliriz.
+Bu özellikle bizi aksiyomatik yöntemin tartışılmasına götürür;
+bu yöntemde birinci dereceden dillerin tümceleri belirli türden
+yapıları nitelemek için kullanılır. Ardından ispat kuramıyla uğraşacağız ve
+sekant hesabının ve doğal tümdengelimin, 1930'larda Gerhard Gentzen tarafından
+tanımlandığı biçimiyle özgün sürümünü ele alacağız. (Eğitmeniniz
+yalnızca birini işlemeyi seçebilir; bu durumda ``türetimler''e
+ve ``ispatlanabilirlik''e yapılan her gönderme, seçilen sistem anlamına gelecektir.)
+Semantik sonuç kavramı ve sözdizimsel ispatlanabilirlik kavramı,
+bir tümcenin başka bazı tümcelerden çıkabileceği fikrini kesinleştirmenin tümüyle farklı iki yolunu
+verir. Sağlamlık ve tamlık
+teoremleri bu iki nitelemeyi birbirine bağlar. Özellikle
+G\"odel'in tamlık teoremini ispatlayacağız; bu teorem, bir tümce
+başka bazı tümcelerin semantik sonucu olduğu her durumda, o zaman onlardan
+ispatlanabilir de olduğunu söyler. Denk bir formülasyonu şudur: bir tümceler topluluğu
+tutarlıysa---yani onlardan çelişkili hiçbir şey ispatlanamıyorsa---
+o zaman hepsini doğru kılan bir yapı vardır.
+
+Tamlık teoreminin ikinci formülasyonu belki de daha
+şaşırtıcıdır. G\"odel bu sonucu ispatladığı sıralarda (1929'da),
+Alman matematikçi David Hilbert'in ünlü görüşüne göre (bu görüş, önde gelen Fransız matematikçi Henri Poincar\'e'nin benzer bir görüşüne dayanır)
+tutarlılık (yani çelişkiden arınmışlık), matematiksel
+varoluşun gerektirdiği tek şeydi. Başka bir deyişle, bir matematikçi
+bir yapıyı ya da bir yapılar sınıfını tutarlı biçimde betimleyebiliyorsa,
+böyle yapıların varlığına inanmaya hakkı olmalıdır.
+O dönemde pek çok kişi bu fikri saçma buldu: bir yapıyı
+kendinizle çelişmeden betimleyebilmenizden, böyle bir yapının gerçekten var olduğu
+kesinlikle çıkmaz. Ama G\"odel'in tamlık teoreminin söylediği
+tam da budur. Bu
+paradoksal---ve felsefi açıdan kesinlikle merak uyandıran---yönünün yanı sıra
+tamlık teoreminin, verilen tümceleri doğru kılan yapıların varlığı hakkında
+daha başka sonuçlar ispatlamamızı sağlayan iki önemli uygulaması da vardır.
+Bunlar tıkızlık ve
+L\"owenheim-Skolem teoremleridir.
+
+\zcref{incompleteness} içinde
+(\olref[inc][inp][]{chap} içinde) \emph{G\"odel Eksiklik Teoremleri} olarak
+anılagelen iki sonucu sunacağız; bu iki sonuç
+G\"odel'in matematiksel mantığa yaptığı ikinci büyük katkıyı
+oluşturur.\footnote{İster inanın ister inanmayın, üçüncüsü de vardı: Seçim
+Aksiyomu'nun ve Genelleştirilmiş Süreklilik Hipotezi'nin küme teorisinin standart aksiyomlarıyla
+göreli tutarlılığının ispatı. Bu katkılardan herhangi
+biri bile G\"odel'i bu alanın bir devi yapmaya
+yeterdi!{}} Yukarıda Hilbert'ten söz ettik. Onun son derece
+önemli katkılarından bir diğeri (1890'lardan) aksiyomatik yöntemde ısrar etmesi,
+her şeyden önce bağımsızlık ispatlarını ve göreli tutarlılığı incelemek için,
+ve bu yolla o zamana kadar mümkün olandan çok daha incelikli bir mantıksal
+bağımlılık kavramıydı.\footnote{Aksiyomatik
+yöntemin izlenmesi, bir önceki paragrafta sözü edilen ``tutarlılık
+$\Rightarrow$ varoluş'' tezine yol açan şeydi.}
+Bunun ardındaki fikrin bir parçası, kuramların (doğal
+sayılar aritmetiği ya da kümeler için olanlar gibi) sonlu olarak
+sunulmuş aksiyom sistemleriyle formüle edilmesi gerektiğiydi; bu sistemler, bütün temel
+aritmetik ya da küme kuramsal olguların aksiyom sistemlerinde türetilebilmesi
+anlamında `kendi ayakları üzerinde duran' sistemlerdir. Bu, özellikle iki soruya yol açar:
+\begin{enumerate}
+  \item Verdiğimiz aksiyom sisteminin
+  \emph{tutarlı} olduğunu, yani çelişkilerin ispatına yol açmadığını nasıl gösterebiliriz?
+  (Göstereceğimiz gibi mantığın kendisi buna yol açmaz; ama mantık sistemine eklenen
+  sayılara ya da kümelere özgü aksiyomlar yol açabilir.)
+  \item Örneğin sayılar hakkında, aritmetik için doğal bir aksiyom sisteminden
+  türetilemeyen doğrular var mıdır? Bazı
+  doğruları türetebiliriz, örneğin \[2+2=4\] ya da \[\forall m, n (m+n=n+m),\]  ama
+  bunların \emph{hepsini} yakaladığımızı biliyor muyuz?
+\end{enumerate}
+G\"odel'in çalışması doğrudan bu sorularla ilgilidir.
+
+\emph{Birinci Eksiklik Teoremi} ikinci soruyu ele alır.
+G\"odel'in icat ettiği şey, söz konusu dillerin içinde (belirli mekanizmalara
+sahip olmaları koşuluyla) \emph{kendine gönderen tümceler} kurmak için
+çok güçlü, genel bir yöntemdi;
+örneğin aritmetiğin kısıtlı dilinin tümceleri (bkz.
+\olref[inc][art][]{chap}). Daha açık söylemek gerekirse, özel birinci dereceden aritmetik dilinde
+kendileri hakkında konuşan ve sahip oldukları temel özellikleri
+betimleyebilen tümceler oluşturabileceğiz.
+Bu, İngilizcedeki şu tümceye benzer:
+`I am a sentence  which  contains four commas, consists of 25 words,
+and, when written and set on Richard Zach's  computer,  appears in
+black type'. Virgüllerin ve sözcüklerin sayısını
+doğru saydıysak bu tümce oldukça dolaysız biçimde \emph{doğrudur}.
+G\"odel'in yöntemi, aritmetiğin tümüyle sıradan (mantıksal olarak oldukça basit, ama
+epey uzun) bir tümcesinin formüle edilmesini sağladı;
+bu tümce `Aritmetik için olan aksiyom sisteminden
+türetilemem' gibi bir şey söyler ve (aritmetik için
+aksiyom sisteminin tutarlı olduğu varsayılırsa ---~ki bu doğru değilse epey
+ciddi bir sorun içinde oluruz) bu tümcenin
+\emph{doğru} olması gerektiğini, dolayısıyla söylediğinin doğru olması gerektiğini,
+buradan da gerçekten türetilemez olduğunun çıktığını göstermek kolaydır. Şuna dikkat edin:
+\emph{doğru} ama \emph{türetilemez}!{} Dolayısıyla aritmetik
+\emph{eksiktir}. G\"odel'in yöntemi, çok geniş bir kuramlar ve onların dilleri yelpazesi için
+doğru ama türetilemez tümceler üretmenin genel bir tarifini
+verir. Örneğin, bıkkınlıktan,
+az önce betimlenen bu türetilemez tümceyi
+yeni bir aksiyom olarak ekleyip yeni bir aritmetik kuramı elde ettiğimizi varsayalım; o zaman
+aynı yöntemi kullanarak, doğru olan ve bu genişletilmiş aksiyom sisteminden türetilemeyen
+\emph{yeni} bir tümce üretebiliriz. Yöntemin
+\emph{genel} doğası (bugün `G\"odel'in Birinci Eksiklik Teoremi'nden söz ederken
+genellikle kastettiğimiz şey budur) G\"odel sonucuna muazzam gücünü verir
+ve onun salt bir merak nesnesi değil, gerçek bir felsefi
+açmaz ortaya koymasını güvence altına alır.
+
+G\"odel'in Birinci Eksiklik Teoremi ile yakından ilişkili olan bir sonuç, aritmetik için
+olağan dili kullanan makul aksiyom sistemlerinde doğruluğun tanımlanamazlığına ilişkin
+\emph{Tarski Teoremi}dir; ona da
+bakacağız. Yukarıda aritmetiğin tutarlılığı varsayımının can alıcı önemine
+değindik. Tarski'nin gördüğü şuydu:
+doğruluk aritmetik dili içinde tanımlanabilir \emph{olsaydı},
+aritmetiğin aslında
+\emph{tutarsız} olacağını gösterebilirdik; çünkü aritmetik dilinde fiilen
+sözde bir `Yalancı tümcesi'nin bir sürümünü, yani aynı anda hem doğru hem
+yanlış olması gerektiği için çelişkili olan bir tümceyi üretebilirdik;
+tıpkı sıradan İngilizcedeki `This sentence is
+not true' tümcesi gibi. (`Bu tümce türetilemez' gibi bir şey söyleyen
+standart G\"odel tümcesiyle olan bu koşutluk, G\"odel'in bilinçli ve
+kasıtlı bir tercihidir. G\"odel tümcesi aritmetik dilinin bir tümcesidir,
+Yalancı tümcesi ise değildir.)
+
+G\"odel, Birinci Teoremin ispatında oldukça dolaysız (ama uygulaması zor)
+bir değişiklik yaptı ve bunu kullanarak
+şunu gösterdi: aritmetiğin tutarlılığı ancak aritmetiğin kendisinde bulunanlardan
+\emph{daha güçlü} kuramsal kaynaklara sahip bir
+kuramla gösterilebilir. Bu (\emph{İkinci
+Eksiklik Teoremi}'nde ifade edilen sonuç), yukarıda sorulan \emph{birinci} soruyu ele alır;
+çünkü bir anlamda aritmetiğin tutarlılığını gerçekten hiç
+ispatlayamayacağımızı söyler; en azından bunu biçimsel aritmetiğin
+`sağlığını ve güvenliğini' güvence altına almak için yapıyorsak. (Elbette
+kuramların çıkarımsal yapısını ve dolayısıyla tutarlılığını incelemenin
+başka nedenleri de vardır ve bunlar geniş ölçüde izlenmiştir.)
+Yine, G\"odel'in İkinci Eksiklik Teoremi olağanüstü geniş bir
+kapsama sahiptir ve aralarında küme teorisinin de bulunduğu çok geniş bir sıradan, iş gören
+kuramlar yelpazesine uygulanır.
+
+Hem Birinci hem İkinci Teoremle yakından ilişkili olan bir
+sonuç da \emph{L\"ob Teoremi} denen sonuçtur; ona da kısaca
+bakacağız. Ayrıca bir bakıma G\"odel'in Birinci Eksiklik Teoremi'nin habercisi olan
+ve çoğu zaman \emph{Skolem
+Teoremi} diye anılan bir başka sonucu da inceleyeceğiz; bu sonuç aritmetiğin standart olmayan
+modellerinin yalın ve tuhaf dünyasıyla ilgilidir. Bu modeller, tam da beklediğimiz gibi
+davranan olağan doğal sayıları içerir, ama çok (çok!{})
+daha fazlasını da: yani \emph{standart olmayan
+sayılar} dediğimiz şeylerin, çok garip bir yapıya sahip muazzam bir çokluğunu (bkz. \zcref{mod:chap}.)
+
+Kısacası, bu sonuçların (yirminci yüzyıl mantığının en önemli
+teoremlerinden bazılarının) birinci dereceden mantığın
+gücü ve aynı zamanda sınırlılıkları hakkında bize epey şey söylediğini göreceğiz. (Ama birinci dereceden mantığın
+alternatifi nedir? Buna
+\olref[fol][byd][]{chap} içinde değiniliyor.) Doğası gereği son derece
+teknik olan bu merkezi sonuçlardan daha geniş \emph{felsefi} sonuçlar
+akmaya başlar: kuşkusuz matematik felsefesi için önemli sonuçlar,
+örneğin ispatın ve
+ispatlanabilirliğin rolüne, ispat ile doğruluk arasındaki bağlantılara ilişkin olanlar, ve
+kısmen yukarıda değindiğimiz Hilbert programı için sonuçlar; ama aynı zamanda
+daha genel olarak felsefe için, örneğin
+zihnin hesaplamalı kuramı, doğruluk kuramı (ve dolayısıyla
+dil felsefesi) için sonuçlar ve matematiksel ve bilimsel kuramların
+doğasına ilişkin sonuçlar.
+
+\bigskip
+
+\noindent Buradaki malzeme büyük ölçüde birikimlidir ve sonuçlar
+yavaş yavaş ortaya çıkar. Bu nedenle hem geride kalmamak hem de
+sabırlı olmak önemlidir. İnanın bize, buna değer!{} Ve her zaman şunu aklınızda tutun:
+yaptığımız şey gerçekten \emph{biçimsel} diller ve !!{derivation} sistemleri hakkında
+\emph{biçimsel olmayan} bir yolla bir şeyler ispatlamaktır; yine de
+\emph{biçimsel} ispatlar yapmaya (ispat kurallarını izleyerek)
+ve birinci dereceden dillerin semantiğine aşina olmak yardımcı olur.
+
+Bu düzeydeki mantık zor ama çok güzel bir konudur ve
+ilk mantık dersinizde sunulduğu biçimiyle mantık konusundan doğası ve
+yaklaşımı bakımından çok farklıdır. Onda iyi olmak, bunda da iyi olacağınızı
+hiçbir şekilde güvence altına almaz. Bunun gerektirdiği şey,
+her şeyden önce matematik bilgisi, hatta matematik yeteneği değil,
+daha çok, biraz belirsiz bir biçimde
+\emph{matematiksel yatkınlık} diyebileceğimiz bir şeydir.
+
+Başlayalım.
+
+% \section*{Acknowledgments}
+
+% The material in the OLP used in
+% \zcref{inc:int::chap,cmp:rec::chap,inc:art::chap,inc:req::chap,inc:inp::chap}
+% was based originally on Jeremy Avigad's lecture notes on
+% ``Computability and Incompleteness,'' which he contributed to the OLP.
+% I have heavily revised and expanded this material. The lecture notes,
+% e.g., based theories of arithmetic on an axiomatic proof system. Here,
+% we use Gentzen's standard natural deduction system (described in
+% \zcref{fol:nd:chap}), which requires dealing with trees primitive
+% recursively (in \zcref{cmp:rec:tre:sec}) and a more complicated
+% approach to the arithmetization of !!{derivation}s (in
+% \zcref{inc:art:pnd:sec}).
+
+% The biographies of logicians in \zcref{bios:chap} and much of the
+% material in \zcref{fol:nd:chap} are originally due to Samara Burns.
+% Dana H\"agg originally worked on the material in \zcref{fol:part}.

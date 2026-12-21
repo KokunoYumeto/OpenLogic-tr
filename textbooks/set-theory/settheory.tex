@@ -1,0 +1,347 @@
+% !TeX root = ./settheory-screen.tex
+% settheory.tex
+%
+% driver file settheory.tex to produce text
+
+\preto\OLEndChapterHook{\IfFileExists{include/summary-\thechapter}
+        {\section*{Özet}\addcontentsline{toc}{section}{Özet}
+        \let\emph\textbf\input{include/summary-\thechapter}\let\emph\textit}{}}
+
+\problemsperchapter
+
+\allowdisplaybreaks
+
+\frontmatter
+
+\OLPfrontmatter
+
+\input{include/preface}
+
+\mainmatter
+
+\part{Başlangıç}
+
+\olchapter{his}{set}{Tarih ve Mitoloji}
+
+Küme teorisinin felsefi önemini anlamak için, küme teorisinin neden ortaya
+çıktığına dair bir fikre sahip olmak yardımcı olacaktır. Bunu anlamak için de
+matematiğin tarihi ve mitolojisi üzerine biraz düşünmek yardımcı olacaktır. Bu yüzden
+küme teorisini tartışmaya başlamadan önce çok kısa bir ``tarih''le
+başlayacağız. Ama bunu kuşku belirten tırnak işaretleri içine alıyoruz, çünkü çok kısadır, son derece seçicidir
+ve bir ölçüde
+tartışmaya açıktır.
+
+\olimport*[history/set-theory]{infinitesimals}
+\olimport*[history/set-theory]{limits}
+\olimport*[history/set-theory]{pathologies}
+\olimport*[history/set-theory]{mythology}
+
+\section{Yol Haritası}
+
+Önceki bölümden çıkarılacak derslerden biri, matematik tarihinin
+büyük ölçüde galipler tarafından yazılmış olmasıdır. Onların bileyecek
+baltaları vardı; felsefi ve matematiksel baltalar. Matematik tarihinin
+ciddi bir incelemesi ciddi biçimde zordur (ve ödüllendiricidir) ve
+Minerva'nın Baykuşu ancak alacakaranlıkta uçuşa geçer.
+
+Bütün bunlara karşın, ``patolojik'' sonuçların büyüleyici yeni matematiksel
+araçların geliştirilmesini ve matematiksel titizlik ölçütlerinin
+yeniden düşünülmesini içerdiği tartışma götürmez. Örneğin bu sonuçlar
+sürekliliği (``gerçel doğruyu'') belirli bir biçimde
+düşünmeyi ve fonksiyonları noktadan noktaya eşlemeler olarak düşünmeyi gerektirdi. Ve
+sonunda bütün bu araçların tam olarak geliştirilmesi, küme teorisinin titiz biçimde
+geliştirilmesini gerektirdi. Bu kitabın geri kalanı bu gelişmenin bir kısmını
+açıklayacak.
+
+\Olref[sfr][][]{part}, \emph{naif} küme
+teorisinin bir sürümünü sunacak; bu sürüm, az önce betimlenen matematiğin tamamını geliştirmeye
+rahatlıkla yeter. Bu biraz zaman alacak. Ama
+\olref[sfr][][]{part} sonunda, gerçel sayıları belirli kümeler olarak ve
+onlar üzerindeki fonksiyonları---alan dolduran eğriler de dahil---\emph{başka}
+kümeler olarak nasıl ele alacağımızı anlayacak durumda olacağız.
+
+Ama bu küme teorisinin \emph{naifliği},
+\olref[sth][][]{part} içinde, küme kuramsal paradokslarla karşılaştığımızda ve
+şeyleri çok daha kesin biçimde betimleme gereksinimini duyduğumuzda ortaya çıkacak. Bu noktada
+kümelerin aksiyomatik bir ele alınışını geliştirmemiz gerekecek; bunu,
+paradokslardan (umarız) kaçınırken bütün naif sonuçlarımızı yeniden elde etmek için
+kullanabiliriz. (Matematiksel titizliğin Baykuşu da ancak
+alacakaranlıkta uçuşa geçer.)
+
+\OLEndChapterHook
+
+\olpart{sfr}{Naif Küme Teorisi}
+
+\section*{\Olref[sfr][][]{part} İçin Giriş}
+
+\olref[sfr][][]{part} içinde kümeleri naif, biçimsel olmayan bir
+yolla ele alacağız. \Olref[sfr][set][]{chap}, kümelerin
+kaplamsal olarak düşünülen topluluklar olduğu temel fikrini tanıtacak ve bazı çok
+temel işlemleri tanıtacak. Ardından \zcref[range]{sfr:rel::chap,sfr:fun::chap},
+küme teorisinin bağıntılar ve (dolayısıyla) fonksiyonlar hakkında konuşmamızı
+nasıl sağladığını açıklayacak.
+
+\zcref[S,range]{sfr:siz::chap,sfr:infinite::chap} ardından naif küme teorisinin
+ilk başarılarından bazılarını ele alacak.
+\olref[sfr][siz][]{chap} içinde kümeleri büyüklükleri bakımından
+nasıl karşılaştıracağımızı inceliyoruz. \olref[sfr][arith][]{chap} içinde tam sayıların, rasyonel sayıların ve gerçel sayıların
+küme teorisine artı temel aritmetiğe nasıl indirgenebileceğini
+inceliyoruz. \olref[sfr][infinite][]{chap} içinde temel aritmetiğin
+küme teorisi içinde nasıl gerçekleştirilebileceğini ele alıyoruz.
+
+Yineleyelim, bütün bunlar \emph{naif} biçimde yapılacak. Ama
+\olref[sfr][][]{part} içinde yaptığımız her şey,
+\olref[sth][][]{part} içinde tanıtacağımız biçimsel küme teorisinde kusursuz bir titizlikle yapılabilir.
+
+\olchapter{sfr}{set}{Başlarken}
+
+\olimport*[sets-functions-relations/sets]{basics}
+\olimport*[sets-functions-relations/sets]{subsets}
+\olimport*[sets-functions-relations/sets]{important-sets}
+\olimport*[sets-functions-relations/sets]{unions-and-intersections}
+\olimport*[sets-functions-relations/sets]{pairs-and-products}
+\olimport*[sets-functions-relations/sets]{russells-paradox}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{rel}{Bağıntılar}
+
+\olimport*[sets-functions-relations/relations]{relations-as-sets}
+\olimport*[sets-functions-relations/relations]{reflections}
+\olimport*[sets-functions-relations/relations]{special-properties}
+\olimport*[sets-functions-relations/relations]{equivalence-relations}
+\olimport*[sets-functions-relations/relations]{orders}
+\olimport*[sets-functions-relations/relations]{operations}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{fun}{Fonksiyonlar}
+
+\olimport*[sets-functions-relations/functions]{function-basics}
+\olimport*[sets-functions-relations/functions]{function-kinds}
+\olimport*[sets-functions-relations/functions]{functions-relations}
+\olimport*[sets-functions-relations/functions]{inverses}
+\olimport*[sets-functions-relations/functions]{composition}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{siz}{Kümelerin Büyüklüğü}
+
+\olimport*[sets-functions-relations/size-of-sets]{introduction}
+\olimport*[sets-functions-relations/size-of-sets]{enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{zig-zag}
+\olimport*[sets-functions-relations/size-of-sets]{pairing}
+\olimport*[sets-functions-relations/size-of-sets]{non-enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{reduction-alt}
+\olimport*[sets-functions-relations/size-of-sets]{equinumerous-sets}
+\olimport*[sets-functions-relations/size-of-sets]{comparing-size}
+\olimport*[sets-functions-relations/size-of-sets]{schroder-bernstein}
+\olimport*[history/set-theory]{cantor-plane}
+\olimport*[history/set-theory]{hilbert-curve}
+
+\OLEndChapterHook
+
+\olsetchapter{nosection}
+\chapter{Aritmetikleştirme}
+
+\olref[his][set][]{chap} içinde, küme teorisine \emph{neden} sahip olduğumuza ilişkin
+tarihsel arka planın bir kısmını ele aldık.
+\zcref[range]{sfr:set::chap,sfr:siz::chap} ardından
+naif küme teorisinin bazı ilkeleri üzerinde çalıştı. Böylece artık
+bağıntıların ve fonksiyonların nasıl kurulacağını ve kümelerin büyüklüklerinin nasıl
+karşılaştırılacağını ve \emph{bunun gibi şeyleri} naif biçimde anlıyoruz.
+
+Bunu öğrendikten sonra, küme teorisinin matematiğin büyük parçalarını
+(bir anlamda) küme teorisine ve aritmetiğe indirgemedeki ilk başarılarından
+bazılarına yaklaşabiliriz. Bu bölümün
+amacı budur.
+
+\olimport*[sets-functions-relations/arithmetization]{arithmetization}
+
+\chapter{Sonsuz Kümeler}
+
+Önceki bölümde, biraz naif küme teorisi ve doğal sayılar varsayarak
+bir dizi şeyi---tam sayıları, rasyonel sayıları ve gerçel sayıları---nasıl
+kuracağımızı gösterdik. Bu bölümün sorusu şudur:
+Doğal sayılar kümesinin \emph{kendisini} küme teorisini kullanarak
+kurabilir miyiz?
+
+\olimport*[sets-functions-relations/infinite]{infinite}
+\olresetchapter
+
+\OLEndPartHook
+
+\olpart{sth}{Yinelemeli Küme Anlayışı}
+
+\section*{\Olref[sth][][]{part} İçin Giriş}
+
+\Olref[sfr][][]{part} kümeleri naif, biçimsel olmayan bir yolla ele aldı.
+Şimdi bunu sıkılaştırma ve kümelerin biçimsel bir kuramını sunma zamanı.
+\olref[sth][][]{part} bunu amaçlar.
+
+Biçimsel kuramımız, yalnızca bir tane iki yerli
+yüklemi, $\in$, olan birinci dereceden bir kuramdır. Üyelik bağıntısının davranışını yöneten
+birkaç aksiyom koyacağız. Ne var ki bu
+aksiyomları yalnızca gereksinim duydukça tanıtacak ve karşılaştıkça onları nasıl
+gerekçelendirebileceğimizi ele alacağız. Sonuç olarak aksiyomlarımızı
+izleyen bölümlerin \emph{tamamına} yayarak tanıtacağız.
+
+Yine de okurun bütün aksiyomların bir listesine
+tek bir yerde sahip olması yararlı olabilir. İşte \olref[sth][][]{part} içinde
+ele alacağımız aksiyomların \emph{tümü}. \olref[sfr][][]{part} içinde olduğu gibi,
+küçük ve büyük harf seçimini yalnızca
+okunabilirlik yönlendiriyor:
+
+\begin{defish}
+\emph{Kaplamsallık.}
+\[\forall A \forall B(\forall x(x \in A \liff x \in B) \lif A = B)\]
+\end{defish}
+
+\begin{defish}
+\emph{Birleşim.}
+\[
+\forall A \exists U \forall x(x \in U \liff (\exists b \in A)x \in b),
+\]
+yani $\bigcup A$, her~$A$ kümesi için vardır.
+\end{defish}
+
+\begin{defish}
+\emph{Çiftler.}
+\[
+\forall a \forall b \exists P \forall x (x \in P \liff
+(x = a \lor x = b)),
+\]
+yani $\{a, b\}$, her $a$ ve~$b$ için vardır.
+\end{defish}
+
+\begin{defish}
+\emph{Kuvvet Kümeleri.}
+\[
+\forall A \exists P \forall x(x \in P \liff (\forall z \in x)z \in A),
+\]
+yani $\Pow{A}$, her~$A$ kümesi için vardır.
+\end{defish}
+
+\begin{defish}
+\emph{Sonsuzluk.}
+\begin{multline*}
+\exists I((\exists o \in I)\forall x(x \notin o) \land {}\\
+(\forall x \in I)(\exists s \in I)\forall z(z \in s \liff (z \in x \lor z = x))),
+\end{multline*}
+yani $\emptyset$ kümesini !!a{element} olarak içeren ve
+$x \mapsto x \cup \{x\}$ altında kapalı olan bir küme vardır.
+\end{defish}
+
+\begin{defish}
+\emph{Temellendirme.}
+\[
+\forall A(\forall x\, x \notin A \lor (\exists b \in A)(\forall x \in A)x \notin b),
+\]
+yani $A = \emptyset$ ya da $(\exists b \in A)A\cap b = \emptyset$.
+\end{defish}
+
+\begin{defish}
+\emph{İyi Sıralama.}
+Her $A$ kümesi için $A$ kümesini iyi sıralayan bir bağıntı vardır.
+(Bunu birinci dereceden mantıkta açıkça yazmak, uğraşmaya değmeyecek kadar zahmetlidir.)
+\end{defish}
+
+\begin{defish}
+\emph{Ayırma Şeması.}
+Her $\phi(x)$ formülü için, eğer~``$S$'' içermiyorsa:
+\[
+\forall A \exists S \forall x(x \in S \liff (\phi(x) \land x \in A)),
+\]
+yani $\Setabs{x \in A}{\phi(x)}$, her~$A$ kümesi için vardır.
+\end{defish}
+
+\begin{defish}
+\emph{Yerine Koyma Şeması.} Her $\phi(x, y)$ formülü için, eğer~``$B$'' içermiyorsa:
+\[
+\forall A((\forall x \in A)\lexists![y][\phi(x,y)] \lif \exists B \forall y (y \in B \liff (\exists x \in A)\phi(x,y))),
+\]
+yani $\Setabs{y}{(\exists x \in A)\phi(x,y)}$, her $A$ için vardır; yeter ki $\phi$ ``fonksiyonel'' olsun.
+\end{defish}
+
+Her iki şemada da formüller parametre içerebilir. Aslında
+\olref[sth][][]{part} boyunca herhangi bir
+formülün parametre içerebileceği uzlaşımını izliyoruz. (Bir formülün
+parametre içerebileceğini söylemenin ne anlama geldiğini hatırlamak için bkz.
+\olref[sfr][infinite][induction]{sec}.)
+
+\begin{description}
+\item[$\Zminus$] Kaplamsallık, Birleşim, Çiftler, Kuvvet Kümeleri, Sonsuzluk ve Ayırma'dan oluşur.
+\item[$\Z$] $\Zminus$ artı Temellendirme'dir.
+\item[$\ZFminus$] $\Z$ artı Yerine Koyma'dır.
+\item[$\ZF$] $\ZFminus$ artı Temellendirme'dir.
+\item[$\ZFC$] $\ZF$ artı İyi Sıralama'dır.
+\end{description}
+
+\olimport*[set-theory/story]{story}
+
+\chapter{$\Z$'ye Doğru Adımlar}
+
+Önceki bölümde yinelemeli küme anlayışını
+ele aldık. Bu bölümde Zermelo küme teorisinin, yani
+$\Z$'nin aksiyomlarının çoğunu çıkarmaya çalışacağız. Yaklaşım \emph{tamamen}
+\citet{Boolos1971}, \citet{Scott1974} ve
+\citet{Shoenfield:AST} çalışmalarından esinlenmiştir.
+
+\olsetchapter{nosection}
+\olimport*[set-theory/z]{z}
+\olresetchapter
+
+\olimport*[set-theory/ordinals]{ordinals}
+
+\olimport*[set-theory/spine]{spine}
+
+\olimport*[set-theory/replacement]{replacement}
+
+\olimport*[set-theory/ord-arithmetic]{ord-arithmetic}
+
+\olimport*[set-theory/cardinals]{cardinals}
+
+\chapter{Kardinal Aritmetiği}
+
+\olref[sth][cardinals][]{chap} içinde bir kardinal sayılar kuramı geliştirdik.
+Sonraki adımımız bir kardinal aritmetiği kuramının ana hatlarını çizmek. Bu
+bölüm temel olguların bazılarını kısaca özetliyor, ardından
+büyüleyici ve felsefi açıdan zengin olduğu ortaya çıkan güçlüklerin
+bazılarına işaret ediyor.
+
+\olsetchapter{nosection}
+\olimport*[set-theory/card-arithmetic]{card-arithmetic}
+\olresetchapter
+
+\olimport*[set-theory/choice]{choice}
+
+\stopproblems
+\def\ifproblems#1{}
+
+\appendix
+\part*{Ek}\addcontentsline{toc}{part}{Ek}
+\def\figurename{Şek.}
+\setlength{\olphotowidth}{.45\textwidth}
+
+\chapter{Yaşam Öyküleri}
+
+\olimport*[history/biographies]{georg-cantor}
+
+\olimport*[history/biographies]{kurt-goedel}
+
+\olimport*[history/biographies]{bertrand-russell}
+
+\olimport*[history/biographies]{alfred-tarski}
+
+\olimport*[history/biographies]{ernst-zermelo}
+
+\backmatter
+
+\clearpage
+
+\photocredits
+
+\bibliographystyle{\olpath/bib/natbib-oup}
+\bibliography{\olpath/bib/open-logic}
+
+\olimport*{\olpath/locale/\ollangid/content/open-logic-about}

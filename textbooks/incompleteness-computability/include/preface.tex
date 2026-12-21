@@ -1,0 +1,163 @@
+% !TeX root = ../ic-screen.tex
+
+\chapter{Önsöz}
+
+G\"odel'in eksiklik teoremleri, matematikte değilse bile matematiksel
+mantıkta en çok övülen sonuçlardan bazılarıdır. Bunlardan ilki
+kabaca şunu söyler: en az miktarda aritmetik yapabilen aksiyomlaştırılmış
+matematiksel kuramlar ya tutarsızdır
+(önemsizdir, her şeyi ispatlar) ya da eksiktir. Başka bir deyişle, bir
+matematiksel kuram derli toplu bir biçimde yazılabiliyorsa (yani
+aksiyomlaştırılmışsa), doğal sayılarla ilgili bazı temel olguları ifade
+edip ispatlayacak kadar güçlüyse ve onu yararsız kılacak çelişkiler
+içermiyorsa, kuramın dilinde onun karara bağlamadığı ifadeler her zaman
+vardır; yani öyle~$A$ tümceleri vardır ki kuram
+ne $A$ tümcesini ne de~$\lnot A$ tümcesini ispatlar. (Bu, birinci eksiklik
+teoremidir.)
+
+Bu sonuç tarihsel olarak şaşırtıcıydı; çünkü şu anlama geldiği
+düşünülebilir: bütün matematiksel doğruları ``yakalayan'' aksiyomatik bir
+kuramı hiçbir zaman yazamayız---en azından kuramdan çıkanın, doğruluğunu
+mekanik olarak sınayabileceğimiz sonlu bir !!{derivation}
+ya da ispatla doğrulanmasını şart koşarsak. Sonucun
+doğurduklarından biri, matematiksel doğruluğun karar verilemez olmasıdır:
+matematiksel bir kuramdaki bir ifade verildiğinde, onun aksiyomlardan
+çıkıp çıkmadığına karar vermenin mekanik bir yolu olamaz. Doğurduğu bir başka
+şey de yeterince güçlü ve tutarlı matematiksel kuramların
+kendi tutarlılıklarını \emph{ispatlayamamasıdır}---en azından kuramın
+tutarlılığına ilişkin ifadeyi kuramın kendisi içinde biçimselleştirmenin
+en dolaysız yolu için. (Bu, ikinci
+eksiklik teoremidir.)
+
+Okurun biçimsel mantıkta asgari bir ön bilgisi olduğunu varsayarsak,
+bu sonuçlardan ilk ikisini ifade etmek ve ispatlamak aslında zor
+değildir. Nitekim bunu aşağıda \zcref{inc:int::chap} içinde yapıyoruz. Ancak
+ispatladığımız sürüm, birinci eksiklik için gerçekte gerekenden
+daha güçlü varsayımlarda bulunur. Ayrıca bu varsayımların ele alınan
+kuramlar için geçerli olduğunu göstermiyoruz ve ispatlar
+yapıcı değildir: kuramların eksik olduğunu gösterirler, fakat kuramın
+karara bağlamadan bıraktığı tümcelere örnek vermezler. Bunu
+ayrıntılı olarak yapmak daha fazla ön bilgi gerektirir.
+
+\zcref{cmp:rec::chap,inc:art::chap,inc:req::chap} içinde bu ön bilgiyi
+veriyoruz: bir hesaplanabilirlik modelini (ilkel
+özyinelemeli fonksiyonları) ele alıyor, simgelere sayılar atayarak
+aritmetik kuramların sözdizimini ve ispat kuramını ilkel özyinelemeli
+fonksiyonlar ve bağıntılar kullanarak ``aritmetikleştirebileceğimizi'' gösteriyor ve
+son olarak çok basit aritmetik kuram~$\Th{Q}$'nun
+bütün ilkel özyinelemeli fonksiyonları ve bağıntıları ``temsil ettiğini'' gösteriyoruz.
+
+Bu ön bilgiyle eksiklik teoremlerini, bu sonuçların herhangi bir
+titiz matematiksel açıklamasının vereceği ayrıntı düzeyinde ifade
+etmek ve ispatlamak mümkün olur.
+\zcref{inc:inp::chap} içinde birinci eksiklik teoreminin G\"odel'in verdiği özgün sürümünü,
+Rosser'in geliştirilmiş sürümünü, ikinci
+eksiklik teoremini, ayrıca L\"ob teoremini ve Tarski'nin
+doğruluğun tanımlanamazlığına ilişkin teoremini ispatlıyoruz.
+
+Eksiklik olguları hesaplanabilirlik kavramıyla yakından
+bağlantılıdır. Eksiklik teoremi, hesaplanabilir aksiyom kümelerinden
+hesaplanabilir biçimde üretilebilen kuramlara uygulanır. Sözdizimin
+aritmetikleştirilmesinin işleyişi, ayrıntıları açıkça ortaya koymak için bir
+hesaplama modeli (özyinelemeli fonksiyonlar) gerektirir. Sonucun kendisi de
+hesaplanabilirlik kuramından ünlü bir sonuçla, yani durma probleminin
+karar verilemez olduğuna ilişkin, Church ve Turing'e ait teoremle
+yapısal olarak ilişkilidir. Dolayısıyla eksiklik teoreminin
+hesaplanabilirlik kuramından yararlanan alternatif bir betimlemesini ve
+ispatını vermek doğaldır. Bunu, kısmi hesaplanabilir fonksiyonların ve
+karar verilebilir ve hesaplanabilir biçimde sayılabilir kümelerin temel kuramını
+tanıttıktan sonra \zcref{comp-inc:chap} içinde yapıyoruz.
+
+Aritmetik kuramlarının eksik olması, onların yalnızca doğal sayıların
+``standart modeline'' benzemeyen değil, aynı zamanda standart
+modelde doğru olan tümceleri yanlış kılan modelleri olduğu anlamına gelir.
+Bu tür modellerin yapısı kendi başına ilginç bir araştırma
+alanıdır. \zcref{mod:chap} içinde ona kısa bir göz atıyoruz.
+
+Eksiklik teoremleri her şeyden önce, birinci dereceden dillerde
+formüle edilmiş ve aksiyomlaştırılmış ve bunlar için olağan birinci dereceden
+sonuç ve ispatlanabilirlik bağıntısını varsaydığımız kuramlarla ilgilidir.
+G\"odel'in tamlık teoremi sayesinde, birinci dereceden mantık ve onun içinde
+aksiyomlaştırılmış kuramlar için elimizdeki ispat sistemlerinin istediğimiz kadar
+güçlü olduğunu biliyoruz: aksiyomlardan çıkan her şeyi
+ispatlarlar. Bir anlamda eksiklik teoremleri, ``her soruyu karara bağlayan''
+matematiksel kuramlar yazmamızı engelleyenin tam da birinci dereceden
+mantığın bu özelliği olduğunu söyler. Doğal bir çıkış
+yolu, bunu yapan daha güçlü bir sonuç bağıntısına sahip daha güçlü bir
+mantığı benimsemek olurdu: ikinci dereceden mantık. Onun en önemli
+özelliklerini \zcref{sol:chap} içinde ele alıyoruz: aritmetik doğruluğu
+nitelemeye yetecek kadar güçlüdür ve birinci dereceden mantıktan çok daha
+yüksek bir ifade gücüne sahiptir. İkinci dereceden aritmetik tamdır. Fakat birinci
+dereceden mantık için geçerli olan pek çok sonuç (tıkızlık ve L\"owenheim--Skolem
+teoremleri gibi) ikinci dereceden mantık için geçerli değildir.
+
+Bu kitap özyinelemeli fonksiyonları açıkça bir hesaplanabilirlik
+modeli olarak tanıtır. $\Th{Q}$ içinde temsil edilebilirlik de bir
+hesaplanabilirlik modeli olarak alınabilir ve bu arada onun özyinelemeli
+fonksiyonlara denk olduğunu (neredeyse) gösteriyoruz. Eşlikçi kitap
+\href{https://slc.openlogicproject.org/}{\emph{Sets, Logic, Computation}}
+Turing makinesi hesaplama modelini ele alır.
+\zcref{lambda:chap} içinde bir başka hesaplanabilirlik modelini daha tanıtıyoruz:
+(tipsiz) lambda hesabı.
+
+\section*{Eğitmenler İçin Notlar}
+
+Bu, G\"odel'in eksiklik teoremleri ve özyinelemeli fonksiyonlar
+kuramı üzerine bir ders kitabıdır. Calgary Üniversitesi'nde Philosophy 479
+(Logic III) dersini verirken onu ana metin olarak kullanıyorum. Kitap,
+\href{https://openlogicproject.org}{Open Logic Project}'in malzemesine dayanır.
+
+Adından da anlaşılacağı gibi bu ders bir dizinin üçüncüsüdür; dolayısıyla
+öğrencilerin (ve dolayısıyla bu kitabın okurlarının) birinci dereceden
+mantığa zaten aşina olmaları beklenir. (Logic~I,
+\href{https://forallx.openlogicproject.org}{\emph{forall x: Calgary}} metnini,
+Logic~II ise OLP'ye dayanan bir başka ders kitabını,
+\href{https://slc.openlogicproject.org}{\emph{Sets, Logic,
+Computation}} kitabını kullanır.) Ancak Logic~II'den varsayılan malzeme
+\zcref{fol:chap,nd:chap} olarak kitaba katılmıştır ve bu kitaba dayanan
+bir ders için bundan fazlasını ön bilgi olarak varsaymak kesinlikle
+gerekli değildir.
+
+Logic III, haftada üç saat yapılan on üç haftalık bir derstir.
+Bu süre genellikle
+\zcref{inc:int::chap,cmp:rec::chap,inc:art::chap,inc:req::chap,inc:inp::chap} içindeki malzemeyi ve
+öğrencilerin ilgisine bağlı olarak \zcref{comp-inc:chap,mod:chap,sol:chap,lambda:chap} arasından bir ya da ikisini
+işlemeye yeter. Öğrenciler birinci dereceden mantığın temellerine ve
+özellikle doğal tümdengelime henüz aşina değilse, bunlara daha fazla
+zaman ayırmak isteyebilirsiniz. Ana metinde aritmetik kuramlardaki
+($\Th{Q}$ ve $\Th{PA}$ gibi) ispatlanabilirlik ele alınırken
+ispatlanabilirlik iddialarının ispatlarının belirli bir
+!!{derivation} sistemi kullanılarak verilmediğine dikkat edin. Bunun yerine belirli iddiaların
+aksiyomlardan birinci dereceden mantıkla çıktığı sezgisel olarak gerekçelendirilir.
+Bununla birlikte \zcref{deriv:chap},
+$\Th{Q}$'nun aksiyomlarından gerçek doğal tümdengelim !!{derivation}s{}ine birkaç örnek içerir.
+\zcref[S]{inc:art::chap}, doğal tümdengelim için sözdizimin
+aritmetikleştirilmesini gerçekleştirir. Bu, belki de bu kitaba özgü bir özelliktir;
+diğer testlerin çoğu bunu yalnızca aksiyomatik !!{derivation}s için yapar. Bunları
+kodlamak çok daha kolaydır, ama onlarla ispat vermek çok daha zordur.
+
+\section*{Teşekkürler}
+
+OLP'nin
+\zcref{inc:int::chap,cmp:rec::chap,inc:art::chap,inc:req::chap,inc:inp::chap,comp-inc:chap,lambda:chap} içinde kullanılan malzemesi
+başlangıçta Jeremy Avigad'ın OLP'ye katkı olarak verdiği
+``Computability and Incompleteness'' başlıklı ders notlarına dayanıyordu.
+Bu malzemeyi büyük ölçüde gözden geçirip genişlettim. Örneğin ders notları
+aritmetik kuramlarını aksiyomatik bir !!{derivation} sistemine dayandırıyordu. Burada ise
+Gentzen'in standart doğal tümdengelim sistemini kullanıyoruz (\zcref{nd:chap}
+içinde betimlenmiştir); bu, ağaçlarla ilkel özyinelemeli olarak
+uğraşmayı (\zcref{cmp:rec:tre:sec} içinde) ve !!{derivation}s{}in
+aritmetikleştirilmesine daha karmaşık bir yaklaşımı (\zcref{inc:art:pnd:sec}
+içinde) gerektirir. \zcref{lambda:chap} içindeki malzeme de
+Zesen Qian tarafından, Calgary'de Mitacs yaz stajyeri olarak bulunduğu
+sırada genişletildi.
+
+OLP'nin \zcref{mod:chap} içinde kullanılan model kuramı ve aritmetik modelleri
+malzemesi başlangıçta Aldo Antonelli'nin
+``The Completeness of Classical Propositional and Predicate
+Logic'' başlıklı ders notlarından alınmıştır; Antonelli bu notları
+2015'teki zamansız ölümünden önce OLP'ye katkı olarak vermişti.
+
+\zcref{bios:chap} içindeki mantıkçı yaşam öyküleri ve
+\zcref{nd:chap} içindeki malzemenin büyük kısmı başlangıçta Sam Burns'e aittir.
+\zcref{fol:chap} içindeki malzeme üzerinde başlangıçta Dana H\"agg çalışmıştır.

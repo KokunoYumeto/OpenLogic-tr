@@ -1,0 +1,146 @@
+% !TeX root = ../wi-screen.tex
+
+\chapter{Giriş}
+
+Klasik mantık çok yararlıdır, yaygın biçimde kullanılır, uzun bir
+geçmişi vardır ve görece basittir. Ama sınırlılıkları vardır: örneğin
+doğal dilin zaman kipi ve dilek kipi gibi bazı söyleyiş biçimleriyle
+iyi başa çıkmaz (ve çıkamaz); ne de
+``Audrey $p$ olduğunu biliyor'' gibi bazı yapılarla. Klasik mantık bazı
+varsayımlarda bulunur; örneğin her tümcenin ya doğru ya yanlış olduğunu
+ve hiçbir zaman ikisi birden olmadığını. Bazı formülleri totoloji, bazı
+argümanları geçerli ilan eder; oysa bu totolojiler ve argümanlar,
+İngilizcedeki argümanları biçimselleştirir ve bazıları bu argümanları doğru ya da
+geçerli saymaz, en azından açıkça öyle saymaz. Dolayısıyla klasik mantığın
+yeterince ifade gücüne sahip olmadığı, hatta klasik
+mantığın işleri yanlış yaptığı örnekler var gibi görünmektedir.
+
+Bu kitap bazı alternatif, \emph{klasik olmayan}
+mantıkları ele alır. Bu klasik olmayan mantıklar ya klasik mantıktan daha yüksek ifade gücüne sahiptir
+ya da farklı totolojilere veya geçerli argümanlara sahiptir. Örneğin
+zamansal mantık, klasik mantığı zaman kipini ifade eden işleçlerle
+genişletir; koşullu mantıkların ise ek, farklı bir
+koşulu (``eğer---o zaman'') vardır ve bu koşul, maddi koşulun sözde
+paradokslarından zarar görmez. Bu mantıkların hepsi
+klasik mantığı yeni işleçlerle ya da bağlaçlarla \emph{genişletir} ve
+içlemsel mantıkların geniş kategorisine girer. Çok değerli, sezgici ve
+paratutarlı mantıklar gibi başka mantıklar ise klasik mantıkla aynı
+temel bağlaçlara sahiptir, ama bunlarda farklı çıkarımlar
+geçerli sayılır. Örneğin çok değerli ve sezgici mantıkta
+üçüncü halin olanaksızlığı yasası $!A \lor \lnot !A$ geçerli değildir;
+paratutarlı mantıkta ise \emph{ex contradictione quodlibet} çıkarımı,
+$\lfalse \Entails !A$, keyfi bir~$!A$ için.
+
+\zcref{part:classical} içinde klasik önerme mantığının temellerini gözden geçirdikten sonra,
+klasik olmayan mantıkları tartışmaya
+\zcref{part:many-valued} içinde başlıyoruz. Orada klasik mantığın yaptığı bir varsayımı
+gevşeteceğiz: her şeyin ya doğru ya yanlış olduğu varsayımını. İngilizcenin bazı
+tümcelerinin ikisi de olmadığını---bir ara doğruluk değerine sahip olduklarını---düşünmek için
+iyi nedenler vardır. Bunun örnekleri şunlardır: belirsizlik içeren tümceler
+(``Mary zengindir''), doğruluğu henüz belirlenmemiş tümceler
+(``Yarın bir deniz savaşı olacak'')
+ve---filozoflar için önemli bir durum---``Bu tümce yanlıştır'' gibi
+paradoksal tümceler. En eski
+klasik olmayan mantıklardan biri, klasik ``doğru'' ve ``yanlış''a ek olarak
+doğruluk değerlerine izin verir; bunlara \emph{çok değerli} mantıklar denir.
+Bunları \zcref{part:many-valued} içinde ele alıyoruz.
+
+Kiplik mantıkları, klasik mantığın $\Box$
+(``kutu'') ve $\Diamond$ (``elmas'') işleçleriyle genişletilmesidir; bu işleçler !!{formula}s{}e eklenir.
+Sezgisel olarak $\Box$ ``zorunlu olarak'', $\Diamond$ ise
+``olanaklı olarak'' diye okunabilir; dolayısıyla $\Box p$, ``$p$ zorunlu olarak doğrudur'' ve $\Diamond
+p$, ``$p$ olanaklı olarak doğrudur'' demektir. Zorunluluk ve olanaklılık
+temel metafizik kavramlar olduğundan kiplik mantığının büyük
+felsefi ilgi taşıdığı açıktır. Kiplik mantığı, metafizik ilkelerin
+biçimselleştirilmesini sağlar; örneğin ``$\Box p \lif p$'' ($p$ zorunluysa
+doğrudur) ya da ``$\Diamond p \lif \Box\Diamond p$'' ($p$ olanaklıysa
+zorunlu olarak olanaklıdır).
+
+$\Box$ işlecinin ``zorunlu olarak'' diye yorumlanmasına karşılık gelen mantık için
+bu semantik görece basittir:
+!!{propositional variable}s{}ne doğruluk değerleri atamak yerine bir
+$\mModel{M}$ yorumu onlara bir ``dünyalar'' kümesi atar---sezgisel olarak,
+$w$ dünyaları, yani $p$'nin doğru olarak yorumlandığı dünyalar.
+Böyle bir yorum temelinde bir sağlama bağıntısı
+tanımlayabiliriz. Bu sağlama bağıntısının tanımı,
+$\Box !A$ formülünü bir~$w$ dünyasında ancak ve ancak $!A$ formülü
+\emph{bütün} dünyalarda sağlanıyorsa sağlanmış kılar: $\mSat{M}{\Box !A}[w]$ ancak ve ancak $\mSat{M}{!A}[v]$,
+bütün~$v$ dünyaları için. Bu, Leibniz'in, zorunlu olarak
+doğru olanın her olanaklı dünyada doğru olan olduğu fikrine karşılık gelir.
+
+``Zorunlu olarak'', $\Box$ işlecini yorumlamanın tek yolu değildir,
+ama standart olanıdır---``zorunlu olarak'' ve ``olanaklı olarak'' sözde
+\emph{aletik} kipliklerdir. Başka yorumlar $\Box$ işlecini
+``(bir~$A$ kişisi tarafından) şu bilinir ki'', ``bir $A$ kişisi şuna
+inanır ki'', ``şu olmalıdır ki'' ya da ``şu her zaman
+doğru olacaktır ki'' diye okur. Bunlar sırasıyla epistemik, doksastik, deontik ve zamansal
+kipliklerdir. $\Box$ işlecinin farklı yorumları
+farklı !!{formula}s{}i mantıksal olarak doğru kılar ve farklı
+çıkarımları geçerli ilan eder. Örneğin zorunlu olan her şey ve bilinen her şey
+doğrudur; dolayısıyla $\Box !A \lif !A$, aletik
+ve epistemik yorumlarda bir mantıksal doğrudur. Buna karşılık inanılan her şey
+ve olması gereken her şey gerçekten de öyle değildir; dolayısıyla
+$\Box !A \lif !A$, doksastik ya da deontik
+yorumlarda bir mantıksal doğru değildir. Genel olarak kiplik mantıklarını
+\zcref{part:modal1,part:modal2} içinde, özel olarak epistemik mantıkları ise
+\zcref{part:epistemic} içinde ele alıyoruz.
+
+Kiplik işleçlerinin farklı yorumlarıyla başa çıkmak için semantik,
+dünyalar arasındaki bir bağıntıyla, yani sözde
+erişilebilirlik bağıntısıyla genişletilir. O zaman $\mSat{M}{\Box !A}[w]$ geçerlidir, eğer
+$\mSat{M}{!A}[v]$ bütün~$v$ dünyaları için geçerliyse; burada söz konusu dünyalar~$w$'den erişilebilir olanlardır.
+Ortaya çıkan semantik çok yönlü ve güçlüdür ve temel
+fikir, başka içlemsel işleçlere dayanan mantıklara semantik yorumlar
+sağlamak için kullanılabilir. Böyle bir mantık, kiplik mantığının yakın bir akrabası olan
+zamansal mantıktır. Tek bir kiplik
+($\Box$ ve onun düali $\Diamond$) yerine \emph{zamansal işleçlere} sahiptir;
+``her zaman $P$'', ``$p$ doğru olacaktır'' vb. gibi. Bunları
+\zcref{part:temporal} içinde inceliyoruz.
+
+Maddi koşul en iyi, İngilizcedeki bildirme kipli bir koşul olarak okunurken
+(``$p$ doğruysa $q$ doğrudur''), dilek kipli
+koşullar dilek kipindedir: ``$p$ doğru olsaydı $q$
+doğru olurdu.'' Önbileşeni yanlış olan bir maddi koşul
+doğruyken bir dilek kipli koşulun doğru olması gerekmez; örneğin ``insanların
+kuyrukları olsaydı uçabilirlerdi.'' \zcref{part:counterfactuals} içinde
+karşıolgusal koşulların mantıklarını ele alıyoruz.
+
+Sezgici mantık, L. E. J.
+Brouwer'in yapıcı matematik dalına dayanan yapıcı bir mantıktır. Sezgici mantık
+bu nedenle felsefi açıdan ilginçtir---matematiğin yapıcı açıklamalarında önemli bir
+rol oynar---ama aynı zamanda etkili İngiliz
+filozof Michael Dummett tarafından klasik mantıktan üstün bir mantık olarak
+20. yüzyılda önerilmiştir. Yukarıda belirtildiği gibi,
+sezgici mantık klasik değildir, çünkü daha az geçerli
+çıkarımı ve teoremi vardır; örneğin $!A \lor \lnot !A$ ve $\lnot\lnot !A
+\lif !A$ genel olarak geçerli değildir. Sezgisel olarak bu,
+bir şeyin, onun bir ispatına sahip olmadıkça doğru sayılmaması---onu
+öne sürmemeniz---gerektiği yönündeki sezgici ilkenin bir sonucudur. Ve
+açıkça ne~$!A$'nın bir ispatına ne de
+$\lnot !A$'nın bir ispatına sahip olduğumuz durumlar vardır. Sezgici mantığa, kiplik mantığına çok benzeyen
+bağıntısal bir semantik verilebilir. Onu
+\zcref{part:intuitionistic} içinde ele alıyoruz.
+
+Klasik mantığın en tuhaf özelliklerinden biri patlama
+ilkesidir: bir çelişkiden her şey çıkar. Bu ilke,
+klasik mantığın semantiğini kurma biçimimizden kaynaklanır, ama
+\emph{çok} sezgiye aykırıdır ve akıl yürütürken gerçekte yaptığımız şeye
+ters düşer. Ne de olsa inandığınız bazı şeylerin çelişkili olduğunu
+keşfettiğinizde, (genellikle) inançlarınızdan çıktıkları için
+keyfi iddiaları sonuç olarak çıkarmaya devam etmezsiniz!{} Bu durum
+mantıkçıları, \emph{ex
+contradictione, quodlibet} çıkarımının engellendiği mantık sistemleri geliştirmeye yöneltmiştir. Bunların bazıları
+yalnızca klasik mantığın, sırf patlamadan kurtulmak için tasarlanmış
+daha ileri zayıflatmalarıdır. Bazılarının ise daha felsefi gerekçeleri vardır. Patlama ilkesini
+tuhaf kılan şeyin bir parçası, ilkenin $!A$ ile
+$\lnot !A$'nın birlikte $!B$'yi gerektirdiğini ilan ettiğinde
+öncüller ile sonuç arasında hiçbir bağlantı olmamasıdır. Ve her geçerli argümanda
+böyle bir bağlantı olması gerekmez mi? Öncüller
+sonuçla \emph{ilgili} olmamalı mı? Bu, sözde
+\emph{ilgili} (ya da \emph{ilgililik}) mantığına götürür. Bir başka gerekçe de
+\emph{diyaleteizm} denen felsefi tutumdur:
+doğru çelişkiler olabileceği inancı. (Çelişkilerin
+doğru olabileceğine inanıyorsanız, onların her şeyi, örneğin yanlış bir şeyi
+gerektirmesini istemezsiniz.) Bu mantıkların hepsi
+\emph{paratutarlı} şemsiye terimi altına girer. Paratutarlı mantıkları
+\zcref{part:paraconsistent} içinde ele alıyoruz.

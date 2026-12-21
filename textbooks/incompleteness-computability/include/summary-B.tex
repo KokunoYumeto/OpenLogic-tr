@@ -1,0 +1,47 @@
+Bir \emph{birinci dereceden dil}, \emph{sabit},
+\emph{fonksiyon} ve \emph{yüklem} simgelerinden oluşur. Fonksiyon ve sabit
+simgeleri belirli sayıda argüman alır. Örneğin \emph{aritmetik
+  dilinde} tek bir sabit simgemiz~$\Obj 0$, bir
+1 yerli fonksiyon simgemiz $\prime$, iki 2 yerli fonksiyon simgemiz~$+$ ve
+$\times$ ve bir 2 yerli yüklem simgemiz~$<$ vardır. \emph{Değişkenlerden}
+ve sabit ve fonksiyon simgelerinden bir dilin \emph{terimlerini}
+oluştururuz. Bir dilin terimlerinden, onun yüklem
+simgeleriyle ve \emph{özdeşlik simgesi}~$\eq$ ile birlikte
+  \emph{atomik formülleri} oluştururuz. Bunlardan da sırasıyla, mantıksal
+  bağlaçları $\lnot$, $\lor$, $\land$, $\lif$, $\liff$ ve
+  niceleyicileri $\lforall$ ve $\lexists$ kullanarak dilin formüllerini oluştururuz.
+  Terimleri ve formülleri oluşturma sürecinde gerekli parantezleri her zaman
+  eklemeye özen gösterdiğimiz için bir formülü okumanın her zaman tam olarak bir
+  yolu vardır. Bu, şeyleri formüllerin yapısı üzerinde tümevarımla
+  tanımlamayı olanaklı kılar.
+
+Formüllerdeki değişken geçişleri bazen karşılık gelen bir niceleyicinin
+yönetimi altındadır: bir değişken bir niceleyicinin \emph{kapsamında} geçiyorsa
+\emph{bağlı} sayılır, aksi durumda
+\emph{serbest} sayılır. Bu kavramların hepsinin tümevarımlı tanımları vardır ve
+bir formülde bir terimin bir değişkenin \emph{yerine koyulması} işlemini de
+tümevarımla tanımlarız. Serbest değişken
+geçişi içermeyen formüllere \emph{tümceler} denir.
+
+Birinci dereceden bir dilin \emph{semantiği}, o dil için bir
+\emph{yapı} ile verilir. Yapı bir \emph{evrenden} oluşur ve
+her sabit simgesine bu evrenin elemanları atanır. Fonksiyon
+simgeleri fonksiyonlarla, bağıntı simgeleri ise evren üzerindeki
+bağıntı ile yorumlanır. Değişkenler kümesinden evrene giden bir fonksiyon
+bir \emph{değişken atamasıdır}. \emph{Sağlama} bağıntısı
+yapıları, değişken atamalarını ve formülleri birbirine bağlar;
+$\Sat{M}{!A}[s]$, $!A$'nın yapısı üzerinde tümevarımla tanımlanır.
+$\Sat{M}{!A}[s]$ yalnızca
+$!A$ içinde gerçekten geçen simgelerin yorumuna bağlıdır ve özellikle $s$ değişken atamasına,
+$!A$ hiç serbest değişken içermiyorsa, bağlı değildir. Dolayısıyla $!A$ bir tümceyse
+$\Sat{M}{!A}$ ifadesi, $\Sat{M}{!A}[s]$ ifadesinin herhangi bir (ya da her)~$s$ için geçerli olması durumunda geçerlidir.
+
+Sağlama bağıntısı bütün semantik kavramların temelidir. Bir
+tümce her yapıda sağlanıyorsa \emph{geçerlidir}: $\Sat{{}}{!A}$.
+Bir $!A$ tümcesi, bir
+$\Gamma$ tümceler kümesi tarafından \emph{gerektirilir}, yani $\Gamma \Entails !A$, ancak ve ancak $\Sat{M}{!A}$,
+$\Struct{M}$ yapısı~$\Gamma$ içindeki her tümceyi sağladığında her zaman geçerliyse. Bir~$\Gamma$ kümesi
+\emph{sağlanabilirdir} ancak ve ancak
+$\Gamma$ içindeki her tümceyi sağlayan bir yapı varsa; aksi durumda sağlanamazdır. Bu kavramlar
+birbiriyle ilişkilidir; örneğin $\Gamma \Entails !A$ ancak ve ancak $\Gamma \cup \{\lnot
+!A\}$ sağlanamazsa.

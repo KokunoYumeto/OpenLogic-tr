@@ -1,0 +1,44 @@
+$\Th{Q}$'nun bütün hesaplanabilir fonksiyonları temsil ettiğini göstermek için,
+bir ispatın temeli olarak alabileceğimiz kesin bir hesaplanabilirlik
+modeline gereksinim duyarız. Elbette Turing makineleri gibi pek çok
+hesaplanabilirlik modeli vardır. Tarihsel olarak önemli bir rol oynayan
+bir model---önerilen ilk modellerden biridir ve G\"odel'in kendisinin
+kullandığı modeldir---\textbf{özyinelemeli
+fonksiyonlar} modelidir. Özyinelemeli fonksiyonlar, aritmetik
+fonksiyonların---yani tanım ve görüntü kümeleri doğal
+sayılar olan fonksiyonların---birkaç temel fonksiyondan birkaç
+işlem kullanılarak tanımlanabilen bir sınıfıdır. Temel fonksiyonlar, sabit sıfır fonksiyonu~$\Zero$
+($\Zero(x) = 0$), doğrudan ardıl fonksiyonu~$\Succ$ ($\Succ(x)
+= x+1$) ve izdüşüm fonksiyonlarıdır. İşlemler
+\textbf{bileşke}, \textbf{ilkel özyineleme} ve
+\textbf{düzenli minimizasyon}dur. Bileşke, fonksiyonları
+``birbirine zincirlemenin'' genel bir biçiminden ibarettir: önce birini uygulayın, sonra
+sonuca ötekini uygulayın. İlkel özyineleme, yeni bir~$f$ fonksiyonunu,
+önceden tanımlanmış iki $g$, $h$ fonksiyonundan şunu şart koşarak tanımlar:
+$f$'nin $0$ için değeri~$g$ ile verilir,
+herhangi bir $n+1$ sayısı için değeri ise $h$ fonksiyonunun $f(n)$ değerine uygulanmasıyla verilir. Yalnızca
+bu iki ilke kullanılarak tanımlanabilen fonksiyonlara \textbf{ilkel
+özyinelemeli} denir. Bir bağıntı, ancak ve ancak karakteristik
+fonksiyonu ilkel özyinelemeliyse ilkel özyinelemelidir. Bir dizi ilginç fonksiyonun
+ve bağıntının (toplama, çarpma, üs alma, bölünebilirlik gibi) ilkel özyinelemeli olduğu
+ve sınırlı niceleme ve sınırlı en küçükleme gibi ilkeler kullanılarak
+eskilerinden yeni ilkel özyinelemeli fonksiyonlar ve bağıntılar
+tanımlayabileceğimiz ortaya çıkar. Özellikle
+bu, sayı
+\emph{dizileriyle} ilkel özyinelemeli yollarla başa çıkabileceğimizi göstermemizi sağladı. Yani
+sayı dizilerini tek tek sayılar olarak ``kodlamanın'' bir yolu vardır; öyle ki
+$i$'inci elemanı, uzunluğu,
+iki dizinin art arda birleştirilmesini vb. hepsini bu kodlar üzerinde işleyen ilkel özyinelemeli
+fonksiyonlar kullanarak hesaplayabiliriz. Bütün hesaplanabilir
+fonksiyonları elde etmek için son olarak bileşke ve ilkel özyinelemeye \textbf{düzenli
+minimizasyon} ile tanımı ekledik. Bir
+$g(x, y)$ fonksiyonu, ancak ve ancak her~$y$ için
+$0$ değerini en az bir~$x$ için alıyorsa \textbf{düzenlidir}. $f$ düzenliyse, $x$ değerleri arasında
+$g(x, y) = 0$ koşulunu sağlayan en küçüğü her zaman vardır ve yalnızca
+$g(0, y)$, $g(1, y)$ vb. değerlerinin hepsini, bunlardan biri $=
+0$ olana kadar hesaplayarak bulunabilir. Elde edilen~$f(y) = \umin{x}{g(x, y) = 0}$ fonksiyonu,
+$g$'den düzenli minimizasyonla tanımlanan fonksiyondur. Bu fonksiyon her zaman tümel
+ve hesaplanabilirdir. Elde edilen fonksiyonlar kümesine
+\textbf{genel özyinelemeli} fonksiyonlar denir. Church-Turing Tezi'nin bir sürümü,
+hesaplanabilir aritmetik fonksiyonların tam olarak
+genel özyinelemeli fonksiyonlar olduğunu söyler.

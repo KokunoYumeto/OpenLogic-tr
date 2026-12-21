@@ -1,0 +1,365 @@
+
+\section{Tarski Teoremi ve L\"ob Teoremi}
+
+Tarski Teoremi,
+``\emph{$\Th{PA}$ kuramında ispatlanabilir tümce}'' kavramı (elimizdeki en iyi
+aritmetik kuramı olarak $\Th{PA}$'ya odaklanıyoruz ile
+`doğal sayıların standart yapısı olan $N$ içinde doğru tümce' kavramı arasında bir boşluk olduğunu gösterir.
+İlki $\mathcal{L}_{A}$ içinde \emph{tanımlanabilir}dir, ikincisi ise
+\emph{tanımlanabilir değildir}. Unutmayın, `$N$ içinde doğru' olmak gerçekte
+`$\Th{TA}$ içinde ispatlanabilir' olmakla aynı şeydir; dolayısıyla fark, böyle
+söylemek isterseniz, bu iki ispatlanabilirlik kavramı arasındadır.
+
+Tarski'nin ``Truth and proof'' \citep{Tarski1969} adlı makalesi,
+bu boşluğu vurgulayan ama ona iyimser bir yorum katan
+şu ilginç gözlemleri yapar:
+
+\begin{quotation}
+Bu sonucun [bu
+sonuçların] önemi, felsefi sonuçlarının
+özünde olumsuz nitelikte olmasıyla hiç azalmaz. \emph{Sonuç gerçekten de şunu gösterir:
+matematiğin hiçbir alanında ispatlanabilirlik kavramı, doğruluk kavramının kusursuz bir
+ikamesi değildir. Biçimsel ispatın bütün
+matematiksel ifadelerin doğruluğunu ortaya koymak için yeterli bir araç olarak
+hizmet edebileceği inancının temelsiz olduğu ortaya çıkmıştır.} Biçimsel yöntemlerin ilk
+zaferini ciddi bir gerileme izlemiştir.
+
+Bu tartışmayı sonuçlandırmak için söylenebilecek her şey kaçınılmaz olarak bir
+hayal kırıklığı olacaktır. Biçimselleştirilmiş kuramlar için doğruluk kavramı artık
+kesin ve yeterli bir tanım aracılığıyla tanıtılabilir. Bu nedenle
+metamantıksal tartışmada hiçbir kısıtlama ve çekince olmadan
+kullanılabilir. Fiilen, önemli problemlerde ve sonuçlarda yer alan temel bir metamantıksal
+kavram hâline gelmiştir. Öte yandan
+ispat kavramı da önemini yitirmemiştir. \emph{İspat,
+herhangi bir belirli matematiksel kuram içinde tümcelerin doğruluğunu saptamak için kullanılan hâlâ tek yöntemdir.
+Ne var ki artık şu olgunun farkındayız:
+kuramın dilinde formüle edilmiş, doğru olup
+ispatlanabilir olmayan tümceler vardır ve bu tür tümcelerin bazılarının
+ilgilendiğimiz ve ispatlamaya çalıştığımız tümceler arasında bulunması
+olasılığını göz ardı edemeyiz.} Dolayısıyla bazı durumlarda
+ispatlanabilir tümceler kümesini genişletme olasılığını araştırmak isteyebiliriz.
+Bu amaçla verilen kuramı, aksiyom sistemine yeni
+tümceler katarak ya da ona yeni ispat kuralları sağlayarak zenginleştiririz.
+Bunu yaparken doğruluk kavramını bir kılavuz olarak kullanırız; çünkü
+yeni aksiyomun doğru bir tümce olmadığına ya da yeni
+ispat kuralının doğru tümcelere uygulandığında yanlış bir tümce verebileceğine inanmak için
+bir nedenimiz varsa, yeni bir aksiyom ya da yeni bir ispat kuralı eklemek istemeyiz.
+Bir kuramı genişletme süreci elbette
+istenildiği kadar çok kez yinelenebilir. Böylece doğru tümce kavramı,
+hiçbir zaman ulaşılamayacak ama ispatlanabilir tümceler kümesini yavaş yavaş genişleterek
+yaklaşmaya çalıştığımız ideal bir limit işlevi görür. (Farklı nedenlerle de olsa, doğruluk
+kavramının deneysel bilgi alanında benzer bir rol oynaması
+olası görünmektedir.) Matematiğin gelişiminde doğruluk ve ispat kavramları arasında
+hiçbir çatışma yoktur; iki kavram savaş hâlinde değil,
+barış içinde bir arada yaşamaktadır.
+\citep[s.~77, vurgu eklenmiştir]{Tarski1969}.
+\end{quotation}
+Tarski'nin burada ortaya koyduğu şey, doğruluk ile ispat arasındaki boşluk ve
+ikisi arasında fiilen diyalektik bir ilişkinin, belki de burada
+`barış içinde bir arada yaşama' dediği şeyden daha fazlasının bulunması gerektiği olgusudur.
+Bu boşluk G\"odel tarafından, 1951'deki bir
+konferansta İkinci Eksiklik Teoremi hakkında yaptığı bir yorumda
+çarpıcı biçimde vurgulandı; bu yorum Tarski'nin ``doğruluğu bir kılavuz olarak''
+kullanmamız gerektiği yönündeki görüşünü destekler:
+\begin{quote}
+Matematiğin tamamlanamazlığını özellikle açık kılan
+\emph{bu} [ikinci] teoremdir. Çünkü \emph{bu teorem, birinin
+belirli, iyi tanımlanmış bir aksiyomlar ve kurallar sistemi kurup onun hakkında
+tutarlı biçimde şu iddiada bulunmasını olanaksız kılar:
+Bütün bu aksiyomların ve kuralların doğru olduğunu
+(matematiksel kesinlikle) görüyorum ve ayrıca bunların
+matematiğin tamamını içerdiğine inanıyorum}. Biri böyle bir açıklama yaparsa
+kendisiyle çelişir.\footnote{[G\"odel'in dipnotu:] Yalnızca
+``Bunların birbiri ardına doğru olduğunu görebileceğime inanıyorum''
+derse (burada sayılarının sonsuz olduğu varsayılmaktadır),
+kendisiyle çelişmez.} Çünkü söz konusu aksiyomların doğru olduğunu görüyorsa
+(aynı kesinlikle) onların tutarlı olduğunu da
+görür. Dolayısıyla aksiyomlarından türetilemeyen matematiksel bir
+kavrayışa sahiptir. Ne var ki bu durumun anlamını açıkça anlamak için
+dikkatli olmak gerekir.
+Bu, doğru aksiyomlardan oluşan hiçbir iyi tanımlanmış sistemin asıl matematiğin tamamını
+içeremeyeceği anlamına mı gelir? Asıl matematikten
+bütün doğru matematiksel önermelerin sistemi anlaşılıyorsa evet;
+ama bundan bütün ispatlanabilir matematiksel önermelerin sistemi anlaşılıyorsa
+hayır. \citep[s.~309]{Godel1951}
+\end{quote}
+
+Tarski Teoremi ile G\"odel'in sonuçlarının yan yana konması bize
+doğruluk ile ispatlanabilirlik arasındaki boşluğun büyük olduğunu gösterir; L\"ob
+Teoreminin yaptığı ise bu boşluğun gerçekte ne kadar büyük olduğunu ve
+özellikle ispat kavramının doğruluk kavramına ne kadar benzemediğini vurgulamaktır.
+Her şeyden önce ispatın gerçekten doğruluğun yerini tutamayacağını,
+ispatlanabilirliğin mantıksal doğruluk ya da zorunlu doğruluk gibi bir tür
+``üstdoğruluk'' olamayacağını gösterir.
+
+L\"ob Teoreminin farkı nasıl ortaya koyduğunu gösterelim.
+
+İlk olarak, doğrulukla, L\"ob Teoreminin ispatında ilerlediğimiz biçime
+çok benzer biçimde ilerleseydik oldukça saçma bir şey elde ederdik:
+Noel Baba'nın varlığının bir ispatı. Burada ``Noel Baba vardır''
+tümcesine sahip olmamızın hiçbir rolü olmadığına dikkat edin. Bu,
+``Karanlık Lord vardır'' ya da en sevdiğiniz saçma iddialardan herhangi biri, örneğin
+``Ay yeşil peynirden yapılmıştır'' olabilirdi. Bu argümanın bir
+sürümünü ders kitabında sunduk. İşte aynı argüman,
+George Boolos'un \emph{The Logic of Provability} adlı kitabında verdiği biçimiyle:
+\begin{quote} 
+Sam, ``Sam doğruysa SC'' tümcesi olsun [burada ``SC'',
+``Noel Baba vardır'' tümcesinin kısaltmasıdır]. Sam'in
+doğru olduğunu varsayalım; o zaman ``Sam doğruysa SC'' doğrudur; dolayısıyla Sam doğruysa SC;
+ve böylece modus ponens ile SC. Böylece Sam'in doğru olduğu varsayımı altında SC'yi
+göstermiş olduk ve bu nedenle, Sam doğruysa SC olduğunu koşulsuz olarak
+göstermiş olduk. Ama o zaman ``Sam doğruysa SC'' doğrudur, yani Sam
+doğrudur ve yine modus ponens ile SC. \citep[s.~56]{Boolos1993}
+\end{quote}
+Yineleyelim, \emph{herhangi bir} ifade bu yolla ispatlanabilir. Bunun
+anlamı, kolayca bir çelişki elde edebileceğimizdir; bu da
+tutarsız varsayımlarla çalışıyor olmamız gerektiği anlamına gelir! Ama hangi
+tutarsız varsayımlar? Aslında yukarıdaki argüman, Yalancı Paradoksunun
+ayrıntılandırılmış bir sürümünden ibarettir ve aslında onun ardında yatan
+aynı tutarsız varsayımla çalışmaktayız.
+
+Bunu şöyle gösterebiliriz. Boolos'un sunduğu argümana
+dikkatle bakarsanız, birkaç kez şu
+ilkeden yararlandığımızı fark edeceksiniz:
+\begin{equation*}\label{eqn:convention-t}
+\text{``$X$'' doğrudur ancak ve ancak $X$}\tag{T}
+\end{equation*}
+bu ilkenin daha önce şu özel örnekle örneklendiğini gördük:
+``\,`Kar beyazdır' doğrudur ancak ve ancak kar beyazsa''. İlkeyi
+burada ``{}`Sam doğruysa SC' doğrudur''
+ifadesinden ``Sam doğruysa SC'' ifadesine (soldan sağa) geçişte kullanırız. Daha sonra
+(bu kez sağdan sola) ``Sam doğruysa SC'' ifadesinden ``{}`Sam
+doğruysa SC' doğrudur'' ifadesine geçiş yaparız. (T) ilkesi (çoğu zaman
+``(T)~uzlaşımı'' diye anılır), doğru bir
+doğruluk tanımının sağlaması gereken temel ilkedir. Dahası bu ilke,
+İngilizcede (İngilizcenin tartışılması için üstdil olarak alındığında)
+``This sentence is false'' tümcesinden, yani bize Yalancı Paradoksunu veren ifadeden,
+bir çelişki çıkarmamızı sağlayan ilkedir.
+
+Şimdi Tarski Teoremine, ispatladığımız biçimiyle geri dönelim;
+yani dilin hiçbir $1$ yerli yükleminin, standart modelde doğru olan
+tümcelerin G\"odel sayılarının kümesini tanımlayamayacağını gösteren biçimine.
+Böyle bir~$!D(x)$ yüklemi olduğunu varsayalım. O zaman şunu elde ederdik:
+$n$, $!A$ tümcesinin (yani $n= \Gn{!A}$) G\"odel sayısıdır ve bu tümce
+standart modelde doğrudur, ancak ve ancak $\Sat{N}{!D(\gn{!A})}$ ise.
+Buradan $\Sat{N}{!A}$ ancak ve ancak $\Sat{N}{!D(\gn{!A})}$ çıkar. Ama bu,
+$\Sat{N}{!A \liff !D(\gn{!A})}$ demektir. Ve şunu unutmayın:
+``$\Sat{N}{!X}$'' demek ``$\Th{TA} \Proves !X$' demekle aynıdır. Bütün
+bunları bir araya getirince şunu elde ederiz:
+\begin{equation*}\label{eqn:t-for-ta}
+ \Th{TA} \Proves !A \liff !D(\gn{!A}),\tag{T$_{\Th{TA}}$}
+\end{equation*}
+bu, $!D(x)$'i ``doğrudur'' olarak okursak, gerçekte $\Th{TA}$'nın
+yukarıdaki \zcref{eqn:convention-t} ilkesini üretebildiğini söyler. Çoğu zaman
+\zcref{eqn:t-for-ta} gibi ilkelere ``doğruluk tanımları'' deriz,
+çünkü bunlar söz konusu dilin bütün tümceleri için geçerlidir. Ama
+bu, burada hemen bir çelişkiye yol açar; çünkü Köşegen Lemmasını
+$\lnot !D(x)$ formülüne uygulayıp öyle bir~$!L$ tümcesi elde edebiliriz ki
+\begin{align*}
+    \Th{TA} &\Proves !L \liff \lnot !D(\gn{!L}).
+\intertext{Ama yukarıdaki \zcref{eqn:t-for-ta},~$!L$ için örneklendiğinde
+bize şunu verir:}
+\Th{TA} & \Proves !L \liff !D(\gn{!L}),
+\end{align*}
+dolayısıyla çelişki.
+
+Doğruluk ile ispatlanabilirlik arasındaki farka geri dönelim.
+İlk olarak, gördüğümüz gibi, \zcref{eqn:convention-t} ilkesinin
+izin verdiği şey, ``{}'$X$' doğrudur'' ile
+``$X$'' arasında dilediğimiz gibi geçiş yapmaktır. Ama L\"ob
+Teoreminin ispatında sunulan akıl yürütme, ``doğrudur'' yerine
+``ispatlanabilirdir'' konduğunda Noel Baba argümanını ``taklit eder''; burada
+``{}'$X$' ispatlanabilirdir'' ile ``$X$'' arasındaki gerekli geçiş artık
+türetilebilirlik koşullarınca sağlanır. Elbette bir çelişki elde etmeyiz.
+
+İkinci olarak, L\"ob Teoremini kullanarak Tarski Teoremini şu biçimiyle
+elde edebiliriz: bir doğruluk tanımına sahip olamayız, yani
+``$\Struct N$ içinde doğru'' tanımlanabilir olamaz. Argüman kabaca
+şöyle ilerler:
+
+$\mathrm{Tr}(x)$'in uygun bir
+$\Th{T}$ kuramı için bir doğruluk yüklemi olduğunu ve şu doğruluk tanımının
+\begin{equation}\label{eqn:loeb-td}
+\Th{T}\Proves A \liff \mathrm{Tr}(\gn{A})\tag{\textit{Tr}}
+\end{equation}
+geçerli olduğunu varsayalım. O zaman bunu kullanarak bütün türetilebilirlik
+koşullarının $\mathrm{Tr}(x)$ için geçerli olduğu açıktır; bu da
+$\mathrm{Tr}(x)$ için bir L\"ob Teoremimiz olması gerektiği anlamına gelir. (Unutmayın, L\"ob Teoreminin
+ifadesinde ispatlanabilirlik yüklemi hakkında gerçekten bilmemiz gereken tek şey,
+türetilebilirlik koşullarının onun için geçerli olmasıdır. Yüklemin
+``iç işleyişi'' hakkında başka hiçbir şey bilmiyoruz. Dolayısıyla
+bir doğruluk yüklemi olsaydı L\"ob Teoreminin koşullarını
+sağlardı.) Şimdi \textit{herhangi bir}~$!A$ tümcesi alın. O zaman
+\eqref{eqn:loeb-td} uyarınca $\Th{T} \Proves \mathrm{Tr}(\gn{!A}) \liff
+!A$ olur; dolayısıyla özellikle $\Th{T} \Proves \mathrm{Tr}(\gn{!A}) \lif !A$.
+$\mathrm{Tr}(x)$'e uygulanan L\"ob Teoremi uyarınca bu,
+$\Th{T} \Proves !A$ olduğu anlamına gelir. Dolayısıyla
+$\Th{T}$ bir doğruluk tanımıyla donatılmış olsaydı \emph{herhangi bir} tümce $\Th{T}$ içinde ispatlanabilir olurdu; bu da
+elbette $\Th{T}$'yi tutarsız kılardı. Dolayısıyla
+bir~$!A$ tümcesinin ispatlanabilir olması için yeterli bir koşul, $\Th{T} \Proves
+\mathrm{Tr}(\gn{A}) \lif A$ olmasıdır, ama \eqref{eqn:loeb-td} bunun
+her tümce için böyle olması gerektiğini söyler.
+%\footnote{Part of what we're saying here is that, as far as L\"ob's
+%Theorem goes, the only thing that's really important about
+%`$\OProv(x)$' is that it satisfies the three Hilbert-Bernays
+%derivability conditions , which amounts to saying that we can prove a
+%L\"ob Theorem for any 1-place predicate which satisfies analogous
+%conditions.} 
+Dolayısıyla L\"ob Teoremini kullanarak şunu gösterdik: $\Th{T}$
+tutarlıysa~$\Th{T}$ için bir doğruluk tanımı olamaz.
+
+Kısacası, doğruluk için L\"ob'u elde edebilseydik çelişki elde ederdik;
+ama ispatlanabilirlik için L\"ob bize çelişki \emph{vermez}. Ama
+karşılaştırmada daha ileri gidersek boşluğun ne kadar geniş olduğunu görebiliriz.
+
+Boolos'un, L\"ob
+Teoreminin dikkat çekici doğası hakkında, az önce gözlemlediğimiz şeye değinen ve
+boşluğun gerçekte ne kadar büyük olduğunu vurgulayan bazı yorumları vardır. Bu yorumları okurken önce
+``$\OProv(x)$'' ifadesini ``doğruluk$(x)$'' için doğal bir ikame olarak düşünün; bu,
+şaşırtıcılığı öne çıkaracaktır. Boolos şöyle yorumlar:
+\begin{quotation}
+L\"ob teoremi en az beş nedenle son derece şaşırtıcıdır. Birincisi,
+doğruluk ile ispatlanabilirlik arasındaki matematiksel boşluğun ne kadar geniş olduğunu
+anlamak çoğu zaman zordur. Ve bu anlayıştan
+yoksun olan ve doğruluk ile ispatlanabilirlik arasında ayrım yapmayan birine,
+$\OProv(\gn{S})\lif S$ ifadesi---L\"ob teoreminin hipotezinin
+ispatlanabilir olduğunu öne sürdüğü ifade---önemsiz biçimde
+bütün durumlarda doğru görünebilir: $S$ ister doğru ister yanlış, ister ispatlanabilir ister
+ispatlanamaz olsun. Ama $S$ yanlışsa $S$ ispatlanabilir olmasa iyi olur. Dolayısıyla
+$S$, yalnızca
+(belki önemsiz görünen) $\OProv(\gn{S})\lif S$ ispatlanabilir diye
+her zaman ispatlanabilir olmamalıymış gibi görünür.
+
+İkincisi, $\OProv$ burada değilleme gibi işliyor görünmektedir. Ne de olsa
+$\lnot S \lif S$ ispatlanabilirse $S$ de ispatlanabilirdir; $S$'yi
+$\lnot S\lif S$'yi ispatlayarak ispatlamaya \emph{reductio ad absurdum} (ya da
+bazen Clavius yasası) denir. Dahası, $S$'yi yalnızca
+($S\lif S$) ifadesinin ispatlanabilir olduğu gerekçesiyle çıkarmak, kanıtlanacak olanı
+varsaymak ya da kısır döngüde akıl yürütmek olarak bilinir. Doğruluk ile
+ispatlanabilirliği birbirine karıştıran birine, L\"ob teoremi
+kanıtlanacak olanı varsaymanın PA'da kabul edilebilir bir akıl yürütme biçimi olduğunu öne sürüyor gibi görünebilir.
+
+Üçüncüsü, PA'nın \emph{en azından ara sıra},
+ispatlanamaz bir $S$ tümcesi bakımından sağlam olduğunu iddia edeceği,
+yani \emph{eğer} $S$'yi ispatlıyorsa $S$'nin geçerli olduğunu iddia edeceği düşünülebilirdi. Ama L\"ob
+teoremi bize bunu asla yapmadığını söyler: PA,
+$\OProv(\gn{S})\lif S$ biçiminde, $S$ bakımından sağlam olduğu iddiasını ancak
+açıkça zorunlu olduğunda, yani sonuç $S$ gerçekten ispatlanabilir olduğunda öne sürer.
+Rohit Parikh'in bir keresinde söylediği gibi, ``PA kendi doğruluğu konusunda
+bundan daha alçakgönüllü olamazdı''.
+
+Dördüncüsü, ispatlanabilirliğin bir tür
+zorunluluk olduğu çok doğal olarak varsayılabilir ve bu nedenle, tıpkı $\Box(\Box p \lif p)$ ifadesinin,
+kutu ``şu zorunludur ki'' olarak yorumlandığında her zaman bir doğruyu
+ifade etmesi gibi ---~çünkü o zaman $\Box(\Box p \lif p)$, bir ifade zorunlu olarak
+doğruysa doğru olduğunun zorunlu olarak doğru olduğunu söyler
+---~$\OProv(\gn{\OProv(\gn{S})\lif S})$ ifadesinin de her zaman
+doğru olacağı ya da en azından $S$'nin yanlış olduğu bazı durumlarda doğru olacağı ve
+yalnızca $S$'nin gerçekten ispatlanabilir olduğu oldukça istisnai durumlarda doğru olmakla kalmayacağı
+varsayılabilir.
+
+Son olarak, $S$ ispatlanabilirse
+$S$'nin doğru olduğu ifadesinin kendisinin genel olarak ispatlanabilir olmaması tümüyle tuhaf görünür. Çünkü
+herhangi bir $S$ için, $S$'nin ispatlanabilirse doğru olduğu son derece açık değil midir?
+Teoremleri yanlışsa PA ile neden uğraşıyoruz ki? Ve böyle
+(görünüşte) açık bir doğru nasıl ispatlanabilir olmayabilir?
+\citep[ss.~54--55]{Boolos1993}\footnote{Boolos'un
+G\"odel'in \textit{Bew} yüklemini kullanmasını kendi `$\OProv$' yüklemimizle değiştirdik.}
+\end{quotation}
+
+%Here, we can fill out some of these points with the following highly
+%relevant observation. 
+%
+%With the informal argument (for SC), we were implicitly using a
+%truth-definition, for we were constantly going back and forth between
+%`$\varphi$' and `\,``$\varphi$'' is true' (so in effect between
+%$T(\gn{\varphi})$ and $\varphi$).  And in fact, this is what we do in
+%the argument for the various Liar Paradoxes. But notice that L\"ob's
+%Theorem does not use a truth predicate like this, but rather a
+%provability predicate, `$\OProv(x)$'. Indeed, we can use
+%L\"ob's Theorem \emph{to show} that there \emph{cannot} be a
+%truth-definition for $S$ if $S$ is consistent. 
+%
+%The argument goes roughly like this:
+%
+%Suppose $\mathrm{Tr}(x)$ is a truth-predicate for $S$, i.e.,  the
+%truth-definition  
+%
+%\begin{equation}\label{loeb-td} S\Proves \mathrm{Tr}(\gn{\varphi})
+%\liff \varphi \end{equation} holds. Then it's clear using this that
+%all of the derivability conditions hold for $\mathrm{Tr}(x)$, which
+%means that we must have a L\"ob Theorem for $\mathrm{Tr}(x)$. Now
+%take \textit{any} sentence $\varphi$. Then by (\ref{loeb-td}) we have
+%$S\Proves \mathrm{Tr}(\gn{\varphi}) \liff \varphi$, so $S\Proves
+%\mathrm{Tr}(\gn{\varphi}) \lif \varphi$. By L\"ob's Theorem, this
+%means that we have $\Proves \varphi$. So \emph{any} sentence would be
+%provable in $S$ if $S$ were equipped with a truth-definition, which
+%of course would make $S$ inconsistent.\footnote{Part of what we're
+%saying here is that, as far as L\"ob's Theorem goes, the only thing
+%that's really important about `$\OProv(x)$' is that it
+%satisfies the three Hilbert-Bernays provability condition, which
+%amounts to saying that we can prove a L\"ob Theorem for any 1-place
+%predicate which satisfies analogous conditions.} 
+%
+%Hence,  using L\"ob's Theorem, we've shown that  if $S$ is
+%consistent, there can't be a truth-definition for  $S$. 
+
+
+Bu noktaların bazılarını biraz açalım.
+
+Birinci nokta. ``$2+2=5$'' gibi bir örnek alın. Kuşkusuz
+$\Th{PA}$'nın $2+2=5$ ifadesini ispatlayabilmesine izin veremeyiz; bu da (L\"ob
+Teoremi uyarınca) $\Th{PA} \Proves
+\OProv(\gn{2+2=5}) \to 2+2=5$ olamayacağı anlamına gelir!{} Başka bir deyişle $\Th{PA}$,
+ispatladığı her şeyin doğru olduğunu ya da tanıdığı ispat kavramının
+iyi bir kavram olduğunu bize söyleyemez!{} Oysa onu, biçimsel
+ispatlanabilirlik yüklemi ``$\OProv(x)$'' ($\Th{PA}$ için)
+``$\Th{PA}$ içinde ispatlanabilirdir'' ile örtüşecek biçimde tasarlamadık mı?
+
+Üçüncü nokta bunu genişletir. Diyelim ki
+Goldbach Sanısı (\textit{GC\/}) ya da İkiz Asallar Sanısı
+(\textit{TPC\/}) gibi önermeleri alıyoruz; bunların
+$\Th{PA}$ içinde ispatlanabilir olduğunu bilmiyoruz. $\Th{PA}$'nın bu tür önermeler hakkında,
+en azından bazen, şunu ispatlayabilmesini umardık:
+$\OProv(\gn{\textit{GC\/}}) \to \textit{GC}$ ya da
+$\OProv(\gn{\textit{TPC\/}}) \to \textit{TPC}$; yani
+$\Th{PA}$ içinde $\textit{TPC}$'nin bir ispatının $\textit{TPC}$'nin
+doğru olduğunu göstereceğini bildiğini. Ama L\"ob Teoremi bize bunu yapamayacağını, daha doğrusu
+bunu ancak \textit{GC} ya da~\textit{TPC} için \emph{zaten} bir $\Th{PA}$ ispatı varsa
+yapabileceğini söyler!{}
+
+Bunun doğruluktan ne kadar farklı olduğunu düşünün. Bir doğruluk tanımı için
+(eğer bir tane varsa) şu durum zorunludur: $\mathrm{Tr}(\gn{A})
+\liff A$, $A$ ister doğru, ister yanlış, ister çelişkili
+ister gülünç olsun geçerlidir; dolayısıyla $\mathrm{Tr}(\gn{A}) \lif A$ da,
+$A$ ne öne sürerse sürsün geçerlidir. Başka bir deyişle (İngilizceye geçersek)
+``{}`The moon is made of green cheese' is true $\Leftrightarrow$ [ya da
+yalnızca $\Rightarrow$ bile] the moon is made of green cheese''; hem de
+burada söz konusu tümce doğru olmadığı, hatta biraz
+gülünç olduğu, yalnızca
+sözdizimsel formülasyonu nedeniyle üzerinde düşünmeye hazır olduğumuz bir tümce olduğu hâlde. Ama L\"ob Teoremi bize ``$\Th{T}
+\Proves S$'' ifadesinin bu anlamda doğruluğun yerini tutamayacağını söyler; çünkü
+o zaman, öyle görünüyor ki, ayın yeşil peynirden (ya da
+başka herhangi bir peynirden, ya da marşmelovdan ya da turba yosunundan \dots) yapıldığını ya da
+bunların aritmetikteki bazı karşılıklarını ispatlayabilirdik. Bu bize (Tarski Teoremi) şunu gösterir:
+$\Th{PA}$ için, (T$_{\Th{PA}}$)
+ifadesinin $\Th{PA}$ içinde ispatlanabilir olduğu bir doğruluk tanımına sahip olamayız. Ama ``ispatlanabilirdir'', ``doğrudur''un
+yerini tutan bir şeyse, $\Th{PA}$'nın genel olarak
+``$\OProv(\gn{A}) \lif A$'' ifadesini ispatlayabilmesini kesinlikle beklerdik. Bu,
+5. Noktada vurgulanır.
+
+Son olarak, ikinci noktayı ele alalım. Boolos'un belirttiği gibi,
+``$\OProv(\gn{S})$'' ifadesinin gerçekte
+$S$'nin bir tür güçlü onaylanması (``doğru olmak ve fazlası'') olduğunu düşündüğümüzü varsayalım. Bu durumda
+``$\OProv(\gn{S}) \lif S$'' ifadesi ``$S \lif S$'' gibi bir şey olurdu
+(ya da en azından bu, ``$\OProv(\gn{S}) \lif S$'' ifadesinden çıkmalıdır).
+Ama o zaman bunu ``$\Th{T}\Proves S$'' için bir \emph{gerekçe} olarak kullanmak
+gerçekten de kanıtlanacak olanı varsayarak tartışmaya benzer!{} Ne var ki
+``$\OProv(\gn{S}) \lif S$'' gerçekten
+$S$ için hakiki bir gerekçe işlevi görüyorsa, ``$\OProv(\gn{S})$'' ifadesi
+hiç de bir onaylama gibi değil, gerçekte daha çok bir
+\emph{değilleme} gibi davranıyor görünür; tıpkı~``$S$''nin ``$\lnot S
+\lif S$'' ispatlanarak verilen ispatında olduğu gibi!{} Dolayısıyla
+``$\OProv(\gn{S})$'' ifadesinin hiç de $S$'nin güçlü bir \emph{onaylanması}
+(``doğru olmak ve fazlası'') gibi olması mümkün değilmiş gibi görünür; aslında daha çok
+$S$'nin bir \emph{inkârı} gibidir.

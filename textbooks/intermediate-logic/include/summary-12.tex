@@ -1,0 +1,31 @@
+\emph{Tamlık teoremi}, \emph{sağlamlık teoreminin} karşıtıdır. Bir
+biçiminde $\Gamma \Entails !A$ ise $\Gamma \Proves !A$ olduğunu, başka bir
+biçiminde ise $\Gamma$ tutarlıysa sağlanabilir olduğunu belirtir. İkinci
+biçimi ispatladık (ve birinciyi ikinciden türettik). İspat ayrıntılıdır ve
+bir dizi adım gerektirir. Tutarlı bir~$\Gamma$ kümesiyle başlarız. Önce
+sonsuz sayıda yeni sabit simgesi~$c_i$ ile birlikte $\lexists[x][!A(x)] \lif
+!A(c)$ biçiminde formüller ekleriz; burada genişletilmiş dilde bir serbest
+değişken içeren her~$!A(x)$ formülü yeni sabitlerden biriyle eşleştirilir.
+Bu, $\Gamma$'yı içeren \emph{doygun} ve tutarlı bir tümceler kümesi verir.
+Küme hâlâ tutarlıdır. Şimdi bu kümeyi alır ve bir \emph{tam ve tutarlı
+kümeye} genişletiriz. Tam ve tutarlı bir küme, her~$!A$ tümcesi için ya $!A$
+ya da $\lnot !A$ tümcesinin kümede bulunması (ama hiçbir zaman her ikisinin
+birden bulunmaması) gibi güzel bir özelliğe sahiptir. Doygun bir kümeden
+başladığımız için artık~$\Gamma$'yı içeren doygun, tam ve tutarlı bir~$\Gamma^*$
+tümceler kümesine sahibiz. Artık bu kümeden, $\Sat{M(\Gamma^*)}{!A}$ ancak
+ve ancak $!A \in \Gamma^*$ olacak biçimde bir~$\Struct{M}$ yapısı tanımlamak
+mümkündür. Özellikle $\Sat{M(\Gamma^*)}{\Gamma}$, yani $\Gamma$
+sağlanabilirdir. $=$ mevcutsa kuruluş biraz daha karmaşıktır.
+
+Tamlık teoreminden iki önemli sonuç çıkar. \emph{Tıkızlık teoremi},
+$\Gamma \Entails !A$ ancak ve ancak sonlu bir $\Gamma_0 \subseteq \Gamma$
+için $\Gamma_0 \Entails !A$ ise olduğunu belirtir. Eşdeğer bir ifade,
+$\Gamma$'nın ancak ve ancak her sonlu $\Gamma_0 \subseteq \Gamma$ sağlanabilir
+ise sağlanabilir olduğudur. Tıkızlık teoremi, belirli özelliklere sahip
+yapıların varlığını ispatlamak için yararlıdır. Örneğin bunu, keyfî ölçüde
+büyük sonlu modelleri olan her kuramın sonsuz modellerinin de bulunduğunu
+göstermek için kullanabiliriz. Bu özellikle sonluluğun birinci dereceden
+mantıkta ifade edilemeyeceği anlamına gelir. İkinci sonuç olan
+\emph{Löwenheim--Skolem Teoremi}, sağlanabilir her $\Gamma$'nın sayılabilir
+bir modeli olduğunu belirtir. Bu da sayılamazlığın birinci dereceden mantıkta
+ifade edilemeyeceğini gösterir.

@@ -1,0 +1,31 @@
+\emph{İspat sistemleri}, tümceler arasındaki sonuç ve bağdaşırlık ilişkilerini
+nitelemek için salt sözdizimsel yöntemler sağlar.
+\emph{Doğal tümdengelim} böyle bir !!{derivation} sistemidir. Bu sistemde bir \emph{türetim}
+formüllerden oluşan bir ağaçtır. Bir !!a{derivation}{}in en üstteki formülleri
+\emph{varsayımlardır}. Diğer bütün formüller, !!{derivation}{}in doğru olması için,
+bir dizi
+\emph{çıkarım kuralından} biriyle doğru biçimde gerekçelendirilmelidir. Bunlar çiftler hâlinde gelir:
+her bağlaç ve niceleyici için bir giriş ve bir giderme kuralı. Örneğin
+bir~$!A$ formülü bir $\Elim{\lif}$ kuralıyla gerekçelendiriliyorsa, önceki
+formüller (\emph{öncüller}) $!B \lif !A$ ve $!B$ olmalıdır (bazı
+$!B$ için). Bazı çıkarım kuralları varsayımların
+\emph{kapatılmasına} da izin verir. Örneğin $!A \lif !B$, $!B$'den
+$\Intro{\lif}$ kullanılarak çıkarılıyorsa, $!A$'nın,
+$!B$ öncülüne götüren !!{derivation} içindeki varsayım olarak bütün geçişleri kapatılabilir; bunlara
+çıkarımda da kaydedilen bir etiket verilir.
+
+Son formülü~$!A$ olan bir !!a{derivation} varsa ve bütün varsayımlar
+kapatılmışsa, $!A$ bir teoremdir deriz ve~$\Proves !A$ yazarız. Bütün
+kapatılmamış varsayımlar bir~$\Gamma$ kümesindeyse $!A$'nın
+$\Gamma$'dan \emph{türetilebilir} olduğunu söyler ve $\Gamma \Proves !A$ yazarız.
+$\Gamma \Proves \lfalse$ ise $\Gamma$'ya \emph{tutarsız},
+aksi durumda \emph{tutarlı} deriz. Bu kavramlar birbiriyle ilişkilidir; örneğin
+$\Gamma \Proves !A$ ancak ve ancak $\Gamma \cup \{\lnot !A\} \Proves
+\lfalse$. Bunlar karşılık gelen semantik kavramlarla da ilişkilidir;
+örneğin $\Gamma \Proves !A$ ise $\Gamma \Entails !A$ olur. Doğal
+tümdengelimin bu özelliğine---~$\Gamma$'dan türetilebilenin
+$\Gamma$ tarafından gerektirileceğinin güvence altında olmasına---\emph{sağlamlık} denir.
+\emph{Sağlamlık teoremi}, türetimlerin uzunluğu üzerinde tümevarımla
+ispatlanır; bunun için her bir çıkarımın, öncülleri
+kendi açık varsayımları tarafından gerektiriliyorsa, sonucunun açık varsayımlardan
+gerektirilmesini koruduğu gösterilir.

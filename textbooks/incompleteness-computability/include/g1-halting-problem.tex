@@ -1,0 +1,145 @@
+% Part: incompleteness
+% Chapter: computability-incompleteness
+% Section: g1-halting-problem
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[tr]{inc}{cpi}{hal}
+\olsection{Durma Problemi Yoluyla Eksiklik}
+
+\begin{thm}\ollabel{thm:undecidable}
+$\Th{T}$, $\omega$-tutarlı ve bütün ilkel
+özyinelemeli bağıntıları temsil eden bir kuramsa $\Th{T}$~karar verilemezdir.
+\end{thm}
+
+\begin{proof}
+  $\Th{T}$ bütün ilkel özyinelemeli fonksiyonları temsil ettiğinden,
+  özellikle Kleene'nin $T$ yüklemini de temsil eder. Yani öyle bir
+  !!{formula}~$!T(e, x, s)$ vardır ki:
+  \begin{enumerate}
+    \item\ollabel{case:def} $\cfind{e}(n) \fdefined$ ise öyle bir~$k \in \Nat$ vardır ki
+    $\Th{T} \Proves !T(\num{e}, \num{n}, \num{k})$ olur ve
+    \item\ollabel{case:undef} $\cfind{e}(n) \fundefined$ ise her $k \in \Nat$ için
+    $\Th{T} \Proves \lnot !T(\num{e}, \num{n}, \num{k})$ olur.
+  \end{enumerate}
+  $\Th{T}$ $\omega$-tutarlıysa ve bütün
+  ilkel özyinelemeli bağıntıları temsil ediyorsa,
+  $K = \Setabs{e}{\cfind{e}(e) \fdefined}$ kümesine, yani ``kendi üzerinde durma
+  problemine'' karar verebileceğimizi göstereceğiz.
+
+  $\Th{T}$ bir kuram olduğundan mantıksal sonuç altında kapalıdır.
+  Özellikle $\Th{T} \Proves !T(\num{e}, \num{e}, \num{k})$ ise
+  $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$ da olur. Bu,
+  \olref{case:def} ile birlikte, şu anlama gelir: $\cfind{e}(e) \fdefined$ ise
+  $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$ olur. Öte
+  yandan $\Th{T}$ $\omega$-tutarlı olduğundan, hem
+  $\Th{T} \Proves \lnot !T(\num{e}, \num{e}, \num{k})$ ifadesinin her $k
+  \in \Nat$ için geçerli olması hem de $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e},
+  z)]$ olması mümkün değildir. Dolayısıyla \olref{case:undef} uyarınca, $\cfind{e}(e) \fundefined$ ise $\Th{T} \Proves/
+  \lexists[z][!T(\num{e}, \num{n}, z)]$ olur. Hepsi bir arada şunu verir:
+  $\cfind{e}(e) \fdefined$ ancak ve ancak $\Th{T} \Proves \lexists[z][!T(\num{e},
+  \num{n}, z)]$ ise.
+
+  $\Th{T}$ karar verilebilir olsaydı bu,
+  $\cfind{e}(e)$ değerinin tanımlı olup olmadığı, yani $e \in K$ olup olmadığı sorusunu,
+  $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$ olup olmadığına karar vererek yanıtlamamızı sağlardı.
+  Oysa $K$ karar verilemezdir (\olref[cmp][thy][ncp]{thm:K}).
+\end{proof}
+
+\begin{thm}
+  \ollabel{thm:complete-decidable}
+  $\Th{T}$ !!a{complete}, tutarlı ve !!{c.e.} bir kuramsa
+  $\Th{T}$ karar verilebilirdir.
+\end{thm}
+
+\begin{proof}
+  Biçimsel olmayan biçimde söylersek, !!a{c.e.} bir kuramın bütün
+  teoremlerini hesaplanabilir biçimde numaralandırabiliriz. $\Th{T} \Proves !A$ olup olmadığına, verilen bir $!A$ için, karar vermek üzere
+  bütün teoremlerin bu numaralandırmasında, ya
+  $!A$ ya da~$\lnot !A$ bulunana kadar aramak yeter. $\Th{T}$ !!{complete} olduğundan bu
+  er geç olmak zorundadır. Numaralandırmada $!A$ ortaya çıktığında
+  $\Th{T} \Proves !A$ olduğunu biliriz. Tutarlılık, $!A$ ile
+  $\lnot !A$ formüllerinden yalnızca birinin teorem olmasını güvence altına alır. Bu, numaralandırmada $\lnot !A$ ortaya çıktığında
+  $\Th{T} \Proves/ !A$ olduğunu biliriz.
+
+  Daha biçimsel olarak: $\Th{T}$ tam ve tutarlı olduğundan ve
+  hesaplanabilir bir~$f$ fonksiyonuyla numaralandırıldığından,
+  $\Th{T}$'nin teoremlerinin G\"odel sayılarından oluşan kümenin tümleyeni şudur:
+  \[\Complement{\Gn{\Th{T}}} = \Setabs{n}{\lexists[k][(\lnot
+  \fn{Sent}(n) \lor (\Gn{\lnot} \concat f(k)) = n)]},\] ($\Gn{!A} \in
+  \Nat \setminus \Gn{\Th{T}}$ ancak ve ancak $!A$ hiç tümce değilse ya da
+  değillemesi~$\Th{T}$'nin bir teoremiyse.
+  \olref[cmp][thy][eqc]{thm:exists-char} uyarınca $\Complement{\Gn{\Th{T}}}$
+  !!{c.e.}'dir ve dolayısıyla \olref[cmp][thy][cmp]{thm:ce-comp} uyarınca $\Th{T}$
+  karar verilebilirdir.
+\end{proof}
+
+\begin{cor}
+  $\Th{T}$ $\omega$-tutarlı ve !!{c.e.} ise ve bütün
+  ilkel özyinelemeli bağıntıları temsil ediyorsa eksiktir.
+\end{cor}
+
+\begin{proof}
+  $\Th{T}$'nin tam olduğunu varsayalım. $\omega$-tutarlı kuramlar
+  tutarlı olduğundan $\Th{T}$ tutarlıdır ve
+  \olref{thm:complete-decidable} uyarınca karar verilebilirdir. Bu,
+  \olref{thm:undecidable} ile çelişir.
+\end{proof}
+
+G\"odel'in birinci eksiklik teoreminin bu ispatı, köşegen lemması
+yoluyla yapılan bir ispatın verdiği biçimde karar verilemez bir tümce
+örneği vermez (bkz. \olref[inc][inp][1in]{sec}).
+
+\begin{thm}\ollabel{thm:g1} $\Th{T}$, $\omega$-tutarlı,
+  !!{c.e.} ve bütün ilkel özyinelemeli bağıntıları temsil eden bir kuram olsun.
+  O zaman öyle bir !!a{sentence}~$G$ vardır ki $\Th{T} \Proves/ G$ ve
+  $\Th{T} \Proves/ \lnot G$ olur. $G$,
+  $\Th{T}$'nin hesaplanabilir numaralandırmasından açıkça belirlenebilir.
+\end{thm}
+
+\begin{proof}
+  $f$,~$\Th{T}$'nin hesaplanabilir bir numaralandırması olsun. Şu
+  fonksiyonu ele alalım:~$g(e)$, aşağıdaki arama başarılı olursa $0$ değerini verir, başarısız olursa tanımsızdır:
+  $\lnot\lexists[z][!T(\num{e}, \num{e}, z)]$ formülünün bir ispatının~$f$ kullanılarak aranması.
+  $k$,~$g$'nin indisi olsun, yani $g
+  = \cfind{k}$. O zaman $g(e) \fdefined$ ancak ve ancak $\Th{T} \Proves
+  \lnot\lexists[z][!T(\num{e}, \num{e}, z)]$ olur; bu, $g$'nin tanımından çıkar.
+  Sonuç olarak öyle bir $m$ vardır ki $T(k, e, m)$ ancak ve ancak $\Th{T}
+  \Proves \lnot\lexists[z][!T(\num{e}, \num{e}, z)]$ olur. $e = k$ alınırsa,
+  öyle bir $m$ olduğunu elde ederiz ki $T(k, k, m)$ ancak ve ancak $\Th{T}
+  \Proves \lnot\lexists[z][!T(\num{k}, \num{k}, z)]$ olur.
+
+  $g(k) \fdefined$, yani $\cfind{k}(k) \fdefined$, yani
+  bir $m$ için $T(k, k, m)$ geçerli olsun. Önceki denklik uyarınca
+  $\Th{T} \Proves \lnot\lexists[z][!T(\num{k}, \num{k},
+  z)]$ olur. Öte yandan $\Th{T}$,~$T$'yi temsil ettiğinden
+  $\Th{T} \Proves !T(\num{k}, \num{k}, \num{m})$ olur ve dolayısıyla $\Th{T}
+  \Proves \lexists[z][!T(\num{k}, \num{k}, z)]$ de olur. Bu,
+  $\Th{T}$'nin tutarlılığıyla çelişir. Buradan $g(k) \fundefined$ olduğu sonucuna varabiliriz,
+  yani $\Th{T} \Proves/ \lnot\lexists[z][!T(\num{k}, \num{k}, z)]$ olur.
+
+  $g(k) \fundefined$ olduğundan $T(k, k, m)$ hiçbir~$m$ için geçerli değildir.
+  $\Th{T}$,~$T$'yi temsil ettiğinden $\Th{T} \Proves \lnot
+  !T(\num{k}, \num{k}, \num{m})$ her~$m$ için geçerlidir. $\Th{T}$
+  $\omega$-tutarlı olduğundan $\Th{T} \Proves/ \lexists[z][!T(\num{k},
+  \num{k}, z)]$ olur.
+
+  $G$ tümcesini
+  $\lnot\lexists[z][!T(\num{k}, \num{k}, z)]$ olarak alabileceğimizi gösterdik.
+  $g$'nin açık bir betimlemesine sahipsek~$k$ indisini~$g$ için belirleyebiliriz. Bunu,
+  $T$'nin açık bir betimlemesi ve
+  $T$'nin~$\Th{T}$ içinde !!a{formula}~$!T$ olarak temsil edilebilirliğinin etkin bir ispatıyla birleştirince,
+  $G$'nin~$\Th{T}$'nin hesaplanabilir numaralandırmasından etkin biçimde bulunabileceğini
+  elde ederiz.
+\end{proof}
+
+$\lexists[z][!T(\num{e}, \num{k}, z)]$ ifadesinin
+$\cfind{e}(k)\fdefined$ olduğunu ``söylediğini'' anımsayın. Sonuç olarak $\lexists[z][!T(\num{k},
+\num{k}, z)]$ ifadesi $g(k) = \cfind{k}(k)\fdefined$ olduğunu ya da
+$g$'nin kendi üzerinde durduğunu ``söyler''. Başka bir deyişle $g$,
+$\Th{T}$ içinde ``$g$ kendi üzerinde durmaz'' diyen bir formülün ispatını arar ve
+böyle bir ispat varsa durur, yoksa durmaz.
+
+\end{document}

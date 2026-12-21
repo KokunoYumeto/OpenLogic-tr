@@ -1,0 +1,31 @@
+Eksiklik teoremlerinin ispatı, bir kuramdaki (örneğin
+$\Th{PA}$ içindeki) ispatlanabilirlikten kuramın kendi dilinde, yani
+aritmetik dilinde söz etmenin bir yolunun bulunmasını
+gerektirir. Fakat aritmetik dili yalnızca sayılarla ilgilenir,
+formüllerle ya da !!{derivation}s{}le değil. Bu sorunun çözümü,
+!!{formula}s{}den ve !!{derivation}s{}den sayılara
+sistematik bir eşleme tanımlamaktır. Bir !!a{formula} ya da bir !!a{derivation} ile ilişkilendirilen
+sayıya onun \textbf{G\"odel sayısı} denir. $!A$ bir !!a{formula} ise
+$\Gn{!A}$ onun G\"odel sayısıdır. Şunu gösterdik: !!{formula}s üzerindeki önemli işlemler
+ilgili G\"odel sayıları üzerindeki ilkel
+özyinelemeli fonksiyonlara dönüşür.
+Örneğin $\Subst{!A}{t}{x}$, yani
+bir~$t$ terimini~$x$ değişkeninin~$!A$ içindeki her serbest geçişinin yerine koyma işlemi,
+bir $\fn{subst}(n,m,k)$ aritmetik fonksiyonuna karşılık gelir; bu fonksiyon
+$!A$, $t$ ve $x$'in G\"odel sayılarına uygulandığında
+$\Subst{!A}{t}{x}$ ifadesinin G\"odel sayısını verir. Başka bir deyişle
+$\fn{subst}(\Gn{!A}, \Gn{t}, \Gn{x}) = \Gn{\Subst{!A}{t}{x}}$.
+Benzer biçimde !!{derivation}s{}in özellikleri
+ilgili G\"odel sayıları üzerindeki ilkel özyinelemeli bağıntılara
+dönüşür. Özellikle $\fn{Deriv}(n)$ özelliği, yani
+$n$ doğal tümdengelimde doğru bir !!{derivation}{}in G\"odel sayısıysa onun için geçerli olan özellik,
+ilkel özyinelemelidir. Bunların ilkel özyinelemeli olduğunu göstermek
+hatırı sayılır bir çalışma ve zaman zaman biraz
+yaratıcılık gerektirdi ve esas olarak dizilerle işlem yapmanın
+ilkel özyinelemeli olması olgusuna dayandı. Bir~$\Th{T}$ kuramı
+!!{decidable} ise $\fn{Deriv}$ yüklemini kullanarak !!a{decidable} bir
+$\Prf[\Th{T}](n, m)$ bağıntısını tanımlayabiliriz; bu bağıntı $n$,
+G\"odel sayısı~$m$ olan !!{sentence}{}nin
+$\Th{T}$'den bir !!a{derivation}{}inin G\"odel sayısıysa geçerlidir. Bu bağıntı,
+$\Th{T}$'nin aksiyom kümesi ilkel özyinelemeliyse ilkel özyinelemelidir;
+$\Th{T}$'nin aksiyomları !!{decidable} olup ilkel özyinelemeli değilse yalnızca genel özyinelemelidir.
