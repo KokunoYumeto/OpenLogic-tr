@@ -34,22 +34,22 @@ için de doğru olmasını gerektirir; yani
 tanımıyla birleştirirsek şunu elde ederiz:
 \[
 \iftag{prvBox}{%
-  \Box!A \in \Delta \text{ ancak ve ancak } !A \in \Delta' \text{, }
-    R^\Sigma\Delta\Delta' \text{ olan bütün } \Delta' \text{ için}}{%
-  \Diamond!A \in \Delta \text{ ancak ve ancak } !A \in \Delta' \text{, }
-    R^\Sigma\Delta\Delta' \text{ olan en az bir } \Delta' \text{ için}}
+  \Box!A \in \Delta \text{ ancak ve ancak } !A \in \Delta' \text{,
+    her $\Delta'$ için şu koşulla: } R^\Sigma\Delta\Delta'}{%
+  \Diamond!A \in \Delta \text{ ancak ve ancak } !A \in \Delta' \text{, en
+    az bir } \Delta' \text{ için şu koşulla: } R^\Sigma\Delta\Delta'}
 \]
 \iftag{prvBox}{Soldan sağa yönü ele alın: $\Box!A\in\Delta$ ise her $!A$
   ve $R^\Sigma\Delta\Delta'$ olan her $\Delta'$ için $!A\in\Delta'$
   olduğunu söyler. $R^\Sigma\Delta\Delta'$ ancak ve ancak
-  $\Delta$ içindeki bütün $\Box!A$ formülleri için $!A\in\Delta'$ olacak
+  bütün $\Box!A\in\Delta$ için $!A\in\Delta'$ olacak
   biçimde tanımlanırsa bu geçerli olur. ``Ancak ve ancak''ın sağındaki
   koşulu daha kısa olarak
   $\Setabs{!A}{\Box!A\in\Delta}\subseteq\Delta'$ yazabiliriz.}{Sağdan
   sola yönü ele alın: $!A\in\Delta'$ ise, her $!A$ ve
   $R^\Sigma\Delta\Delta'$ olan her $\Delta'$ için
-  $\Diamond!A\in\Delta$ olduğunu söyler. $\Delta'$ içindeki bütün $!A$
-  formülleri için $\Diamond!A\in\Delta$ olduğunda
+  $\Diamond!A\in\Delta$ olduğunu söyler. bütün $!A\in\Delta'$
+  için $\Diamond!A\in\Delta$ olduğunda
   $R^\Sigma\Delta\Delta'$ geçerli olacak biçimde tanımlarsak bu sonuç
   geçerli olur. ``Ancak ve ancak''ın sağındaki koşulu daha kısa olarak
   $\Setabs{\Diamond!A}{!A\in\Delta'}\subseteq\Delta$ yazabiliriz.}
@@ -76,7 +76,7 @@ kuracaktır.
 \end{defn}
 
 Başka bir deyişle $\Box\Gamma$, $\Gamma$ içindeki her !!{formula}{}ün önüne
-$\Box$ konmuş hâlidir; $\Box^{-1}\Gamma$ ise $\Gamma$ içindeki bütün
+$\Box$ konmuş hâliyle $\Gamma$'dır; $\Box^{-1}\Gamma$ ise $\Gamma$ içindeki bütün
 $\Box$'lı !!{formula}s{}in baştaki $\Box$'ları kaldırılmış hâlidir. Bu tanım
 tek başına çok önemli değildir; fakat gösterimi epeyce sadeleştirecektir.
 
@@ -92,11 +92,11 @@ yani bu, $\Gamma$ içinde $\Box$ ile başlayan bütün !!{formula}s{}in kümesid
 \end{lem}
 
 \begin{proof}
-  $\Gamma\Proves[\Sigma]!A$ ise $!B_1,\dots,!B_k\in\Gamma$ bulunur ve
+  $\Gamma\Proves[\Sigma]!A$ ise $!B_1$, \dots, $!B_k \in \Gamma$ bulunur ve
   $\Sigma\Proves !B_1\lif(!B_2\lif\cdots(!B_n\lif !A)\cdots)$ olur.
   $\Sigma$ normal olduğundan \RK{} kuralıyla
   $\Sigma\Proves\Box!B_1\lif(\Box!B_2\lif\cdots(\Box!B_n\lif
-  \Box!A)\cdots)$; açıkça $\Box!B_1,\dots,\Box!B_k\in\Box\Gamma$.
+  \Box!A)\cdots)$; açıkça $\Box!B_1$, \dots, $\Box!B_k \in \Box\Gamma$.
   Dolayısıyla tanım gereği $\Box\Gamma\Proves[\Sigma]\Box!A$.
 \end{proof}
 
@@ -150,7 +150,7 @@ yani bu, $\Gamma$ içinde $\Box$ ile başlayan bütün !!{formula}s{}in kümesid
   $\Gamma$ tam $\Sigma$-tutarlı olsun. Sağdan sola yön kolaydır:
   $\Diamond\Delta\subseteq\Gamma$ ve $!A\in\Delta$ olan tam
   $\Sigma$-tutarlı bir $\Delta$ alalım. O zaman
-  $\Diamond!A\in\Diamond\Delta\subseteq\Gamma$.
+  $\Diamond!A\in\Diamond\Delta\subseteq\Gamma$, yani $\Diamond!A\in\Gamma$.
 
   Soldan sağa yön için $\Diamond!A\in\Gamma$ varsayalım. $!A\in\Delta$ ve
   $\Diamond\Delta\subseteq\Gamma$ olan tam $\Sigma$-tutarlı bir $\Delta$

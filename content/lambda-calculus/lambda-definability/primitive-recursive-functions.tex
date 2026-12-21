@@ -30,8 +30,8 @@ Aşağıdaki terimler bu fonksiyonları !!{lambda define}:
 
 \begin{lem}
   \ollabel{lem:comp} $k$ yerli $f$ fonksiyonu ile $n$ yerli
-  $g_0,\dots,g_{k-1}$ fonksiyonlarının sırasıyla
-  $F,G_0,\dots,G_{k-1}$ terimleri tarafından !!{lambda definable}
+  $g_0$, \dots,~$g_{k-1}$ fonksiyonlarının sırasıyla
+  $F$, $G_0$, \dots,~$G_{k-1}$ terimleri tarafından !!{lambda definable}
   olduğunu ve $h$'nin bunlardan bileşkeyle tanımlandığını varsayın. O zaman
   $h$ de !!{lambda definable}.
 \end{lem}
@@ -57,7 +57,7 @@ olmaları gerekir.
 
 \begin{lem}\ollabel{lem:prim}
   $f$ $n$ yerli, $g$ ise $n+2$ yerli bir fonksiyon olsun; bunların sırasıyla
-  $F,G$ terimleri tarafından !!{lambda definable} olduğunu ve $h$'nin $f,g$
+  $F$ ve~$G$ terimleri tarafından !!{lambda definable} olduğunu ve $h$'nin $f$ ve~$g$
   fonksiyonlarından ilkel özyinelemeyle tanımlandığını varsayın. O zaman $h$
   de !!{lambda definable}.
 \end{lem}
@@ -88,22 +88,22 @@ olmaları gerekir.
   çiftin ikinci bileşenini, yani son $h$ değerini döndürürüz. Şimdi bunun
   gerçekten ilkel özyinelemenin bir gösterimi olduğunu ispatlayalım.
 
-  Her $n,m$ için $H\,\num n\,\num m\red\num{h(n,m)}$ olduğunu göstermek
-  istiyoruz. Önce $D_n\ident\Subst{D}{\num n}{x}$ ise
-  $D_n^m\tuple{\num0,F\,\num n}\red
-  \tuple{\num m,\num{h(n,m)}}$ olduğunu $m$ üzerinde tümevarımla gösterelim.
+  Her $n$ ve $m$ için $H\,\num{n}\,\num{m} \red \num{h(n,m)}$ olduğunu göstermek
+  istiyoruz. Önce $D_n \ident \Subst{D}{\num{n}}{x}$ ise
+  $D_n^m \tuple{\num{0}, F\, \num{n}} \red
+  \tuple{\num{m}, \num{h(n, m)}}$ olduğunu $m$ üzerinde tümevarımla gösterelim.
 
   $m=0$ ise göstermek istediğimiz
-  $D_n^0\tuple{\num0,F\,\num n}\red\tuple{\num0,\num{h(n,0)}}$'dır.
-  Sol taraf doğrudan $\tuple{\num0,F\,\num n}$'dir. $F$, $f$'yi
-  !!{lambda define}s; dolayısıyla bu çift $\tuple{\num0,\num{f(n)}}$'ye
+  $D_n^0 \tuple{\num{0}, F\, \num{n}} \red \tuple{\num{0}, \num{h(n, 0)}}$'dır.
+  Oysa $D_n^0 \tuple{\num{0}, F\, \num{n}}$ doğrudan $\tuple{\num{0}, F\, \num{n}}$'dir. $F$, $f$'yi
+  !!{lambda define}s; dolayısıyla bu çift $\tuple{\num{0}, \num{f(n)}}$'ye
   indirgenir. $f(n)=h(n,0)$ olduğundan sonuç
-  $\tuple{\num0,\num{h(n,0)}}$'dır.
+  $\tuple{\num{0}, \num{h(n,0)}}$'dır.
 
-  Şimdi $D_n^m\tuple{\num0,F\,\num n}\red
-  \tuple{\num m,\num{h(n,m)}}$ olduğunu varsayın. Göstermek istediğimiz
-  $D_n^{m+1}\tuple{\num0,F\,\num n}\red
-  \tuple{\num{m+1},\num{h(n,m+1)}}$'dır.
+  Şimdi $D_n^m \tuple{\num{0}, F\, \num{n}} \red
+  \tuple{\num{m}, \num{h(n, m)}}$ olduğunu varsayın. Göstermek istediğimiz
+  $D_n^{m+1} \tuple{\num{0}, F\, \num{n}} \red
+  \tuple{\num{m+1}, \num{h(n, m+1)}}$'dır.
   \begin{align*}
     D_n^{m+1} \tuple{\num{0}, F\, \num{n}}
     & \ident D_n(D_n^{m} \tuple{\num{0}, F\, \num{n}})\\
@@ -126,12 +126,12 @@ olmaları gerekir.
   Son olarak şunu ele alalım:
   \begin{align*}
     H\,\num n\,\num m &\ident \lambd[x][\lambd[y][\fn{Snd} (y
-        (\lambd[p][\tuple{\fn{Succ} (\fn{Fst}\, p), (G\, x\,
-          (\fn{Fst}\, p)\, (\fn{Snd}\, p))}]) \tuple{\num{0}, F x})]]\\
+        (\lambd[p].\tuple{\fn{Succ} (\fn{Fst}\, p), (G\, x\,
+          (\fn{Fst}\, p)\, (\fn{Snd}\, p))}) \tuple{\num{0}, F x})]]\\
     & \qquad\,\num n\, \num m\\
     & \red \fn{Snd} (\num m \,
-    \underbrace{(\lambd[p][\tuple{\fn{Succ} (\fn{Fst}\, p), (G \,\num n\,
-      (\fn{Fst}\, p) (\fn{Snd}\, p))}])}_{D_n} \tuple{\num{0}, F \num n})\\
+    \underbrace{(\lambd[p].\tuple{\fn{Succ} (\fn{Fst}\, p), (G \,\num n\,
+      (\fn{Fst}\, p) (\fn{Snd}\, p))})}_{D_n} \tuple{\num{0}, F \num n})\\
     & \ident \fn{Snd} (\num m \, D_n\, \tuple{\num{0}, F \num n})\\
     & \red \fn{Snd} \,(D_n^m  \tuple{\num{0}, F \num n})\\
     & \red \fn{Snd} \,\tuple{\num{m}, \num{h(n, m)}} \\

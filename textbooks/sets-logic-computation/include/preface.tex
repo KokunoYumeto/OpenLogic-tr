@@ -1,0 +1,203 @@
+\chapter{Önsöz}
+
+Bu kitap, özellikle bilgisayar bilimi ve felsefe öğrencilerini hedefleyen
+bir metamantık girişidir. ``Metamantık'' adını, mantığın kendisini inceleyen
+disiplin olmasından alır. Asıl anlamıyla mantık geçerli çıkarım ilkeleriyle
+ilgilenir; simgesel ya da biçimsel biçimi ise bu ilkeleri önerme mantığı ve
+birinci dereceden mantık dilleri gibi biçimsel diller kullanarak sunar.
+Metamantık bu dillerin ve onları kullanan doğru çıkarım ilkelerinin
+özelliklerini araştırır. Bu biçimsel dillerin ifadelerine nasıl kesin bir
+anlam verileceği, geçerli çıkarım ilkelerinin nasıl gerekçelendirileceği ve
+hesaplama özellikleri de dâhil olmak üzere çeşitli !!{derivation}
+sistemlerinin hangi özelliklere sahip olduğu gibi konuları inceler. Bu
+sorular kendi başlarına önemli ve ilginçtir; çünkü incelenen diller ve
+!!{derivation} sistemleri pek çok farklı alanda---özellikle matematik,
+felsefe, bilgisayar bilimi ve dilbilimde---uygulanır; ayrıca genel olarak
+biçimsel sistemlerin nasıl inceleneceğine de örnek oluştururlar. Burada
+incelediğimiz mantık dilleri insanların ilgilendiği tek diller değildir.
+Örneğin dilbilimciler ve filozoflar önerme mantığı ile birinci dereceden
+mantığın dillerinden çok daha karmaşık dillerle ilgilenir; bilgisayar
+bilimcileri ise programlama dilleri gibi bambaşka dil \emph{türleriyle}
+ilgilenir. Ele aldığımız yöntemler---biçimsel dillere nasıl semantik
+verileceği, biçimsel diller hakkında sonuçların nasıl ispatlanacağı,
+biçimsel dillerin özelliklerinin nasıl araştırılacağı---bu durumlarda da
+uygulanabilir.
+
+Her disiplin gibi metamantığın da hem bir sonuçlar ya da olgular bütünü hem
+de bir yöntemler ve teknikler dağarcığı vardır ve bu metin her ikisini de
+kapsar. Pek çok öğrencinin ele aldığımız sonuçların tamamını bu dersin
+dışında bilmesi gerekmeyecektir; ancak bu sonuçları ortaya koymak için
+kullandığımız yöntemlere gereksinim duyacak ve bunları kullanacaklardır.
+Örneğin Löwenheim--Skolem teoremi bilgisayar biliminde sık karşımıza çıkmaz,
+ama onu ispatlamak için kullandığımız yöntemler çıkar. Öte yandan ele
+aldığımız sonuçların birçoğu, örneğin bilim felsefesi ve metafizikteki
+belirli tartışmalarla ilgilidir. Felsefe öğrencilerinin bu dersin dışında bu
+sonuçları ispatlayabilmeleri gerekmeyebilir; ancak sonuçların ne söylediğini
+anlamaları gerekir---ve bu sonuçları gerçekten \emph{anlamak}, ancak onları
+ortaya koymak için gereken tanımlar ve ispatlar üzerine derinlemesine
+düşünmekle mümkündür. Bu metinde ele alınan sonuçların ve yöntemlerin
+bilgisayar bilimi ve felsefe öğrencileri için önerilen---hatta bazı
+durumlarda zorunlu tutulan---çalışma konuları olmasının nedenleri kısmen
+bunlardır.
+
+Malzeme üç kısma ayrılmıştır. \Olref[sfr][][]{part} küme kuramını ele alır.
+Mantık ve metamantık tarihsel olarak ``matematiğin temelleri'' denen alanla
+çok yakından bağlantılıdır. Matematiğin temelleri; tam sayılar, rasyonel ve
+gerçel sayılar, fonksiyonlar, uzaylar vb. matematiksel nesnelerin nihai
+olarak nasıl anlaşılması gerektiğiyle ilgilenir. Küme kuramı buna bir yanıt
+sunar (başka yanıtlar da vardır) ve bu yüzden küme kuramı ile mantık uzun
+zamandır yan yana incelenmektedir. Kümeler, bağıntılar ve fonksiyonlar aynı
+zamanda yalnızca matematikte değil, bilgisayar biliminde ve felsefenin daha
+teknik köşelerinde de her türlü biçimsel araştırmada her yerdedir. Elbette
+mantığın semantiği ve ispat kuramı ile hesaplanabilirliğin temelleri
+hakkındaki sonuçları formülleştirmek ve ispatlamak için bunu yapabileceğimiz
+bir terminolojiye sahip olmak zorunludur. Örneğin ifadeler kümelerinden,
+mantıksal sonuç ve ispatlanabilirlik bağıntılarından, yüklem simgelerinin
+yorumlarından (ki bunlar bağıntı çıkar), hesaplanabilir fonksiyonlardan ve
+bunlar arasındaki çeşitli bağıntılar ile bunları kullanan kuruluşlardan söz
+edeceğiz. Bunlar için kısa simgelere sahip olmak ve kümelerin, bağıntıların
+ve fonksiyonların genel özellikleri üzerine derinlemesine düşünmek yararlı
+olacaktır. Matematiksel düşünmeye ve matematiksel ispatlar kurmaya alışkın
+değilseniz, küme kuramı üzerine olan ilk kısmı bir alıştırma alanı olarak
+düşünün: bütün temel tanımlar verilecek ve bunları kullanarak giderek daha
+karmaşık ispatlar yapacağız. Özellikle ilk kısımda bu ispatları
+anlamanın---ve bunları kendiniz bulup formülleştirebilmenin---sonuçları
+anlamaktan belki de daha önemli olduğunu unutmayın. Matematiksel düşünme
+sizin için yeniyse, örnekler ve alıştırmalar üzerinde derinlemesine
+düşünmeniz önemlidir.
+
+Yine de ilk kısımda önemli bir sonucu ortaya koyacağız. Bu sonuç---Cantor
+teoremi---bilimlerin herhangi bir alanında bulunabilecek en çarpıcı kavramsal
+çözümleme örneklerinden birine, yani Cantor'un sonsuzluk çözümlemesine
+dayanır. Sonsuzluk yüzyıllar boyunca hem matematikçileri hem de filozofları
+şaşırtmıştır. Cantor'a kadar hiç kimse bunun hakkında doğru biçimde nasıl
+düşüneceğini bilmiyordu. Pek çok kişi bunu düşünmenin kendisini bile bir
+hata sayıyor, sonsuz bir topluluk kavramının kendi içinde tutarsız olduğuna
+inanıyordu. Cantor sonsuzluğu tutarlı bir biçimde üzerinde çalışabileceğimiz
+bir konuya dönüştürdü ve sonsuz topluluklar---ve sonsuz toplulukların
+büyüklüklerini ölçebileceğimiz sonsuz sayılar---hakkında eksiksiz bir kuram
+geliştirdi. Farklı sonsuzluk düzeyleri olduğunu gösterdi. Bu ``sonlu ötesi''
+sayılar kuramı güzel ve inceliklidir; bu kuramda çok fazla ilerlemeyeceğiz,
+ama farklı sonsuzluk düzeyleri olduğunu, özellikle de ``sayılabilir'' ve
+``sayılamaz'' sonsuzluk düzeylerinin bulunduğunu gösterebileceğiz. Bu
+sonucun önemli uygulamaları vardır; ama aynı zamanda kendine saygısı olan
+her matematikçinin, bilgisayar bilimcisinin ve filozofun bilmesi gereken
+türden bir sonuçtur.
+
+\Olref[fol][][]{part} içinde birinci dereceden mantığa geçeriz. Birinci
+dereceden mantığın dilini ve semantiğini, yani birinci dereceden yapıların
+ne olduğunu ve birinci dereceden mantığın bir tümcesinin bir yapıda ne zaman
+doğru olduğunu tanımlayacağız. Bu, iki önemli şey yapmamızı sağlayacaktır:
+(1)~Bir tümcenin bir başkasının mantıksal sonucu ne zaman olduğunu
+matematiksel kesinlikle tanımlayabiliriz. (2)~Birinci dereceden bir yapıyı
+oluşturan bağıntıların, o yapıda doğru olan tümceler tarafından nasıl
+betimlendiğini---karakterize edildiğini---de ele alabiliriz. Bu özellikle
+bizi, birinci dereceden dillerin tümcelerinin belirli türden yapıları
+karakterize etmek için kullanıldığı aksiyomatik yöntemin tartışılmasına
+götürür. Ardından ispat kuramıyla ilgilenecek ve 1930'larda Gerhard Gentzen
+tarafından tanımlandığı biçimiyle sekant hesabının ve doğal tümdengelimin
+özgün sürümlerini inceleyeceğiz. (Eğitmeniniz yalnızca birini işlemeyi
+seçebilir; bu durumda ``!!{derivation}s'' ve ``!!{derivability}''
+göndermelerinin her biri onun seçtiği sistemi ifade edecektir.) Semantik
+sonuç kavramı ile sözdizimsel !!{derivability} kavramı, bir tümcenin başka
+tümcelerden çıkması düşüncesini kesinleştirmenin iki tümüyle farklı yolunu
+verir. Sağlamlık ve tamlık teoremleri bu iki karakterizasyonu birbirine
+bağlar. Özellikle, bir tümcenin başka tümcelerin semantik sonucu olduğu her
+durumda onlardan !!{derivable} olduğunu da ifade eden Gödel'in tamlık
+teoremini ispatlayacağız. Eşdeğer bir ifade şudur: bir tümceler topluluğu
+tutarlıysa---yani onlardan çelişkili hiçbir şey ispatlanamıyorsa---hepsini
+doğru kılan bir yapı vardır.
+
+Tamlık teoreminin ikinci ifadesi belki de daha şaşırtıcıdır. Gödel'in bu
+sonucu ispatladığı sıralarda (1929'da), Alman matematikçi David Hilbert
+tutarlılığın (yani çelişkiden arınmış olmanın) matematiksel varoluş için
+gereken tek şey olduğu görüşünü savunmasıyla tanınıyordu. Başka bir deyişle,
+bir matematikçi bir yapıyı ya da yapılar sınıfını tutarlı biçimde
+betimleyebildiğinde, bu tür yapıların varlığına inanmaya hakkı olmalıdır. O
+dönemde pek çok kişi bu düşünceyi saçma bulmuştu: bir yapıyı kendinizle
+çelişmeden betimleyebilmenizden, böyle bir yapının gerçekten var olduğu
+elbette çıkmazdı. Ne var ki Gödel'in tamlık teoreminin söylediği tam olarak
+budur. Bu paradoksal---ve kesinlikle felsefi bakımdan merak uyandıran---yönüne
+ek olarak, tamlık teoreminin verilen tümceleri doğru kılan yapıların varlığı
+hakkında daha başka sonuçlar ispatlamamızı sağlayan iki önemli uygulaması da
+vardır. Bunlar tıkızlık ve Löwenheim--Skolem teoremleridir.
+
+\Olref[tur][][]{part} içinde mantığı hesaplanabilirlikle ilişkilendiririz.
+Burada da tarihsel bir bağlantı vardır: David Hilbert, verilen bir mantık
+tümcesinin bir ispatı olup olmadığına karar verecek mekanik bir yöntem
+bulmayı mantığın temel bir problemi olarak ortaya koymuştu. Böyle bir yöntem
+elbette önerme mantığı için vardır: tüm doğruluk tablolarını denetlemek
+yeterlidir ve bunlardan yalnızca sonlu sayıda olduğu için yöntem sonunda
+doğru bir yanıt verir. Birinci dereceden mantık için bu kadar doğrudan bir
+yöntem mümkün değildir; çünkü olası yapıların sayısı sonsuzdur (ve yapıların
+kendileri de sonsuz olabilir). Mantıkçılar yıllarca daha ustaca yöntemler
+bulmak için çalıştılar. Sonunda Alonzo Church ve Alan Turing böyle bir
+yöntemin bulunmadığını ortaya koydular. Bunu yapabilmek için önce genel
+olarak mekanik bir yöntemin ne olduğuna ilişkin kesin bir tanım vermek
+gerekti. Bir karar yordamı önerilmiş olsaydı, büyük olasılıkla etkili bir
+yöntem olarak kabul edilirdi. Etkili bir yöntemin var olmadığını ispatlamak
+için ise önce ``etkili yöntem''i tanımlamak ve bu tanım temelinde bir
+olanaksızlık ispatı vermek gerekir. Turing'in yaptığı da budur: mekanik bir
+yordamın ilkece yapabileceklerinin matematiksel bir modeli olarak Turing
+makinesi\footnote{Turing elbette buna kendisi bu adı vermemiştir.}
+düşüncesini önerdi. Bu, biçimsel olmayan bir kavramın matematiksel aygıtlar
+kullanılarak yapılan bir başka \emph{kavramsal çözümleme} örneğidir ve
+bilgisayar bilimi için belki de Cantor'un sonsuzluk çözümlemesinin matematik
+için taşıdığı ölçüde önem taşır. Son büyük girişimimiz iki olanaksızlık
+teoreminin ispatı olacaktır: ``durma problemi'' diye adlandırılan problemin
+Turing makineleriyle çözülemeyeceğini ve son olarak Hilbert'in (mantık için)
+``karar problemi''nin de çözülemeyeceğini göstereceğiz.
+
+Bu metin, matematiksel tanımları ele almamız ve sonuçlarımızı matematiksel
+olarak ispatlamamız anlamında matematikseldir. Ancak kapsamlı bir matematik
+ön bilgisine gereksinim duymanız anlamında matematiksel değildir. Bu
+metindeki hiçbir şey cebir, trigonometri ya da analiz bilgisi gerektirmez.
+Matematiğin işleyiş biçimine dair herhangi bir aşinalık gerektirmemek için
+de özel bir çaba gösterdik: aslında amaçlardan biri, sonuçlarımızı anlamak
+ve ispatlamak için gereken akıl yürütme türlerini ve ispat becerilerini
+\emph{geliştirmektir}. Metnin düzeni tek bir nedenden dolayı matematiksel
+uzlaşımları izler: bu uzlaşımlar açıklık ve kesinlik özellikle önemli olduğu
+için geliştirilmiştir; dolayısıyla örneğin bir şeyin bir argümanın sonucu
+olarak mı ileri sürüldüğünü, başka bir şey için gerekçe olarak mı
+sunulduğunu, yoksa yeni bir sözcük dağarcığı mı tanıttığını bilmek son
+derece önemlidir. Bu nedenle matematiksel uzlaşımları izliyor ve yeni
+terminoloji ya da simgeler tanıtmak için kullanılan parçaları ``tanım''; bir
+sonucu ya da bulguyu kaydettiğimiz parçaları ise ``teorem'', ``önerme'',
+``lemma'' ya da ``sonuç'' olarak etiketliyoruz. Bu uzlaşımların dışında,
+ilk mantık dersinden aşina olabileceğiniz mantıksal ispat yöntemlerini
+kullanacak ve sonuçları ispatlamak için \emph{tümevarım} yönteminden de
+geniş ölçüde yararlanacağız. Eklerin iki bölümü bu ispat yöntemlerine
+ayrılmıştır.
+
+\paragraph{Eğitmenler için notlar} Bu kitaptaki malzeme, bir dönemlik ikinci
+bir biçimsel mantık dersi için uygundur. Bu kitaptaki kadar ayrıntıya
+girmesem de, ben bunu Calgary Üniversitesi'nde verilen Logic~II dersinde 12
+haftada işliyorum. Örneğin genellikle yalnızca doğal tümdengelimden söz
+ediyor ve özdeşlik için ayrıntılı tamlık ispatlarını dışarıda bırakıyorum.
+Öğrenciler, genellikle Fitch biçiminde olması dışında aynı doğal tümdengelim
+kurallarını kullanan
+\emph{\href{https://forallx.openlogicproject.org}{forall x: Calgary}} ile
+okutulan Logic~I dersini almış olurlar.
+
+Bu kitabın en güncel sürümü PDF olarak
+\href{https://slc.openlogicproject.org}{slc.openlogicproject.org} adresinde
+bulunabilir, ancak sık sık değişmektedir. CC BY lisansı size kitabı kendiniz
+indirip dağıtma hakkı verir. Kitabı kullandığınız dönem boyunca tüm
+öğrencilerinizin kitabın aynı sürümüne sahip olmasını sağlamak için bunu
+yapmalısınız: öğrencilerinize yalnızca bağlantıyı vermek yerine kullanmaya
+karar verdiğiniz PDF'yi öğrenme yönetim sisteminize (LMS) yükleyin.
+PDF'leri kitabevinize bastırmakta da özgürsünüz; ancak bazı kitabevleri
+Amazon'da bulunan karton kapaklı kitapları satın alıp stoklayabilecektir.
+
+Birinci dereceden mantığın sözdizimi, semantiği ve ispat sistemleri, Graham
+Leach-Krouse'un ücretsiz, çevrim içi mantık öğretim yazılımı uygulaması
+\emph{Carnap} (\href{https://carnap.io}{carnap.io}) tarafından
+desteklenmektedir. Bu uygulama, doğal tümdengelim ve sekant hesabı
+!!{derivation}s{}i, basit kuramlar için yapılar verme ve simgeleştirme
+alıştırmaları gibi alıştırmaların teslim edilmesine ve otomatik olarak
+notlandırılmasına olanak tanır. Ayrıca \olref[tur][][]{part} içindeki
+malzemeyi örneklendirmek için kullanılabilecek bir Turing makinesi
+simülatörü de
+\href{https://turing.openlogicproject.org}{turing.openlogicproject.org}
+adresinde bulunmaktadır. Oradaki örnekler simülatörde önceden yüklenmiş
+olarak hazırdır.

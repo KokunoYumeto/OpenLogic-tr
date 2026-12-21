@@ -41,19 +41,19 @@
 \end{defn}
 
 \begin{explain}
-Örneğin tam bir dal $\sFmla{\True}{!B \land !C}[\sigma]$ içerdiğinde hem
+Örneğin tam bir dal $\sFmla{\True}{!B \land !C}$ içerdiğinde hem
 $\sFmla{\True}{!B}[\sigma]$ hem $\sFmla{\True}{!C}[\sigma]$ içerir.
 $\sFmla{\True}{!B \lor !C}[\sigma]$ içeriyorsa
-$\sFmla{\True}{!B}[\sigma]$ ile $\sFmla{\True}{!C}[\sigma]$'dan en az birini
-içerir. \iftag{prvBox}{$\sFmla{\False}{\Box !B}[\sigma]$}
-{$\sFmla{\True}{\Diamond !B}[\sigma]$} içeriyorsa en az bir $n$ için ayrıca
-\iftag{prvBox}{$\sFmla{\False}{!B}[\sigma.n]$}
-{$\sFmla{\True}{!B}[\sigma.n]$} içerir. \iftag{prvBox}
-{$\sFmla{\True}{\Box !B}[\sigma]$}
-{$\sFmla{\False}{\Diamond !B}[\sigma]$} içerdiğinde ise $\sigma.n$'nin dalda
+$\sFmla{\False}{!B}[\sigma]$ ile $\sFmla{\True}{!C}[\sigma]$'dan en az birini
+içerir. \iftag{prvBox}{$\sFmla{\False}{\Box}[\sigma]$}
+{$\sFmla{\True}{\Diamond}[\sigma]$} içeriyorsa en az bir $n$ için ayrıca
+\iftag{prvBox}{$\sFmla{\False}{\Box}[\sigma.n]$}
+{$\sFmla{\True}{\Diamond}[\sigma.n]$} içerir. \iftag{prvBox}
+{$\sFmla{\True}{\Box}[\sigma]$}
+{$\sFmla{\False}{\Diamond}[\sigma]$} içerdiğinde ise $\sigma.n$'nin dalda
 kullanılmış olduğu her $n$ için ayrıca \iftag{prvBox}
-{$\sFmla{\True}{!B}[\sigma.n]$}
-{$\sFmla{\False}{!B}[\sigma.n]$} içerir.
+{$\sFmla{\True}{\Box}[\sigma.n]$}
+{$\sFmla{\False}{\Diamond}[\sigma.n]$} içerir.
 \end{explain}
 
 \begin{prop}\ollabel{prop:complete-tableau}
@@ -69,12 +69,12 @@ kullanılmış olduğu her $n$ için ayrıca \iftag{prvBox}
   ucunda, kalan bütün önekli !!{formula}s için kuralı uygulayın. Önekli
   !!{formula}s{}in sayısı ve dalda kullanılan öneklerin sayısı sonlu olduğundan,
   bu yordam sonunda özgün dalı genişleten (belki birçok) dal verir. Yordamı
-  bunların her birine uygulayıp yineleyin. Kuruluş gereğince her dal tamdır.
+  bunların her birine uygulayıp yineleyin. Fakat kuruluş gereğince her dal kapalıdır.
 \end{proof}
 
 \begin{thm}[Tamlık]
   \ollabel{thm:tableau-completeness}
-  $\Gamma$ kapalı bir !!{tableau}{}ya sahip değilse sağlanabilirdir.
+  $\Gamma$ kapalı bir !!{tableau}{}ya sahip değilse, $\Gamma$ sağlanabilirdir.
 \end{thm}
 
 \begin{proof}
@@ -101,7 +101,7 @@ ise $\mSat/{M(\Delta)}{!A}[\sigma]$ olduğunu gösterelim.
 
 \begin{enumerate}
   \item \indcase{!A}{p}{$\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ ise
-    (değerlemenin tanımı gereğince) $\sigma \in V(p)$ ve dolayısıyla
+    ($V$'nin tanımı gereğince) $\sigma \in V(p)$ ve dolayısıyla
     $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
 
     $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ ise
@@ -130,7 +130,7 @@ ise $\mSat/{M(\Delta)}{!A}[\sigma]$ olduğunu gösterelim.
       $\sFmla{\False}{!B}[\sigma] \in \Delta$ ya da
       $\sFmla{\False}{!C}[\sigma] \in \Delta$. Tümevarım varsayımıyla
       $\mSat/{M(\Delta)}{!B}[\sigma]$ ya da
-      $\mSat/{M(\Delta)}{!C}[\sigma]$. Dolayısıyla
+      $\mSat/{M(\Delta)}{!B}[\sigma]$. Dolayısıyla
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{Alıştırma.}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ ise, dal tam olduğundan
@@ -144,7 +144,7 @@ ise $\mSat/{M(\Delta)}{!A}[\sigma]$ olduğunu gösterelim.
       hem $\sFmla{\False}{!B}[\sigma] \in \Delta$ hem
       $\sFmla{\False}{!C}[\sigma] \in \Delta$. Tümevarım varsayımıyla hem
       $\mSat/{M(\Delta)}{!B}[\sigma]$ hem
-      $\mSat/{M(\Delta)}{!C}[\sigma]$. Dolayısıyla
+      $\mSat/{M(\Delta)}{!B}[\sigma]$. Dolayısıyla
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{Alıştırma.}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ ise, dal tam olduğundan
@@ -158,7 +158,7 @@ ise $\mSat/{M(\Delta)}{!A}[\sigma]$ olduğunu gösterelim.
       hem $\sFmla{\True}{!B}[\sigma] \in \Delta$ hem
       $\sFmla{\False}{!C}[\sigma] \in \Delta$. Tümevarım varsayımıyla hem
       $\mSat{M(\Delta)}{!B}[\sigma]$ hem
-      $\mSat/{M(\Delta)}{!C}[\sigma]$. Dolayısıyla
+      $\mSat/{M(\Delta)}{!B}[\sigma]$. Dolayısıyla
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{\Box !B}{\iftag{probBox}{Alıştırma.}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ ise, dal tam olduğundan
@@ -172,14 +172,14 @@ ise $\mSat/{M(\Delta)}{!A}[\sigma]$ olduğunu gösterelim.
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ ise, dal tam olduğundan
       bazı $\sigma.n$ için $\sFmla{\False}{!B}[\sigma.n] \in \Delta$.
       Tümevarım varsayımıyla $\mSat/{M(\Delta)}{!B}[\sigma.n]$.
-      $R\sigma(\sigma.n)$ olduğundan $R\sigma\sigma'$ ve
+      $R\sigma(\sigma.n)$ olduğundan
       $\mSat/{M(\Delta)}{!B}[\sigma']$ olan bir $\sigma'$ vardır.
       Dolayısıyla $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{\Diamond !B}{\iftag{probDiamond}{Alıştırma.}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ ise, dal tam olduğundan
       bazı $\sigma.n$ için $\sFmla{\True}{!B}[\sigma.n] \in \Delta$.
       Tümevarım varsayımıyla $\mSat{M(\Delta)}{!B}[\sigma.n]$.
-      $R\sigma(\sigma.n)$ olduğundan $R\sigma\sigma'$ ve
+      $R\sigma(\sigma.n)$ olduğundan
       $\mSat{M(\Delta)}{!B}[\sigma']$ olan bir $\sigma'$ vardır.
       Dolayısıyla $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
 

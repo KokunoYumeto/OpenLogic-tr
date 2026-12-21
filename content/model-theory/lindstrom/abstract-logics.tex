@@ -86,7 +86,7 @@ aşağıdaki özellikleri taşıyorsa \emph{normal}dir:
   $c$'ye $a$ değerini veren $\Struct{M}$ yapısının $\Lang{L}$'ye
   genişlemesidir.
 \item (\emph{Göreleleştirme Özelliği}) !!a{sentence} $!E\in L(\Lang{L})$
-  ile $\Lang{L}$ içinde bulunmayan $R,c_1,\dots,c_n$ simgeleri verilsin.
+  ile $\Lang{L}$ içinde bulunmayan $R$, $c_1$, \dots, $c_n$ simgeleri verilsin.
   $!E$'nin $\Atom{R}{x,c_1,\dots,c_n}$ ifadesine
   \emph{göreleleştirmesi} denen öyle !!a{sentence}
   $!F\in L(\Lang{L}\cup\{R,c_1,\ldots,c_n\})$ vardır ki her
@@ -98,8 +98,8 @@ aşağıdaki özellikleri taşıyorsa \emph{normal}dir:
   burada $\Struct{N}$, !!{domain}
   $\Domain{N}=\Setabs{a\in\Domain{M}}{\Assign{R}{M}(a,b_1,\dots,b_n)}$
   olan $\Struct{M}$ alt yapısıdır (bkz. \Olref[bas][sub]{rem:substructure});
-  $\Expan{M}{X,b_1,\ldots,b_n}$ ise $R,c_1,\dots,c_n$ simgelerini sırasıyla
-  $X,b_1,\dots,b_n$ olarak yorumlayan $\Struct{M}$ genişlemesidir
+  $\Expan{M}{X,b_1,\ldots,b_n}$ ise $R$, $c_1$, \dots, $c_n$ simgelerini sırasıyla
+  $X$, $b_1$, \dots, $b_n$ olarak yorumlayan $\Struct{M}$ genişlemesidir
   ($X\subseteq M^{n+1}$).
 \end{enumerate}
 \end{defn}
@@ -113,7 +113,7 @@ $!F\in L_2(\Lang{L})$ varsa ikinci mantık birincisi kadar
 \emph{anlatım güçlü}dür; bunu
 $\tuple{L_1,\models_{L_1}}\leq\tuple{L_2,\models_{L_2}}$ biçiminde yazarız.
 Hem $\tuple{L_1,\models_{L_1}}\leq\tuple{L_2,\models_{L_2}}$ hem de
-$\tuple{L_2,\models_{L_2}}\leq\tuple{L_1,\models_{L_1}}$ ise iki mantık
+$\tuple{L_2,\models_{L_2}}\leq\tuple{L_1,\models_{L_1}}$ ise $\tuple{L_1, \models_{L_1}}$ ve $\tuple{L_2, \models_{L_2}}$ mantıkları
 \emph{eşdeğer}dir.
 \end{defn}
 
@@ -124,9 +124,9 @@ $\tuple{L_2,\models_{L_2}}\leq\tuple{L_1,\models_{L_1}}$ ise iki mantık
   !!a{sentence} $!E$ ifadesinin $\Atom{R}{x,c_1,\dots,c_n}$ ifadesine
   göreleleştirmesinin, her !!{subformula}
   $\lforall[x][!F]$ yerine
-  $\lforall[x][(\Atom{R}{x,c_1,\dots,c_n}\lif !F)]$ konularak elde
+  $\lforall[x][(\Atom{R}{x,c_1,\dots,c_n}\lif \ !F)]$ konularak elde
   edildiğini belirtelim. Üstelik $\tuple{L,\models_L}$ normalse,
-  $\tuple{F,\models}\leq\tuple{L,\models_L}$ olur; bu, birinci dereceden
+  $\tuple{F, \models} \leq \tuple{L, \models_{L}}$ olur; bu, birinci dereceden
   !!{formula}s üzerinde tümevarımla gösterilebilir. Dolayısıyla genelliği
   kaybetmeden her birinci dereceden !!{sentence} öğesinin her normal mantığa
   ait olduğunu varsayabiliriz.

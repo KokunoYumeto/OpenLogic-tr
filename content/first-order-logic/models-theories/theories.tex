@@ -48,7 +48,7 @@ tümcelerle aksiyomlaştırılır:
 & \lforall[x][\lforall[y][\eq[(x + y')][(x + y)']]]\\
 & \lforall[x][\eq[(x \times \Obj 0)][\Obj 0]]\\
 & \lforall[x][\lforall[y][\eq[(x \times y')][((x \times y) + x)]] ]\\
-& \lforall[x][\lforall[y][(x < y \liff \lexists[z][\eq[(z' + x)][y])]]]
+& \lforall[x][\lforall[y][(x < y \liff \lexists[z][\eq[(z' + x)][y])]]]\\
 \intertext{ve ayrıca aşağıdaki biçimdeki bütün tümceler:}
 & (!A(\Obj 0) \land \lforall[x][(!A(x) \lif !A(x'))]) \lif \lforall[x][!A(x)].
 \end{align*}
@@ -135,8 +135,8 @@ yalnızca bazılarıdır. Bununla birlikte, önce bazı bağıntılar
 tanımlanmadan daha ileri ilkeleri formülleştirmek ya da yazmak hızla
 zorlaşır. Örneğin mereolojiyle ilgilenen metafizikçilerin çoğu şu
 ilkeyi de geçerli sayar: Bir $x$ nesnesinin bir öz parçası~$y$ varsa,
-$x$ ayrıca $y$ ile hiçbir ortak parçası bulunmayan ve $y$ ile
-birleşimi $x$ olan bir $z$ parçasına sahiptir.
+ayrıca $y$ ile hiçbir ortak parçası bulunmayan bir $z$ parçasına
+sahiptir, öyle ki $y$ ile $z$'nin birleşimi $x$'tir.
 \end{ex}
 
 \end{document}

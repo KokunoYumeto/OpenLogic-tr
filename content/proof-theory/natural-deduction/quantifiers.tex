@@ -39,7 +39,7 @@ $\Subst{\delta}{t}{c}$'nin açık bir varsayımıdır.
 
 \begin{proof}
   $\pheight{\delta}$ üzerinde tümevarımla. $\pheight{\delta} = 0$ ise
-  $\delta$ yalnızca bir $!A^x$ varsayımından oluşur. Bu durumda
+  yalnızca bir $!A^x$ varsayımından oluşur. Bu durumda
   $\Subst{\delta}{t}{c}$, $\Subst{!A}{t}{c}^x$'tir.
 
   $\pheight{\delta} > 0$ ise $\delta$'daki son çıkarıma göre durumları ayırırız.
@@ -58,7 +58,7 @@ $\Subst{\delta}{t}{c}$'nin açık bir varsayımıdır.
     \]
     Tümevarım varsayımı gereği $\Subst{\delta'}{t}{c}$, $!A(a,t)$'nin
     düzenli bir !!{proof}{}ıdır. $a$, $\delta$'nın bir özdeğişkeni olduğundan
-    $t$ içinde geçmez. Dolayısıyla $\Subst{\delta}{t}{c}$'deki son çıkarım
+    $a$, $t$ içinde geçmez. Dolayısıyla $\Subst{\delta}{t}{c}$'deki son çıkarım
     \[
     \AxiomC{}
     \RightLabel{$\Subst{\delta'}{t}{c}$}
@@ -105,9 +105,9 @@ $\Subst{\delta}{t}{c}$'nin açık bir varsayımıdır.
     \DisplayProof
     \]
     Tümevarım varsayımı gereği $\Subst{\delta_1'}{t}{c}$ ve
-    $\Subst{\delta_2'}{t}{c}$, sırasıyla $\lexists[x][!A(x,t)]$'nin ve açık
-    $!A(a,t)$ varsayımından $\Subst{!C}{t}{c}$'nin düzenli !!{proof}s{}ıdır.
-    $a$, $\delta$'nın bir özdeğişkeni olduğundan $t$ içinde geçmez.
+    $\Subst{\delta_2'}{t}{c}$, sırasıyla $\lexists[x][!A(x,c)]$'nin ve açık
+    $!A(a,t)$ varsayımından $!C$'nin düzenli !!{proof}s{}ıdır.
+    $a$, $\delta$'nın bir özdeğişkeni olduğundan $a$, $t$ içinde geçmez.
     Dolayısıyla $\Subst{\delta}{t}{c}$'deki son çıkarım
     \[
     \AxiomC{}
@@ -118,7 +118,7 @@ $\Subst{\delta}{t}{c}$'nin açık bir varsayımıdır.
     \DisplayProof
     \]
     doğrudur: $\Subst{!A(x,t)}{a}{x} \ident
-    \Subst{!A(a,c)}{t}{c}$ olur ve ne sonuç~$\Subst{!C}{t}{c}$ ne de
+    \Subst{!A(a,c)}{t}{c}$ olur ve ne sonuç~$!C$ ne de
     herhangi bir açık varsayım~$a$'yı içerir.
   \end{enumerate}
 \end{proof}
@@ -155,7 +155,7 @@ varsayımda geçmez. $\delta_2$ ispatı düzenlidir; çünkü hiçbir özdeğiş
 \Olref{lem:subst-regular} gereği $\Subst{\delta_2}{a}{c}$, $!A(a)$'nın
 düzenli bir ispatıdır. Özdeğişken koşulu gereği $\delta_2$'nin hiçbir açık
 varsayımı $c$'yi içermez; dolayısıyla $\Subst{\delta_2}{a}{c}$'nin hiçbir açık
-varsayımı da $a$'yı içermez. Böylece~\Intro{\lforall} uygulayabiliriz.
+varsayımı da $a$'yı içermez. Böylece~$\Intro{\lforall}$ uygulayabiliriz.
 $\delta$ içindeki $\delta_1$'i şu $\delta_1'$ ispatıyla değiştirirsek
     \[
     \AxiomC{}

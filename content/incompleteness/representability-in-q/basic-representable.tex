@@ -15,7 +15,7 @@ fonksiyonuna, onu temsil eden !!a{formula}
 $!A_f(x_0,\dots,x_{k-1},y)$'nin nasıl atanacağını göstermemiz gerekir.
 
 Sıfırı, ardılı, toplamayı, çarpmayı, eşitliğin karakteristik fonksiyonunu ve
-izdüşümleri temsil edebileceğiz. Her durumda uygun temsil formülü son derece
+izdüşümleri temsil edebileceğiz. Her durumda uygun temsil fonksiyonu son derece
 doğrudandır; örneğin sıfır $y=\Obj 0$ formülüyle, ardıl !!{formula}
 $x_0'=y$ ile ve toplama !!{formula} $(x_0+x_1)=y$ ile temsil edilir. Asıl
 iş, $\Th{Q}$'nun ilgili !!{sentence}s{}i ispatlayabildiğini göstermektir;
@@ -78,7 +78,7 @@ ise $\Th{Q} \Proves \eq/[\num n][\num m]$ olur.
 \end{lem}
 
 \begin{proof}
-Her $m$ için $n\neq m$ ise $\Th{Q} \Proves \eq/[\num n][\num m]$ olduğunu
+Her $m$ için $n\neq m$ ise $Q \Proves \eq/[\num n][\num m]$ olduğunu
 $n$ üzerinde tümevarımla gösterin.
 
 Başlangıç durumunda $n=0$'dır. $m$, $0$'a eşit değilse bir $k$ doğal sayısı
@@ -114,7 +114,7 @@ da bunun $\Th{Q}$'nun \emph{dışındaki} tümevarım olduğuna da dikkat edin.
 $n=m$ ise $\num{n}$ ile $\num{m}$ aynı terimdir ve $\Char{=}(n,m)=1$ olur.
 Fakat $\Th{Q} \Proves (\eq[\num{n}][\num{m}] \land
 \eq[\num{1}][\num{1}])$ olduğundan $!A_=(\num{n},\num{m},\num{1})$'i
-ispatlar. $n\neq m$ ise $\Char{=}(n,m)=0$ olur.
+ispatlar. $n\neq m$ ise $\Char=(n, m) = 0$ olur.
 \Olref{lem:q-proves-neq} uyarınca $\Th{Q} \Proves
 \eq/[\num{n}][\num{m}]$ olur; dolayısıyla
 $(\eq/[\num{n}][\num{m}] \land \Obj 0 = \Obj 0)$ da olur. Böylece

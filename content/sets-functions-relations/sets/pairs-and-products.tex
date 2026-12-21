@@ -21,8 +21,7 @@ ikililerin ancak ve ancak birinci elemanları kendi aralarında, ikinci
 elemanları da kendi aralarında aynı olduğunda özdeş olduğu düşüncesini korumak
 isteriz; yani
 \[
-  \tuple{a, b}= \tuple{c, d}\quad\Longleftrightarrow\quad
-  a = c\ \text{ ve }\ b=d.
+  \tuple{a, b}= \tuple{c, d}\text{ ancak ve ancak hem }a = c \text{ hem de }b=d.
 \]
 Sıralı ikilileri küme kuramında Wiener--Kuratowski tanımını kullanarak
 verebiliriz.
@@ -90,8 +89,8 @@ kümesinin $n\cdot m$ elemanı vardır.
 \end{prop}
 
 \begin{proof}
-$A$ kümesinin her $x$ elemanı için, $y \in B$ olmak üzere $A \times B$
-kümesinde $\tuple{x, y}$ biçiminde $m$ eleman bulunur.
+$A$ kümesinin her $x$ elemanı için, $\tuple{x, y} \in A \times B$
+biçiminde $m$ eleman bulunur.
 $B_x = \Setabs{\tuple{x, y}}{y \in B}$ olsun. $x_1 \neq x_2$ olduğunda
 $\tuple{x_1, y} \neq \tuple{x_2, y}$ de olduğundan
 $B_{x_1} \cap B_{x_2} = \emptyset$ olur. Ancak
@@ -122,7 +121,7 @@ gösterin.
 
 \begin{ex}
 $A$ bir kümeyse $A$ üzerindeki bir \emph{sözcük}, $A$ kümesinin
-elemanlarından oluşan herhangi bir \emph{sonlu} dizidir. Böyle bir sonlu dizi,
+elemanlarından oluşan herhangi bir dizidir. Bir dizi,
 $A$ kümesinin elemanlarından oluşan bir $n$-li olarak düşünülebilir. Örneğin
 $A = \{a, b, c\}$ ise ``$bac$'' dizisi $\tuple{b, a, c}$ üçlüsü olarak
 düşünülebilir. Sözcükler, yani simge dizileri, bilgisayar biliminde temel bir

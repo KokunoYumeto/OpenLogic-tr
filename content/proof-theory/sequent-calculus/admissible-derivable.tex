@@ -19,7 +19,7 @@ kurallarıyla !!{prove}{}nabilen her sekantın \Cut{} olmadan da
 bir adı vardır.
 
 \begin{defn}
-Bir~$R$ kuralı, bu kuralla birlikte bir sekant sisteminde ispatlanabilen her
+Bir~$R$ kuralı, $R$ kuralıyla birlikte bir sekant sisteminde ispatlanabilen her
 sekant $R$ olmadan da ispatlanabiliyorsa o sistemde \emph{kabul edilebilirdir}.
 \end{defn}
 
@@ -86,7 +86,7 @@ sekantlarını kullanarak $S$ sekantının şematik bir !!a{proof}{}ı bulunmal�
 \Olref{ex:land-deriv} içindeki !!{proof}, $\LeftR{\land}_3$'ün
 \Log{G1c}'de türetilebilir bir kural olduğunu gösterir; çünkü bu !!{proof},
 $\LeftR{\land}_3$'ün öncüllerini başlangıç sekantları sayarak, yalnız
-\Log{G1c}'nin kurallarıyla kuralın sonucunun şematik bir !!a{proof}{}ıdır.
+\Log{G1c}'nin kurallarıyla $\LeftR{\land}_3$'ün sonucunun şematik bir !!a{proof}{}ıdır.
 (\Log{G1c}'nin hiçbir aksiyomunu kullanmamıştır.)
 
 \begin{prop}\ollabel{prop:lor-G3-adm}
@@ -111,7 +111,7 @@ $(!A \lif !B) \land (!B \lif !A)$'nın kısaltmasıdır. Şu kuralların
 \item \Axiom$\Gamma, !A, !B \fCenter \Delta$
 \Axiom$\Gamma \fCenter \Delta, !A, !B$
 \RightLabel{\LeftR{\liff}}
-\BinaryInf$!A \liff !B, \Gamma \fCenter \Delta$
+\BinaryInf$\Gamma \fCenter \Delta, !A \liff !B$
 \DisplayProof
 \item
 \Axiom$!A, \Gamma \fCenter \Delta, !B$
@@ -136,7 +136,7 @@ $(!A \lif !B) \land (!B \lif !A)$'nın kısaltmasıdır. Şu kuralların
 $\Gamma \Sequent \Delta$ öncülünün bir !!a{proof}{}ı~$\pi$ bulunduğunu
 varsayın. $\pi$ içindeki her sekantın artbileşenine !!{formula}~$!A$'yı
 ekleyin. Aksiyomlar aksiyom olarak, doğru çıkarımlar da doğru çıkarım olarak
-kalır. Yeni !!{proof}{}ın son sekantı $\Gamma \Sequent \Delta, !A$'dır.
+kalır. Yeni !!{proof}{}ın son-!!{formula}{}ü $\Gamma \Sequent \Delta, !A$'dır.
 
 Ancak $\RightR{\Weakening}$ kuralı \Log{G3c}'de türetilebilir değildir.
 Türetilebilir olduğunu, yani \Log{G3c}'nin aksiyom ve kurallarına olası ek
@@ -177,7 +177,7 @@ Bir~$R$ kuralı
 \DisplayProof
 \]
 bir sistemde, $i = 1$, \dots,~$n$ için $\Proves[h_i] S_i$ olduğunda
-$m = \max(h_1, \dots, h_n)$ ile $\Proves[m] S$ oluyorsa
+$m = \max(h_1, \dots, h_n)$ ile $\Proves_m S$ oluyorsa
 \emph{!!{height} değerini koruyarak kabul edilebilir} (ya da
 \emph{!!{hp}-kabul edilebilir}) diye adlandırılır.
 \end{defn}
@@ -241,8 +241,6 @@ $\pheight{\pi} = \pheight{\pi_1}$ olur; ancak bu gerekli değildir.
   \]
   $\pheight{\pi'} = \max(\pheight{\pi_1'}, \pheight{\pi_2'}) + 1 =
   \max(\pheight{\pi_1}, \pheight{\pi_2}) + 1 = \pheight{\pi}$ olur.
-  Sol zayıflatma durumu da simetriktir: aynı tümevarımda her sekantın
-  önbileşenine $!A$ eklenir ve yükseklik değeri değişmez.
 \end{proof}
 
 \Olref{prop:weak-G3c-adm} son derece kullanışlıdır. Onun yinelenen

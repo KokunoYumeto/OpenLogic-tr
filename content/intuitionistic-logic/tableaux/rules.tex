@@ -87,17 +87,17 @@ ancak ve ancak şu varsayımlar için kapalı bir tablo varsa geçerlidir:
 \]
 
 Koşullu $\lif$ için kurallar klasik ve modal durumlardakinden farklıdır.
-$\TRule{\True}{\lif}$ kuralı,
+$\TRule{\lif}{\True}$ kuralı,
 $\sFmla{\True}{!A \lif !B}[\sigma]$ içeren bir dalı farklı iki dal üzerinde
-$\sFmla{\False}{!A}[\sigma.{*}]$ ve
-$\sFmla{\True}{!B}[\sigma.{*}]$ ile genişletir. Bu kural yalnızca uygulandığı
+$\sFmla{\True}{!A}[\sigma.{*}]$ ve
+$\sFmla{\False}{!B}[\sigma.{*}]$ ile genişletir. Bu kural yalnızca uygulandığı
 dalda \emph{zaten} bulunan bir $\sigma.{*}$ öneki için uygulanabilir. Böyle
 bir öneke dalda ``kullanılmış'' diyelim. ($\sigma.{*}$, $\sigma$'nın kendisini
-de içerdiğinden, kural her zaman $\sFmla{\False}{!A}[\sigma]$ ve
-$\sFmla{\True}{!B}[\sigma]$ önekli işaretli formüllerini ayrı dallara
+de içerdiğinden, kural her zaman $\sFmla{\True}{!A}[\sigma]$ ve
+$\sFmla{\False}{!B}[\sigma]$ önekli işaretli formüllerini ayrı dallara
 ekleyerek uygulanabilir.)
 
-$\TRule{\False}{\lif}$ kuralı,
+$\TRule{\lif}{\False}$ kuralı,
 $\sFmla{\False}{!A \lif !B}[\sigma]$ içeren bir dalı aynı dal üzerinde hem
 $\sFmla{\True}{!A}[\sigma.n]$ hem de $\sFmla{\False}{!B}[\sigma.n]$ ile
 genişletir; burada $\sigma.n$ dalda yeni bir önektir.

@@ -22,22 +22,22 @@ gibi---\emph{birçok} ilginç ve farklı ispatı olan bir teorem olduğuna sizi
 inandıracaktır.
 
 \Olref[sfr][infinite][dedekind]{Closure}'dekine benzer bir gösterim
-kullanarak, her $C$ kümesi, $f\colon C\to C$ fonksiyonu ve $B\subseteq C$
+kullanarak, her $B$ kümesi ve $f$ fonksiyonu
 için
 \[
 \Closureofunder{f}{B} = \bigcap \Setabs{X}{B \subseteq X
 \text{ ve $X$, $f$ altında kapalıdır}}
 \]
 olsun. Böyle tanımlanan $\Closureofunder{f}{B}$, $B$'yi içeren en küçük
-$f$ altında kapalı $C$ alt kümesidir; şu anlamda:
+$f$ altında kapalı kümedir; şu anlamda:
 
 \begin{lem}\ollabel{Closureprops}
-	Her $f\colon C\to C$ fonksiyonu ve her $B\subseteq C$ için:
+	Her $f$ fonksiyonu ve her $B$ için:
 	\begin{enumerate}
 		\item\ollabel{Closurehaselem} $B \subseteq \Closureofunder{f}{B}$; ve
 		\item\ollabel{Closureclosed} $\Closureofunder{f}{B}$, $f$ altında
 		kapalıdır; ve
-		\item\ollabel{Closuresmallest} $X\subseteq C$, $f$ altında kapalı ve
+		\item\ollabel{Closuresmallest} $X$, $f$ altında kapalı ve
 		$B\subseteq X$ ise $\Closureofunder{f}{B}\subseteq X$.
 	\end{enumerate}
 \end{lem}
@@ -63,7 +63,7 @@ fonksiyonu şöyle tanımlansın:
 			x & \text{aksi hâlde}
 		\end{cases}
 \]
-$g$'nin $C$'den $B$'ye bir !!a{bijection} olduğunu (yani $\cardeq{B}{C}$)
+$g$'nin $C \to B$ bir !!a{bijection} olduğunu (yani $\cardeq{B}{C}$)
 göstereceğiz. Bundan $\comp{f^{-1}}{g}\colon A\to B$'nin bir
 !!a{bijection} olduğu çıkacak ve ispat tamamlanacaktır ($\cardeq{A}{B}$).
 
@@ -78,17 +78,11 @@ ancak $y\in F$ olur. $x,y\in F$ ise $f(x)=g(x)=g(y)=f(y)$ olur; $f$ bir
 !!a{bijection} olduğundan $x=y$'dir. $x,y\notin F$ ise
 $x=g(x)=g(y)=y$'dir. Böylece $g$ bir !!a{injection}{}dur.
 
-Geriye $\ran{g}=B$ olduğunu göstermek kalır. Önce $z\in C$ olsun.
-$z\in F$ ise $g(z)=f(z)\in A\subseteq B$'dir. $z\notin F$ ise
-$C\setminus B\subseteq F$ olduğundan $z\in B$ ve $g(z)=z$'dir. Dolayısıyla
-$\ran{g}\subseteq B$.
-
-Şimdi $x\in B\subseteq C$ sabitlensin. $x\notin F$ ise $g(x)=x$'tir.
+Geriye $\ran{g}=B$ olduğunu göstermek kalır. Öyleyse $x\in B\subseteq C$ sabitlensin. $x\notin F$ ise $g(x)=x$'tir.
 $x\in F$ ise bir $y\in F$ için $x=f(y)$ olmalıdır; aksi hâlde
 $F\setminus\{x\}$, $f$ altında kapalı olup $C\setminus B$'yi içeren bir
 küme olurdu ve bu \olref{Closureprops} gereği olanaksızdır. Bu durumda
-$g(y)=f(y)=x$ olur. Öyleyse $B\subseteq\ran{g}$ ve dolayısıyla
-$\ran{g}=B$.
+$g(y)=f(y)=x$ olur.
 \end{proof}
 
 Son olarak ana sonucun ispatı şöyledir. Bir $h$ fonksiyonu ve $D$ kümesi
@@ -101,7 +95,7 @@ olduğundan
 $\funimage{g}{\funimage{f}{A}}\subseteq g[B]\subseteq A$ elde ederiz.
 Ayrıca hem $g$ hem de $f$ bire bir olduğundan
 $\comp{f}{g}\colon A\to\funimage{g}{\funimage{f}{A}}$ bir
-!!{injection}{}dur; hatta görüntü kümesini tanımlama biçimimiz gereği bir
+!!{injection}{}dur; hatta görüntü kümesini tanımlama biçimimiz gereği $\comp{f}{g}$ bir
 !!a{bijection}{}dur. Öyleyse
 $\cardeq{\funimage{g}{\funimage{f}{A}}}{A}$ ve dolayısıyla
 \olref{sbhelper} gereği bir !!a{bijection}

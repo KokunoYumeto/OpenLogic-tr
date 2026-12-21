@@ -1,0 +1,33 @@
+\emph{İspat sistemleri}, tümceler arasındaki mantıksal sonucu ve
+bağdaşabilirliği karakterize etmek için tümüyle sözdizimsel yöntemler sağlar.
+\emph{Sekant hesabı} böyle bir ispat sistemidir. Bu sistemde bir
+\emph{türetim}, sekantlardan oluşan bir ağaçtır (bir $\Gamma \Sequent \Delta$
+sekantı,~$\Sequent$ ile ayrılmış iki formül dizisinden oluşur). Bir
+!!a{derivation} içindeki en üst sekantlar $!A \Sequent !A$ biçimindeki
+\emph{başlangıç sekantları}dır. !!{derivation}{}in doğru olması için öteki
+bütün sekantların bir dizi \emph{çıkarım kuralından} biriyle doğru biçimde
+gerekçelendirilmesi gerekir. Bunlar çiftler hâlinde gelir: her bağlaç ve
+niceleyici için bir sekantın sol tarafında ve sağ tarafında işlem yapan
+birer kural vardır. Örneğin bir $\Gamma \Sequent \Delta, !A \lif !B$ sekantı
+$\RightR{\lif}$ kuralıyla gerekçelendirilmişse, ondan önceki sekant
+(\emph{öncül}) $!A, \Gamma \Sequent \Delta, !B$ olmalıdır. Bazı kurallar bir
+sekanttaki tümcelerin sırasının ya da sayısının değiştirilmesine de olanak
+verir; örneğin \RightR{\Exchange} kuralı bir sekantın sağ tarafındaki iki
+formülün yerinin değiştirilmesine izin verir.
+
+$\quad \Sequent !A$ sekantının bir !!a{derivation}{}i varsa, $!A$'nın bir
+\emph{teorem} olduğunu söyler ve~$\Proves !A$ yazarız. $\Gamma_0$'daki her
+$!B$'nin~$\Gamma$'da bulunduğu $\Gamma_0 \Sequent !A$ sekantının bir
+!!a{derivation}{}i varsa, $!A$'nın~$\Gamma$'dan \emph{türetilebilir} olduğunu
+söyler ve $\Gamma \Proves !A$ yazarız. $\Gamma_0$'daki her $!B$'nin~$\Gamma$'da
+bulunduğu $\Gamma_0 \Sequent \quad$ sekantının bir !!a{derivation}{}i varsa,
+$\Gamma$'nın \emph{tutarsız}, aksi hâlde \emph{tutarlı} olduğunu söyleriz.
+Bu kavramlar birbirleriyle ilişkilidir; örneğin $\Gamma \Proves !A$ ancak ve
+ancak $\Gamma \cup \{\lnot !A\}$ tutarsız ise. Ayrıca karşılık gelen
+semantik kavramlarla da ilişkilidirler; örneğin $\Gamma \Proves !A$ ise
+$\Gamma \Entails !A$. İspat sistemlerinin bu özelliği---$\Gamma$'dan
+türetilebilenin~$\Gamma$ tarafından mantıksal olarak gerektirilmesinin
+güvence altında olması---\emph{sağlamlık} olarak adlandırılır.
+\emph{Sağlamlık teoremi}, öncül sekantların geçerli olması koşuluyla her
+tekil çıkarımın sonuç sekantının geçerliliğini koruduğu gösterilerek
+!!{derivation}s{}in uzunluğu üzerinde tümevarımla ispatlanır.

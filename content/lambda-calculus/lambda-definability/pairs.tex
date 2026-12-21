@@ -35,14 +35,14 @@ fonksiyonu gerekir:
   açıklayın.
 \end{prob}
 
-Çiftleri kullanarak öncül fonksiyonunu $\lambd$ ile tanımlayabiliriz:
+Çiftleri kullanarak öncül fonksiyonunu !!{lambda define} bir terim verebiliriz:
 \[
   \fn{Pred} \ident \lambd[n][\fn{Fst}(n (\lambd[p][\tuple{\fn{Snd}\, {p}, \fn{Succ}(\fn{Snd}\, {p})}]) \tuple{\num 0, \num 0})].
 \]
-$\num n f x$ teriminin $f^n(x)$'e indirgendiğini hatırlayın. Burada $f$, bir
+$\num n f x$ teriminin $f^{n}(x)$'e indirgendiğini hatırlayın. Burada $f$, bir
 $p$ çifti alıp $p$'nin ikinci bileşeni ile bu bileşenin ardılını içeren yeni
-bir çift döndüren fonksiyondur; $x$ ise $\tuple{\num0,\num0}$ çiftidir.
-Dolayısıyla sonuç $n=0$ için $\tuple{\num0,\num0}$, diğer durumlarda
+bir çift döndüren fonksiyondur; $x$ ise $\tuple{0,0}$ çiftidir.
+Dolayısıyla sonuç $n=0$ için $\tuple{0,0}$, diğer durumlarda
 $\tuple{\num{n-1},\num n}$ olur. $\fn{Pred}$ daha sonra sonucun birinci
 bileşenini döndürür.
 

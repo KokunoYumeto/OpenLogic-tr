@@ -18,7 +18,7 @@ Church--Rosser özelliği $\beta\eta$-indirgeme ($\bered$) için geçerlidir.
 
 \begin{proof}
   $M \beredone M'$ !!{derivation} üzerinde tümevarımla. Eğer
-  $M \eredone M'$, yani bu adım $\eta$-dönüşümüyle
+  $M \bredone M'$, yani bu adım $\eta$-dönüşümüyle
   (\olref[syn][eta]{defn:beredone}) elde edilmişse
   \olref[pbe]{thm:refl} kullanılır. Diğer durumlar
   \olref[b]{lem:one-par} içindeki gibidir.
@@ -31,11 +31,11 @@ Church--Rosser özelliği $\beta\eta$-indirgeme ($\bered$) için geçerlidir.
 
 \begin{proof} $M \beredpar M'$ !!{derivation} üzerinde tümevarımla.
 
-  Son kural \olref[pbe]{defn:beredpar5} ise bazı $x,N,N'$ için
-  $M=\lambd[x][Nx]$, $M'=N'$, $x\notin\FV{N}$ ve $N\beredpar N'$ olur.
-  Önce $\lambd[x][Nx]$ ifadesini $\eta$-dönüşümüyle $N$'ye, ardından
+  Son kural \olref[pbe]{defn:beredpar5} ise bazı $x$, $N$, $N'$ için
+  $M$, $\lambd[x][Nx]$ ve $M'$, $N'$ olur; burada $x \notin FV(N)$ ve $N\beredpar N'$ geçerlidir.
+  Önce $\lambd[x][Nx]$ ifadesini $\eta$-dönüşümüyle $N$'ye indirgeyebilir, ardından
   tümevarım varsayımına göre $N\bered N'$ bağıntısını veren $\beredone$
-  adımları dizisiyle $N'$ye indirgeyebiliriz.
+  adımları dizisiyle devam edebiliriz.
 \end{proof}
 
 

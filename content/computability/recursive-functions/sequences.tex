@@ -15,7 +15,7 @@ sonra daha da fazlasını yapabileceğiz. Sonlu doğal sayı dizilerini doğal
 sayılarla şu şekilde özdeşleştireceğiz: $\langle a_0,a_1,a_2,\dots,a_k\rangle$
 dizisi
 \[
-  p_0^{a_0+1}\cdot p_1^{a_1+1}\cdot p_2^{a_2+1}\cdots p_k^{a_k+1}
+  p_0^{a_0+1}\cdot p_1^{a_1+1}\cdot p_2^{a_2+1}\cdot\dots\cdot p_k^{a_k+1}
 \]
 sayısına karşılık gelir. Örneğin $\langle2,7,3\rangle$ ile
 $\langle2,7,3,0,0\rangle$ dizilerinin farklı sayısal kodları olmasını
@@ -23,9 +23,9 @@ güvenceye almak için üslere bir ekliyoruz. Hem $0$ hem $1$ boş diziyi
 kodlayabilir; somutluk adına $\emptyseq$ simgesi $0$'ı göstersin.
 
 Bu dizi kodlamasının çalışmasının nedeni Aritmetiğin Temel Teoremi denen
-sonuçtur: Her $n\geq2$ doğal sayısı, $a_k\geq1$ olmak üzere
+sonuçtur: Her $n\ge 2$ doğal sayısı, $a_k\ge 1$ olmak üzere
 \[
-  n=p_0^{a_0}\cdot p_1^{a_1}\cdots p_k^{a_k}
+  n=p_0^{a_0}\cdot p_1^{a_1}\cdot\dots\cdot p_k^{a_k}
 \]
 biçiminde bir ve yalnızca bir yolla yazılabilir. Bu, eşlemenin
 $\tuple{}(a_0,\dots,a_k)=\tuple{a_0,\dots,a_k}$ bire bir olduğunu güvenceye
@@ -49,9 +49,9 @@ ekleme ve iki diziyi art arda birleştirme işlemlerinin tümünün ilkel
   olarak tanımlansın. $R$ açıkça ilkel özyinelemelidir. $s$, boş olmayan
   bir dizinin kodu olduğunda, yani
   \[
-    s=p_0^{a_0+1}\cdots p_k^{a_k+1}
+    s=p_0^{a_0+1}\cdot\dots\cdot p_{k}^{a_{k}+1}
   \]
-  olduğunda $R(i,s)$ ancak ve ancak $p_i$, $s$'yi bölen en büyük asal,
+  olduğunda $R(i,s)$ ancak ve ancak $p_i$, $p_i\mid s$ olacak en büyük asal,
   yani $i=k$ olduğunda geçerlidir. Dolayısıyla $s$ dizisinin uzunluğu,
   $p_i$ sayısının $s$'yi bölen en büyük asal olması ancak ve ancak $i+1$
   olur. Şöyle tanımlayabiliriz:
@@ -62,7 +62,7 @@ ekleme ve iki diziyi art arda birleştirme işlemlerinin tümünün ilkel
     \end{cases}
   \]
   Burada sınırlı en küçükleme kullanabiliriz; çünkü $s$ bir dizi koduyken
-  $R(i,s)$ koşulunu sağlayan yalnızca bir $i$ vardır ve varsa $s$'den
+  $R(i,s)$ koşulunu sağlayan yalnızca bir $i$ vardır ve $i$ varsa $s$'den
   küçüktür.
 \end{proof}
 
@@ -83,7 +83,7 @@ ekleme ve iki diziyi art arda birleştirme işlemlerinin tümünün ilkel
 
 \begin{prop}
   $s$ dizisinin $i$. elemanını (ilk eleman $0$. diye adlandırılır),
-  $i$ dizinin uzunluğundan büyük ya da ona eşitse $0$'ı döndüren
+  $i$, $s$'nin uzunluğundan büyük ya da ona eşitse $0$'ı döndüren
   $\fn{element}(s,i)$ fonksiyonu ilkel özyinelemelidir.
 \end{prop}
 
@@ -105,8 +105,8 @@ $\tuple{s_0,\dots,s_k}$ ile
 \[
   \fn{append}(\fn{append}(\dots\fn{append}(\emptyseq,s_0)\dots),s_k)
 \]
-ifadesini kısaltacağız. $s$ dizisinin uzunluğu $k$ ise elemanlarının
-$(s)_0,\dots,(s)_{k-1}$ olduğuna dikkat edin.
+ifadesini kısaltacağız. $s$ dizisinin uzunluğu $k$ ise $s$'nin elemanlarının
+$(s)_0$, \dots,~$(s)_{k-1}$ olduğuna dikkat edin.
 
 \begin{prop}
 İki diziyi art arda birleştiren $\fn{concat}(s,t)$ fonksiyonu ilkel
@@ -168,7 +168,7 @@ bulunduğunu gösterin.
 \begin{prob}
 \begin{align*}
   \fn{tail}(\emptyseq) & = 0 \text{ ve}\\
-  \fn{tail}(\tuple{s_0,\dots,s_k}) & = \tuple{s_1,\dots,s_k}
+  \fn{tail}(\tuple{s_0,\dots,s_{k}}) & = \tuple{s_1,\dots,s_{k}}
 \end{align*}
 özelliklerini taşıyan ilkel özyinelemeli bir $\fn{tail}(s)$ fonksiyonu
 bulunduğunu gösterin.

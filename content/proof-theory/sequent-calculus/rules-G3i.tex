@@ -38,10 +38,17 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \BinaryInf$!A \lor !B, \Gamma \fCenter \Delta$
 \DisplayProof
 &
-\Axiom$\Gamma \fCenter !A_i$
-\RightLabel{\RightR{\lor}~($i=1,2$)}
-\UnaryInf$ \Gamma \fCenter !A_1 \lor !A_2$
+\begin{tabular}[t]{@{}r@{}}
+\Axiom$\Gamma \fCenter \Delta, !A$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$ \Gamma \fCenter \Delta, !A \lor !B$
 \DisplayProof
+\\[3ex]
+\Axiom$ \Gamma \fCenter \Delta, !B$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$ \Gamma \fCenter \Delta, !A \lor !B$
+\DisplayProof\\[3ex]
+\end{tabular}
 \\[4ex]
 \Axiom$!A \lif !B, \Gamma \fCenter !A$
 \Axiom$!B, \Gamma \fCenter \Delta$
@@ -78,7 +85,7 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 $\RightR{\forall}$ ve $\LeftR{\exists}$ kurallarında !!{constant}~$a$,
 sonuç sekantında bulunmamalıdır. $\Gamma$, !!{formula}s{}den oluşan bir
 çoklukümedir; $\Delta$ boş olabilir ya da tek bir !!{formula} içerebilir.
-  Aksiyomlarda !!{formula}~$!C$ atomik olmalıdır. \Log{G3m}, \Log{G3i}'den
+  Aksiyomlarda !!{formula}~$!C$ atomik olmalıdır. \Log{G1m}, \Log{G1i}'den
 $\lfalse,\Gamma\Sequent\Delta$ aksiyomlarının çıkarılmasıyla elde edilir.}
 \ollabel{tab:G3i}
 \end{table}

@@ -24,11 +24,10 @@ sağlanabilirdir.
 
 \begin{proof}
 $\Gamma$'nın tutarlı olduğunu varsayalım.\iftag{FOL}{
-  \olref[hen]{lem:henkin} uyarınca $\Gamma'\supseteq\Gamma$ olacak
-  biçimde doygun ve tutarlı bir~$\Gamma'$ kümesi vardır.}{}
-\olref[lin]{lem:lindenbaum} uyarınca
-$\Gamma^*\supseteq\iftag{FOL}{\Gamma'}{\Gamma}$ olacak biçimde tutarlı
-ve !!{complete} bir~$\Gamma^*$ kümesi vardır.
+  \olref[hen]{lem:henkin} uyarınca doygun ve tutarlı bir
+  $\Gamma'\supseteq\Gamma$ kümesi vardır.}{}
+\olref[lin]{lem:lindenbaum} uyarınca tutarlı ve !!{complete} bir
+$\Gamma^*\supseteq\iftag{FOL}{\Gamma'}{\Gamma}$ kümesi vardır.
 \iftag{FOL}{
   $\Gamma'\subseteq\Gamma^*$ olduğundan her $!A(x)$ !!{formula}
   ifadesi için $\Gamma^*$,
@@ -61,7 +60,7 @@ $\Gamma$ değişkenlerinin evrensel niceleyicili olduğuna dikkat edin.
 Karışıklığı önlemek için \olref{thm:completeness} sonucunu farklı bir
 değişkenle yeniden ifade edelim: herhangi bir !!{sentence}s
 kümesi~$\Delta$ için, $\Delta$ tutarlıysa sağlanabilirdir. Karşıt-tersi
-gereği $\Delta$ sağlanamazsa tutarsızdır. Sonucu ispatlamak için
+gereği $\Delta$ sağlanamazsa $\Delta$ tutarsızdır. Sonucu ispatlamak için
 bunu kullanacağız.
 
 $\Gamma\Entails !A$ olduğunu varsayalım.

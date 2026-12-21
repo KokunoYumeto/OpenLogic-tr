@@ -12,11 +12,11 @@
 
 Ele alınan indirgeme ve yer değiştirme dönüşümleri \Log{tN2i} ile
 \Log{tN3i} sistemleri için de doğrudan tanımlanabilir. \Log{tN3i} sistemi,
-bir lambda terimi~$N$'nin $\Gamma$ bağlamına göre tipini, $\Gamma \Sequent
+bir $\lambd$-terimi~$N$'nin $\Gamma$ bağlamına göre tipini, $\Gamma \Sequent
 N : !A$'nın \Log{tN3i}'de bir !!a{proof}{}ı bulunacak biçimdeki
-!!{formula}~$!A$ olarak tanımlar. Lambda terimleri için $\beta$-indirgeme
+!!{formula}~$!A$ olarak tanımlar. $\lambd$-terimleri için $\beta$-indirgeme
 kurallarının, !!{proof}s{}ın indirgeme ve yer değiştirme dönüşümlerini tam
-olarak yansıtması önemli bir sonuç doğurur: bir lambda teriminin $\Gamma$
+olarak yansıtması önemli bir sonuç doğurur: bir $\lambd$-teriminin $\Gamma$
 bağlamına göre tipi $\beta$-dönüşümünden sonra aynı kalır. Bu özelliğe
 \emph{tip korunumu} denir.
 
@@ -94,18 +94,18 @@ $\Gamma$'ya göre~$!A$ tipindedir.
   gerekir.
 \end{proof}
 
-!!^{proof}s ile lambda terimleri arasındaki sıkı karşılığın başka bir sonucu
-daha vardır. $N$, bir $\Gamma$ bağlamına göre $!A$ tipinde bir lambda
-terimiyse ve bir indirgenen~$M$ içeriyorsa (yani normal biçimde değilse),
+!!^{proof}s ile $\lambd$-terimleri arasındaki sıkı karşılığın başka bir sonucu
+daha vardır. $N$, bir $\Gamma$ bağlamına göre $!A$ tipinde bir $\lambd$-terimiyse
+ve bir indirgenen~$M$ içeriyorsa (yani normal biçimde değilse),
 $\Gamma \Sequent N : !A$'nın karşılık gelen \Log{tN3i}
 ispatı~$\delta$, kendisine bir dönüşüm uygulanabilen bir alt-!!{proof}
 (bu alt ispat $\Gamma' \Sequent M: !B$ ile biter) içerir. $M$'nin
 indirgenmişiyle değiştirilmesi sonucunda $N \redone N'$ ise indirgeme
 $\delta$'ya uygulandığında karşılık gelen sonuç $\Gamma \Sequent N' : !A$'nın
-bir !!a{proof}{}ıdır. Dolayısıyla normal biçimde olmayan her lambda terimi
+bir !!a{proof}{}ıdır. Dolayısıyla normal biçimde olmayan her $\lambd$-terimi
 başka bir terime $\beta$-indirgenir. Bu özelliğe \emph{ilerleme} denir.
 
-İlerleme ile tip korunumu birlikte, lambda terimlerinin $\beta$-indirgemesinin
+İlerleme ile tip korunumu birlikte, $\lambd$-terimlerinin $\beta$-indirgemesinin
 hiçbir zaman ``takılıp kalmamasını'' sağlar: iyi tiplenmiş bir terim normal
 biçimde değilse başka bir iyi tiplenmiş terime indirgenir (ve bu terim aynı
 tiptedir).

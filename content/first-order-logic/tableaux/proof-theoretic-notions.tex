@@ -21,7 +21,7 @@ tanımlarını bir araya getirir.
 Bir dizi önemli semantik kavramı (geçerlilik, mantıksal gerektirme,
 sağlanabilirlik) tanımladığımız gibi, şimdi bunlara karşılık gelen
 \emph{ispat kuramsal kavramları} tanımlıyoruz. Bunlar, !!{sentence}s
-ifadelerinin \iftag{FOL}{!!{structure}s}{değerlemeler} içinde sağlanmasına başvurularak değil, belirli
+ifadelerinin !!{structure}s içinde sağlanmasına başvurularak değil, belirli
 kapalı !!{tableau}s varlığına başvurularak tanımlanır. Bu kavramların
 örtüştüğünün keşfedilmesi önemliydi. Örtüştüklerini söyleyen sonuçlar
 \emph{sağlamlık} ve \emph{tamlık teoremleridir}.
@@ -104,7 +104,7 @@ $\{!A\} \cup \Delta \Proves !B$ ise, aşağıdaki kümenin kapalı bir
 \{\sFmla{\False}{!B}, & \sFmla{\True}{!A}, \sFmla{\True}{!C_1},
 \dots, \sFmla{\True}{!C_n}\}.
 \intertext{$\Gamma \Proves !A$ ise, aşağıdaki kümenin kapalı bir
-  !!{tableau}'su olacak biçimde $\{!D_1, \dots, !D_m\} \subseteq \Gamma$
+  !!{tableau}'su olacak biçimde $!D_1$, \dots, $!D_m \subseteq \Gamma$
   vardır:}
 \{\sFmla{\False}{!A}, & \sFmla{\True}{!D_1},
 \dots, \sFmla{\True}{!D_m}\}.
@@ -174,7 +174,7 @@ Alıştırma.
 \begin{proof}
   \begin{enumerate}
     \item $\Gamma \Proves !A$ ise sonlu bir
-      $\Gamma_0 = \{!B_1, \dots, !B_n\} \subseteq \Gamma$ alt kümesi ve
+      $\Gamma_0 = \{!B_1, \dots, !B_n\}$ alt kümesi ve
       \[
       \{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
       \]

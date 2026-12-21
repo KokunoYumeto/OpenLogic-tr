@@ -73,16 +73,15 @@ hatırlayarak iki küme tanımlayın:
 $D=\emptyset$ olduğunu varsayın. $x\in A$ ise o zaman
 $x\subseteq V_\delta$ olacak biçimde bir $\delta$ vardır ve sıra sayılarının
 iyi sıralanması gereği
-$(\forall\gamma\in\delta)x\nsubseteq V_\gamma$ olan en küçük böyle
-$\delta$ seçilebilir. Dolayısıyla $\delta\in\alpha$ ve
+$(\forall\gamma\in\delta)x\nsubseteq V_\gamma$ olur. Dolayısıyla $\delta\in\alpha$ ve
 \olref[spine][Valphabasic]{Valphabasicprops} gereği $x\in V_\alpha$ olur.
-Böylece gerektiği gibi $A\subseteq V_\alpha$ elde edilir.
+Böylece gerektiği gibi $A\subseteq V_{\alpha}$ elde edilir.
 
 O hâlde $D=\emptyset$ olduğunu göstermek yeterlidir. Olmayana ergiyle aksi
 durumu varsayın. Temellendirme gereği
-$B\in D\subseteq A$ ve $D\cap B=\emptyset$ olan bir $B$ vardır.
+$D\cap B=\emptyset$ olacak biçimde bir $B\in D\subseteq A$ vardır.
 $x\in B$ ise $A$ geçişli olduğundan $x\in A$ olur; ayrıca $x\notin D$
-olduğundan $x\subseteq V_\delta$ olacak biçimde bir $\delta$ vardır. Şimdi
+olduğundan $\exists \delta\ x \subseteq V_\delta$ çıkar. Şimdi
 \[
 	\beta = \supstrict\Setabs{\delta}{(\exists x \in b)(x \subseteq V_\delta \land (\forall \gamma < \delta)x \nsubseteq V_\gamma)}
 \]
@@ -96,7 +95,7 @@ Düzenlilik geçerlidir.
 
 \begin{proof}
 $A$ sabit olsun. \Olref{subsetoftrcl} gereği
-$A\subseteq\trcl{A}$ ve $\trcl{A}$ geçişlidir. Dolayısıyla
+$A\subseteq\trcl{A}$ olur ve bu küme geçişlidir. Dolayısıyla
 \olref{lem:TransitiveWellFounded} gereği
 $A\subseteq\trcl{A}\subseteq V_\alpha$ olacak biçimde bir $\alpha$ vardır.
 \end{proof}

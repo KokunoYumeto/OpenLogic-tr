@@ -76,7 +76,7 @@ atomik bir $!C$, hem $\Gamma$ hem de~$\Delta$ içinde !!a{element} olmalıdır.
 O zaman $!A, !B, \Gamma \Sequent \Delta$ da aksiyomdur ve yine
 !!{height} değeri~$0$ olan !!{proof}~$\pi'$yi bulmuş oluruz.
 
-$n>0$ ise $\pi$ bir çıkarımla biter. Savı $n$ için ispatlamalıyız; ancak
+$n>0$ ise bir çıkarımla biter. Savı $n$ için ispatlamalıyız; ancak
 bağlam farklı olsa bile yüksekliği~$<n$ olan her !!a{proof} için doğru
 olduğunu varsayabiliriz. Başka bir deyişle her $k<n$ ve her $\Pi$ ile
 $\Lambda$ için $!A \land !B, \Pi \Sequent \Lambda$'nın !!{height} değeri~$k$
@@ -291,7 +291,7 @@ $\pi_1$'e \olref{lem:G3c-invert} uygulanınca $\Gamma \Sequent \Delta,
 \Sequent \Delta, !C, !B$'nin bir !!a{proof}{}ı da elde edilir ama buna
 gerek yoktur.) Benzer biçimde $\pi_2$'ye \olref{lem:G3c-invert}
 uygulanınca $\Gamma \Sequent \Delta, !C, !C$'nin bir !!a{proof}{}ı~$\pi_2'$
-elde edilir. $\RightR{\land}$'ın tersine çevrilmesi !!{height}-koruyucu
+elde edilir. \RightR{\land}'ın tersine çevrilmesi !!{height}-koruyucu
 olduğundan $\pheight{\pi_1'} \le \pheight{\pi_1} < \pheight{\pi}$ ve
 $\pheight{\pi_2'} \le \pheight{\pi_2} < \pheight{\pi}$'dir. Böylece
 tümevarım varsayımı $\pi_1'$ ile $\pi_2'$ye uygulanır: sırasıyla $\Gamma
@@ -334,7 +334,7 @@ $\Subst{\pi_1'}{a}{c}$ de $\Gamma \fCenter \Delta, !B(a), !B(a)$'nın
 !!{height} değeri $\le \pheight{\pi_1}$ olan bir !!a{proof}{}tır. Şimdi tümevarım
 varsayımı uygulanır ve $\Gamma \fCenter \Delta, !B(a)$'nın bir
 !!a{proof}{}ı~$\pi_1''$ elde edilir. $\pi'$yi elde etmek için
-$\RightR{\lforall}$ kuralını uygulayın:
+\RightR{\lforall} kuralını uygulayın:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1''$}
@@ -351,7 +351,7 @@ O zaman $\pi$ şöyle görünür:
 \AxiomC{}
 \RightLabel{$\pi_1$}
 \Deduce$\Gamma \fCenter \Delta, \lexists[x][!B(x)], \lexists[x][!B(x)], !B(t)$
-\RightLabel{\RightR{\lforall}}
+\RightLabel{\RightR{\lexists}}
 \UnaryInf$\Gamma \fCenter \Delta, \lexists[x][!B(x)], \lexists[x][!B(x)]$
 \DisplayProof
 \]

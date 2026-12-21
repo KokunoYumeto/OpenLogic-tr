@@ -121,7 +121,7 @@ aşağıdaki eşdeğer tanıma götürür:
     $y\notin\FV{N}$ ve $\Subst{N}{y}{x}$ tanımlıdır. $x\in\FV{N}$ olup
     olmamasına göre durumları ayırırız:
     \begin{enumerate}
-    \item $x \in \FV{N}$ ise:
+    \item $x \in FV(N)$ ise:
       \begin{align*}
         \FV{\lambd[y][\Subst{N}{y}{x}]} &=
         \FV{\Subst{N}{y}{x}} \setminus \{y\} \\
@@ -130,7 +130,7 @@ aşağıdaki eşdeğer tanıma götürür:
         & = \FV{N} \setminus \{x\} \\
         & = \FV{\lambd[x][N]}.
       \end{align*}
-    \item $x \notin \FV{N}$ ise:
+    \item $x \notin FV(N)$ ise:
       \begin{align*}
         \FV{\lambd[y][\Subst{N}{y}{x}]}
         & = \FV{\Subst{N}{y}{x}} \setminus \{y\} \\
@@ -178,7 +178,7 @@ aşağıdaki eşdeğer tanıma götürür:
 
 \begin{proof}
   \begin{enumerate}
-  \item Her $M$ terimi, bağlı değişkenlerde \emph{sıfır} değişiklik yapılarak
+  \item Her $M$ terimi için $M$, bağlı değişkenlerde \emph{sıfır} değişiklik yapılarak
     $M$'ye dönüştürülebilir.
   \item $P$, bir dizi bağlı değişken değişikliğiyle $Q$'ya
     $\alpha$-dönüşüyorsa, bu değişiklikleri \olref{lem:inv} gereği ters
@@ -222,8 +222,8 @@ gösterir:
 
 \begin{thm}\ollabel{thm:sub}
   Her $M$, $R$ ve~$y$ için $M \aeq M'$ ve $\Subst{M'}{R}{y}$ tanımlı
-  olacak biçimde bir $M'$ vardır. Ayrıca $M''\aeq M$, $R''\aeq R$ ve
-  $\Subst{M''}{R''}{y}$ tanımlı olacak biçimde başka bir $M'',R''$ çifti
+  olacak biçimde bir $M'$ vardır. Ayrıca $\Subst{M''}{R''}{y}$ tanımlı ve
+  $R'' \aeq R$ olacak biçimde başka bir $M'' \aeq M$ ve $R''$ çifti
   varsa $\Subst{M'}{R}{y} \aeq \Subst{M''}{R''}{y}$ olur.
 \end{thm}
 
@@ -239,10 +239,10 @@ gösterir:
     $\lambd[x][N]\aeq\lambd[x][N']$ olur. Ayrıca
     \olref{defn:aconvone}\olref{defn:aconvone4} gereği
     $\lambd[x][N']\aeq\lambd[z][\Subst{N'}{z}{x}]$ olur. Bunu yapabiliriz;
-    çünkü $z\neq x$, $N'\aeq N$ olduğundan $z\notin\FV{N'}$ ve
+    çünkü $z \ne x$, $z \notin FV(N')$ ve
     $\Subst{N'}{z}{x}$ tanımlıdır. Son olarak
     $\Subst{\lambd[z][\Subst{N'}{z}{x}]}{R}{y}$ tanımlıdır; çünkü
-    $z\neq y$ ve $z\notin\FV{R}$.
+    $z\neq y$ ve $z \notin FV(R)$.
 
     Aynı koşulları sağlayan başka bir $N''$ ve $R''$ varsa
     \begin{multline*}
@@ -266,9 +266,9 @@ gösterir:
 
 \begin{cor}\ollabel{cor:sub}
   Her $M$, $R$ ve~$y$ için $M'\aeq M$, $R\aeq R'$ ve
-  $\Subst{M'}{R'}{y}$ tanımlı olacak biçimde bir $M',R'$ çifti vardır.
-  Ayrıca $M''\aeq M$, $R''\aeq R$ ve $\Subst{M''}{R''}{y}$ tanımlı olacak
-  biçimde başka bir çift varsa
+  $\Subst{M'}{R'}{y}$ tanımlı olacak biçimde bir $M'$ ve $R'$ çifti vardır.
+  Ayrıca $\Subst{M'}{R'}{y}$ tanımlı olacak biçimde başka bir $M''\aeq M$ ve $R''$
+  çifti varsa
   $\Subst{M'}{R'}{y}\aeq\Subst{M''}{R''}{y}$ olur.
 \end{cor}
 

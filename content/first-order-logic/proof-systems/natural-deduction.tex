@@ -22,7 +22,7 @@ göstererek o sonucu ortaya koymamızı sağlar. Koşullu ispat ise artbileşeni
 önbileşenden çıktığını göstererek “eğer \dots{} ise \dots” biçimindeki koşullu
 bir iddiayı ortaya koyar. Doğal tümdengelim, bu doğal çıkarımların bazılarının
 biçimselleştirilmesidir. Mantıksal bağlaçların
-\iftag{FOL}{ ve niceleyicilerin}{} her birinin,
+ve niceleyicilerin her birinin,
 biri giriş diğeri giderme olmak üzere iki kuralı vardır ve bu kuralların her
 biri böyle bir doğal çıkarım örüntüsüne karşılık gelir. Örneğin
 $\Intro{\lif}$ koşullu ispata, $\Elim{\lor}$ ise durumlara ayırarak ispata
@@ -33,7 +33,7 @@ Doğal tümdengelimi diğer !!{derivation} sistemlerinden ayıran özelliklerden
 biri varsayımları kullanmasıdır. Doğal tümdengelimde !!a{derivation},
 !!{formula}s içeren bir ağaçtır. Ağacın kökünde tek bir !!{formula}, ağacın
 “yapraklarında” ise sonucun türetildiği !!{formula}s bulunur. Doğal
-tümdengelimde yapraktaki bazı !!{formula}s, başka !!{formula}s ile birlikte
+tümdengelimde yapraktaki bazı !!{formula}s
 !!{derivation} içinde rol oynar ama !!{derivation} sonuca ulaştığında artık
 kullanılmaz. Bu, fiilî akıl
 yürütmede yalnızca kısa süre geçerli olan hipotezler öne sürme pratiğine
@@ -42,11 +42,11 @@ birini ayrı bir durumda doğru varsayarız; koşullu ispatta önbileşeni, dola
 ispatta ise sonucun değillemesini doğru varsayarız. Hipotetik varsayımları öne
 sürüp bir ara adımı elde ettikten sonra ortadan kaldırmak, doğal tümdengelimin
 ayırt edici özelliğidir. Doğal tümdengelim !!{derivation} ağacının
-yapraklarındaki formüllere varsayım denir ve bazı çıkarım kuralları bunların
-belirli örnekleri için “!!{discharge}” işlemini uygulayabilir. Örneğin, aralarında $!A$'nın da
+yapraklarındaki formüllere varsayım denir ve bazı çıkarım kuralları bunlara
+“!!{discharge}” işlemini uygulayabilir. Örneğin, aralarında $!A$'nın da
 bulunduğu bazı varsayımlardan $!B$ için !!a{derivation} varsa
 $\Intro{\lif}$ kuralı,
-$!A \lif !B$ sonucunu çıkarmamıza ve $!A$ biçimindeki seçili varsayımları
+$!A \lif !B$ sonucunu çıkarmamıza ve $!A$ biçimindeki herhangi bir varsayımı
 kapatmamıza izin verir. (Hangi varsayımların hangi çıkarımda kapatıldığını
 izlemek için çıkarımı ve onun kapattığı varsayımları bir sayıyla etiketleriz.)
 !!^{undischarged} kalan varsayımlar, !!{derivation} sonunda birlikte sonucun
@@ -66,7 +66,7 @@ $\Proves (!A \land !B) \lif !A$ olduğunu gösterir:
   \DischargeRule{\Intro{\lif}}{1}
   \UnaryInfC{$(!A \land !B) \lif !A$}
 \end{prooftree}
-$1$ etiketi, $!A \land !B$ varsayımının $\Intro{\lif}$ çıkarımında
+$1$ etiketi, $!A \land !B$ varsayımının \Intro{\lif} çıkarımında
 !!{discharged} olduğunu gösterir.
 
 Doğal tümdengelimde bir $\Gamma$ kümesi, ancak ve ancak $\Gamma \Proves

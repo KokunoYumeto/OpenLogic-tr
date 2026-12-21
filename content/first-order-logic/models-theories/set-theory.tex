@@ -23,7 +23,7 @@ yaygın kullanılan ve incelenen sistemdir. Fakat bunu gösterebilmeden
 \emph{ifade edebileceğimizi} açıklamak gerekir. Başlangıç olarak dil
 hiçbir !!{constant}s ya da !!{function}s içermediğinden, belirli
 kümelerden (örneğin $\emptyset$ veya $\Nat$), kümeler üzerindeki
-işlemlerden (örneğin $X\cup Y$ ve $\Pow X$), hatta bağıntı ve fonksiyon
+işlemlerden (örneğin $X\cup Y$ ve $\Pow{X}$), hatta bağıntı ve fonksiyon
 gibi küme dışındaki şeyleri içeriyor görünen yapılardan nasıl söz
 edebileceğimiz ilk bakışta açık değildir.
 
@@ -43,7 +43,7 @@ formülüyle tanımlayabiliriz. Bundan sonra bir formülde $\subseteq$
 bağıntısını kullanmak istediğimizde onun yerine bu formülü koyabiliriz
 ($x$ ve $y$ uygun biçimde değiştirilir; gerekiyorsa bağlı değişken~$z$
 yeniden adlandırılır). Örneğin kümelerin kaplamsallığı, herhangi $x$ ve
-$y$ kümeleri birbirlerini içeriyorsa aynı küme olmaları gerektiğini
+$y$ kümeleri birbirlerini içeriyorsa $x$ ve $y$'nin aynı küme olmaları gerektiğini
 söyler. Bu,
 $\lforall[x][\lforall[y][((x\subseteq y\land y\subseteq x)\lif x=y)]]$
 ile ya da $\subseteq$ yerine yukarıdaki tanımı koyarsak
@@ -69,18 +69,18 @@ ifade etmek için
 yazabiliriz; elbette burada $x\subseteq z$ de kendi tanımıyla
 değiştirilmelidir.
 
-$X\cup Y$ ve $\Pow X$ gibi küme işlemlerinden söz etmek için benzer bir
+$X\cup Y$ ve $\Pow{X}$ gibi küme işlemlerinden söz etmek için benzer bir
 yöntem kullanmalıyız. Kümeler kuramı dilinde fonksiyon simgeleri yoktur;
-fakat $X\cup Y=Z$ ve $\Pow X=Y$ fonksiyonel bağıntılarını
+fakat $X\cup Y=Z$ ve $\Pow{X}=Y$ fonksiyonel bağıntılarını
 \begin{align*}
 & \lforall[u][((u \in x \lor u \in y) \liff u \in z)]\\
 & \lforall[u][(u \subseteq x \liff u \in y)]
 \end{align*}
 ile ifade edebiliriz. Çünkü $X\cup Y$ kümesinin !!{element} tam olarak
-$X$'in ya da $Y$'nin (veya ikisinin) !!{element}s olan kümelerdir;
-$\Pow X$ kümesinin !!{element} ise tam olarak $X$'in alt kümeleridir.
-Ne var ki bu, $x\cup y$ veya $\Pow x$ ifadelerini birer terimmiş gibi
-kullanmamıza izin vermez; yalnızca $X\cup Y=Z$ ve $\Pow X=Y$
+$X$'in ya da $Y$'nin !!{element}s olan kümelerdir;
+$\Pow{X}$ kümesinin !!{element} ise tam olarak $X$'in alt kümeleridir.
+Ne var ki bu, $x\cup y$ veya $\Pow{x}$ ifadelerini birer terimmiş gibi
+kullanmamıza izin vermez; yalnızca $X\cup Y=Z$ ve $\Pow{X}=Y$
 bağıntılarını tanımlayan bütün !!{formula}s{}i kullanabiliriz.
 Hatta bu bağıntıların herhangi bir zaman sağlandığını, yani birleşim ve
 kuvvet kümelerinin her zaman var olduğunu henüz bilmiyoruz. Örneğin
@@ -110,9 +110,9 @@ $X\times Y=Z$ olduğunu da söyleyebiliriz:
 $f\colon X\to Y$ fonksiyonunu $f(x)=y$ bağıntısı, yani
 $\Setabs{\tuple{x,y}}{f(x)=y}$ ikilileri kümesi olarak düşünebiliriz.
 O zaman bir $f$ kümesinin $X$'ten $Y$'ye bir fonksiyon olduğunu şu
-koşullarla ifade edebiliriz: (a) $f\subseteq X\times Y$ bir bağıntıdır;
-(b) $f$ tümeldir, yani her $x\in X$ için $\tuple{x,y}\in f$ olacak bir
-$y\in Y$ vardır; (c) $f$ fonksiyoneldir, yani $\tuple{x,y},
+koşullarla ifade edebiliriz: (a) $\subseteq X\times Y$ bir bağıntıdır;
+(b) tümeldir, yani her $x\in X$ için $\tuple{x,y}\in f$ olacak bir
+$y\in Y$ vardır; (c) fonksiyoneldir, yani $\tuple{x,y},
 \tuple{x,y'}\in f$ olduğunda $y=y'$ olur (çünkü fonksiyon değerleri
 tektir). Dolayısıyla ``$f$, $X$'ten $Y$'ye bir fonksiyondur'' şöyle
 yazılabilir:
@@ -140,7 +140,7 @@ Bir $f\colon X\to Y$ fonksiyonu !!{injective} ancak ve ancak $f$,
 $x,x'\in X$ elemanlarını aynı $y$ elemanına eşlediğinde $x=x'$ ise.
 Bu formülü $\mathrm{inj}(f,X,Y)$ ile kısaltırsak Cantor teoremi kadar
 önemli bir önermeyi kümeler kuramı dilinde şimdiden ifade edebiliriz:
-$\Pow X$ kümesinden $X$ kümesine !!{injective} bir fonksiyon yoktur:
+$\Pow{X}$ kümesinden $X$ kümesine !!{injective} bir fonksiyon yoktur:
 \[
 \lforall[X][\lforall[Y][(\Pow{X} = Y \lif
     \lnot\lexists[f][\mathrm{inj}(f, Y, X)])]].

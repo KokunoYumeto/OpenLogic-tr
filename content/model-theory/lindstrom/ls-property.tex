@@ -16,7 +16,7 @@ genişletmelerini vereceğiz.
 \begin{defn}
 Bir $\tuple{L,\models_L}$ soyut mantığı, $L(\Lang{L})$-!!{sentence}s
 öğelerinden oluşan her $\Gamma$ kümesinin her sonlu
-$\Gamma_0\subseteq\Gamma$ alt kümesi sağlanabilir olduğunda $\Gamma$ da
+$\Gamma_0\subseteq\Gamma$ alt kümesi sağlanabilir olduğunda kendisi de
 sağlanabilir oluyorsa \emph{Tıkızlık Özelliği}ne sahiptir.
 \end{defn}
 
@@ -48,19 +48,19 @@ $\Struct{M}\models_L !E$ ve $\Struct{N}\not\models_L !E$ olduğunu varsayalım.
 İzomorfizm Özelliği sayesinde $\Domain{M}$ ile $\Domain{N}$ evrenlerinin
 ayrık olduğunu; Genişleme Özelliği sayesinde de $!E\in L(\Lang{L})$ olacak
 biçimde $\Lang{L}$ dilinin sonlu olduğunu varsayabiliriz.
-$\mathcal I$, $\Struct{M}$ ile $\Struct{N}$ arasındaki kısmi izomorfizmlerden
-oluşan bir küme olsun. Ayrıca genelliği kaybetmeden, $p\in\mathcal I$ ve
-$q\subseteq p$ ise $q\in\mathcal I$ olduğunu varsayalım.
+$\mathcal{I}$, $\Struct{M}$ ile $\Struct{N}$ arasındaki kısmi izomorfizmlerden
+oluşan bir küme olsun. Ayrıca genelliği kaybetmeden, $p \in \mathcal{I}$ ve
+$q\subseteq p$ ise $q \in \mathcal{I}$ olduğunu varsayalım.
 
 $\Domain{M}^{<\omega}$, $\Domain{M}$ evreninin !!{element}{}ından oluşan
 sonlu diziler kümesidir. $S$, $\Domain{M}^{<\omega}$ üzerinde birleştirmeyi
-temsil eden üçlü bağıntı olsun: $\mathbf a,\mathbf b,\mathbf c\in
-\Domain{M}^{<\omega}$ için $S(\mathbf a,\mathbf b,\mathbf c)$ ancak ve ancak
-$\mathbf c$, $\mathbf a$ ile $\mathbf b$ dizilerinin art arda eklenmesiyle
+temsil eden üçlü bağıntı olsun: $\mathbf{a}, \mathbf{b}, \mathbf{c} \in
+\Domain{M}^{<\omega}$ için $S(\mathbf{a}, \mathbf{b}, \mathbf{c})$ ancak ve ancak
+$\mathbf{c}$, $\mathbf{a}$ ile $\mathbf{b}$ dizilerinin art arda eklenmesiyle
 elde edilirse geçerlidir. $T$ de şu üçlü bağıntı olsun: $b\in M$ ve
-$\mathbf a,\mathbf c\in\Domain{M}^{<\omega}$ için
-$T(\mathbf a,b,\mathbf c)$, ancak ve ancak
-$\mathbf a=a_1,\dots,a_n$ ve $\mathbf c=a_1,\dots,a_n,b$ ise geçerlidir.
+$\mathbf{a}, \mathbf{c} \in \Domain{M}^{<\omega}$ için
+$T(\mathbf{a}, b, \mathbf{c})$, ancak ve ancak
+$\mathbf{a} = a_1, \dots a_n$ ve $\mathbf{c} = a_1, \dots a_n, b$ ise geçerlidir.
 Yeni üç yerli !!{predicate}s $P$ ve $Q$ seçelim. Evreni
 $\Domain{M}\cup\Domain{M}^{<\omega}$ olan, $\Struct{M}$ yapısını alt yapı
 olarak içeren ve $P$ ile $Q$ simgelerini sırasıyla $S$ ile $T$ birleştirme
@@ -70,14 +70,14 @@ Böylece $\Struct{M}^*$, !!{language} $\Lang{L}\cup\{P,Q\}$ içindedir.
 $\Domain{N}^{<\omega}$, $S'$, $T'$, $P'$, $Q'$ ve $\Struct{N}^*$ benzer
 biçimde tanımlansın. Varsayıma göre $\Struct{M}\simeq_p\Struct{N}$ olduğundan,
 $\Domain{M}^{<\omega}$ ile $\Domain{N}^{<\omega}$ arasında şöyle bir $I$
-bağıntısı vardır: $I(\mathbf a,\mathbf b)$ ancak ve ancak $\mathbf a$ ile
-$\mathbf b$ izomorfsa ve \olref[bas][pis]{defn:partialisom}'teki
-ileri-geri koşulunu sağlıyorsa geçerlidir. Şimdi bir $\Struct{K}$
+bağıntısı vardır: $I(\mathbf{a}, \mathbf{b})$ ancak ve ancak $\mathbf{a}$ ile
+$\mathbf{b}$ izomorfsa ve \olref[bas][pis]{defn:partialisom}'teki
+ileri-geri koşulunu sağlıyorsa geçerlidir. Şimdi bir $\Struct{M}$
 !!{structure} kuralım. Bu yapının !!{domain}, $\Struct{M}^*$ ile
-$\Struct{N}^*$ yapılarının !!{domain}s birleşimi olsun ve bu iki yapıyı
+$\Struct{N}^*$ yapılarının !!{domain}s birleşimi olsun ve $\Struct{M}^*$ ile $\Struct{N}^*$'yi
 alt!!{structure}s olarak içersin. !!^{language}{}e, $I$ bağıntısını
 yorumlayan yeni bir ikili !!{predicate}~$R$ ile ayrıca !!{predicate}s
-ekleyelim; bu son yüklemler $\Domain{M}^*$ ve $\Domain{N}^*$ !!{domain}s
+ekleyelim; bu son yüklemler $\Domain{M}^*$ ve $\Domain{N}*$ !!{domain}s
 öğelerini belirlesin.
 
 \begin{figure}[h]
@@ -88,7 +88,7 @@ ekleyelim; bu son yüklemler $\Domain{M}^*$ ve $\Domain{N}^*$ !!{domain}s
     \draw (2,2) circle (1.25cm);
     \draw (6,2) circle (0.5cm);
     \draw (6,2) circle (1.25cm);
-    \path node at (0.75,3.5) {\large $\Struct{K}$};
+    \path node at (0.75,3.5) {\large $\Struct{M}$};
     \path node at (2,2) {\large $\Struct{M}$};
     \path node at (6,2) {\large $\Struct{N}$};
     \path node at (3.5,1) {\large $\Struct{M}^*$};
@@ -97,17 +97,17 @@ ekleyelim; bu son yüklemler $\Domain{M}^*$ ve $\Domain{N}^*$ !!{domain}s
     \node (Irng) at (5.2,2) {};
     \draw[<->, bend left] (Idom) to node {\large $I$} (Irng);
   \end{tikzpicture}
-  \caption{İçinde kısmi izomorfizmin bulunduğu !!{structure}~$\Struct{K}$.}
+  \caption{İçinde kısmi izomorfizmin bulunduğu !!{structure}~$\Struct{M}$.}
 \end{figure}
 
-Temel gözlem şudur: !!{language} içinde, !!{structure}~$\Struct{K}$
+Temel gözlem şudur: !!{language} içinde, !!{structure}~$\Struct{M}$
 yapısında $\Struct{M}\models_L !E$ ve $\Struct{N}\not\models_L !E$
-olduğunu söyleyen ve $\Struct{K}$ içinde doğru olan bir birinci dereceden
+olduğunu söyleyen ve $\Struct{M}$ içinde doğru olan bir birinci dereceden
 !!{sentence} $!D_1$ vardır; bunun için Göreleleştirme Özelliği kullanılır.
 Ayrıca $\Struct{M}\simeq_p\Struct{N}$ bağıntısının kısmi izomorfizm $I$
-aracılığıyla geçerli olduğunu söyleyen, $\Struct{K}$ içinde doğru bir
+aracılığıyla geçerli olduğunu söyleyen, $\Struct{M}$ içinde doğru bir
 birinci dereceden !!{sentence} $!D_2$ vardır. L\"owenheim--Skolem Özelliği
-uyarınca $!D_1$ ile $!D_2$, !!a{enumerable} model $\Struct{K}_0$ içinde
+uyarınca $!D_1$ ile $!D_2$, !!a{enumerable} model $\Struct{M}_0$ içinde
 birlikte doğrudur. Bu model, $\Struct{M}_0\models_L !E$ ve
 $\Struct{N}_0\not\models_L !E$ olacak biçimde kısmen izomorf alt yapılar
 $\Struct{M}_0$ ile $\Struct{N}_0$ içerir. Oysa !!{enumerable} ve kısmen

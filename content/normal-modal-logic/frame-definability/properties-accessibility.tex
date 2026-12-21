@@ -90,9 +90,9 @@ formüllerle başlayalım.
 \Olref{thm:soundschemas}'deki gerektirmelerin terslerinin geçerli
 olmadığına dikkat edin: bir modelin bir şemayı doğrulamasından, o modelin
 erişilebilirlik bağıntısının karşılık gelen özelliğe sahip olduğu çıkmaz.
-\Ax{T} ve yansımalı olmayan modeller durumunda, \Ax{T}'nin kendisinin
-başarısız olduğu bir model örneği vermek kolaydır: $W=\{w\}$,
-$R=\emptyset$ ve $V(p)=\emptyset$ olsun. Bu durumda $R$ yansımalı değildir, fakat
+\Ax{T} ve yansımalı modeller durumunda, \Ax{T}'nin kendisinin
+başarısız olduğu bir model örneği vermek kolaydır: $W=\{w\}$
+ve $V(p)=\emptyset$ olsun. Bu durumda $R$ yansımalı değildir, fakat
 $\mSat{M}{\Box p}[w]$ ve $\mSat/{M}{p}[w]$ olur. Ancak burada \Ax{T}'nin
 $\mModel{M}$ içinde başarısız olan yalnızca tek bir örneği vardır; örneğin
 $\Box\lnot p\lif\lnot p$ gibi başka örnekler doğrudur. \Ax{T}'nin
@@ -102,7 +102,7 @@ tür modeller de vardır:
 
 \begin{prop}\ollabel{prop:reflexive}
   $\mModel{M}=\tuple{W,R,V}$, $W=\{u,v\}$ ve
-  $R=\{(u,v),(v,u)\}$ olan bir model olsun.
+  $u$ ile $v$ dünyalarının $R$ ile bağıntılı olduğu (yani hem $Ruv$ hem $Rvu$) bir model olsun.
   Bütün $p$'ler için $u\in V(p)\Leftrightarrow v\in V(p)$ olduğunu
   varsayalım. O zaman:
   \begin{enumerate}

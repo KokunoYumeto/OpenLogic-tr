@@ -18,14 +18,14 @@ değil, aynı zamanda !!{complete} olan bir tümceler kümesinde
 bulunduğunu gösteren bir lemma ispatlayacağız. İspat, her adımda kümenin
 tutarlı kalmasını güvence altına alarak bir seferde bir !!{sentence}
 ekler. Bunu, her~$!A$ için bir aşamada ya $!A$ ya da $\lnot !A$
-eklenecek biçimde yaparız. Kuruluşun bütün aşamalarının birleşimi, her
-$!A$ için ya $!A$'yı ya da değillemesi~$\lnot !A$'yı içerir ve bu
+eklenecek biçimde yaparız. Kuruluşun bütün aşamalarının birleşimi,
+ya $!A$'yı ya da değillemesi~$\lnot !A$'yı içerir ve bu
 nedenle tamdır. Her aşamada tutarsızlık sokmamaya dikkat ettiğimizden
 aynı zamanda tutarlıdır.
 \end{explain}
 
 \begin{lem}[Lindenbaum Lemması]
-\ollabel{lem:lindenbaum} Bir~$\Lang L$ dilindeki her tutarlı
+\ollabel{lem:lindenbaum} Bir~$\Lang{L}$ dilindeki her tutarlı
 $\Gamma$ kümesi, !!a{complete} ve tutarlı bir~$\Gamma^*$ kümesine
 genişletilebilir.
 \end{lem}
@@ -64,12 +64,12 @@ uyarınca $\Gamma_n$ kümesinin tutarsız olması demektir; bu da
 tümevarım varsayımına aykırıdır.
 
 Her~$n$ ve her $i<n$ için $\Gamma_i\subseteq\Gamma_n$. Bu,~$n$
-üzerinde basit bir tümevarımla çıkar. $n=0$ olduğunda $i<0$ olan
-hiçbir~$i$ yoktur; dolayısıyla sav kendiliğinden geçerlidir. Tümevarım
+üzerinde basit bir tümevarımla çıkar. $n=0$ olduğunda hiçbir $i<0$
+yoktur; dolayısıyla sav kendiliğinden geçerlidir. Tümevarım
 adımında savın~$n$ için doğru olduğunu varsayalım. $i<n+1$ ise
 $\Gamma_i\subseteq\Gamma_{n+1}$ olduğunu gösterelim. Kuruluş gereği
 $\Gamma_{n+1}=\Gamma_n\cup\{!A_n\}$ ya da
-$\Gamma_{n+1}=\Gamma_n\cup\{\lnot !A_n\}$; dolayısıyla
+$=\Gamma_n\cup\{\lnot !A_n\}$; dolayısıyla
 $\Gamma_n\subseteq\Gamma_{n+1}$. $i<n+1$ ise tümevarım varsayımıyla
 ($i<n$ durumunda) ya da $\Gamma_n\subseteq\Gamma_n$ apaçık olgusuyla
 ($i=n$ durumunda) $\Gamma_i\subseteq\Gamma_n$ olur. $\subseteq$
@@ -77,11 +77,10 @@ bağıntısının geçişliliğinden $\Gamma_i\subseteq\Gamma_{n+1}$ elde
 ederiz.
 
 Buradan $\Gamma^*$ kümesinin tutarlı olduğu çıkar. Nedeni şudur:
-$\Gamma'\subseteq\Gamma^*$ sonlu olsun. Boş alt küme durumu açıktır;
-bundan sonra alt kümenin boş olmadığını varsayalım. Her
+$\Gamma'\subseteq\Gamma^*$ sonlu olsun. Her
 $!B\in\Gamma'$ bir~$i$ için $\Gamma_i$ içinde de bulunur. Bu indislerin en büyüğüne
-$n$ diyelim. $i\leq n$ ise $\Gamma_i\subseteq\Gamma_n$ olduğundan,
-$!B\in\Gamma'$ olan her ifade için $!B\in\Gamma_n$ olur; yani
+$n$ diyelim. $i\le n$ ise $\Gamma_i\subseteq\Gamma_n$ olduğundan,
+her $!B\in\Gamma'$ aynı zamanda $\in\Gamma_n$ olur; yani
 $\Gamma'\subseteq\Gamma_n$ ve $\Gamma_n$ tutarlıdır. Böylece
 her sonlu $\Gamma'\subseteq\Gamma^*$ tutarlıdır.
 \iftag{FOL}{%

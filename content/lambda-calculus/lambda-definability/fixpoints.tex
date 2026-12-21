@@ -26,11 +26,11 @@ tür özyinelemeli tanımlar lambda hesabının parçası değildir. Örneğin
 tanımının sağ tarafı yalnızca önceden tanımlanmış $\fn{Add}$ gibi terimleri
 içerir. $\fn{Add}$'i kendi tanımlayıcı terimiyle değiştirerek her zaman
 kaldırabiliriz. Böylece $\fn{Mult}$ saf bir lambda terimine dönüşür;
-$\fn{Add}$ de tanımlanmış terimler içeriyorsa bu işlemi sürdürüp sonunda saf
+$\fn{Add}$ de tanımlanmış terimler içeriyorsa (örneğin $\fn{Add}'$ gibi), bu işlemi sürdürüp sonunda saf
 bir lambda terimine ulaşırız.
 
 Ancak yukarıdaki $\fn{Fac}$ tanımı gibi özyinelemeli tanımlarda bu doğru
-değildir. Sağ taraftaki $\fn{Fac}$ geçişini kendi tanımıyla değiştirirsek:
+değildir. Sağ taraftaki $\fn{Fac}$ geçişini $\fn{Fac}$'nin kendi tanımıyla değiştirirsek:
 \begin{align*}
   \fn{Fac} & \ident \lambd[n][\fn{IsZero}\, n\, \num{1}] \\
     & \qquad (\fn{Mult}\, n
@@ -51,7 +51,7 @@ gösteren bir terim olsaydı
 teriminin $f$'ye uygulanması, yani $\fn{Fac}'f$, yine faktöriyel
 fonksiyonunu gösterirdi. $\fn{Fac}'$yi bir fonksiyon alıp fonksiyon döndüren
 bir fonksiyon olarak görürsek, $f$ faktöriyel olduğu sürece
-$\fn{Fac}'f$'nin değeri yine $f$'dir. $\fn{Fac}'f\equal[\beta]f$ özelliğine
+$\fn{Fac'}\, f$'nin değeri yine $f$'dir. $\fn{Fac}'f\equal[\beta]f$ özelliğine
 sahip bir $f$ terimine $\fn{Fac}'$nin \emph{sabit noktası} denir. Demek ki
 faktöriyel $\fn{Fac}'$nin bir sabit noktasıdır.
 
@@ -68,7 +68,7 @@ kullanılabilir.
 \end{defn}
 
 \begin{thm}
-  Her $g$ terimi için $Yg\red g(Yg)$. Dolayısıyla $Yg$ her zaman $g$'nin
+  $Y$, her $g$ terimi için $Yg\red g(Yg)$ özelliğine sahiptir. Dolayısıyla $Yg$ her zaman $g$'nin
   bir sabit noktasıdır.
 \end{thm}
 
@@ -94,10 +94,10 @@ $Yg$ bir redex olduğundan indirgeme elbette sonsuza kadar sürebilir:
 Bu nedenle $Yg$'yi $g$'nin kendisine sonsuz kez uygulanması gibi
 düşünebiliriz. $g$'yi bir kez daha uygularsak, söz gelişi, yeni bir şey
 yapmış olmayız: $g$'nin $Yg$'ye sonsuz kez uygulanmasına bir $g$ daha eklemek
-yine aynı sonsuz uygulamadır.
+yine $g$'nin $Yg$'ye sonsuz kez uygulanmasıdır.
 
 $Yg$ ile başlayan yukarıdaki $\beta$-indirgeme dizisinin sonsuz olduğuna
-dikkat edin. Bu yüzden $Yg$'yi bir $N$ terimine uygularsak $(Yg)N$ de
+dikkat edin. Bu yüzden $Yg$'yi bir terime uygularsak, yani $(Yg)N$'yi ele alırsak, bu terim de
 $(g(Yg))N$, $(g(g(Yg)))N$, \dots{} gibi sonsuz sayıda farklı terime
 indirgenir. Yine de \emph{başka} bir indirgeme dizisinin normal biçimde sona
 ermesi mümkündür.
@@ -137,7 +137,7 @@ $\fn{Fac'}$ için geçerli olan her özyinelemeli tanım için geçerlidir.
 g\,x_1\dots x_n & \equal[\beta] N
 \intertext{özyinelemeli eşitliği verilsin; burada $N$, $g$ ve
 $x_1$, \dots,~$x_n$ içerebilir. O zaman her zaman
-$G\ident(Y\lambd[g][\lambd[x_1\dots x_n][N]])$ olacak biçimde bir $G$ vardır ve}
+$G\ident(Y\lambd[g][\lambd[x_1\dots x_n][N]])$ olacak biçimde bir terim vardır ve}
 G\,x_1 \dots x_n & \equal[\beta] \Subst{N}{G}{g}.
 \intertext{Gerçekten sabit nokta teoremi gereği}
 G \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]]) & \red
@@ -155,9 +155,9 @@ Church, $Y_C$ diyeceğimiz farklı bir sürüm önermiştir:
 \[
 Y_C \ident \lambd[g][(\lambd[x][g(xx)])(\lambd[x][g(xx)])].
 \]
-Church'ün kombinatörü Turing'inkinden biraz daha zayıftır: $Y_Cg$ için
+Church'ün kombinatörü Turing'inkinden biraz daha zayıftır:
 $Y_Cg\equal[\beta]g(Y_Cg)$ geçerlidir, fakat $Y_Cg\bred g(Y_Cg)$ olmak
-zorunda değildir. $V=\lambd[x][g(xx)]$ olsun; böylece
+zorunda değildir. $V$, $\lambd[x][g(xx)]$ terimi olsun; böylece
 $Y_C\ident\lambd[g][VV]$. O zaman
 \begin{align*}
   VV & \ident (\lambd[x][g(xx)])V \red g(VV)

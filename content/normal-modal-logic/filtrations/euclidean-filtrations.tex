@@ -18,8 +18,8 @@ uyuşan tek farklı dünya çifti olduğundan $[w_1]=[w_3]$ olur. Her süzme,
 $\mModel{M}$ modelinden devralınan ve \olref{fig:ser-eucl2}'te gösterilen
 okları da içerir. Bu model Öklidyen değildir. Üstelik modeli Öklidyen yapmak
 için ona oklar ekleyemeyiz. $[w_2]$ ile $[w_4]$ arasına iki yönlü oklar,
-ardından $[w_2]$ ile~$[w_5]$ arasına da iki yönlü oklar eklememiz gerekirdi.
-Fakat $\Box p$'nin $[w_2]$'de doğru, $p$'nin ise $[w_5]$'te yanlış olması
+ardından $w_2$ ile~$w_5$ arasına da iki yönlü oklar eklememiz gerekirdi.
+Fakat $\Box p$'nin $w_2$'de doğru, $p$'nin ise $w_5$'te yanlış olması
 gerekir.
 
 \begin{figure}[htpb]
@@ -61,14 +61,13 @@ gerekir.
   \begin{tikzpicture}[modal,every text node part/.style={align=center}]
     \node[world] (w1)
           [label={left: \mFalse{p}},
-            label={above:$[w_1]=[w_3]$},
+            label={right:$[w_1]=[w_3]$},
             label={below: $\mSat{{}}{\Box p}$}] {$[w_1]$};
     \node[world] (w2)
          [label={right: \mTrue{p}},
            label = {below: $\mSat{{}}{\Box p}$},
            right=of w1, yshift=1.5cm] {$[w_2]$};
     \draw[->] (w1) to (w2);
-    \draw[reflexive above] (w2) to (w2);
     \node[world] (w4)
          [label={right:\mTrue{p}},
            label={below: $\mSat/{{}}{\Box p}$},
@@ -100,14 +99,16 @@ kümeleri sonsuzdur; dolayısıyla karşılık gelen sistemin sonlu model
   $\mModel{M^*}=\tuple{W^*,R^*,V^*}$, $\mModel{M}$'nin en kaba süzmesi
   olsun.
   \begin{enumerate}
+  \item $\mModel{M}$ simetrikse $\mModel{M^*}$ de simetriktir.
   \item $\mModel{M}$ geçişliyse $\mModel{M^*}$ de geçişlidir.
   \item $\mModel{M}$ Öklidyense $\mModel{M^*}$ de Öklidyendir.
-  \item $\mModel{M}$ simetrikse $\mModel{M^*}$ de simetriktir.
   \end{enumerate}
 \end{thm}
 
 \begin{proof}
 \begin{enumerate}
+  \item Alıştırma. \Ax{B} ile $\Ax{B_\Diamond}$'ın bütün simetrik
+    modellerde geçerli olduğunu kullanın.
   \item $\mModel{M^*}$ en kaba süzmeyse tanım gereğince $R^*[u][v]$
     ancak ve ancak $C_1(u,v)$ olduğunda geçerlidir. Geçişlilik için
     $C_1(u,v)$ ile $C_1(v,w)$'nin geçerli olduğunu varsayalım;
@@ -126,8 +127,6 @@ kümeleri sonsuzdur; dolayısıyla karşılık gelen sistemin sonlu model
       $\mSat{M}{\Diamond!A}[u]$.}{}
   \item Alıştırma. Hem \Ax{5}'in hem de $\Ax{5_\Diamond}$'ın bütün
     Öklidyen modellerde geçerli olduğunu kullanın.
-  \item Alıştırma. \Ax{B} ile $\Ax{B_\Diamond}$'ın bütün simetrik
-    modellerde geçerli olduğunu kullanın.
 \end{enumerate}
 \end{proof}
 

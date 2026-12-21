@@ -90,7 +90,7 @@ bir $x$-varyantı sayılır.
   $m \in \Domain{M}$ ise $\Subst{s}{m}{x}$ ataması, aşağıdaki değişken
   ataması olarak tanımlanır:
   \[\Subst{s}{m}{x}(y) = \begin{cases}
-    m & \text{$y \ident x$ ise}\\
+    m & y \ident x \text{ ise}\\
     s(y) & \text{aksi halde}.
   \end{cases}\]
 \end{defn}
@@ -160,10 +160,10 @@ $\lforall[x][!B(x)]$ ifadesinin sağlanmasını ``her $m \in \Domain{M}$
 için $\Sat{M}{!B(m)}$'' diye tanımlayamayız.}{}\iftag{prvEx}{
 $\lexists[x][!B(x)]$ ifadesinin sağlanmasını ``en az bir $m \in
 \Domain{M}$ için $\Sat{M}{!B(m)}$'' diye tanımlayamayız.}{} Bunun nedeni,
-$m \in \Domain M$ ise~$m$'nin dilin bir simgesi olmaması, dolayısıyla
+$m \in \Domain M$ ise bunun dilin bir simgesi olmaması, dolayısıyla
 $!B(m)$ ifadesinin !!a{formula} olmamasıdır (yani
-$\Subst{!B}{m}{x}$ tanımsızdır). Ayrıca !!{constant}s ya da terimlerin
-her !!{element}{}ını adlandıracak biçimde elimizde olduğunu
+$\Subst{!B}{m}{x}$ tanımsızdır). Ayrıca !!{constant}s ya da terimlerin,
+$\Struct{M}$'nin her !!{element}{}ını adlandıracak biçimde elimizde olduğunu
 varsayamayız; çünkü !!{structure}s tanımında bunu gerektiren hiçbir şey
 yoktur. Standart dilde !!{constant}s kümesi !!{denumerable} olduğundan,
 $\Domain{M}$ !!{enumerable} değilse her nesneyi adlandırmaya yetecek

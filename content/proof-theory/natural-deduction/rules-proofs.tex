@@ -119,7 +119,7 @@ boşaltılan $!A(c)$ dışındaki bir açık varsayımda, $!B$ içinde ve $!A$ i
 geçmiyorsa doğrudur. Buna \emph{özdeğişken koşulu} denir.
 
 \Log{N1c} ve~\Log{N1i}'deki !!{proof}s, çıkarım kuralları kullanılarak
-aksiyomlardan tümevarımsal biçimde üretilen sonlu formül ağaçlarıdır. Her
+aksiyomlardan tümevarımsal biçimde üretilen sonlu sekant ağaçlarıdır. Her
 yaprak, bir boşaltma etiketiyle etiketlenmiş olabilen bir varsayımdır; diğer
 her !!{formula}, sistemin çıkarım kurallarından biri aracılığıyla hemen
 üstündeki !!{formula}s{}den çıkar. Bir çıkarımın üstündeki ağaçta varsayım olarak
@@ -164,7 +164,7 @@ biçimde oluşturulan sonlu !!{formula} ağaçlarıdır:
   \DeduceC{$!A_2$}
   \AxiomC{}
   \RightLabel{$\delta_3$}
-  \DeduceC{$!A_3$}
+  \DeduceC{$!A_2$}
   \RightLabel{$R$}
   \TrinaryInfC{$!A$}
   \DisplayProof
@@ -185,7 +185,7 @@ biçimde oluşturulan sonlu !!{formula} ağaçlarıdır:
 
 Tümevarımsal kuruluşta kullanılan !!{proof}s{}a, ilgili !!a{proof}{}ın
 \emph{alt-!!{proof}s{}ı} denir. Bir çıkarımın öncülleriyle biten alt-!!{proof}s{}a
-çıkarımın \emph{doğrudan alt-!!{proof}s{}ı} denir. \Log{N1c} ve \Log{N1i}
+çıkarımın \emph{doğrudan alt-!!{proof}s{}ı} denir. \Log{N2c} ve \Log{N2i}
 kuralları \olref{tab:N1}'de verilmiştir.
 
 \subfile{rules-N1}
@@ -230,8 +230,7 @@ bir $\delta_1$ !!a{proof}{}ıdır. Yüksekliği~$0$'dır. $\delta_1$'den,
 \]
 $\delta_2$ ve~$\delta_3$'teki son çıkarımın doğrudan alt-!!{proof}{}ı aynıdır:
 $!A \land !B$. Her iki !!{proof} da $!A\land !B$ geçişini açık varsayım
-olarak içerir. $\pheight{\delta_1} = 0$ ve
-$\pheight{\delta_2} = \pheight{\delta_3} = 1$ olur.
+olarak içerir. $\pheight{\delta_1} = \pheight{\delta_2} = 1$ olur.
 
 \Intro{\land} kuralı, $!B \land !A$ biçimindeki bir sonucu gerekçelendirmek
 için $!B$ ve $!A$ biçiminde iki öncül gerektirir. Dolayısıyla aşağıdaki bir

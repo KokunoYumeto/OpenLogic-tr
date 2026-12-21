@@ -33,8 +33,8 @@ fonksiyonlarıdır.
     \item\ollabel{prop:lif} $\tf{\lif}[\Log L](x,y)=\tf{\lif}[\LogCL](x,y)$,
     eğer $x,y\in\{\True,\False\}$ ise.
   \end{enumerate}
-  O zaman her $p\in\PVar$ için $\pAssign v(p)\in\{\True,\False\}$ olan,
-  $V$'ye giden her $\pAssign v$ değerlemesi ve her $!A$ formülü için
+  O zaman $\pAssign v(p)\in\{\True,\False\}$ olan, $V$'ye giden her
+  $\pAssign v$ değerlemesi için
   $\pValue v[\Log L](!A)=\pValue v[\LogCL](!A)$.
 \end{prop}
 
@@ -82,8 +82,8 @@ $!A\ident(!B\lor !C)$ ve $!A\ident(!B\lif !C)$ durumları benzerdir.
   $\Log L$ için !!a{valuation} olur. \Olref{prop:mvl-cl} gereği her
   $!A\in\Gamma$ için $\pValue v[\Log L](!A)=\True$ ve
   $\pValue v[\Log L](!B)=\False$. $\True\in V^+$ ve $\False\notin V^+$
-  olduğundan bu, $\pSat{v}{\Gamma}[\Log L]$ ve
-  $\pSat/{v}{!B}[\Log L]$, yani
+  olduğundan bu, $\pAssign v \Entails[\Log L] \Gamma$ ve
+  $\pAssign v \Entails/[\Log L] !B$, yani
   $\Gamma\Entails/[\Log L]!B$ demektir.
 \end{proof}
 \end{document}

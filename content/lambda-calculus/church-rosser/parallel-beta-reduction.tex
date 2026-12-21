@@ -18,7 +18,7 @@ sağladığını ispatlayacağız.
   tanımlanır:
   \begin{enumerate}
     \item \ollabel{defn:bredpar1} $x \bredpar x$.
-    \item \ollabel{defn:bredpar2} $N \bredpar N'$ ise
+    \item \ollabel{defn:bredpar2} $N \xrightarrow{\beta} N'$ ise
       $\lambd[x][N] \bredpar \lambd[x][N']$.
     \item \ollabel{defn:bredpar3} $P \bredpar P'$ ve $Q \bredpar Q'$ ise
       $PQ \bredpar P'Q'$.
@@ -29,13 +29,13 @@ sağladığını ispatlayacağız.
 
 Paralel $\beta$-indirgeme, bir terimdeki istenen sayıda redexi tek adımda
 indirgememize izin verir. $\beta$-indirgemeden şu bakımdan ayrılır: yalnızca
-başlangıç teriminde bulunan redexler daraltılabilir; paralel indirgeme
+başlangıç teriminde bulunan redexler daraltılabilir; paralel $\beta$-indirgeme
 sonucunda ortaya çıkanlar aynı adımda daraltılamaz. Örneğin
-$(\lambd[f][fx])(\lambd[y][y])$ terimi paralel olarak yalnızca kendisine ya
+$(\lambd[f][fx])(\lambd[y][y])$ terimi paralel $\beta$-indirgemeyle yalnızca kendisine ya
 da $(\lambd[y][y])x$ terimine indirgenebilir; $\beta$-indirgemeyle $x$'e
 indirgenebilmesine rağmen tek paralel adımda $x$'e indirgenemez. Çünkü bu
 redex ancak ilk paralel $\beta$-indirgeme adımından sonra ortaya çıkar. İkinci
-bir paralel adım ise $x$'i verir.
+bir paralel $\beta$-indirgeme adımı ise $x$'i verir.
 
 \begin{thm}\ollabel{thm:refl}
   $M \bredpar M$.
@@ -82,16 +82,16 @@ kendisi değil, $(\lambd[y][y])x$'tir.
   $M \bredpar M'$ !!{derivation} üzerinde tümevarımla.
   \begin{enumerate}
     \item Son adım \olref{defn:bredpar1}: alıştırma.
-    \item Son adım \olref{defn:bredpar2} olsun. $M=\lambd[x][N]$ ve
-      $M'=\lambd[x][N']$; burada $N\bredpar N'$. Göstermek istediğimiz
+    \item Son adım \olref{defn:bredpar2} olsun. $M$, $\lambd[x][N]$ ve
+      $M'$, $\lambd[x][N']$ olur; burada $N\bredpar N'$. Göstermek istediğimiz
       $\Subst{(\lambd[x][N])}{R}{y}\bredpar
       \Subst{(\lambd[x][N'])}{R'}{y}$, yani
       $\lambd[x][\Subst{N}{R}{y}]\bredpar
-      \lambd[x][\Subst{N'}{R'}{y}]$ bağıntısıdır. Bu,
+      \lambd[x][\Subst{N'}{R}{y}]$ bağıntısıdır. Bu,
       \olref{defn:bredpar2} ile tümevarım varsayımından doğrudan çıkar.
     \item Son adım \olref{defn:bredpar3}: alıştırma.
     \item Son adım \olref{defn:bredpar4} olsun. Bu durumda
-      $M=(\lambd[x][N])Q$ ve $M'=\Subst{N'}{Q'}{x}$. Göstermek istediğimiz
+      $M$, $(\lambd[x][N])Q$ ve $M'$, $\Subst{N'}{Q'}{x}$ olur. Göstermek istediğimiz
       $\Subst{((\lambd[x][N])Q)}{R}{y}\bredpar
       \Subst{\Subst{N'}{Q'}{x}}{R'}{y}$, yani
       $(\lambd[x][\Subst{N}{R}{y}])\Subst{Q}{R}{y}\bredpar
@@ -111,18 +111,18 @@ kendisi değil, $(\lambd[y][y])x$'tir.
   $M \bredpar M'$ !!{derivation} üzerinde tümevarımla.
   \begin{enumerate}
     \item Son kural \olref{defn:bredpar1}: alıştırma.
-    \item Son kural \olref{defn:bredpar2} olsun. $M=\lambd[x][N]$ ve
-      $M'=\lambd[x][N']$; burada $N\bredpar N'$. Göstermek istediğimiz
+    \item Son kural \olref{defn:bredpar2} olsun. $M$, $\lambd[x][N]$ ve
+      $M'$, $\lambd[x][N']$ olur; burada $N\bredpar N'$. Göstermek istediğimiz
       $\lambd[x][N']\bredpar\bcd{(\lambd[x][N])}$, yani
       \olref{defn:bcd2} gereği
       $\lambd[x][N']\bredpar\lambd[x][\bcd{N}]$ bağıntısıdır. Bu,
       \olref{defn:bredpar2} ile tümevarım varsayımından çıkar.
-    \item Son kural \olref{defn:bredpar3} olsun. Bazı $P,Q,P',Q'$ için
-      $M=PQ$, $M'=P'Q'$, $P\bredpar P'$ ve $Q\bredpar Q'$ olur. Tümevarım
+    \item Son kural \olref{defn:bredpar3} olsun. Bazı $P$, $Q$, $P'$ ve $Q'$ için
+      $M$, $PQ$ ve $M'$, $P'Q'$ olur; burada $P\bredpar P'$ ve $Q\bredpar Q'$ geçerlidir. Tümevarım
       varsayımına göre $P'\bredpar\bcd{P}$ ve $Q'\bredpar\bcd{Q}$.
       \begin{enumerate}
-        \item Bazı $x,N$ için $P=\lambd[x][N]$ ise bazı $N'$ için
-          $P'=\lambd[x][N']$ ve $N\bredpar N'$ olmak zorundadır. Tümevarım
+        \item Bazı $x$ ve $N$ için $P$, $\lambd[x][N]$ ise bazı $N'$ için
+          $P'$, $\lambd[x][N']$ ve $N\bredpar N'$ olmak zorundadır. Tümevarım
           varsayımına göre $N'\bredpar\bcd{N}$ ve $Q'\bredpar\bcd{Q}$.
           Dolayısıyla \olref{defn:bredpar4} gereği
           $(\lambd[x][N'])Q'\bredpar\Subst{\bcd{N}}{\bcd{Q}}{x}$.
@@ -130,9 +130,9 @@ kendisi değil, $(\lambd[y][y])x$'tir.
           \olref{defn:bredpar3} gereği $P'Q'\bredpar\bcd{P}\bcd{Q}$;
           sağ taraf da \olref{defn:bcd3} gereği $\bcd{PQ}$'dur.
       \end{enumerate}
-    \item Son kural \olref{defn:bredpar4} olsun. Bazı $x,N,Q,N',Q'$ için
-      $M=(\lambd[x][N])Q$, $M'=\Subst{N'}{Q'}{x}$,
-      $N\bredpar N'$ ve $Q\bredpar Q'$ olur. Tümevarım varsayımına göre
+    \item Son kural \olref{defn:bredpar4} olsun. Bazı $x$, $N$, $Q$, $N'$ ve~$Q'$ için
+      $M$, $(\lambd[x][N])Q$ ve $M'$, $\Subst{N'}{Q'}{x}$ olur; burada
+      $N\bredpar N'$ ve $Q\bredpar Q'$ geçerlidir. Tümevarım varsayımına göre
       $N'\bredpar\bcd{N}$ ve $Q'\bredpar\bcd{Q}$. \Olref{lem:comp} gereği
       $\Subst{N'}{Q'}{x}\bredpar\Subst{\bcd{N}}{\bcd{Q}}{x}$; sağ taraf
       tam olarak $\bcd{((\lambd[x][N])Q)}$'dur.

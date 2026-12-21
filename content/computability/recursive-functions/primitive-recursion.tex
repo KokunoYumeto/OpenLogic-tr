@@ -19,8 +19,8 @@ değeri verildiğinde $h(x+1)$ değerinin nasıl hesaplanacağını belirtmek.
 tanımlıdır. Şimdi (b)'deki yönergeyi $x=0$ için kullanarak
 $h(1)=h(0+1)$ değerini $h(0)$'dan hesaplarız. Aynı yönergeyi $x=1$
 için kullanıp $h(2)=h(1+1)$ değerini $h(1)$'den hesaplarız ve böyle
-sürdürürüz. Her doğal sayı~$x$ için sonunda $h(x+1)$'i $h(x)$'den
-tanımladığımız adıma ulaşırız; böylece $h$, bütün $x\in\Nat$ için
+sürdürürüz. Her doğal sayı~$x$ için sonunda $h(x)$'i $h(x+1)$'den
+tanımladığımız adıma ulaşırız; böylece $h(x)$, bütün $x\in\Nat$ için
 tanımlanır.
 
 Örneğin $h\colon\Nat\to\Nat$ fonksiyonunu şu iki denklemle
@@ -37,20 +37,20 @@ gereken bilgiyi verir. İkinci denklemi art arda uygulayarak
   h(3) & = 2 \cdot h(2) = 2\cdot 2 \cdot 2,\\
   & \vdots
 \end{align*}
-elde ederiz. Belirttiğimiz fonksiyonun $h(x)=2^x$ olduğunu görürüz.
+elde ederiz. Belirttiğimiz $h$ fonksiyonunun $h(x)=2^x$ olduğunu görürüz.
 
 Doğal sayıların bu ayırt edici özelliği, bu iki ölçütü karşılayan
 yalnızca bir $h$ fonksiyonu bulunduğunu güvence altına alır. Böyle bir
 denklem çiftine $h$ fonksiyonunun \emph{ilkel özyinelemeyle tanımı}
-denir. ``Özyinelemeli'' denmesinin nedeni tanımın, özellikle ikinci
+denir. ``Özyinelemeli'' denmesinin nedeni $h$'yi ``özyinelemeli'' tanımlamamız, yani tanımın, özellikle ikinci
 denklemin, sağ tarafında $h$'nin kendisini içermesidir. ``İlkel''
 denmesinin nedeni ise $h(x+1)$ tanımlanırken yalnızca bir önceki
 değer~$h(x)$'in kullanılmasıdır. Bu, $\Nat$ üzerinde bir fonksiyonu
 özyinelemeyle tanımlamanın en basit yoludur.
 
 Toplama ve çarpma gibi daha temel fonksiyonları da ilkel özyinelemeyle
-tanımlayabiliriz. Ancak bu durumda söz konusu fonksiyonlar iki
-yerlidir. Girdi yerlerinden birini sabitler, özyineleme için ötekini
+tanımlayabiliriz. Ancak bu durumda söz konusu fonksiyonlar
+$2$-yerlidir. Girdi yerlerinden birini sabitler, özyineleme için ötekini
 kullanırız. Örneğin $\Add(x,y)$ tanımlamak için $x$'i sabitleyip önce
 $y=0$ değerini, ardından $y+1$ değerini $y$ cinsinden tanımlarız.
 $x$ sabit olduğu için tanımlayıcı denklemlerin her iki tarafında da
@@ -95,7 +95,7 @@ Genel örüntü şudur: Bir $h(x_0,\dots,x_{k-1},y)$ fonksiyonunun ilkel
 özyinelemeli tanımını vermek için iki denklem veririz. Birincisi
 $h(x_0,\dots,x_{k-1},0)$ değerini $h$'ye başvurmadan tanımlar.
 İkincisi $h(x_0,\dots,x_{k-1},y+1)$ değerini
-$h(x_0,\dots,x_{k-1},y)$, öteki girdiler $x_0,\dots,x_{k-1}$ ve $y$
+$h(x_0,\dots,x_{k-1},y)$, öteki girdiler $x_0$, \dots,~$x_{k-1}$ ve $y$
 cinsinden tanımlar. İkinci denklemde yalnızca $h$'nin hemen önceki
 değeri kullanılabilir. Bu iki denklemin sağ taraflarında verilen
 işlemleri kendileri $f$ ve $g$ fonksiyonları olarak düşünürsek,
@@ -106,7 +106,7 @@ $h$'yi ilkel özyinelemeyle tanımlamanın genel örüntüsü şöyledir:
   g(x_0, \dots, x_{k-1}, y, h(x_0, \dots, x_{k-1}, y)).
 \end{align*}
 $\Add$ durumunda $k=1$, $f(x_0)=x_0$ (özdeşlik fonksiyonu) ve
-$g(x_0,y,z)=z+1$ (üçüncü girdisinin ardılını döndüren üç yerli
+$g(x_0,y,z)=z+1$ (üçüncü girdisinin ardılını döndüren $3$-yerli
 fonksiyon) olur:
 \begin{align*}
   \Add(x_0, 0) & = f(x_0) = x_0\\
@@ -115,7 +115,7 @@ fonksiyon) olur:
 \end{align*}
 $\Mult$ durumunda $f(x_0)=0$ (her zaman $0$ döndüren sabit fonksiyon)
 ve $g(x_0,y,z)=\Add(z,x_0)$ (son ve ilk girdisinin toplamını döndüren
-üç yerli fonksiyon) olur:
+$3$-yerli fonksiyon) olur:
 \begin{align*}
   \Mult(x_0,0) & = f(x_0) = 0 \\
   \Mult(x_0,y+1) & = g(x_0, y, \Mult(x_0,y)) =

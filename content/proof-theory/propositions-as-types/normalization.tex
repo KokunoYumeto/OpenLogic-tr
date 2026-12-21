@@ -139,19 +139,18 @@ Bir ispat teriminin karmaşıklığı, içerdiği en karmaşık indirgenenle
   \item Aksi durumda, $M$ içinde kesme derecesi~$m$ olan indirgenenlerin
     sayısı~$n$ üzerinde tümevarım yaparız.
     \begin{enumerate}
-    \item $n=1$ ise $m = \cutrank{N}$ olacak ve indirgenen olan her öz
-      alt terim~$P$ için $\cutrank{N} > \cutrank{P}$ olacak biçimde bir
+    \item $n=1$ ise indirgenen olan her öz alt terim~$P$ için
+      $m = \cutrank{N} > \cutrank{P}$ olacak biçimde herhangi bir
       indirgenen~$N$ seçin. Böyle bir indirgenen vardır; çünkü her terimin
       yalnızca sonlu sayıda alt terimi bulunur.
 
       $N$'nin indirgenmişini $N'$ ile gösterelim. Önceki lemma gereği
-      $\maxrank{N'} < \maxrank{N}$ olur. Böylece kesme derecesi~$m$ olan
-      indirgenenlerin sayısı sıfıra iner; dolayısıyla bütün terimin azami
-      kesme derecesi azalır ve $m$ için tümevarım varsayımını uygulayabiliriz.
-    \item Tümevarım adımı için $n>1$ varsayın. İşlem benzerdir: kesme
-      derecesi~$m$ olan ve aynı derecede indirgenen bir öz alt terim
-      içermeyen bir~$N$ seçip büzün. Bu kez $n$ yalnızca daha küçük pozitif
-      bir sayıya iner ve $m$ değişmez. $n$ için tümevarım varsayımını
+      $\maxrank{N'} < \maxrank{N}$ olur; böylece $\cutrank=m$ olan
+      indirgenenlerin sayısı~$n$ azalır. Dolayısıyla $m$ ($1$ ya da daha
+      fazla) azalır ve $m$ için tümevarım varsayımını uygulayabiliriz.
+    \item Tümevarım adımı için $n>1$ varsayın. İşlem benzerdir; ancak
+      bu kez $n$ yalnızca pozitif bir sayıya iner
+      ve dolayısıyla $m$ değişmez. $n$ için tümevarım varsayımını
       uygularız.
     \end{enumerate}
   \end{enumerate}
@@ -163,14 +162,14 @@ normal biçimlerine getirmeyi bir hesaplamayı yürütmek, normal biçimi de
 hesaplamanın değeri olarak düşünürsek bu, tipli $\lambd$-kalkülüsündeki
 her hesaplamanın sonunda durduğu ve bir değer ürettiği anlamına gelir. Ayrıca tip korunumu, değerin
 doğru tipte olmasını sağlar. Örneğin $N$'nin tipi $!A \lif !B$ ise (yani
-$N$, tipi~$!A$ olan argümanlar üzerinde çalışıp tipi~$!B$ olan değerler
+tipi~$!A$ olan argümanlar üzerinde çalışıp tipi~$!B$ olan değerler
 üretmesi gereken bir fonksiyonsa) ve onu tipi~$!A$ olan bir $M$ terimine
 (girdiye) uygularsak $(NM)$, bir $N'$ terimine (çıktıya) indirgenir ve bu
 çıktının tipi~$!B$ olmak zorundadır.
 
 Aslında tipli $\lambd$-kalkülüsündeki terimler, alt terimlere
-$\beta$-indirgemeleri uygulamanın yalnızca bir yolunda değil, \emph{her}
-yolunda sonunda bir normal biçimde sonlanır. Bu özelliğe \emph{güçlü
+$\beta$-indirgemeleri uygulamanın yalnızca bir yolunda değil, alt terimlere
+$\beta$-indirgemeleri uygulamanın \emph{her} yolunda sonunda bir normal biçimde sonlanır. Bu özelliğe \emph{güçlü
 normalleştirme} denir. Bu, bir hesaplamanın sonunda durup bir değer
 üretmesini güvence altına alan bir yolun var olmasından öte, hesaplamayı
 yürütmenin \emph{her} yolunun sonunda bir değer ürettiği anlamına gelir.
@@ -181,7 +180,7 @@ tipte olduğunu biliyoruz. Tipli $\lambd$-kalkülüsünün başka bir önemli
 özelliği daha vardır: sistem \emph{Church--Rosser özelliğine sahiptir}.
 $N \red N_1$ ve $N \red N_2$ ise $N_1 \red N'$ ve
 $N_2 \red N'$ olacak biçimde bir $N'$ terimi vardır. $N \red N'$ ifadesinin,
-$N'$'nin sıfır ya da daha çok $\redone$-indirgeme adımıyla $N$'den elde
+$N'$'nin sıfır ya da daha çok $\redone$-indirgeme adımıyla elde
 edildiği anlamına geldiğini anımsayın. $N_1$ normal biçimdeyse $N_1 \red N'$
 olacak tek $N'$ terimi, sıfır $\redone$-indirgeme adımıyla elde edilen
 $N_1$'in kendisidir. Dolayısıyla hem $N_1$ hem $N_2$ normal biçimdeyse
@@ -227,7 +226,7 @@ Church--Rosser özelliğine sahiptir.
 
 \begin{proof}
   $\red$ güçlü normalleştirici olduğundan her indirgeme dizisi bir normal
-  biçimde sona erer. Bu koşul altında normal biçimlerin tekliği,
+  biçimde sona erer. Normal biçimlerin tekliği,
   $\red$'in Church--Rosser özelliğine sahip olmasına denktir. Bir $N$
   teriminin, şu indirgeme
   dizileriyle elde edilen iki farklı $N'$ ve $N''$ normal biçimi bulunduğunu

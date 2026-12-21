@@ -146,7 +146,7 @@ numaraları üzerinde ilkel özyinelemeli bir bağıntı olduğunu göstermektir
   $\delta$'nın sonundaki !!{formula}, $\delta$'nın dolaysız
   alt-!!{derivation}s{}inden $R$'nin doğru uygulanmasıyla çıkıyorsa geçerlidir.
 
-  Basit bir durum $\Intro{\land}$ kuralıdır. $\delta$ doğru bir
+  Basit bir durum \Intro{\land} kuralıdır. $\delta$ doğru bir
   $\Intro{\land}$ çıkarımıyla bitiyorsa şu biçimdedir:
   \begin{prooftree}
     \AxiomC{}
@@ -160,7 +160,7 @@ numaraları üzerinde ilkel özyinelemeli bir bağıntı olduğunu göstermektir
     \RightLabel{\Intro\land}
     \BinaryInfC{$!A \land !B$}
   \end{prooftree}
-  Bu durumda $\delta$'nın Gödel numarası $d = \tuple{2, d_1, d_2,
+  Bu durumda $\delta$'nın Gödel numarası~$d$, $\tuple{2, d_1, d_2,
     \Gn{(!A \land !B)}, 0, k}$ olur; burada
   $\fn{EndFmla}(d_1) = \Gn{!A}$, $\fn{EndFmla}(d_2) = \Gn{!B}$,
   $n=0$ ve $k=1$'dir. Dolayısıyla
@@ -289,7 +289,7 @@ numaraları üzerinde ilkel özyinelemeli bir bağıntı olduğunu göstermektir
   $\bforall{i<\len{s}}{\lexists[j<\len{s'}][(s)_i = (s')_j]}$ geçerliyse
   geçerlidir. Dolaysız alt-!!{derivation} olma da öyledir:
   $\fn{Subderiv}(d, d')$ ancak ve ancak
-  $\bexists{j<(d')_0}{d = (d')_{j+1}}$ geçerliyse geçerlidir. Dolayısıyla
+  $\bexists{j<(d')_0}{d = (d')_j}$ geçerliyse geçerlidir. Dolayısıyla
   $\fn{OpenAssum}(z, d)$'yi şöyle tanımlayabiliriz:
   \begin{multline*}
     \bexists{s<\fn{SubtreeSeq}(d)}{(\fn{Subseq}(s, \fn{SubtreeSeq}(d))

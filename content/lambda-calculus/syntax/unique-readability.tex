@@ -47,7 +47,9 @@ tümevarımla ispatlayın.
 \end{prob}
 
 \begin{prop}[Tek Okunabilirlik] \ollabel{prop:unq}
-Her terimin tam olarak bir kuruluşu vardır.
+Her terimin tam olarak bir kuruluşu vardır. Başka bir deyişle, bir $M$
+terimi bir kuruluşla oluşturulmuşsa, bu terimi oluşturabilecek tek kuruluş
+odur.
 \end{prop}
 
 \begin{proof}
@@ -70,10 +72,10 @@ Her terimin tam olarak bir kuruluşu vardır.
       \Olref{lem:term-start} gereği $P$, $\lambd$ ile başlayamaz; dolayısıyla
       $(PQ)$ bir soyutlamanın sonucu olamaz. Şimdi $M$'nin uygulamayla başka
       bir kuruluşu bulunduğunu, örneğin aynı zamanda $(P'Q')$ biçiminde
-      olduğunu varsayalım. Bu durumda $P$, $P'$nin öz başlangıç parçası ya da
-      $P'$, $P$'nin öz başlangıç parçası olurdu; bu ise
+      olduğunu varsayalım. Bu durumda $P$, $P'$nin öz başlangıç parçası (ya da
+      tersi) olurdu; bu ise
       \olref{lem:initial} ile olanaksızdır. Dolayısıyla $P$ ve $Q$ tek türlü
-      belirlenir; tümevarım varsayımına göre bunların kuruluşları da tektir.
+      belirlenir; tümevarım varsayımına göre $P$ ve $Q$'nun kuruluşları da tektir.
   \end{enumerate}
 \end{proof}
 
@@ -82,8 +84,8 @@ Yukarıdaki önermenin daha okunaklı bir anlatımı şöyledir:
   Bir $M$ terimi yalnızca aşağıdaki biçimlerden birinde olabilir:
   \begin{enumerate}
     \item $M$ tarafından tek türlü belirlenen bir $x$ değişkeni için $x$.
-    \item Hem $x$ hem de $N$, $M$ tarafından tek türlü belirlenmek üzere,
-      bir $x$ değişkeni ve başka bir $N$ terimi için $(\lambd[x][N])$.
+    \item Her ikisi de $M$ tarafından tek türlü belirlenen bir $x$ değişkeni ve
+      başka bir $N$ terimi için $(\lambd[x][N])$.
     \item Her ikisi de $M$ tarafından tek türlü belirlenen iki $P$ ve $Q$
       terimi için $(PQ)$.
   \end{enumerate}

@@ -47,8 +47,7 @@ uyarınca bu model !!{enumerable} seçilebilir. $\Domain{M}$, $\Struct{M}$'nin
 evreni olsun. $\Struct{M}$, $\Lang{L}$'nin mantıksal olmayan sabitlerini
 şöyle yorumlasın: $\mathbf{z} = \Assign{\Obj{0}}{M} \in \Domain{M}$,
 ${\prec} = \Assign{<}{M} \subseteq M^2$, $* = \Assign{\prime}{M} \colon
-\Domain{M} \to \Domain{M}$ ve $\oplus = \Assign{+}{M}$,
-$\otimes = \Assign{\times}{M} \colon \Domain{M}^2 \to \Domain{M}$. Her
+\Domain{M} \to \Domain{M}$ ve $\oplus = \Assign{+}{M}, \otimes = \Assign{\times}{M} \colon \Domain{M}^2 \to \Domain{M}$. Her
 $x \in \Domain{M}$ için $*$'ın $x$'e uygulanmasıyla elde edilen
 $\Domain{M}$ elemanını $x^*$ ile gösteririz.
 
@@ -66,7 +65,7 @@ standart değildir.
 \begin{prob}
 Bir $X$ kümesi üzerindeki $R$ bağıntısı, ancak ve ancak $R$ içinde sonsuz
 azalan zincir yoksa \emph{iyi temellidir}; yani $X$ içinde
-$\dots x_2Rx_1Rx_0$ olacak biçimde $x_0,x_1,x_2,\dots$ yoktur.
+$\dots x_2Rx_1Rx_0$ olacak biçimde $x_0$, $x_1$, $x_2$,~\dots yoktur.
 Zermelo--Fraenkel küme kuramı~$ZF$'nin tutarlı olduğunu varsayarak $ZF$'nin
 iyi temelli olmayan, yani $\dots x_2 \in x_1 \in x_0$ olan
 $\mathfrak{M}$ modelleri bulunduğunu gösterin.
@@ -83,7 +82,7 @@ edeceğiz.
   $\lforall[x][\lnot x < x]$ tümcesi $\Struct{N}$ içinde ve dolayısıyla
   $\Struct{M}$ içinde doğrudur.
 \item Benzer bir akıl yürütmeyle $\prec$'nin $\Domain{M}$ üzerinde bir
-  \emph{doğrusal sıralama}, yani tam, yansımasız ve geçişli bir bağıntı
+  \emph{doğrusal sıralama}, yani $\Domain{M}$ üzerinde tam, yansımasız ve geçişli bir bağıntı
   olduğu sonucuna varırız.
 \item $\mathbf{z}$ elemanı $\Domain{M}$'nin $\prec$-en küçük elemanıdır.
 \item $\Domain{M}$'nin her elemanı $*$-ardılından $\prec$-küçüktür ve $x^*$,
@@ -118,9 +117,9 @@ edeceğiz.
   $\Sat{N}{\lforall[x][\lforall[y][(x < y \lif (x' < y \lor x' =
       y))]]}$ olduğundan ya $x^* \prec y$ ya da $x^* = y$. İkincisi
   $x \approx y$ sonucunu vereceğinden olanaksızdır; dolayısıyla
-  $x^* \prec y$. Benzer biçimde $x \prec y$ ve $x \not\approx y$ ise
+  $x \prec y$. Benzer biçimde $x \prec y$ ve $x \not\approx y$ ise
   $x \prec {^*y}$. O halde $x \prec y$ ve $x \not\approx y$ ise
-  $w \approx x$ olan her $w$, $v \approx y$ olan her $v$'den
+  her $w \approx x$, her $v \approx y$'den
   $\prec$-küçüktür. Buna göre her $[x]$ bloğu
   \[
   \cdots \prec  {^{**}x} \prec {^*}x \prec x \prec x^* \prec x^{**}
@@ -132,10 +131,10 @@ edeceğiz.
   bloğu $y$'nin bloğundan küçüktür. Bir blok, standart olmayan bir eleman
   içeriyorsa \emph{standart olmayan}dır. Standart blok en küçük bloktur.
 \item En küçük standart olmayan blok yoktur: $y$ standart olmayan bir elemansa
-  $x$ de standart olmayan ve $x \not\approx y$ olmak üzere $x \prec y$ olan
-  bir $x$ vardır. İspat: Standart model $\Struct{N}$ içinde her sayı, kalanı
+  $x$'in de standart olmayan ve $x \not\approx y$ olduğu bir $x \prec y$
+  vardır. İspat: Standart model $\Struct{N}$ içinde her sayı, kalanı
   sıfır ya da bir olacak biçimde ikiye bölünebilir; yani
-  $\Sat{N}{\lforall[y][\lexists[x][(y = x + x \lor y = x + x +
+  $\Sat{N}{\lforall[y][\lforall[x][(y = x + x \lor y = x + x +
         \Obj{0}')]]}$. Temel denklik uyarınca her $y \in \Domain{M}$ için
   ya $x \oplus x = y$ ya da $x \oplus x \oplus \mathbf{z}^*= y$ olacak
   biçimde bir $x \in \Domain{M}$ vardır. $x$ standart olsaydı $y$ de
@@ -166,20 +165,20 @@ edeceğiz.
 Böylece standart olmayan bloklar rasyonel sayılar gibi sıralanır: Uç noktası
 olmayan !!a{enumerable} doğrusal sıralama oluştururlar. Bundan, doğru
 aritmetiğin herhangi iki !!{enumerable} standart olmayan modeli
-$\Struct{M}_1$ ile $\Struct{M}_2$'nin, yalnızca $<$ ve $=$ içeren dile
+$\Struct{M}_1$ ile $\Struct{M_2}$'nin, yalnızca $<$ ve $=$ içeren dile
 indirgenmiş hallerinin izomorf olduğu çıkar. Gerçekten bir $h$ izomorfizmi
-şöyle tanımlanabilir: $\Struct{M}_1$ ile $\Struct{M}_2$'nin standart kısımları
+şöyle tanımlanabilir: $\Struct{M_1}$ ile $\Struct{M_2}$'nin standart kısımları
 standart model $\Struct{N}$ ile ve dolayısıyla birbirleriyle izomorftur.
 Standart olmayan kısmı oluşturan bloklar da rasyonel sayılar gibi sıralanır;
 bu nedenle \olref[dlo]{thm:cantorQ} uyarınca izomorftur. Blokların bir
-izomorfizmi, her blokta gelişigüzel elemanları eşleyip $\Struct{M}_1$ içinde
-$x$'in ardılının görüntüsünü $\Struct{M}_2$ içinde $x$'in görüntüsünün ardılı
+izomorfizmi, her blokta gelişigüzel elemanları eşleyip $\Struct{M_1}$ içinde
+$x$'in ardılının görüntüsünü $\Struct{M_2}$ içinde $x$'in görüntüsünün ardılı
 olarak alarak blokların \emph{içinde} de bir izomorfizme genişletilebilir.
 $\mathfrak{M}_1$ ile $\mathfrak{M}_2$'nin aritmetiğin tam dilinde izomorf
 olduğu \emph{sonucunun çıkmadığına} dikkat edin (izomorfizm her zaman bir
 imzaya göredir); çünkü $\Domain{M_1}$ ve $\Domain{M_2}$ üzerinde toplama ile
 çarpmayı tanımlamanın izomorf olmayan yolları vardır. (Bu ayrıca Vaught'ın,
-tam bir kuramın sayılabilir modellerinin sayısının~$2$ olamayacağını söyleyen
+tam bir kuramın sayılabilir modellerinin sayısının~2 olamayacağını söyleyen
 ünlü teoreminden de çıkar.)
 
 \begin{prob}

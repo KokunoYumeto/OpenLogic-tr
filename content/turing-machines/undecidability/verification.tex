@@ -35,7 +35,7 @@ $M$'nin $w$ üzerinde $n$ adım çalıştırıldıktan sonraki konfigürasyonunu
 biçimde betimler. $M$, $w$ girdisinde örneğin $n$ adım sonra duruyorsa
 $!C(M,w,n)$ bir durma konfigürasyonunu betimler. $!C(M,w,n)$ bir durma
 konfigürasyonunu betimlediğinde $!C(M,w,n)\Entails !E(M,w)$ olduğunu da
-göstereceğiz. Dolayısıyla $M$, $w$ girdisinde durursa bir $n$ için $n$ adım
+göstereceğiz. Dolayısıyla $M$, $w$ girdisinde durursa bir $n$ için $M$, $n$ adım
 sonra bir durma konfigürasyonunda olacaktır. Böylece $!C(M,w,n)$ bir durma
 konfigürasyonunu betimlerken $!T(M,w)\Entails !C(M,w,n)$ ve bu durumda
 $!C(M,w,n)\Entails !E(M,w)$ olduğundan $!T(M,w)\Entails !E(M,w)$, yani
@@ -48,7 +48,7 @@ doğru olduğu her !!{structure} içinde $!E(M,w)$'nin doğru olduğu çıkar.
 Bu yüzden $!T(M,w)$'nin doğru olduğu bir !!a{structure}~$\Struct{M}$ betimleriz:
 Evreni $\Nat$ olacak ve bütün $\Obj Q_q$ ile $\Obj S_\sigma$ yorumları,
 $M$'nin $w$ girdisindeki çalışmasının konfigürasyonlarıyla verilecektir.
-Örneğin $\Sat{M}{\Obj Q_q(\num{m},\num{n})}$ ancak ve ancak $M$, $w$
+Örneğin $\Sat{M}{\Obj Q_q(\num{m},\num{n})}$ ancak ve ancak $T$, $w$
 girdisinde $n$ adım çalıştırıldıktan sonra $m$. kareyi tararken $q$
 durumundaysa geçerli olacaktır. Varsayım gereği
 $!T(M,w)\Entails !E(M,w)$ ve kuruluş gereği $\Sat{M}{!T(M,w)}$ olduğundan
@@ -84,8 +84,8 @@ durumu, $m$ karesi ve $\sigma$ simgesi vardır ki:
 \item Geçiş fonksiyonu $\delta(q,\sigma)$ tanımsızdır.
 \end{enumerate}
 $!C(M,w,n)$ bu konfigürasyonun betimidir ve
-$\Obj Q_q(\num{m},\num{n})$ ile
-$\Obj S_\sigma(\num{m},\num{n})$ bağlaçlarını içerir. Bu bağlaçlar birlikte
+$\Obj Q_{q}(\num{m},\num{n})$ ile
+$\Obj S_{\sigma}(\num{m},\num{n})$ bağlaçlarını içerir. Bu bağlaçlar birlikte
 $!E(M,w)$'yi gerektirir:
 \[
 \lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
@@ -95,7 +95,7 @@ $!E(M,w)$'yi gerektirir:
 $\Obj Q_{q'}(\num{m},\num{n})\land S_{\sigma'}(\num{m},\num{n})
 \Entails \bigvee_{\tuple{q,\sigma}\in X}
 (\Obj Q_q(\num{m},\num{n})\land
-\Obj S_\sigma(\num{m},\num{n}))$.
+\Obj S_{\sigma}(\num{m},\num{n}))$.
 \end{proof}
 
 \begin{explain}
@@ -118,7 +118,7 @@ Tümevarım varsayımı: $M$, $n$. adımdan önce durmamışsa
 $!T(M,w)\Entails !C(M,w,n)$. $!C(M,w,n)$ bir durma konfigürasyonunu
 betimlemediği sürece $!T(M,w)\Entails !C(M,w,n+1)$ olduğunu göstermeliyiz.
 
-$n\ge 0$ olduğunu ve $w$ üzerinde başlatılan $M$'nin $n$ adım sonra $m$.
+$n > 0$ olduğunu ve $w$ üzerinde başlatılan $M$'nin $n$ adım sonra $m$.
 kareyi tararken $q$ durumunda olduğunu varsayalım. $M$, $n$ adım sonra
 durmadığına göre $M$'nin programında şu üç biçimden birinde bir yönerge
 bulunmalıdır:
@@ -261,7 +261,7 @@ $M$, $w$ girdisinde durursa $!T(M,w)\lif !E(M,w)$ geçerlidir.
 \end{lem}
 
 \begin{proof}
-\Olref{lem:config} gereği her $n$ anında $M$'nin konfigürasyonunun
+\Olref{lem:config} gereği her $n$ anı için, $M$'nin $n$ anındaki konfigürasyonunun
 $!C(M,w,n)$ betiminin $!T(M,w)$ tarafından gerektirildiğini biliyoruz.
 $M$'nin $k$ adım sonra durduğunu varsayalım. O anda bir $m\in\Nat$ için $m$.
 kareyi tarıyor olacaktır. O zaman $!C(M,w,k)$, $M$'nin bir durma
@@ -293,10 +293,10 @@ yüklemlerini şöyle yorumlayan $\Lang L_M$-!!{structure}~$\Struct M$'yi ele
 alın:
 \begin{align*}
   \Assign{\Obj Q_q}{M} & =
-\Setabs{\tuple{m, n}}{\begin{array}{ll}\text{$w$ üzerinde başlatılan $M$, $n$ adım sonra,}\\ \text{$m$. kareyi tararken $q$ durumundadır}
+\Setabs{\tuple{m, n}}{\begin{array}{ll}\text{$w$ üzerinde başlatılıp $n$ adım sonra,}\\ \text{$M$, $m$. kareyi tararken $q$ durumundadır}
   \end{array}} \\
 \Assign{\Obj S_\sigma}{M} & = \Setabs{\tuple{m, n}}{\begin{array}{ll}
-\text{$w$ üzerinde başlatılan $M$'nin $n$ adım sonra,}\\ \text{$m$. karesi $\sigma$ simgesini içerir}
+\text{$w$ üzerinde başlatılıp $n$ adım sonra,}\\ \text{$M$'nin $m$. karesi $\sigma$ simgesini içerir}
   \end{array}}
 \end{align*}
 Başka bir deyişle !!{structure}~$\Struct{M}$'yi, $w$ girdisinde başlatılan
@@ -309,8 +309,8 @@ $\Sat{M}{!E(M,w)}$ de olur; yani
 \]
 $\Domain{M}=\Nat$ olduğundan $\delta(q,\sigma)$ tanımsız olan bazı $q$ ve
 $\sigma$ için öyle bir $m$ ve $n\in\Nat$ bulunmalıdır ki
-$\Sat{M}{\Obj Q_{q}(\num{m},\num{n})\land
-\Obj S_{\sigma}(\num{m},\num{n})}$. $\Struct M$ tanımına göre bu, $w$
+$\Sat{M}{\Obj Q_q(\num{m},\num{n})\land
+\Obj S_\sigma(\num{m},\num{n})}$. $\Struct M$ tanımına göre bu, $w$
 girdisinde başlatılan $M$'nin $n$ adım sonra $\sigma$ simgesini okurken $q$
 durumunda ve geçiş fonksiyonunun tanımsız olduğu, yani $M$'nin durmuş olduğu
 anlamına gelir.

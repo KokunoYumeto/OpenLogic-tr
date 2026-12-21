@@ -16,10 +16,7 @@ Sabit fonksiyonlar $\fn{const}_n(x)=n$ de $\Zero$ ile $\Succ$'dan art arda
 bileşke alınarak tanımlanabildiği için ilkel özyinelemelidir. İlkel
 özyinelemeli tanımlarda sabit kullanmak istediğimizde bu yararlıdır. Örneğin
 $f(x)=2\cdot x$ fonksiyonunu, $\fn{const}_n(x)$ ile çarpmadan bileşke alarak
-\[
-  f(x)=\Mult(\fn{const}_2(x),\Proj{1}{0}(x))
-\]
-biçiminde elde ederiz. Bundan sonra bu yöntemi kullanacağız.
+$f(x)=\Mult(\fn{const}_2(x),\Proj{1}{0}(x))$ biçiminde elde ederiz. Bundan sonra bu yöntemi kullanacağız.
 
 \begin{prop}
   Üs alma fonksiyonu $\fn{exp}(x,y)=x^y$ ilkel özyinelemelidir.
@@ -74,7 +71,7 @@ biçiminde elde ederiz. Bundan sonra bu yöntemi kullanacağız.
 
 \begin{prop}
   Faktöriyel fonksiyonu
-  $\fn{fac}(x)=\fact{x}=1\cdot2\cdot3\cdots x$ ilkel özyinelemelidir.
+  $\fn{fac}(x)=\fact{x}=1\cdot2\cdot3\cdot\dots\cdot x$ ilkel özyinelemelidir.
 \end{prop}
 
 \begin{proof}
@@ -113,11 +110,11 @@ biçiminde elde ederiz. Bundan sonra bu yöntemi kullanacağız.
 \end{proof}
 
 \begin{prop}
-  $x$ ile $y$ arasındaki uzaklık $\lvert x-y\rvert$ ilkel özyinelemelidir.
+  $x$ ile $y$ arasındaki uzaklık $\left|x-y\right|$ ilkel özyinelemelidir.
 \end{prop}
 
 \begin{proof}
-  $\lvert x-y\rvert=(x\tsub y)+(y\tsub x)$ eşitliğine sahibiz. Dolayısıyla
+  $\left|x-y\right|=(x\tsub y)+(y\tsub x)$ eşitliğine sahibiz. Dolayısıyla
   uzaklık, ikisi de ilkel özyinelemeli olan $+$ ile $\tsub$ işlemlerinden
   bileşkeyle tanımlanabilir.
 \end{proof}
@@ -131,7 +128,7 @@ biçiminde elde ederiz. Bundan sonra bu yöntemi kullanacağız.
   \[
     \fn{max}(x,y)\defis x+(y\tsub x)
   \]
-  olarak tanımlayabiliriz. En büyük $x$ ise, yani $x\geq y$ ise,
+  olarak tanımlayabiliriz. En büyük $x$ ise, yani $x\ge y$ ise,
   $y\tsub x=0$ ve $x+(y\tsub x)=x+0=x$ olur. En büyük $y$ ise
   $y\tsub x=y-x$ ve $x+(y\tsub x)=x+(y-x)=y$ olur.
 \end{proof}
@@ -151,7 +148,7 @@ biçiminde elde ederiz. Bundan sonra bu yöntemi kullanacağız.
 
 \begin{prob}
 \[
-  f(x,y)=2^{(2^{\iddots^{2^x}})}
+  f(x,y)=2^{(2^{\iddots^{2^{x}}})}
   \raisebox{1ex}{\bigg\rbrace}
   \raisebox{1ex}{\text{$y$ tane $2$}}
 \]
@@ -161,7 +158,7 @@ fonksiyonunun ilkel özyinelemeli olduğunu gösterin.
 \begin{prob}
 Tam sayı bölmesi $d(x,y)=\lfloor x/y\rfloor$ fonksiyonunun, yani ondalık
 ayıracından sonraki her şeyin atıldığı bölmenin ilkel özyinelemeli olduğunu
-gösterin. $y=0$ iken $d(x,0)=0$ olduğunu kararlaştırıyoruz. $d$ için ilkel
+gösterin. $y=0$ iken $d(x,y)=0$ olduğunu kararlaştırıyoruz. $d$ için ilkel
 özyineleme ve bileşke kullanan açık bir tanım verin.
 \end{prob}
 
@@ -170,12 +167,12 @@ gösterin. $y=0$ iken $d(x,0)=0$ olduğunu kararlaştırıyoruz. $d$ için ilkel
 \begin{enumerate}
 \item Sonlu toplamlar: $f(\vec x,z)$ ilkel özyinelemeliyse
 \[
-  g(\vec x,y)\defis\sum_{z=0}^{y}f(\vec x,z)
+  g(\vec x,y)\defis\sum_{z=0}^y f(\vec x,z)
 \]
 fonksiyonu da ilkel özyinelemelidir.
 \item Sonlu çarpımlar: $f(\vec x,z)$ ilkel özyinelemeliyse
 \[
-  h(\vec x,y)\defis\prod_{z=0}^{y}f(\vec x,z)
+  h(\vec x,y)\defis\prod_{z=0}^y f(\vec x,z)
 \]
 fonksiyonu da ilkel özyinelemelidir.
 \end{enumerate}

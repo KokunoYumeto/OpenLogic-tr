@@ -96,12 +96,12 @@ tanımlanır:
 ilkel özyinelemeli biçimde işleyebildiğimizi ve temel özellikleriyle
 bağıntılarını da bu biçimde ifade edebildiğimizi göstermeliyiz. Bazı işlemler
 basittir: Örneğin !!a{derivation}{}in $p$ Gödel numarası verildiğinde
-$\fn{EndSequent}(p) = (p)_{(p)_0+1}$ bize son sekantının Gödel numarasını,
+$\fn{EndSeq}(p) = (p)_{(p)_0+1}$ bize son sekantının Gödel numarasını,
 $\fn{LastRule}(p) = (p)_{(p)_0+2}$ ise son kuralının kodunu verir.
 \[
   \len{s} = 2 \land \bforall{i<\len{(s)_0} + \len{(s)_1}}{\fn{Sent}(((s)_0 \concat (s)_1)_i)}
 \]
-ile tanımlanan $\fn{Sequent}(s)$ özelliği, ancak ve ancak $s$ !!{sentence}s{}den
+ile tanımlanan $\fn{Sequent}(s)$ özelliği $s$ için ancak ve ancak $s$, !!{sentence}s{}den
 oluşan bir sekantın Gödel numarasıysa geçerlidir. Bazı işlemler ise çok daha
 zordur. En azından bunların nasıl yapılacağını ana hatlarıyla göstereceğiz.
 Amaç, ``$\pi$, $\Gamma$'dan $!A$'nın !!a{derivation}{}idir'' bağıntısının
@@ -136,7 +136,7 @@ olduğunu göstermektir.
   Gödel numarasıysa ve $\pi$'nin son sekantı, $\pi$'nin dolaysız
   alt-!!{derivation}s{}inden $R$'nin doğru uygulanmasıyla çıkıyorsa geçerlidir.
 
-  Basit bir durum $\RightR{\land}$ kuralıdır. $\pi$ doğru bir
+  Basit bir durum \RightR{\land} kuralıdır. $\pi$ doğru bir
   $\RightR{\land}$ çıkarımıyla bitiyorsa şu biçimdedir:
   \begin{prooftree}
     \AxiomC{}
@@ -207,7 +207,7 @@ geçerliyse geçerlidir. Ardından $\fn{Correct}(p)$'yi şöyle tanımlarız:
   (\fn{LastRule}(p) = 20 \land \fn{FollowsBy}_{\eq}(p)) \lor {}\\
   (p)_0 = 0 \land \fn{InitSeq}(\fn{EndSequent}(p))]
 \end{multline*}
-İlk satır $p$'nin son sekantının gerçekten !!{sentence}s{}den oluşan bir
+İlk satır $d$'nin son sekantının gerçekten !!{sentence}s{}den oluşan bir
 sekant olmasını sağlar. Son satır ise $p$'nin yalnızca bir başlangıç sekantı
 olduğu durumu kapsar.
 \end{proof}
@@ -236,7 +236,7 @@ olduğu durumu kapsar.
 \begin{proof}
   !!^a{derivation}~$\pi$, ancak ve ancak çıkarımlarının her biri bir kuralın
   doğru uygulamasıysa, başka bir deyişle alt-!!{derivation}s{}inin her biri
-  doğru bir çıkarımla bitiyorsa doğrudur. Dolayısıyla $\fn{Deriv}(p)$ ancak
+  doğru bir çıkarımla bitiyorsa doğrudur. Dolayısıyla $\fn{Deriv}(d)$ ancak
   ve ancak
   \[
   \bforall{i<\len{\fn{SubtreeSeq}(p)}}{\fn{Correct}((\fn{SubtreeSeq}(p))_i)}
@@ -267,7 +267,7 @@ $\fn{EndSequent}(x)$, $\pi$'nin son sekantının kodudur; dolayısıyla
 $(\fn{EndSequent}(x))_0$ son sekantın sol tarafının, 
 $(\fn{EndSequent}(x))_1$ ise sağ tarafının kodudur. Öyleyse
 ``$\pi$'nin son sekantının sağ tarafı $!A$'dır'' ifadesini
-$\len{(\fn{EndSequent}(x))_1} = 1 \land ((\fn{EndSequent}(x))_1)_0 = y$
+$\len{(\fn{EndSequent}(x))_1} = 1 \land ((\fn{EndSequent}(x))_1)_0 = x$
 olarak yazabiliriz. $\pi$'nin son sekantının sol tarafı zaten sonludur;
 yalnızca içindeki her tümcenin $\Gamma$'da olduğunu ifade etmemiz gerekir.
 Böylece $\Prf[\Gamma](x, y)$'yi

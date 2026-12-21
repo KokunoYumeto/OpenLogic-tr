@@ -20,8 +20,8 @@ sınıfı gösterecek; ileride inceleyeceğimiz nesneler terimler yerine bu
 sınıflar olacak. $x,y$ gibi harfler ise değişkenleri göstermeyi sürdürecek.
 
 Ayrıca $\rep{M}$ ile $M$ sınıfının gelişigüzel bir !!{element}{}ını;
-birden çoğuna gerek duyarsak $\rep{M}[0]$, $\rep{M}[1]$ ve benzerlerini
-göstereceğiz.
+birden çoğuna gerek duyarsak $\rep{M}[0], \rep{M}[1], etc. $ gösterimini
+kullanacağız.
 
 Anlatımı sadeleştirmek için terimlere ait gösterimleri yeniden kullanırız.
 Sınıflar üzerinde şu tanımları veririz:
@@ -38,11 +38,11 @@ görmek zor değildir.
 
 \begin{defn} \ollabel{def:fv}
   Bir $\alpha$-denklik sınıfı $M$'nin \emph{serbest değişkenleri}, yani
-  $\FV{M}$, $\FV{\rep{M}}$ olarak tanımlanır.
+  $FV(M)$, $FV(\rep{M})$ olarak tanımlanır.
 \end{defn}
 
 \Olref[alp]{thm:fv} içinde gösterildiği gibi
-$\FV{\rep{M}[0]}=\FV{\rep{M}[1]}$ olduğundan bu tanım iyi tanımlıdır.
+$FV(\rep{M}[0]) = FV(\rep{M}[1])$ olduğundan bu tanım iyi tanımlıdır.
 
 Sınıflar içine yerine koyma gösterimini de yeniden kullanırız:
 \begin{defn} \ollabel{def:sub}
@@ -69,7 +69,7 @@ $\lambd[z][z]$ aynı sınıfa ait olduğundan birini diğeriyle değiştirebilir
 Aynı nedenle bundan sonra seçtiğimiz temsilcilerin yerine koyma için gereken
 koşulları her zaman sağladığını varsayacağız. Örneğin
 $\Subst{\lambd[x][N]}{R}{y}$ gördüğümüzde $\lambd[x][N]$ temsilcisinin
-$x\neq y$ ve $x\notin\FV{R}$ olacak biçimde seçildiğini varsayacağız.
+$x\neq y$ ve $x \notin FV(R)$ olacak biçimde seçildiğini varsayacağız.
 
 $\lambd[x][x]$ nesnesine ``sınıf'' demek biraz tuhaf olduğundan, alışık
 olduğumuz $\lambda$-terimlerinden ayırmak üzere bundan sonra bu nesnelere

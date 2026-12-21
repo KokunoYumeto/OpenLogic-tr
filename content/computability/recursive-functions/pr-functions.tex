@@ -14,7 +14,7 @@ fonksiyonları nasıl tanımlayabildiğimizi yeniden kaydedelim.
 
 \begin{defn}
   \ollabel{defn:primitive-recursion}
-  $f$ bir $k$-yerli fonksiyon ($k\geq1$), $g$ ise $(k+2)$-yerli bir
+  $f$ bir $k$-yerli fonksiyon ($k\ge 1$), $g$ ise $(k+2)$-yerli bir
   fonksiyon olsun. $f$ ile $g$'den \emph{ilkel özyinelemeyle tanımlanan}
   fonksiyon, aşağıdaki denklemlerle verilen $(k+1)$-yerli $h$ fonksiyonudur:
   \begin{align*}
@@ -26,8 +26,8 @@ fonksiyonları nasıl tanımlayabildiğimizi yeniden kaydedelim.
 
 \begin{defn}
   \ollabel{defn:composition}
-  $f$ bir $k$-yerli fonksiyon; $g_0,\dots,g_{k-1}$ ise her biri $n$-yerli
-  olan $k$ fonksiyon olsun. $f$ ile $g_0,\dots,g_{k-1}$ fonksiyonlarından
+  $f$ bir $k$-yerli fonksiyon; $g_0$, \dots, $g_{k-1}$ ise her biri $n$-yerli
+  olan $k$ fonksiyon olsun. $f$ ile $g_0$, \dots,~$g_{k-1}$ fonksiyonlarından
   \emph{bileşkeyle tanımlanan} fonksiyon, aşağıdaki eşitlikle verilen
   $n$-yerli $h$ fonksiyonudur:
   \[
@@ -51,10 +51,10 @@ her doğal sayı $n$ ve $i<n$ için $\Zero(x)=0$ fonksiyonunu da ilkel
   \item $\Succ$ ilkel özyinelemelidir.
   \item Her izdüşüm fonksiyonu $\Proj{n}{i}$ ilkel özyinelemelidir.
   \item $f$ ilkel özyinelemeli $k$-yerli bir fonksiyon ve
-    $g_0,\dots,g_{k-1}$ ilkel özyinelemeli $n$-yerli fonksiyonlarsa,
-    $f$'nin $g_0,\dots,g_{k-1}$ ile bileşkesi ilkel özyinelemelidir.
+    $g_0$, \dots,~$g_{k-1}$ ilkel özyinelemeli $n$-yerli fonksiyonlarsa,
+    $f$'nin $g_0$, \dots,~$g_{k-1}$ ile bileşkesi ilkel özyinelemelidir.
   \item $f$ ilkel özyinelemeli $k$-yerli bir fonksiyon ve $g$ ilkel
-    özyinelemeli $(k+2)$-yerli bir fonksiyonsa, $f$ ile $g$'den ilkel
+    özyinelemeli $k+2$-yerli bir fonksiyonsa, $f$ ile $g$'den ilkel
     özyinelemeyle tanımlanan fonksiyon ilkel özyinelemelidir.
   \end{enumerate}
 \end{defn}
@@ -96,7 +96,7 @@ sayıldığından $f$ ilkel özyinelemelidir. $g$ ise
 \[
   g(x_0,y,z)=\Succ(z)
 \]
-ile tanımlanan üç yerli fonksiyondur. Bu ifade henüz $g$'nin ilkel
+ile tanımlanan üç yerli $g(x_0,y,z)$ fonksiyonudur. Bu ifade henüz $g$'nin ilkel
 özyinelemeli olduğunu göstermez; çünkü $g$ ile $\Succ$ tam olarak aynı
 fonksiyon değildir: $\Succ$ bir yerli, $g$ ise üç yerlidir. Fakat $g$'yi
 ``resmî olarak'' bileşkeyle şöyle tanımlayabiliriz:
@@ -152,7 +152,7 @@ burada $f$ yukarıdaki gibidir: $f(z)=\Succ(\Zero(z))$. Artık $h'$ elimizde
 olduğuna göre bileşkeyi bir kez daha kullanarak
 $h(y)=h'(\Proj{1}{0}(y),\Proj{1}{0}(y))$ diyebiliriz. Böylece $h$, temel
 fonksiyonlardan bir bileşke ve ilkel özyineleme dizisiyle tanımlanır;
-dolayısıyla ilkel özyinelemelidir.
+dolayısıyla $h$ ilkel özyinelemelidir.
 \end{ex}
 
 \end{document}

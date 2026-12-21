@@ -22,13 +22,13 @@ edilebilen fonksiyonlardır. Bütün genel özyinelemeli fonksiyonların
   \[
   h(x_1, \dots, x_k) = \umin{y}{f(x_1,\dots,x_k, y) = 0}
   \]
-  ile tanımlanan $g$ de !!{lambda definable}.
+  ile tanımlanan $h$ de !!{lambda definable}.
 \end{lem}
 
 \begin{proof}
-  $F$ lambda teriminin düzenli $f(\vec x,y)$ fonksiyonunu lambda ile
-  tanımladığını varsayın. $g$'yi $\lambd$ ile tanımlamak için bir arama fonksiyonu
-  ile sabit nokta kombinatörü kullanırız:
+  $F$ lambda teriminin düzenli $f(\vec x,y)$ fonksiyonunu $\lambda$ ile
+  tanımladığını varsayın. Bir arama fonksiyonu ve bir sabit nokta kombinatörü
+  kullanırız; bunlar $h$'yi !!{lambda define}:
   \begin{align*}
     \fn{Search} & \ident \lambd[g][\lambd[f\,\vec{x}\,y][
         \fn{IsZero} (f\, \vec{x}\, y)\, y\,
@@ -39,7 +39,7 @@ edilebilen fonksiyonlardır. Bütün genel özyinelemeli fonksiyonların
   $\fn{Search}$ kendine gönderme yapan bir fonksiyondur: $y$'den başlayarak
   $f\vec x y$'nin sıfır olup olmadığını sınar; sıfırsa $y$'yi döndürür,
   değilse kendisini $\fn{Succ}\,y$ ile çağırır. Dolayısıyla
-  $(Y\,\fn{Search})F\num{n_1}\dots\num{n_k}\num0$,
+  $(Y\,\fn{Search})F\num{n_1}\dots\num{n_k}\,\num{0}$,
   $f(n_1,\dots,n_k,m)=0$ olan en küçük $m$'yi döndürür.
 
   Daha açık olarak:
@@ -51,7 +51,7 @@ edilebilen fonksiyonlardır. Bütün genel özyinelemeli fonksiyonların
     \intertext{$f$ düzenli olduğundan bazı $y$ için
     $f(n_1,\dots,n_k,y)=0$ ve dolayısıyla}
     (Y \, \fn{Search}) F \num{n_1} \dots\num{n_k}\,\num{0}
-    & \red \num{g(n_1, \dots, n_k)}.
+    & \red \num{h(n_1, \dots, n_k)}.
   \end{align*}
 \end{proof}
 

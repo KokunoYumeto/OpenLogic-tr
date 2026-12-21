@@ -23,9 +23,9 @@ kanonik modeldeki bir dünyada doğru olmasını güvence altına alır.
 \end{thm}
 
 \begin{proof}
-Dilin bütün formüllerinin eksiksiz bir listesi $!A_0,!A_1,\dots$ olsun
+Dilin bütün formüllerinin eksiksiz bir listesi $!A_0$, $!A_1$, \dots{} olsun
 (tekrarlara izin verilir). Örneğin listeye $\Obj p_0$ ile başlayıp her
-$n\ge 1$ aşamasında yalnızca $\Obj p_0,\dots,\Obj p_n$ değişkenlerini
+$n\ge 1$ aşamasında yalnızca $\Obj p_0$, \dots,~$\Obj p_n$ değişkenlerini
 kullanan ve uzunluğu $n$ olan sonlu sayıdaki formülü listeleyin. !!^{formula}s
 kümeleri $\Delta_n$'yi $n$ üzerinde tümevarımla tanımlayıp
 $\Delta=\bigcup_n\Delta_n$ koyacağız. Önce $\Delta_0=\Gamma$ koyalım.
@@ -49,7 +49,7 @@ $\Gamma\subseteq\Delta$ olduğu açıktır. Aslında her $n$ için
 $\Delta_n\subseteq\Delta$; çünkü $\Delta$ bütün $\Delta_n$'lerin
 birleşimidir. (Yapının her adımında önceden kurulmuş kümeye !!a{formula}
 eklediğimizden $\Delta_n\subseteq\Delta_{n+1}$; $\subseteq$ geçişli
-olduğundan $n\le m$ iken $\Delta_n\subseteq\Delta_m$.) Yapının her
+olduğundan $n\le m$ iken $\Delta_n\subseteq\Delta_{m}$.) Yapının her
 aşamasında ya $!A_n$'yi ya $\lnot !A_n$'yi ekleriz ve her !!{formula}, bütün
 $!A_n$'lerin listesinde en az bir kez görünür. Dolayısıyla her $!A$ için ya
 $!A\in\Delta$ ya da $\lnot !A\in\Delta$; böylece $\Delta$ tanım gereği
@@ -61,7 +61,7 @@ $\Sigma$-tutarsız olacağını ve (b) bütün $\Delta_n$'lerin
 $\Sigma$-tutarlı olduğunu göstereceğiz.
 
 $\Delta$'nın $\Sigma$-tutarsız olduğunu varsayalım. O zaman
-$\Delta\Proves[\Sigma]\lfalse$; yani $!A_1,\dots,!A_k\in\Delta$ bulunur ve
+$\Delta\Proves[\Sigma]\lfalse$; yani $!A_1$, \dots,~$!A_k \in \Delta$ bulunur ve
 $\Sigma\Proves !A_1\lif(!A_2\lif\cdots(!A_k\lif\lfalse)\dots)$ olur.
 $\Delta=\bigcup_{n=0}^\infty\Delta_n$ olduğundan her
 $!A_i\in\Delta_{n_i}$ olacak bir $n_i$ vardır. Bunların en büyüğü $n$ olsun.
@@ -72,7 +72,7 @@ yani $\Delta_n$'nin $\Sigma$-tutarsız olduğu anlamına gelirdi.
 Her $\Delta_n$'nin $\Sigma$-tutarlı olduğunu $n$ üzerinde basit
 tümevarımla gösterelim. $\Delta_0=\Gamma$ ve $\Gamma$'nın
 $\Sigma$-tutarlı olduğunu varsaydık; dolayısıyla iddia $n=0$ için geçerlidir.
-$\Delta_n$'nin $\Sigma$-tutarlı olduğunu varsayalım. $\Delta_{n+1}$,
+Bunun $n$ için geçerli olduğunu, yani $\Delta_n$'nin $\Sigma$-tutarlı olduğunu varsayalım. $\Delta_{n+1}$,
 $\Delta_n\cup\{!A_n\}$ $\Sigma$-tutarlıysa bu küme, aksi durumda
 $\Delta_n\cup\{\lnot!A_n\}$'dir. İlk durumda $\Delta_{n+1}$ açıkça
 $\Sigma$-tutarlıdır. Öte yandan
@@ -97,7 +97,7 @@ durumda da $\Delta_{n+1}$ tutarlıdır.
   $\Delta\Proves[\Sigma]\lnot!A$ olur ve $\Delta$ tutarsız çıkar. Tersine
   $\Gamma\Proves/[\Sigma]!A$ ise $\Gamma\cup\{\lnot!A\}$
   $\Sigma$-tutarlıdır. Lindenbaum Lemması gereğince
-  $\Gamma\cup\{\lnot!A\}$'yı genişleten tam $\Sigma$-tutarlı bir $\Delta$ kümesi
+  $\Gamma\cup\{\lnot!A\}$'yı genişleten tam tutarlı bir $\Delta$ kümesi
   vardır. Tutarlılık gereğince $!A\notin\Delta$.
 \end{proof}
 

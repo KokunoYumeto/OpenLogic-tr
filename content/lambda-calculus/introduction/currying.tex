@@ -17,7 +17,7 @@ bu durumda örneğin üç konumlu bir $\lambd[x][M]$ fonksiyonu argümanının �
 olmasını beklerdi. Ancak bunu \emph{Currying} yoluyla yapmak daha elverişlidir.
 
 Bir örnek düşünelim. Bir an için $\lambd$-kalkülüsünde $+$ işlemi varmış gibi
-davranalım. Toplama fonksiyonu iki konumludur, yani iki argüman alır. Fakat
+davranalım. Toplama fonksiyonu $2$-konumludur, yani iki argüman alır. Fakat
 bir $\lambd$-soyutlaması yalnızca tek argümanlı fonksiyon verir: sözdizim
 $\lambd[(x,y)][(x+y)]$ gibi ifadelere izin vermez. Bununla birlikte
 $\lambd[y][(x+y)]$ ile verilen, tek argümanı $y$'ye $x$ ekleyen tek konumlu
@@ -57,7 +57,7 @@ argüman uygularsak şunu elde ederiz:
    \eqs {} & (\lambd[x_2][\ldots\lambd[x_n][\Subst{N}{M_1}{x_1}]]) M_2
             \dots M_n \\
   \vdots & \\
-  \bredone {} &\Subst{\Subst{N}{M_1}{x_1}\ldots}{M_n}{x_n}
+  \bredone {} &\Subst{\Subst{P}{M_1}{x_1}\ldots}{M_n}{x_n}
   \end{aligned}
 \end{multline*}
 Son satır, kelimesi kelimesine fonksiyon tanımının gövdesinde $x_i$ yerine

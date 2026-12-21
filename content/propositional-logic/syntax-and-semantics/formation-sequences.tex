@@ -119,8 +119,8 @@ dizilerinin kümesi olsun. \Olref[pl][syn][fseq]{prop:formed}'de
 $\Frm[L_0] \subseteq F$ olduğunu gördük; şimdi ters kapsamayı kanıtlayalım.
 
 $!A$'nın $\tuple{!A_0,\dotsc,!A_n}$ oluşum dizisine sahip olduğunu
-varsayalım. $!A \in \Frm[L_0]$ olduğunu son indis~$n$ üzerinde kuvvetli
-tümevarımla kanıtlarız. Tümevarım varsayımımız, son indisi $r<n$ olan bir
+varsayalım. $!A \in \Frm[L_0]$ olduğunu $n$ üzerinde kuvvetli
+tümevarımla kanıtlarız. Tümevarım varsayımımız, uzunluğu $m < n$ olan bir
 oluşum dizisine sahip her simge dizisinin $\Frm[L_0]$'da olduğudur. Oluşum
 dizisi tanımı gereği ya $!A_n$ atomiktir ya da aşağıdaki durumlardan birinin
 geçerli olmasını sağlayan $j,k < n$ indisleri vardır:
@@ -132,14 +132,14 @@ geçerli olmasını sağlayan $j,k < n$ indisleri vardır:
     \tagitem{prvIff}{$!A_n \ident (!A_j \liff !A_k)$.}{}%
 \end{enumerate}
 Şimdi durumlara göre akıl yürütelim. $!A_n$ atomikse
-$!A_n \in \Frm[L_0]$'dır. Bunun yerine $!A \ident
+$!A_n \in \Frm[L_0]$'dır. Bunun yerine $!A \equiv
 (!A_j \land !A_k)$ olduğunu varsayalım.
 \Olref[pl][syn][fseq]{lem:fseq-init} uyarınca
 $\tuple{!A_0,\dotsc,!A_j}$ ve $\tuple{!A_0,\dotsc,!A_k}$ sırasıyla $!A_j$
-ve~$!A_k$ için oluşum dizileridir. Bunların son indisleri $j,k<n$'dir
-(dolayısıyla uzunlukları $n+1$'den küçüktür). Bu nedenle tümevarım varsayımı
-uyarınca $!A_j$ ve~$!A_k$, $\Frm[L_0]$'dadır; öyleyse !!a{formula} olarak tanımlanma kuralı
-gereği $(!A_j \land !A_k)$ da $\Frm[L_0]$'dadır. Öteki durumlar paralel bir
+ve~$!A_k$ için oluşum dizileridir. Bunlar $!A$ için oluşum dizisinin öz
+başlangıç alt dizileri olduklarından her ikisinin de uzunluğu~$n$'den küçüktür.
+Bu nedenle tümevarım varsayımı uyarınca $!A_j$ ve~$!A_k$, $\Frm[L_0]$'dadır;
+öyleyse !!a{formula} tanımı gereği $(!A_j \land !A_k)$ da öyledir. Öteki durumlar paralel bir
 akıl yürütmeyle çıkar.
 \end{proof}
 

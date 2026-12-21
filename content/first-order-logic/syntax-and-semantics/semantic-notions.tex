@@ -71,8 +71,8 @@ sağlanamazdır.
 $\Sat{M}{\Gamma\cup\{\lnot !A\}}$ olan !!a{structure}~$\Struct M$
 bulunduğunu kabul edelim. $\Sat{M}{\Gamma}$ ve $\Gamma\Entails !A$
 olduğundan $\Sat{M}{!A}$. Ayrıca
-$\Sat{M}{\Gamma\cup\{\lnot !A\}}$ olduğundan $\Sat{M}{\lnot !A}$,
-yani $\Sat/{M}{!A}$. Hem $\Sat{M}{!A}$ hem $\Sat/{M}{!A}$ elde
+$\Sat{M}{\Gamma\cup\{\lnot !A\}}$ olduğundan $\Sat{M}{\lnot !A}$;
+böylece hem $\Sat{M}{!A}$ hem $\Sat/{M}{!A}$ elde
 ederiz; bu bir çelişkidir. Dolayısıyla böyle bir !!{structure}~$\Struct
 M$ olamaz ve $\Gamma\cup\{\lnot !A\}$ sağlanamazdır.
 
@@ -117,8 +117,8 @@ $\Gamma\Entails !A\lif !B$.
 \begin{proof}
 İleri yön için $\Gamma\cup\{!A\}\Entails !B$ olsun ve
 $\Sat{M}{\Gamma}$ olan !!a{structure}~$\Struct M$ alalım.
-$\Sat{M}{!A}$ ise $\Sat{M}{\Gamma\cup\{!A\}}$; dolayısıyla
-$\Sat{M}{!B}$. Böylece $\Sat{M}{!A\lif !B}$ ve
+$\Sat{M}{!A}$ ise $\Sat{M}{\Gamma\cup\{!A\}}$; ve $\Gamma\cup\{!A\}$,
+$!B$'yi mantıksal olarak gerektirdiğinden $\Sat{M}{!B}$. Böylece $\Sat{M}{!A\lif !B}$ ve
 $\Gamma\Entails !A\lif !B$.
 
 Ters yön için $\Gamma\Entails !A\lif !B$ olsun ve
@@ -130,7 +130,7 @@ $\Gamma\cup\{!A\}\Entails !B$.
 \end{proof}
 
 \begin{prop}\ollabel{prop:quant-terms}
-  $\Struct M$ !!a{structure}, $!A(x)$ yalnız bir serbest değişkeni~$x$
+  $\Struct{M}$ !!a{structure}, $!A(x)$ yalnız bir serbest değişkeni~$x$
   olan !!a{formula}, $t$ ise kapalı bir terim olsun. O zaman:
   \begin{tagenumerate}{prvEx,prvAll}
     \tagitem{prvEx}{$!A(t) \Entails \lexists[x][!A(x)]$}{}

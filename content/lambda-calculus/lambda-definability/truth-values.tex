@@ -31,7 +31,7 @@ varsa !!{lambda definable} deriz:
 aksi durumda.
 \end{defn}
 
-Örneğin yalnızca $0$ için geçerli olan $\fn{IsZero}=\{0\}$ bağıntısı şu
+Örneğin $0$ ve yalnızca $0$ için geçerli olan $\fn{IsZero}=\{0\}$ bağıntısı şu
 terimle !!{lambda definable}:
 \[
   \fn{IsZero} \ident \lambd[n][n (\lambd[x][\fn{false}])\, \fn{true}].
@@ -53,10 +53,10 @@ $\fn{Not}$ bir argüman alır; argüman $\fn{false}$ ise $\fn{true}$,
 $\fn{true}$ ise $\fn{false}$ döndürür. $\fn{And}$ iki doğruluk değeri alıp
 ancak ve ancak ikisi de $\fn{true}$ ise $\fn{true}$ döndürmelidir. Doğruluk
 değerleri seçici olarak gösterildiğinden, $x$ bir doğruluk değeri olup iki
-argümana uygulandığında $x=\fn{true}$ ise birinci, aksi durumda ikinci
-argüman sonuç olur. $\fn{And}$, $x,y$ argümanlarını alır ve $y$ ile
+argümana uygulandığında $x$, $\fn{true}$ ise birinci, aksi durumda ikinci
+argüman sonuç olur. $\fn{And}$, $x$ ve $y$ argümanlarını alır ve $y$ ile
 $\fn{false}$ değerlerini birinci argümanı $x$'e verir. $x$ bir doğruluk
-değeriyse sonuç $x=\fn{true}$ olduğunda $y$, $x=\fn{false}$ olduğunda
+değeriyse sonuç $x$, $\fn{true}$ olduğunda $y$, $x$, $\fn{false}$ olduğunda
 $\fn{false}$ olur; istediğimiz de tam olarak budur.
 
 Burada $\fn{And}$ fonksiyonuna yalnızca doğruluk değerlerinin argüman olarak

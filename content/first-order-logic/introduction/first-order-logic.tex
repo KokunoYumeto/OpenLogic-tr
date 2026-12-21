@@ -43,15 +43,13 @@ bir durumda \emph{doğru olmasının} ne demek olduğuna matematiksel
 bakımdan kesin bir model verir. Geliştireceğimiz bu matematiksel kesin
 modele !!a{structure} diyoruz. ``İçinde doğrudur'' ifadesini kesin
 kılan bağıntıya \emph{sağlama} bağıntısı denir. Böylece
-!!{sentence}s~$!A$ ve !!{structure}s~$\Struct M$ için
-``$!A$,~$\Struct M$ içinde sağlanır'' ifadesini (simgesel olarak
-$\Sat M{!A}$) tanımlayacağız. Bunu yaptıktan sonra ``-dan çıkar'' ya da
+!!{sentence}s~$!A$ ve !!{structure}s~$\Struct{M}$ için
+``$!A$,~$\Struct{M}$ içinde sağlanır'' ifadesini (simgesel olarak
+$\Sat{M}{!A}$) tanımlayacağız. Bunu yaptıktan sonra ``-dan çıkar'' ya da
 ``mantıksal olarak doğrudur'' gibi öteki semantik terimlere de kesin
 tanımlar verebiliriz. Bu tanımlar örneğin
-\[
-\lforall[x][!A(x)\lif !B(x)],
-\lexists[x][!A(x)] \Entails \lexists[x][!B(x)]
-\]
+$\lforall[x][(!A(x) \lif !B(x))],
+\lexists[x][!A(x)] \Entails \lexists[x][!B(x)]$
 olup olmadığını yine matematiksel kesinlikle belirlemeyi mümkün kılar.
 Yanıt elbette ``evet''tir. Doğal dildeki tümceleri birinci dereceden
 mantıkta simgeleştirme eğitimi aldıysanız bunu örneğin ``Bütün
@@ -70,10 +68,11 @@ vermenin pek çok farklı yolu vardır: ``doğal tümdengelim'' ya da
 başka birçok yöntem de vardır. !!^{derivation} sistemlerinin amacı,
 mantıkçıların yukarıdaki sorularını yanıtlayabilecekleri araçlar
 sağlamaktır. Örneğin öncülleri
-$\lforall[x][!A(x)\lif !B(x)]$ ve $\lexists[x][!A(x)]$, sonucu (son
+$\lforall[x][(!A(x)\lif !B(x))]$ ve $\lexists[x][!A(x)]$, sonucu (son
 satırı) $\lexists[x][!B(x)]$ olan doğal tümdengelim
-!!{derivation} ifadesi, $\lexists[x][!B(x)]$ ifadesinin ilk iki
-ifadeden mantıksal olarak çıktığını \emph{doğrular}.
+!!{derivation} ifadesi, $\lexists[x][!B(x)]$ ifadesinin
+$\lforall[x][(!A(x)\lif !B(x))]$ ve $\lexists[x][!A(x)]$
+ifadelerinden mantıksal olarak çıktığını \emph{doğrular}.
 
 Peki neden? Görünüşte !!{derivation} sistemlerinin semantikle hiçbir
 ilgisi yoktur: biçimsel !!{derivation} vermek yalnızca simgeleri
@@ -81,9 +80,10 @@ belirli kuralların yönettiği biçimlerde düzenlemekten ibarettir; bu
 sistemler ``durumlar''dan ya da ``içinde doğru'' olmaktan hiç söz
 etmez. !!^{derivation} sistemleriyle semantik arasındaki bağlantının
 metamantıksal bir incelemeyle kurulması gerekir. Örneğin şu matematiksel
-ispat gereklidir: öncülleri $\lforall[x][!A(x)\lif !B(x)]$ ile
+ispat gereklidir: öncülleri $\lforall[x][(!A(x)\lif !B(x))]$ ile
 $\lexists[x][!A(x)]$ olan biçimsel bir
-$\lexists[x][!B(x)]$ !!{derivation} ifadesi ancak ve ancak bu iki öncül
+$\lexists[x][!B(x)]$ !!{derivation} ifadesi ancak ve ancak
+$\lforall[x][(!A(x)\lif !B(x))]$ ve $\lexists[x][!A(x)]$
 birlikte $\lexists[x][!B(x)]$ ifadesini mantıksal olarak gerektiriyorsa
 mümkündür. Ancak bunu yapmadan önce sözdizim ve semantik tanımlarını
 doğru kurmak için büyük ve titiz bir çalışma gerekir.

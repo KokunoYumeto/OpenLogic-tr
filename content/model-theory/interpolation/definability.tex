@@ -31,9 +31,9 @@ yorumunu bu biçimde sabitlediğinde, yani $P$'yi \emph{örtük olarak
 tanımladığında}, onu açıkça da tanımladığını söyler.
 
 \begin{defn}
-$\Lang L$, !!{predicate}~$P$ içermeyen !!a{language} olsun.
-$\Lang L\cup\{P\}$ dilindeki bir !!{sentence}s kümesi~$\Sigma(P)$,
-ancak ve ancak $\Lang L$ dilinde
+$\Lang{L}$, !!{predicate}~$P$ içermeyen !!a{language} olsun.
+$\Lang{L} \cup \{P\}$ dilindeki bir !!{sentence}s kümesi~$\Sigma(P)$,
+ancak ve ancak $\Lang{L}$ dilinde
 \[
 \Sigma(P) \Entails \lforall[x_1][\dots
   \lforall[x_n][(\Atom{P}{x_1,\dots, x_n} \liff !C(x_1, \dots,
@@ -44,8 +44,8 @@ olacak !!a{formula}~$!C(x_1,\dots,x_n)$ varsa $P$'yi
 \end{defn}
 
 \begin{defn}
-$\Lang L$, !!{predicate}s~$P$ ve $P'$ simgelerini içermeyen
-!!a{language} olsun. $\Lang L\cup\{P\}$ dilindeki bir !!{sentence}s
+$\Lang{L}$, !!{predicate}s~$P$ ve $P'$ simgelerini içermeyen
+!!a{language} olsun. $\Lang{L} \cup \{P\}$ dilindeki bir !!{sentence}s
 kümesi~$\Sigma(P)$, ancak ve ancak
 \[
 \Sigma(P) \cup \Sigma(P') \Entails \lforall[x_1][\dots
@@ -57,30 +57,30 @@ $\Sigma(P)$ içinde $P$'nin her yerde $P'$ ile değiştirilmesiyle elde
 edilir.
 \end{defn}
 
-Başka bir deyişle her $\Struct M$ modeli ve
-$R,R'\subseteq\Domain M^n$ için hem
-$\Sat{\Expan{M}{R}}{\Sigma(P)}$ hem
-$\Sat{\Expan{M}{R'}}{\Sigma(P')}$ ise $R=R'$ olur. Burada
-$\Expan M R$, $\Lang L$ dilinin $\Lang L\cup\{P\}$ diline,
-$\Assign P{M'}=R$ olacak biçimde genişlemesi olan
-!!{structure}~$\Struct{M'}$; $\Expan M{R'}$ da benzeridir.
+Başka bir deyişle her $\Struct{M}$ modeli ve
+$R, R' \subseteq \Domain{M}^n$ için hem
+$\Expan{M}{R} \Entails \Sigma(P)$ hem
+$\Expan{M}{R'} \Entails \Sigma(P')$ ise $R=R'$ olur. Burada
+$\Expan{M}{R}$, $\Lang{L}$ dilinin $\Lang{L} \cup \{P\}$ diline,
+$\Assign{P}{M'} = R$ olacak biçimde genişlemesi olan
+!!{structure}~$\Struct{M'}$; $\Expan{M}{R'}$ da benzeridir.
 
 \begin{thm}[Beth tanımlanabilirlik teoremi]
-$\Lang L\cup\{P\}$ dilindeki bir $\Sigma(P)$ !!{formula}s kümesi
-$P$'yi örtük olarak tanımlar ancak ve ancak açıkça tanımlar.
+$\Lang{L} \cup \{P\}$ dilindeki bir $\Sigma(P)$ !!{formula}s kümesi
+$P$'yi örtük olarak tanımlar ancak ve ancak $\Sigma(P)$, $P$'yi açıkça tanımlar.
 \end{thm}
 
 \begin{proof}
 $\Sigma(P)$, $P$'yi açıkça tanımlıyorsa
 \begin{align*}
-  \Sigma(P) & \Entails \lforall[x_1][\dots \lforall[x_n]
+  \Sigma(P) & \Entails & \lforall[x_1][\dots \lforall[x_n]
     [(\Atom{P}{x_1,\dots, x_n} \liff !C(x_1,\dots,x_n))]]\\
-  \Sigma(P') & \Entails \lforall[x_1][\dots \lforall[x_n]
+  \Sigma(P') & \Entails & \lforall[x_1][\dots \lforall[x_n]
     [(\Atom{P'}{x_1,\dots, x_n} \liff !C(x_1,\dots,x_n))]]
 \end{align*}
 olur ve sonuç çıkar. Ters yön için $\Sigma(P)$'nin $P$'yi örtük olarak
-tanımladığını varsayalım. Önce $\Lang L$ diline !!{constant}s
-$c_1,\dots,c_n$ ekleyelim. O zaman
+tanımladığını varsayalım. Önce $\Lang{L}$ diline !!{constant}s
+$c_1$, \dots,~$c_n$ ekleyelim. O zaman
 \[
 \Sigma(P) \cup \Sigma(P') \Entails
 \Atom{P}{c_1, \dots, c_n} \to \Atom{P'}{c_1, \dots, c_n}.
@@ -92,11 +92,11 @@ $\Delta_1\subseteq\Sigma(P')$ kümeleri vardır ve
 \Atom{P}{c_1, \dots, c_n} \to \Atom{P'}{c_1, \dots, c_n}.
 \]
 $!D(P)$, ya $!A(P)\in\Delta_0$ ya da $!A(P')\in\Delta_1$ olan bütün
-!!{sentence}s~$!A(P)$ ifadelerinin birleşimi; $!D(P')$ de aynı
-koşuldaki bütün !!{sentence}s~$!A(P')$ ifadelerinin birleşimi olsun.
+!!{sentence}s~$!A(P)$ ifadelerinin birleşimi; $!D(P')$ de ya
+$!A(P) \in \Delta_0$ ya da $!A(P') \in \Delta_1$ olan bütün !!{sentence}s~$!A(P')$ ifadelerinin birleşimi olsun.
 O zaman
-$!D(P)\land !D(P')\Entails
-\Atom P{c_1,\dots,c_n}\to P'c_1\dots c_n$. Her !!{predicate}
+$!D(P) \land !D(P') \Entails
+\Atom{P}{c_1, \dots, c_n} \to P'c_1\dots c_n$. Her !!{predicate}
 tek bir $\Entails$ tarafında bulunacak biçimde bunu yeniden düzenleriz:
 \[
 !D(P) \land \Atom{P}{c_1, \dots, c_n} \Entails
@@ -111,17 +111,17 @@ Craig aradeğerleme teoremi gereği $P$ veya $P'$ içermeyen
     & \Entails !D(P') \to \Atom{P'}{c_1, \dots, c_n}.
 \end{align*}
 Birinci gerektirmeden
-$!D(P)\Entails\Atom P{c_1,\dots,c_n}\lif !C(c_1,\dots,c_n)$ elde
-edilir. İkinciden de, bir $\Lang L\cup\{P\}$ modeli
-$\Expan M R$ içinde $!A(P)$ doğruysa ve ancak ona karşılık gelen
-$\Lang L\cup\{P'\}$ modelinde $!A(P')$ doğruysa,
+$!D(P) \Entails \Atom{P}{c_1,\dots, c_n} \lif !C(c_1,\dots, c_n)$ elde
+edilir. İkinciden de, bir $\Lang{L} \cup \{P\}$-modeli
+$\Expan{M}{R} \Entails !A(P)$ ancak ve ancak ona karşılık gelen
+$\Lang{L} \cup \{P'\}$-modeli $\Expan{M}{R} \models !A(P')$ olduğundan,
 $!C(c_1,\dots,c_n)\Entails
 !D(P)\lif\Atom{P}{c_1,\dots,c_n}$; buradan
 \[
 !D(P) \Entails !C(c_1,\dots,c_n) \to \Atom{P}{c_1,\dots, c_n}.
 \]
 İkisini birleştirince
-$!D(P)\Entails\Atom P{c_1,\dots,c_n}\liff !C(c_1,\dots,c_n)$; tekdüzelik
+$!D(P) \Entails \Atom{P}{c_1,\dots, c_n} \liff !C(c_1, \dots, c_n)$; tekdüzelik
 ve genelleme yoluyla da
 \[
 \Sigma(P) \Entails

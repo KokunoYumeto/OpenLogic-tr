@@ -19,9 +19,9 @@ değil, her noktada hangi varsayımların açık olduğu (yani $\Gamma$) bilgisi
 de taşır. Her sekanta $!A$'nın \emph{nasıl} ispatlandığı bilgisini de
 ekleseydik ne olurdu? Bu amaçla sekantları $\Gamma \Sequent N : !A$
 biçiminde olan \emph{terim etiketli} bir \Log{tN2i} sistemi tanımlayabiliriz.
-$\Gamma$ ile $!A$ daha önceki gibidir: $\Gamma$, $x: !B$ biçimindeki
-çiftlerin bir kümesidir; $!A$ ise bu sekantla biten alt-!!{proof}{}ın
-$\Gamma$'daki varsayımlardan çıktığını gösterdiği !!{formula}{}dür. $N$,
+$\Gamma$ ile $!A$ daha önceki gibidir: $x: !B$ biçimindeki
+çiftlerin bir kümesi ve bu sekantla biten alt-!!{proof}{}ın
+$\Gamma$'daki varsayımlardan çıktığını gösterdiği !!{formula}. $N$,
 sekantla biten !!{proof}{}ı kodlayan belirli bir terim olacaktır.
 
 Her sekanta atadığımız terimler $x$, $y$, \dots{} değişkenlerinden, o ana
@@ -37,7 +37,7 @@ olabilir. O zaman \Log{tN2i}'de bu kurallar şöyle olur:
 \Axiom$\Gamma_1 \fCenter N: !A$
 \Axiom$\Gamma_2 \fCenter M: !B$
 \RightLabel{\Intro{\land}}
-\BinaryInf$\Gamma_1, \Gamma_2 \fCenter c^\land(N, M) : !A \land !B $
+\BinaryInf$\Gamma_1, \Gamma_2 \fCenter c^\land(N, m) : !A \land !B $
 \DisplayProof
 \quad
 \Axiom$\Gamma \fCenter N: !A \land !B$
@@ -105,7 +105,7 @@ $d^\land_i(N)$ yerine~$\proj{i}{N}$ yazacağız.
   \item $N$ bir ispat terimiyse $i$, $1$ ya da~$2$ olmak üzere
     $\proj{i}{N}$ de bir ispat terimidir~(\Elim\land[i]).
   \item $N$ bir ispat terimi ve $!A$ bir formülse $i$, $1$ ya da~$2$
-    olmak üzere $\inj[!A]{i}{N}$ bir ispat terimidir~(\Intro\lor[i]).
+    olmak üzere $\inj[!A]{i}{!M}$ bir ispat terimidir~(\Intro\lor[i]).
   \item $M$, $N_1$, $N_2$ ispat terimleri ve $x_1$, $x_2$ değişkenlerse
     $\dcase{M}{x_1}{N_1}{x_2}{N_2}$ bir ispat terimidir~(\Elim\lor).
   \item $N$ bir ispat terimi ve $!A$ bir !!a{formula} ise

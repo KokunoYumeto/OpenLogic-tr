@@ -48,8 +48,8 @@ $\Bin^\omega$ !!{nonenumerable}{}dır.
 
 \begin{proof}
 Tersini varsayarak $\Bin^\omega$'nın !!{enumerable} olduğunu, yani
-$\Bin^\omega$'nın bütün !!{element}{}ından oluşan $s_1$, $s_2$, $s_3$,
-$s_4$, \dots{} listesinin bulunduğunu varsayalım. Bu $s_i$'lerin her biri
+$\Bin^\omega$'nın bütün !!{element}{}ından oluşan $s_{1}$, $s_{2}$, $s_{3}$,
+$s_{4}$, \dots{} listesinin bulunduğunu varsayalım. Bu $s_i$'lerin her biri
 başlı başına sonsuz bir $0$ ve $1$ dizisidir. Bu listedeki $i$'inci dizinin
 $j$'inci elemanına $s_i(j)$ diyelim. O hâlde $i$'inci dizi $s_i$ şöyledir:
 \[
@@ -70,7 +70,7 @@ düzenleyebiliriz:
 \]
 Yandaki etiketler $s_1$, $s_2$, \dots{} listesindeki dizilerin sıra numaralarını,
 üstteki sayılar ise tek tek dizilerin !!{element}{}ını numaralandırır.
-Örneğin $s_1(1)$, $s_1$ dizisinin ilk !!{element}{}ı olan sayının, yani bir
+Örneğin $s_{1}(1)$, $s_{1}$ dizisinin ilk !!{element}{}ı olan sayının, yani bir
 $0$ ya da bir~$1$'in adıdır; diğerleri de böyledir.
 
 Şimdi bu listede bulunamayacak sonsuz bir $0$ ve $1$ dizisi
@@ -95,30 +95,30 @@ $0$ olmasına göre $\overline{s}(n)$'yi $0$ ya da $1$ olarak tanımlarız:
 Durumlara göre tanımlar yerine formülleri tercih ediyorsanız
 $\overline{s}(n)=1-s_n(n)$ olarak da tanımlayabilirsiniz.
 
-$\overline{s}$, tablomuzun köşegenindeki bitlerin ters çevrilmesiyle elde
-edilen sonsuz bir $0$ ve $1$ dizisidir. Dolayısıyla $\overline{s}$,
+Açıkça $\overline{s}$, tablomuzun köşegeninde yer alan $0$ ve $1$ dizisinin ters
+görüntüsü olan sonsuz bir $0$ ve $1$ dizisidir. Dolayısıyla $\overline{s}$,
 $\Bin^\omega$'nın bir !!a{element}{}ıdır. Fakat $s_1$,
 $s_2$, \dots{} listesinde bulunamaz. Neden?
 
 Listedeki ilk dizi $s_1$ olamaz; çünkü ilk !!{element}{}da $s_1$'den farklıdır.
 $s_1(1)$ ne olursa olsun $\overline{s}(1)$'i onun tersi olarak tanımladık.
 Listedeki ikinci dizi olamaz; çünkü $\overline{s}$ ikinci elemanda $s_2$'den
-farklıdır: $s_2(2)$ sıfırsa $\overline{s}(2)$ birdir, birse sıfırdır. Bu
+farklıdır: $s_2(2)$ değeri $0$ ise $\overline{s}(2)$ değeri $1$'dir ve tersi de geçerlidir. Bu
 böyle sürer.
 
-Daha kesin olarak, $\overline{s}$ listede olsaydı $\overline{s}=s_k$ olacak
+Daha kesin olarak, $\overline{s}$ listede olsaydı $\overline{s}=s_{k}$ olacak
 biçimde bir $k$ bulunurdu. İki dizi, ancak ve ancak her konumda uyuşuyorsa
-özdeştir; yani her $n$ için $\overline{s}(n)=s_k(n)$ olmalıdır. Dolayısıyla
-özellikle $n=k$ alındığında $\overline{s}(k)=s_k(k)$ olması gerekirdi.
-$s_k(k)$ ya $0$ ya da~$1$'dir. Sıfırsa $\overline{s}(k)$ bir olmalıdır;
+özdeştir; yani her $n$ için $\overline{s}(n)=s_{k}(n)$ olmalıdır. Dolayısıyla
+özellikle $n=k$ alındığında $\overline{s}(k)=s_{k}(k)$ olması gerekirdi.
+$s_k(k)$ ya $0$ ya da~$1$'dir. $0$ ise $\overline{s}(k)$ değeri $1$ olmalıdır;
 $\overline{s}$'yi böyle tanımladık. Fakat $s_k(k)=1$ ise yine
 $\overline{s}$'yi tanımlama biçimimiz gereği $\overline{s}(k)=0$'dır. İki
-durumda da $\overline{s}(k)\neq s_k(k)$ olur.
+durumda da $\overline{s}(k)\neq s_{k}(k)$ olur.
 
 $\Bin^\omega$'nın !!{element}{}ından oluşan bir $s_1$, $s_2$, \dots{}
 listesinin bulunduğunu varsayarak başladık. Bu listeden, listede
 bulunamayacağını ispatladığımız bir $\overline{s}$ dizisi kurduk. Fakat bütün
-$s_i$'ler $0$ ve $1$ dizileriyse $\overline{s}$ de kesinlikle bir $0$ ve
+$s_i$'ler $0$ ve $1$ dizileriyse bu dizi de kesinlikle bir $0$ ve
 $1$ dizisidir; yani $\overline{s}\in\Bin^\omega$'dır. Bu özellikle,
 $\Bin^\omega$'nın \emph{bütün} !!{element}s{}ından oluşan hiçbir listenin
 olamayacağını gösterir: böyle herhangi bir listeden, listede yer almadığı
@@ -146,7 +146,7 @@ $\PosInt$ alt kümelerinin verilmiş bir listesi olduğunu varsayın:
 \[
 Z_{1}, Z_{2}, Z_{3}, \dots
 \]
-Şimdi her $n\in\PosInt$ için $n\in\overline{Z}$ ancak ve ancak $n\notin Z_n$
+Şimdi her $n\in\PosInt$ için $n\in\overline{Z}$ ancak ve ancak $n\notin Z_{n}$
 olacak biçimde bir $\overline{Z}$ kümesi tanımlarız:
 \[
 \overline{Z} = \Setabs{n \in \PosInt}{n \notin Z_n}.

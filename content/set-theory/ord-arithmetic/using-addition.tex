@@ -41,10 +41,8 @@ $A\in\Pow{A}$ olduğundan $\setrank{\Pow{A}}=\alpha\ordplus 1$.
 
 \emph{\olref{exranktuple}.} \olref{exrankpair} iki kez uygulanır.
 
-\emph{\olref{exranktimes}.} Her $a\in A$ ve $b\in B$ için
-\olref{exranktuple} gereği
-$\setrank{\tuple{a,b}}=\max(\setrank{a},\setrank{b})\ordplus 2$ olur.
-Şimdi aynı rank-üst-sınırı sonucunu kullanın.
+\emph{\olref{exranktimes}.} $A \times B \subseteq \Pow{\Pow{A \cup B}}$ olduğuna
+dikkat edin ve \olref{exranktuple}'ye başvurun.
 
 \emph{\olref{exrankunion}.} $\alpha=\gamma\ordplus 1$ ise
 $\setrank{c}=\gamma$ olan bir $c\in A$ vardır ve $A$'nın hiçbir
@@ -53,8 +51,7 @@ $\setrank{\bigcup A}=\gamma$. $\alpha$ bir limit sıra sayısıysa $A$,
 rankları $\alpha$'ya keyfî ölçüde yaklaşan (ama ondan kesin olarak küçük
 olan) !!{element}s içerir. Dolayısıyla $\bigcup A$ da rankları $\alpha$'ya
 keyfî ölçüde yaklaşan (ama ondan kesin olarak küçük olan) !!{element}s
-içerir ve $\setrank{\bigcup A}=\alpha$ olur. Son olarak $\alpha=0$ ise
-$A=\emptyset$ ve $\bigcup A=\emptyset$ olduğundan eşitlik yine geçerlidir.
+içerir ve $\setrank{\bigcup A}=\alpha$ olur.
 \end{proof}
 \noindent
 \Olref{exranktimes} içinde neden bir eşitlik değil de

@@ -83,7 +83,7 @@ bazı kuralları \Log{G3c}'deki karşılıklarından ayrılır. Örneğin o da b
 çift \RightR{\lor} kuralı kullanır.)
 
 \Log{G1c}'nin yapısal kurallarının sağlam olduğunu görmek kolaydır. Örneğin
-$\Gamma \Sequent \Delta$ sağda doğru ya da solda yanlış bir !!{formula}
+$\Gamma \Sequent \Delta$ sağda yanlış ya da solda doğru bir !!{formula}
 içeriyorsa $\Gamma \Sequent \Delta, !A$ da aynı !!{formula}{}ü içerir; $!A$'nın
 doğru ya da yanlış olması önemsizdir. Dolayısıyla \RightR{\Weakening}'in
 öncülü doğruysa sonucu da doğrudur. Burada tersinin geçerli olmadığına
@@ -94,7 +94,7 @@ Peki yapısal kurallara neden gerek vardır? Örneğin $\ \Sequent !A \lor
 \lnot !A$'yı !!{prove}{}mak için büzülme (\RightR{\Contraction},
 \LeftR{\Contraction}) gerekir. $!A \Sequent !A$ ile başlarsanız önce
 \RightR{\lnot} ile $\Sequent !A, \lnot !A$ elde edilir. Sonra
-\RightR{\lor}'un iki sürümü art arda kullanılabilir: biri $\lnot !A$'dan,
+\RightR{\lor}'un iki sürümü art arda kullanılabilir: biri $\lnot !A$'dan $!A \lor \lnot !A$,
 öteki $!A$'dan $!A \lor \lnot !A$ elde etmek için. Ortaya çıkan sekant
 $\ \Sequent !A \lor \lnot !A, !A \lor \lnot !A$'dır. Öyleyse
 \Log{G1c}'de $\Sequent !A \lor \lnot !A$ elde etmek için bir !!a{proof}

@@ -33,8 +33,8 @@ aynıdır.
 \end{lem}
 
 \begin{proof}
-\zcref[S]{pt:seq:inv:lem:G3c-invert,pt:seq:inv:lem:invert-quant}
-ispatlarının incelenmesiyle. O ispat,~$\pheight{\pi}$ üzerine tümevarımla
+Bu, \zcref{pt:seq:inv:lem:G3c-invert,pt:seq:inv:lem:invert-quant}
+ispatlarının incelenmesiyle elde edilir. O ispat,~$\pheight{\pi}$ üzerine tümevarımla
 yapılmıştı. Taban durumunda bir aksiyomu başka bir aksiyomla değiştirdik.
 Dolayısıyla (a) ve~(b) koşulları önemsiz biçimde sağlanır. Eğer~$\pi$'nin
 son kuralı~$R$ ise, onun dolaysız alt-!!{proof}s{}ı istediğimiz
@@ -123,14 +123,14 @@ ispatı olduğunu $\pheight{\pi_2}$ üzerine tümevarımla gösteririz.
 $\pheight{\pi_2} = 0$ ise $!A, \Gamma \Sequent \Delta$ bir aksiyomdur.
 $!A$ esas değilse, hem~$\Gamma$'nın hem $\Delta$'nın !!a{element}{}ı olan
 atomik bir $!C$ vardır ve $\Gamma \Sequent \Delta$'nın kendisi bir
-aksiyomdur. $!A$ esas ise $\Delta = \Delta', !A$'dır. Bu durumda $\pi_1$,
+aksiyomdur. $!A$ esas ise $\Delta = \Delta, !A$'dır. Bu durumda $\pi_1$,
 $\Gamma \Sequent \Delta', !A, !A$ ile biter. Büzülmenin kabul
 edilebilirliğini veren \olref[seq][inv]{prop:G3c-cont-adm}'i uygulayarak
 $\Gamma \Sequent \Delta', !A$'nın kesmesiz bir ispatını elde ederiz.
 $\pheight{\pi_2} > 0$ ise bir $R$ kuralıyla biter. Bu kuralın bir öncülünü
 alın: öncül $!A, \Gamma', \Pi \Sequent \Delta', \Lambda$ biçimindedir;
 burada $\Pi$ ile $\Lambda$, $R$'nin etkin !!{formula}s{}idir.
-$\pi_1$'e ve $\pi_2$'nin ilgili dolaysız alt-ispatına uygulanan
+$\pi_1$'e ve $\pi_2$'ye uygulanan
 \olref[seq][adm]{prop:weak-G3c-adm}, $\Gamma, \Gamma', \Pi \Sequent
 \Delta, \Delta', \Lambda, !A$ ile $!A, \Gamma, \Gamma', \Pi \Sequent
 \Delta, \Delta', \Lambda$'nın !!{proof}s{}ını verir ve tümevarım varsayımı
@@ -140,7 +140,7 @@ uygulamak $\Gamma, \Gamma \Sequent \Delta, \Delta$'yı verir ve
 \olref[seq][inv]{prop:G3c-cont-adm}, $\Gamma \Sequent \Delta$'nın kesmesiz
 ispatını sağlar.
 
-$!A$ atomik değilse, !!{main
+$!A$ atomik değilse, $!A$ içindeki !!{main
 operator} bakımından durumları ayırırız.
 Her durumda \olref{lem:inv-G3c-cut}'ü uygulayarak, esas formülü $!A$ olan
 sol ve sağ kuralların öncüllerinin !!{proof}s{}ını elde ederiz. Ardından

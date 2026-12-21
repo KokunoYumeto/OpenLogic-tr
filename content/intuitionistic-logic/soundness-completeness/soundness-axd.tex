@@ -23,10 +23,10 @@
 
 \begin{proof}
   $\Gamma \Proves !A$ ise $\Gamma \Entails !A$ olduğunu ispatlarız.
-  İspat, $\Gamma$'dan $!A$'ya giden !!{formula}s{}in sayısı~$n$ üzerinde
-  tümevarımladır; bu formüller $!A$'nın !!{derivation}{}ini oluşturur.
+  İspat, $\Gamma$'dan $!A$'nın !!{derivation}{}indeki !!{formula}s{}in sayısı~$n$ üzerinde
+  tümevarımladır.
   $!A_1$, \dots, $!A_n=!A$, $\Gamma$'dan bir !!a{derivation} ise
-  $\Gamma\Entails !A_n$ olduğunu gösteririz. Bu !!a{derivation} verildiğinde,
+  $\Gamma\Entails !A_n$ olduğunu gösteririz. $!A_1$, \dots, $!A_n$ !!a{derivation} ise,
   her $k<n$ için $!A_1$, \dots, $!A_k$ başlangıç parçası da bir türetimdir.
 
   Uzunluğu~$0$ olan bir !!{derivation} yoktur; dolayısıyla $n=0$ için sav
@@ -44,7 +44,7 @@
     $\Gamma$'dan !!{derivation}s olduğundan tümevarım varsayımıyla
     $\Gamma\Entails !A_i$ ve $\Gamma\Entails !A_i\lif !A_n$.
 
-    $\mSat{M}{\Gamma}[w]$ olduğunu varsayalım. Bu varsayım ve
+    $\mSat{M}{\Gamma}[w]$ olduğunu varsayalım. $\mSat{M}{\Gamma}[w]$ ve
     $\Gamma\Entails !A_i\lif !A_n$ nedeniyle
     $\mSat{M}{!A_i\lif !A_n}[w]$. Tanım gereğince bu, $Rww'$ olan bütün
     $w'$ için $\mSat{M}{!A_i}[w']$ ise $\mSat{M}{!A_n}[w']$ demektir.

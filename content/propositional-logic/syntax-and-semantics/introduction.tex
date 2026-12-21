@@ -14,9 +14,9 @@
 ve önerme bağlaçları $\lnot$, $\land$, $\lor$, $\lif$ ve $\liff$
 kullanılarak kurulur. Sezgisel olarak !!a{propositional variable}~$p$, doğru
 ya da yanlış olan bir tümceyi veya önermeyi temsil eder.
-!!^{propositional variable} terimi, !!a{formula} içinde geçen her değişken
-için kullanılır. Bu değişkenlerin doğruluk değerleri belirlendiğinde,
-onlardan önerme bağlaçlarıyla oluşturulan !!{formula}s için de doğruluk
+!!^a{formula} içindeki !!{propositional variable}{}nin ``doğruluk değeri''
+belirlendiğinde, onlardan önerme bağlaçlarıyla oluşturulan herhangi bir !!{formula}s
+için de doğruluk
 değeri belirlenmiş olur. Önerme mantığının \emph{doğruluk
   fonksiyonlu} olduğunu söyleriz; çünkü semantiği doğruluk değerlerinin
 fonksiyonlarıyla verilir. Özellikle önerme mantığında doğruluk ve yanlışlığın
@@ -29,7 +29,7 @@ alırız; dolayısıyla bir ifadenin ne doğru ne yanlış ya da yalnızca yarı
 olabilmesi olasılığını tartışma dışında bırakırız. Ayrıca yalnızca, bunlarla
 kurulan !!a{formula} için doğruluk değerinin parçalarının doğruluk değerlerince
 (örneğin anlamınca değil) bütünüyle belirlendiği bağlaçlara odaklanırız.
-Özellikle, doğal dildeki koşulların doğruluk değerinin bu anlamda doğruluk
+Özellikle, İngilizcedeki koşulların doğruluk değerinin bu anlamda doğruluk
 fonksiyonlu olup olmadığı tartışmalıdır. Maddi koşul~$\lif$ doğruluk
 fonksiyonludur; başka mantıklar doğruluk fonksiyonlu olmayan koşulları ele
 alır.
@@ -59,12 +59,12 @@ yararlanarak, örneğin $!A \land !B$'nin sağlanmasını $!A$ ve~$!B$'nin
 sağlanması (ya da sağlanmaması) cinsinden tanımlamak üzere, $!A$'nın yapısı
 üzerinde tümevarımla da tanımlanabilir.
 
-!!^{formula}s için $\pSat{v}{!A}$ sağlama bağıntısını temel alarak totoloji,
+Tümceler için $\pSat{v}{!A}$ sağlama bağıntısını temel alarak totoloji,
 mantıksal gerektirme ve
 sağlanabilirlik gibi temel semantik kavramları tanımlayabiliriz.
 !!^a{formula}, her !!{valuation} onu sağlıyorsa, yani her $\pAssign{v}$ için
 $\pValue{v}(!A) = \True$ ise bir totolojidir, $\Entails !A$. Bir
-!!{formula} kümesi~$\Gamma$, $!A$'yı mantıksal olarak gerektirir,
+!!{formula}s kümesi tarafından mantıksal olarak gerektirilir,
 $\Gamma \Entails !A$, ancak ve ancak $\Gamma$'nın her üyesini sağlayan her
 !!{valuation} $!A$'yı da sağlar. Bir
 !!{formula}s kümesi, bir !!{valuation} söz konusu !!{formula}s kümesinin

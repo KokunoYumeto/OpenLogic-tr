@@ -89,7 +89,7 @@ ileri yönünü gösteririz; çünkü ters yönün ispatı simetriktir.
     \]
     $i = 1$, \dots,~$k$ için \olref{prop:valindep} gereği
     $\Value{t_i}{M}[s_1] = \Value{t_i}{M}[s_2]$. Dolayısıyla ayrıca
-    $\langle \Value{t_1}{M}[s_2], \ldots, \Value{t_k}{M}[s_2] \rangle
+    $\langle \Value{t_i}{M}[s_2], \ldots, \Value{t_k}{M}[s_2] \rangle
     \in \Assign{R}{M}$ ve buradan $\Sat{M}{\indfrm}[s_2]$.}
 \item
   \indcase{!A}{\eq[t_1][t_2]}{$\Sat{M}{\indfrm}[s_1]$ varsayılsın.
@@ -184,7 +184,7 @@ uygulanır.
       Her $m \in \Domain{M}$ için ayrıca
       $\Sat{M}{!B}[\Subst{s_2}{m}{x}]$ olduğunu göstermek istiyoruz.
       Öyleyse gelişigüzel bir $m \in \Domain{M}$ alıp
-      $s_1' = \Subst{s_1}{m}{x}$ ve $s_2' = \Subst{s_2}{m}{x}$
+      $s_1' = \Subst{s}{m}{x}$ ve $s_2' = \Subst{s}{m}{x}$
       atamalarını ele alalım. $\Sat{M}{!B}[s_1']$. $!B$'nin serbest
       değişkenleri $x_1$, \dots, $x_n$ ve $x$ arasındadır. $s_1'$ ile
       $s_2'$ sırasıyla $s_1$ ve~$s_2$'nin $x$-varyantları olduğundan ve

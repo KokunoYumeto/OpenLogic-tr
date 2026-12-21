@@ -10,7 +10,7 @@
 
 \olsection{Çerçeve Tamlığı}
 
-$\Log{K}$ için tamlık teoremi, belirli bir mantığın kanonik modelinin
+\Log{K} için tamlık teoremi, belirli bir mantığın kanonik modelinin
 karşılık gelen çerçeve özelliğine sahip olduğunu gösterdiğimizde başka modal
 sistemlere genişletilebilir.
 
@@ -48,7 +48,7 @@ sistemlere genişletilebilir.
   varsayalım. $R^\Sigma\Delta\Delta'$ olacak bir $\Delta'$ bulunduğunu
   göstermeliyiz. $\Box^{-1}\Delta$'nın $\Sigma$-tutarlı olduğunu göstermek
   yeterlidir; çünkü o zaman Lindenbaum Lemmasıyla
-  $\Delta'\supseteq\Box^{-1}\Delta$ olan tam $\Sigma$-tutarlı bir $\Delta'$
+  $\Delta'\supseteq\Box^{-1}\Delta$ koşulunu sağlayan tam $\Sigma$-tutarlı bir küme
   vardır ve $R^\Sigma$'nın tanımı
   \iftag{prvBox}{}{ile \olref[mod]{lem:box-iff-diamond} gereğince }
   $R^\Sigma\Delta\Delta'$. Çelişki elde etmek üzere
@@ -68,7 +68,7 @@ sistemlere genişletilebilir.
   $\Box^{-1}\Delta\subseteq\Delta$ olduğunu göstermek istiyoruz.
   $\Box!A\in\Delta$ ise \Ax{T} gereğince $!A\in\Delta$; istenen budur.
 
-  Şimdi $\Sigma$'nın \Ax{B}'yi içerdiğini ve $\Delta,\Delta'\in W^\Sigma$
+  Şimdi $\Sigma$'nın \Ax{B}'yi içerdiğini ve $\Delta$, $\Delta' \in W^\Sigma$
   için $R^\Sigma\Delta\Delta'$ olduğunu varsayalım.
   $R^\Sigma\Delta'\Delta$, yani
   \iftag{prvBox}{$\Box^{-1}\Delta'\subseteq\Delta$ olduğunu göstermeliyiz.
@@ -116,7 +116,7 @@ geçişli modeller sınıfıyla aynıdır.
   $\mClass{C}_\Ax{B}$, $\mClass{C}_\Ax{4}$ ve
   $\mClass{C}_\Ax{5}$ sırasıyla bütün seri, yansımalı, simetrik, geçişli ve
   Öklidyen modeller sınıfı olsun. \Ax{D}, \Ax{T}, \Ax{B}, \Ax{4} ve
-  \Ax{5} arasından alınan herhangi $!A_1,\dots,!A_n$ şemaları için
+  \Ax{5} arasından alınan herhangi $!A_1$, \dots, $!A_n$ şemaları için
   $\Log{K}!A_1\dots !A_n$ sistemi
   $\mClass{C}=\mClass{C}_{!A_1}\cap\dots\cap\mClass{C}_{!A_n}$ modeller
   sınıfı tarafından belirlenir.
@@ -126,11 +126,11 @@ geçişli modeller sınıfıyla aynıdır.
   $\Sigma$ normal bir modal mantık olsun. O zaman:
   \begin{enumerate}
   \item\ollabel{prop:anotherfive-a}%
-    $\Sigma$, $\Diamond!A\lif\Box!A$ şemasını içeriyorsa kanonik modeli
+    $\Sigma$, $\Diamond!A\lif\Box!A$ şemasını içeriyorsa $\Sigma$'nın kanonik modeli
     kısmen fonksiyoneldir.
-  \item $\Sigma$, $\Diamond!A\liff\Box!A$ şemasını içeriyorsa kanonik
+  \item $\Sigma$, $\Diamond!A\liff\Box!A$ şemasını içeriyorsa $\Sigma$'nın kanonik
     modeli fonksiyoneldir.
-  \item $\Sigma$, $\Box\Box!A\lif\Box!A$ şemasını içeriyorsa kanonik
+  \item $\Sigma$, $\Box\Box!A\lif\Box!A$ şemasını içeriyorsa $\Sigma$'nın kanonik
     modeli zayıf yoğundur.
   \end{enumerate}
   (Bu çerçeve özelliklerinin tanımları için
@@ -141,10 +141,10 @@ geçişli modeller sınıfıyla aynıdır.
   \begin{enumerate}
   \item $\Sigma$'nın $\Diamond!A\lif\Box!A$ şemasını içerdiğini
     varsayalım. $R^\Sigma$'nın kısmen fonksiyonel olduğunu göstermek için
-    gelişigüzel $\Delta_1,\Delta_2,\Delta_3\in W^\Sigma$ için
+    gelişigüzel $\Delta_1$, $\Delta_2$, $\Delta_3 \in W^\Sigma$ için
     $R^\Sigma\Delta_1\Delta_2$ ve $R^\Sigma\Delta_1\Delta_3$ olduğunda
-    $\Delta_2=\Delta_3$ olduğunu ispatlamalıyız. İlk bağıntıdan
-    $\Box^{-1}\Delta_1\subseteq\Delta_2$, ikinciden
+    $\Delta_2=\Delta_3$ olduğunu ispatlamalıyız. İlk bağıntı $R^\Sigma\Delta_1\Delta_2$'den
+    $\Box^{-1}\Delta_1\subseteq\Delta_2$, ikinci bağıntı $R^\Sigma\Delta_1\Delta_3$'ten
     $\Box^{-1}\Delta_1\subseteq\Delta_3$
     \iftag{prvBox}{}{(ikisi de \olref[mod]{lem:box-iff-diamond}
       gereğince)} elde edilir. $\Delta_2=\Delta_3$ özdeşliği,
@@ -176,8 +176,8 @@ geçişli modeller sınıfıyla aynıdır.
     \iftag{prvBox}{(\olref[mod]{lem:box-iff-diamond} gereğince)}{} demektir.
 
     Çelişki elde etmek üzere $\Gamma$'nın tutarsız olduğunu varsayalım.
-    O zaman !!{formula}s $\Box!A_1,\dots,\Box!A_n\in\Delta_1$ ve
-    $!B_1,\dots,!B_m\in\Delta_2$ bulunur ve
+    O zaman !!{formula}s $\Box!A_1$, \dots, $\Box!A_n\in\Delta_1$ ve
+    $!B_1$, \dots,~$!B_m\in\Delta_2$ bulunur ve
     \[!A_1,\dots,!A_n,\Diamond!B_1,\dots,\Diamond!B_m
       \Proves[\Sigma]\lfalse.\]
     $\Diamond(!B_1\land\dots\land !B_m)\to
@@ -214,7 +214,7 @@ geçişli modeller sınıfıyla aynıdır.
       & \Box\lnot (!B_1 \land \dots \land !B_m) \in \Delta_1\\
       &\qquad\text{türetim altında kapalılıkla}; \\
       & \lnot (!B_1 \land \dots \land !B_m) \in \Delta_2\\
-      &\qquad \text{$R^\Sigma\Delta_1\Delta_2$ olduğundan.}
+      &\qquad R^\Sigma\Delta_1\Delta_2 \text{ olduğundan.}
     \end{align*}
   \end{enumerate}
 \end{proof}

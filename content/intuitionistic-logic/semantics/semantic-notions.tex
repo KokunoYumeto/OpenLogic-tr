@@ -31,11 +31,11 @@
 
 \begin{proof}
   \begin{enumerate}
-  \item $\mSat{M}{\Gamma}[w]$ olduğunu varsayın. $\Gamma \Entails !A$
-    olduğundan, mantıksal gerektirme tanımı doğrudan $\mSat{M}{!A}[w]$ verir.
-  \item $\mSat{M}{\Gamma}$ olduğunu varsayın. Her $w \in W$ için
-    $\mSat{M}{\Gamma}[w]$ olur; \olref{prop:sat-entails1} uyarınca
-    $\mSat{M}{!A}[w]$ olur. Dolayısıyla $\mSat{M}{!A}$.
+  \item $\mSat{M}{\Gamma}$ olduğunu varsayın. $\Gamma \Entails !A$
+    olduğundan, $\mSat{M}{\Gamma}[w]$ ise $\mSat{M}{!A}[w]$ olduğunu
+    biliriz. Her $u \in W$ için $\mSat{M}{\Gamma}[u]$ olduğundan
+    $\mSat{M}{\Gamma}[w]$ olur. Dolayısıyla $\mSat{M}{!A}[w]$.
+  \item Doğrudan \olref{prop:sat-entails1}'den çıkar.
   \end{enumerate}
 \end{proof}
 

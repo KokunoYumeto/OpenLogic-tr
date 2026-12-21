@@ -1,0 +1,26 @@
+Turing makineleri, sonlu beşli kümeleri olan yönerge kümeleriyle
+belirlenir (her durum ve okunan simge için yeni durumu, yazılan simgeyi ve
+kafanın hareketini belirtirler). Beşlilerin sonlu kümeleri sayılabilirdir;
+dolayısıyla her Turing makinesi yönerge kümesiyle bir sayıyı ilişkilendirmenin
+bir yolu vardır. Bir Turing makinesinin \emph{indisi}, böyle sabit bir şema
+altında yönerge kümesiyle ilişkilendirilen sayıdır. Bu yolla Turing makineleri
+hakkında dolaylı olarak---indisleri hakkında konuşarak---``konuşabiliriz''.
+
+Turing makinelerinin davranışına ilişkin önemli bir problem, sonunda durup
+durmayacaklarıdır. $h(e, n)$, indisi~$e$ olan Turing makinesi~$n$ girdisinde
+başlatıldığında duruyorsa~$1$, aksi hâlde~$0$ değerini alan fonksiyon olsun.
+Buna \emph{durma fonksiyonu} denir. Durma fonksiyonunun kendisinin Turing
+hesaplanabilir olup olmadığı sorusuna \emph{durma problemi} denir. Yanıt
+hayırdır: durma problemi çözülemezdir. Bu, bir köşegen argümanı kullanılarak
+ortaya konur.
+
+Durma problemi, ``$X$, Turing makineleri kullanılarak başarılabilir mi?''
+biçimindeki daha geniş bir problem sınıfının yalnızca bir örneğidir. Mantığın
+bir başka merkezi problemi \emph{birinci dereceden mantığın karar
+problemi}dir: verilen bir tümcenin geçerli olup olmadığına karar verebilen bir
+Turing makinesi var mıdır? Bu ünlü problem de olumsuz olarak çözülmüştür:
+karar problemi çözülemezdir. Bu, bir indirgeme argümanıyla ortaya konur: her
+Turing makinesi~$M$ ve girdi~$w$ ile, ancak ve ancak $M$,~$w$ girdisinde
+başlatıldığında durursa geçerli olan bir birinci dereceden
+tümce~$T(M, w) \lif E(M, w)$ ilişkilendirebiliriz. Dolayısıyla karar problemi
+çözülebilir olsaydı, onu durma problemini çözmek için kullanabilirdik.

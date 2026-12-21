@@ -31,13 +31,12 @@ $\Gamma$ maksimal tutarlı olsun. O zaman:
 
 \begin{proof}
 \begin{enumerate}
-\item Önce $!A \in \Gamma$ olsun. $\lnot !A \in \Gamma$ da olsaydı
-  $\Gamma$ tutarsız olurdu; dolayısıyla $\lnot !A \notin \Gamma$.
-  Tersine $\lnot !A \notin \Gamma$ olsun. $!A \notin \Gamma$ da olsaydı
-  ne $!A$ ne de $\lnot !A$, $\Gamma$ içinde bulunurdu. Bu durumda
-  \olref[pl][axd][prv]{prop:provability-exhaustive} uyarınca $\Gamma\cup\{!A\}$ ile
-  $\Gamma \cup \{\lnot !A\}$ kümelerinden biri tutarlı olurdu; bu da
-  $\Gamma$'nın maksimal oluşuyla çelişirdi. Öyleyse $!A \in \Gamma$.
+\item $!A \in \Gamma$ olduğunu varsayalım. Ayrıca $\lnot !A \in \Gamma$
+  ise $\Gamma$ tutarsız olur; ne $!A$ ne de $\lnot !A$, $\Gamma$ içinde
+  değilse \olref[pl][axd][prv]{prop:provability-exhaustive} uyarınca
+  $\Gamma\cup\{!A\}$ ile $\Gamma \cup \{\lnot !A\}$ kümelerinden biri
+  tutarlıdır, bu da $\Gamma$'nın maksimal olmadığı anlamına gelir. Diğer yön
+  de aynı biçimde kanıtlanır.
 \item $!A \in \Gamma$ ise elbette $\Gamma \Proves !A$. Tersine,
   $\Gamma \Proves !A$ olsun. $!A \notin \Gamma$ ise
   \olref{lem:truth-1} uyarınca $\lnot !A \in \Gamma$ olur. Böylece hem
@@ -57,7 +56,7 @@ için $\Gamma \Proves !A$ ise $!A \in \Gamma$ olduğunu gösterir.
 
 \begin{thm}[Tamlık]
 \ollabel{thm:completeness}
-$\Gamma$ tutarlıysa sağlanabilirdir.
+$\Gamma$ tutarlıysa $\Gamma$ sağlanabilirdir.
 \end{thm}
 
 \begin{proof}

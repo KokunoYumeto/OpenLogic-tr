@@ -39,22 +39,22 @@ sahiptir.
     $\mModel{F}$'ye dayanan bir $\mModel{M}=\tuple{W,R,V}$ modeli ve
     $w\in W$ alalım. $Rwv$ olacak bir $v$ bulunduğunu göstermeliyiz.
     Bulunmadığını varsayalım: bu durumda $p$ de içinde olmak üzere her $!A$
-    için hem $\mSat{M}{\Box !A}[w]$ hem $\mSat/{M}{\Diamond !A}[w]$ olur.
+    için hem $\mSat{M}{\Box !A}$ hem $\mSat/{M}{\Diamond !A}[w]$ olur.
     O hâlde $\mSat/{M}{\Box p\lif\Diamond p}[w]$ elde edilir; bu ise
     $\mModel{F}\Entails\Box p\lif\Diamond p$ varsayımıyla çelişir.
   \item \Ax{T}'nin $\mModel{F}$ içinde geçerli olduğunu, yani
     $\mModel{F}\Entails\Box p\lif p$ olduğunu varsayalım. Gelişigüzel bir
     $w\in W$ dünyası alalım; $Rww$ olduğunu göstermeliyiz. $u\in V(p)$
-    ancak ve ancak $Rwu$ olacak biçimde $V$'yi seçelim ($p$ dışındaki bir
+    ancak ve ancak $Rwu$ olsun ($p$ dışındaki bir
     $q$ için $V(q)$ gelişigüzel, örneğin $V(q)=\emptyset$ olsun).
-    $\mModel{M}=\tuple{W,R,V}$ olsun. $V$'nin tanımı gereği $Rwu$ olan her
+    $\mModel{M}=\tuple{W,R,V}$ olsun. Kuruluş gereği $Rwu$ olan her
     $u$ için $\mSat{M}{p}[u]$, dolayısıyla $\mSat{M}{\Box p}[w]$ olur.
     Varsayıma göre $\Box p\lif p$ de $w$'de doğrudur; öyleyse
     $\mSat{M}{p}[w]$. $V$'nin tanımına göre bu ancak $Rww$ ise mümkündür.
   \item Karşıt-tersi ispatlayalım: $\mModel{F}$ simetrik değilse \Ax{B}'nin,
     yani $p\lif\Box\Diamond p$'nin
     $\mModel{F}=\tuple{W,R}$ içinde geçerli olmadığını göstereceğiz.
-    $\mModel{F}$ simetrik değilse $Ruv$ olup $Rvu$ olmayan $u,v\in W$
+    $\mModel{F}$ simetrik değilse $Ruv$ olup $Rvu$ olmayan $u$, $v \in W$
     vardır. $w\in V(p)$ ancak ve ancak $Rvw$ değilse geçerli olacak biçimde
     $V$'yi tanımlayalım (diğer yerlerde $V$ gelişigüzel olsun) ve
     $\mModel{M}=\tuple{W,R,V}$ koyalım. $V$'nin tanımı gereği $Rvw$
@@ -63,11 +63,11 @@ sahiptir.
     olduğundan, hem $Rvw$ hem $\mSat{M}{p}[w]$ olan hiçbir $w$ yoktur;
     dolayısıyla $\mSat/{M}{\Diamond p}[v]$. $Ruv$ olduğundan
     $\mSat/{M}{\Box\Diamond p}[u]$ da elde edilir. Böylece
-    $\mSat/{M}{p\lif\Box\Diamond p}[u]$ olur ve \Ax{B}, $\mModel{F}$
+    $\mSat/{M}{p\lif\Box\Diamond p}[u]$ olur ve $\Ax{B}$, $\mModel{F}$
     içinde geçerli değildir.
   \item \Ax{4}'ün $\mModel{F}=\tuple{W,R}$ içinde geçerli olduğunu, yani
     $\mModel{F}\Entails\Box p\lif\Box\Box p$ olduğunu varsayalım. $Ruv$ ve
-    $Rvw$ olan gelişigüzel $u,v,w\in W$ dünyaları alalım; $Ruw$ olduğunu
+    $Rvw$ olan gelişigüzel $u$, $v$, $w \in W$ dünyaları alalım; $Ruw$ olduğunu
     göstermeliyiz. $z\in V(p)$ ancak ve ancak $Ruz$ olacak biçimde $V$'yi
     tanımlayalım (diğer yerlerde $V$ gelişigüzel olsun) ve
     $\mModel{M}=\tuple{W,R,V}$ koyalım. $V$'nin tanımı gereği $Ruz$ olan
@@ -78,7 +78,7 @@ sahiptir.
   \item Karşıt-ters yönde ilerleyelim: $\mModel{F}=\tuple{W,R}$
     çerçevesinin Öklidyen olmadığını varsayıp \Ax{5}'i yanlışladığını, yani
     $\mModel{F}\Entails/\Diamond p\lif\Box\Diamond p$ olduğunu gösterelim.
-    $Rwu$ ve $Rwv$ olup $Ruv$ olmayan $u,v,w\in W$ dünyaları bulunsun.
+    $Rwu$ ve $Rwv$ olup $Ruv$ olmayan $u$, $v$, $w \in W$ dünyaları bulunsun.
     Bütün $z$ dünyaları için $z\in V(p)$ ancak ve ancak $Ruz$ \emph{değilse}
     geçerli olacak biçimde $V$'yi tanımlayalım ve
     $\mModel{M}=\tuple{W,R,V}$ koyalım. Varsayım gereği
@@ -127,10 +127,10 @@ gösterir: örneğin hem \Ax{B} hem \Ax{4}, $\mModel{F}$ içinde geçerliyse
 çerçeve özelliklerini birlikte taşıyan bütün çerçevelerde geçerli
 !!{formula}s kümesi olarak nitelenir. Dolayısıyla bunları, karşılık gelen
 tanımlayıcı !!{formula}s{}in geçerli olduğu bütün çerçevelerde geçerli
-!!{formula}s kümesi olarak niteleyebiliriz. Örneğin klasik $\Log{S4}$
+!!{formula}s kümesi olarak niteleyebiliriz. Örneğin klasik \Log{S4}
 sistemi bütün yansımalı ve geçişli çerçevelerde, yani hem \Ax{T}'nin hem
 \Ax{4}'ün geçerli olduğu bütün çerçevelerde geçerli !!{formula}s kümesidir.
-$\Log{S5}$ ise bütün yansımalı, simetrik ve Öklidyen çerçevelerde, yani
+\Log{S5} ise bütün yansımalı, simetrik ve Öklidyen çerçevelerde, yani
 \Ax{T}, \Ax{B} ve \Ax{5}'in üçünün de geçerli olduğu bütün çerçevelerde
 geçerli formüller kümesidir.
 

@@ -20,7 +20,7 @@ düşünceyi $\eta$-indirgeme ve $\eta$-genişletmeyle ifade ederiz.
   \emph{$\eta$-daraltma} ($\eredone$), terimler üzerinde aşağıdaki koşulu
   sağlayan en küçük bağdaşır bağıntıdır:
   \[
-    \lambd[x][M x] \eredone M \text{, eğer } x \notin \FV{M}.
+    \lambd[x][M x] \eredone M \text{, eğer } x \notin FV(M).
   \]
 \end{defn}
 
@@ -50,7 +50,7 @@ $\eta$-denkliği, lambda terimlerinin kaplamsallığıyla ilişkili olduğu içi
 \begin{defn}[Kaplamsallık]
   $\equal$ denklik bağıntısını şu (\ext) kuralıyla genişletiriz:
   \begin{center}
-  $x \notin \FV{MN}$ olmak koşuluyla, $Mx \equal Nx$ ise $M \equal N$.
+  $x \notin FV(MN)$ olmak koşuluyla, $Mx \equal Nx$ ise $M \equal N$.
   \end{center}
   Genişletilmiş bağıntıyı $\equal[\ext]$ ile gösteririz.
 \end{defn}
@@ -67,7 +67,7 @@ bir şey eklemediğini ispatlayacağız.
 
 \begin{proof}
   Önce $\equal[\eta]$ bağıntısının kaplamsallık kuralı altında kapalı olduğunu
-  ispatlarız. Başka bir deyişle \ext{} kuralı $\equal[\eta]$ bağıntısına yeni
+  ispatlarız. Başka bir deyişle $ext$ kuralı $\equal[\eta]$ bağıntısına yeni
   bir şey eklemez. Böylece $\equal[\eta]$, $\equal[\ext]$ bağıntısını içerir;
   $M \equal[\ext] N$ ise $M \equal[\eta] N$ olur.
 
@@ -78,8 +78,8 @@ bir şey eklemediğini ispatlayacağız.
   $\lambd[x][Mx]\equal[\eta]\lambd[x][Nx]$ olur; iki tarafa $\eta$ kuralını
   uygulayınca $M\equal[\eta]N$ elde edilir.
 
-  Benzer biçimde $\eta$ kuralının $\equal[\ext]$ içinde bulunduğunu
-  ispatlarız. $x\notin\FV{M}$ olan herhangi bir $\lambd[x][Mx]$ ile $M$ için
+  Benzer biçimde $\eta$ kuralının $\equal[ext]$ içinde bulunduğunu
+  ispatlarız. $x \notin FV(M)$ olan herhangi bir $\lambd[x][Mx]$ ile $M$ için
   $(\lambd[x][Mx])x\equal[\ext]Mx$ vardır; \ext{} kuralı da
   $\lambd[x][Mx]\equal[\ext]M$ sonucunu verir.
 \end{proof}

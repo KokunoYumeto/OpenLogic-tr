@@ -49,7 +49,7 @@ alamazsınız.
 Her ilkel özyinelemeli fonksiyon hesaplanabilir ve her hesaplanabilir
 fonksiyon kısmi hesaplanabilir olduğundan \olref{case:ran-prim},
 \olref{case:ce} maddesini; \olref{case:ce} ise
-\olref{case:ran-pc} maddesini gerektirir. $S$ boşsa, hiçbir yerde tanımlı
+\olref{case:ran-pc} maddesini gerektirir. $S$ boşsa, $S$'nin hiçbir yerde tanımlı
 olmayan kısmi hesaplanabilir fonksiyonun görüntü kümesi olduğuna dikkat edin.
 \Olref{case:ran-pc} maddesinin \olref{case:ran-prim} maddesini gerektirdiğini
 gösterirsek ilk üç maddenin eşdeğerliğini göstermiş oluruz.
@@ -60,7 +60,7 @@ Kleene normal biçim teoremine göre
 \[
   \cfind{e}(x)=U(\umin{s}{T(e,x,s)})
 \]
-yazabiliriz. Özellikle $\cfind{e}(x)\fdefined$ ve değeri $y$ olur ancak ve
+yazabiliriz. Özellikle $\cfind{e}(x)\fdefined$ ve $= y$ olur ancak ve
 ancak $T(e,x,s)$ ile $U(s)=y$ koşullarını sağlayan bir $s$ varsa. $f(z)$
 fonksiyonunu şöyle tanımlayalım:
 \[
@@ -76,13 +76,13 @@ $\tuple{(z)_0,(z)_1}$ çiftini kodluyorsa $f$ hesabın çıktısını; aksi duru
 $a$'yı döndürür.}{}
 
 $S$'nin $f$'nin görüntü kümesi olduğunu, yani her $y$ doğal sayısı için
-$y\in S$ ancak ve ancak $y$, $f$'nin görüntü kümesindeyse geçerli olduğunu
+$y\in S$ ancak ve ancak $f$'nin görüntü kümesindeyse geçerli olduğunu
 göstermeliyiz. İleri yönde $y\in S$ olsun. O zaman $y$, $\cfind{e}$
 fonksiyonunun görüntü kümesindedir; dolayısıyla bazı $x$ ile $s$ için
 $T(e,x,s)$ ve $U(s)=y$ olur. Böylece $y=f(\tuple{x,s})$ elde edilir.
 Tersine $y$, $f$'nin görüntü kümesinde olsun. O zaman ya $y=a$ ya da bazı
 $z$ için $T(e,(z)_0,(z)_1)$ ve $U((z)_1)=y$ olur. İkinci durumda
-$\cfind{e}(x)\fdefined=y$ olduğundan her iki durumda da $y\in S$ olur.
+$\cfind{e}(x)\fdefined=y$ olduğundan her iki durumda da $y$, $S$ içindedir.
 
 $\cfind{e}(x)\fdefined=y$ gösterimi, ``$\cfind{e}(x)$ tanımlıdır ve $y$'ye
 eşittir'' anlamına gelir. Yalnızca $\cfind{e}(x)=y$ de yazabilirdik; fakat ek

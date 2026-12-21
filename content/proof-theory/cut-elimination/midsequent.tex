@@ -12,7 +12,7 @@
 
 Kesme-giderimi teoreminin önemli bir sonucu orta sekant teoremidir. Bu teorem,
 bir $\Gamma \Sequent \Delta$ sekantının !!a{proof}{}ı~$\pi$ varsa ve bu
-sekanttaki her !!{formula} önek biçimindeyse, $S$'nin üstündeki bütün çıkarımlar
+sekanttaki her !!{formula} önek biçimindeyse, $\pi'$ içinde $S$'nin üstündeki bütün çıkarımlar
 önermesel ve $S$'nin altındaki bütün çıkarımlar niceleyici çıkarımları olacak
 biçimde, (\emph{orta sekant} denen) $S \ident \Pi \Sequent \Lambda$ sekantını
 içeren bir $\pi'$ !!a{proof}{}ı bulunduğunu söyler. (Bir $!A$ !!a{formula}{}ü
@@ -44,7 +44,7 @@ Herbrand Teoremi'nin güç kısmı, her !!{provable}
 $\lexists[x][!B(x)]$ !!{formula}{}ü için bir Herbrand ayrışımının var olduğunu
 göstermektir. Tersi, yani $\lexists[x][!B(x)]$ bir Herbrand ayrışımına sahipse
 ispatlanabilir olduğu kolaydır. Gerçekten Herbrand ayrışımı
-$\lexists[x][!B(x)]$'i gerektirir. Örneğin $n=2$ durumu için~\Log{G3c}'de bir
+$\lexists[x][!B(x)]$'i gerektirir. Örneğin $n=2$ durumu için~$\Log{G3c}$'de bir
 !!a{proof} şöyledir:
 \[
 \Axiom$!B(t_1) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
@@ -72,7 +72,7 @@ $\RightR{\lexists}$ çıkarımlarının sonda bulunduğu durumu ele alın:
 \DisplayProof
 \]
 Bunlar $\pi$ içinde $\lexists[x][!B(x)]$'in etkin olduğu bütün
-$\RightR{\lexists}$ çıkarımlarıysa $\pi_1$ içinde başka niceleyici çıkarımı
+$\RightR{\lexists}$ çıkarımlarıysa $\pi_1'$ içinde başka niceleyici çıkarımı
 yoktur. Çünkü $!B(x)$ başka niceleyici içermez ve son sekantın solunda hiçbir
 !!{formula} bulunmaz. Başka bir deyişle $ \fCenter \lexists[x][!B(x)],
 !B(t_1), \dots, !B(t_n)$, $\pi$'nin orta sekantıdır. Dahası, orta sekantın
@@ -102,10 +102,9 @@ ihtiyaç duyarız.
   önermesel çıkarımların sayısı; $\pi$'nin derecesi~$o(\pi)$'yi de bütün
   niceleyici çıkarımlarının derecelerinin toplamı olarak tanımlayın.
   $o(\pi) = 0$ ise hiçbir niceleyici çıkarımının altında önermesel bir çıkarım
-  yoktur ve işimiz bitmiştir: Bir niceleyici çıkarımı varsa, bütün niceleyici
+  yoktur ve işimiz bitmiştir: bütün niceleyici
   çıkarımlarının tek öncülü olduğundan en üstte tek bir niceleyici çıkarımı
-  vardır; onun öncülü orta sekanttır. Niceleyici çıkarımı yoksa son sekantın
-  kendisini orta sekant olarak alırız.
+  vardır; onun öncülü orta sekanttır.
 
   $o(\pi) > 0$ ise derecesi $>0$ olan en alttaki niceleyici çıkarımlarından
   birini seçin. Derecesi $>0$ olduğundan altında bir önermesel çıkarım
@@ -170,14 +169,14 @@ tersinirliğinin ispatı hiçbir çıkarımın derecesini değiştirmemiştir: e
 bazı çıkarımları silmiştir. Dolayısıyla $\pi_1''$ içinde $\pi_1$'dekinden daha
 fazla niceleyici çıkarımı yoktur ve $\pi_1''$ içindeki her niceleyici
 çıkarımının altında, $\pi_1$'de ona karşılık gelen çıkarımın altındakiyle aynı
-sayıda önermesel çıkarım vardır---son $\RightR{\lforall}$ dışında: $\pi$
-içinde altında bir $\LeftR{\lif}$ vardı; bunu $\pi_1''$ içinde onun üstüne
+sayıda önermesel çıkarım vardır---son \RightR{\lforall} dışında: $\pi$
+içinde altında bir \LeftR{\lif} vardı; bunu $\pi_1''$ içinde onun üstüne
 taşıdık. $\pi$ içindeki $\pi_1$'i $\pi_1''$ ile değiştirin. Ortaya çıkan
 !!{proof}{}ın derecesi daha düşüktür; çünkü en azından $\RightR{\lforall}$
 çıkarımının derecesi (en az)~$1$ azalmıştır. Şimdi tümevarım varsayımını
 uygulayın.
 
-Niceleyici çıkarımının $\RightR{\lexists}$ olduğu durumlar daha da kolaydır;
+Niceleyici çıkarımının \RightR{\lexists} olduğu durumlar daha da kolaydır;
 çünkü büzülmeye ihtiyaç yoktur ve hiçbir özdeğişken koşulundan kaygılanmak
 gerekmez. Örneğin $\RightR{\lexists}$'in, bu kez sol öncül olarak,
 $\RightR{\land}$ tarafından izlendiğini varsayalım. İlgili alt-!!{proof}
@@ -213,13 +212,13 @@ burada $\pi_3'$, $\pi_3$'ün sağına $!A(t)$ ile zayıflatma uygulanarak elde
 edilmiştir. Bu zayıflatma yalnızca $\pi_3$ içindeki her sekantın sağına
 $!A(t)$ eklemeyi içerir; dolayısıyla hiçbir niceleyici çıkarımının derecesini
 değiştirmez. $\pi'$ ile $\pi$ içindeki niceleyici çıkarımlarının dereceleri,
-$\RightR{\land}$ ile yer değiştiren ve derecesi~$1$ azalan
-$\RightR{\lexists}$ çıkarımı dışında aynıdır. Tümevarım varsayımı uygulanır.
+\RightR{\land} ile yer değiştiren ve derecesi~$1$ azalan
+\RightR{\lexists} çıkarımı dışında aynıdır. Tümevarım varsayımı uygulanır.
 \end{proof}
 
 \begin{prob}
-\Olref{thm:midsequent} ispatında $\LeftR{\lexists}$'in $\RightR{\lif}$'in
-öncülünde bittiği ve $\LeftR{\lforall}$'ın $\LeftR{\lor}$'un sol öncülünde
+\Olref{thm:midsequent} ispatında \LeftR{\lexists}'in \RightR{\lif}'in
+öncülünde bittiği ve \LeftR{\lforall}'ın \LeftR{\lor}'un sol öncülünde
 bittiği durumları betimleyin.
 \end{prob}
 

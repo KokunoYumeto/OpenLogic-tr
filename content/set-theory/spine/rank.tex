@@ -34,11 +34,9 @@ $V_\alpha=\Setabs{x}{\setrank{x}\in\alpha}$.
 $\setrank{x}\in\alpha$ ise
 $x\subseteq V_{\setrank{x}}\in V_\alpha$ olur; $V_\alpha$ kuvvetli
 olduğundan (\olref[Valphabasic]{Valphabasicprops} birkaç kez kullanılarak)
-$x\in V_\alpha$ elde edilir. Tersine $x\in V_\alpha$ olsun. Basit sonlu
-ötesi tümevarımla şu görülür: $\alpha$ ardıl $\ordsucc{\beta}$ ise
-$x\subseteq V_\beta$ ve dolayısıyla $\setrank{x}\leq\beta<\alpha$ olur;
-$\alpha$ limit ise bir $\beta<\alpha$ için $x\in V_\beta$ ve dolayısıyla
-yine $\setrank{x}<\alpha$ olur. Böylece $\setrank{x}\in\alpha$.
+$x\in V_\alpha$ elde edilir. Tersine, $x\in V_\alpha$ ise
+$x \subseteq V_\alpha$ ve dolayısıyla $\setrank{x} \leq \alpha$ olur; şimdi
+basit bir sonlu ötesi tümevarım $x \notin V_\alpha$ olduğunu gösterir.
 \end{proof}
 \begin{prob}
 	\Olref[sth][spine][rank]{valphalowerrank} içinde anılan basit sonlu ötesi
@@ -131,10 +129,10 @@ Temellendirme geçerlidir.
 \end{prop}
 
 \begin{proof}
-$A\neq\emptyset$ sabit olsun ve $A$ içinde olabilecek en küçük ranka sahip
-bir $B$ seçin. $c\in B$ ise \olref{rankmemberslower} gereği
+$A\neq\emptyset$ sabit olsun ve olabilecek en küçük ranka sahip
+bir $B \in A$ seçin. $c\in B$ ise \olref{rankmemberslower} gereği
 $\setrank{c}\in\setrank{B}$ olur; dolayısıyla $B$'nin seçimi gereği
-$c\notin A$'dır. Böylece $A\cap B=\emptyset$ olur.
+$c\notin A$'dır.
 \end{proof}
 
 \end{document}

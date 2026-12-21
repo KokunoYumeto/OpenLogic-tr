@@ -11,13 +11,13 @@
 
 Düşündüğünüzde $\fn{Tot}$'un özel ayrıntılarının
 \olref[tot]{prop:total} ispatında rol oynamadığını görürsünüz. $h(x,y)$
-fonksiyonunu tam olarak $x\in K$ olduğunda sabit $j(y)=0$ fonksiyonu gibi
+fonksiyonunu tam olarak $x$, $K$ içinde olduğunda sabit $j(y)=0$ fonksiyonu gibi
 davranacak biçimde tasarladık; fakat o koşullarda herhangi başka bir kısmi
 hesaplanabilir fonksiyon gibi davranmasını da sağlayabilirdik. Bu gözlem,
 kabaca hesaplanabilir fonksiyonların önemsiz olmayan hiçbir özelliğinin karar
 verilebilir olmadığını söyleyen daha genel bir teorem kurmamızı sağlar.
 
-$\cfind{0},\cfind{1},\cfind{2},\dots$ dizisinin kısmi hesaplanabilir
+$\cfind{0}$, $\cfind{1}$, $\cfind{2}$,~\dots{} dizisinin kısmi hesaplanabilir
 fonksiyonlar için standart numaralandırmamız olduğunu unutmayın.
 
 \begin{thm}[Rice Teoremi]
@@ -27,8 +27,8 @@ fonksiyonlar için standart numaralandırmamız olduğunu unutmayın.
 \end{thm}
 
 Bir \emph{indis kümesi}, aynı fonksiyonu ``hesaplayan'' $n$ ile $m$
-indislerinin ya ikisini birden içeren ya da ikisini de içermeyen bir $A$
-kümesidir. Teoremdeki $A$'nın bu özelliği taşıdığını görmek zor değildir.
+indisleri için ya $n$ ile $m$'nin ikisinin de $A$ içinde olduğu ya da ikisinin de
+olmadığı bir $A$ kümesidir. Teoremdeki $A$'nın bu özelliği taşıdığını görmek zor değildir.
 Tersine $A$ bir indis kümesi ve $C$ bu indislerin hesapladığı fonksiyonlar
 kümesiyse $A=\Setabs{n}{\cfind{n}\in C}$ olur.
 
@@ -38,7 +38,7 @@ verilebilir olmadığını söyler. Teoremi anlamak için \emph{programlar}, ör
 sevdiğiniz programlama dilindeki programlar ile bunların hesapladığı
 fonksiyonlar arasındaki ayrımı vurgulamak yararlıdır. Sözdizimsel nesneler
 olan programlar, yani indisler hakkında hesaplanabilir sorular elbette
-vardır: Bu programda $150$'den fazla simge var mı? $22$'den fazla satır var
+vardır: Bu programda 150'den fazla simge var mı? 22'den fazla satır var
 mı? Bir ``while'' deyimi var mı? ``hello world'' dizisi bir ``print''
 deyiminin argümanı olarak geçiyor mu? Rice teoremi, programın
 \emph{davranışı} hakkındaki önemsiz olmayan hiçbir sorunun hesaplanabilir
@@ -74,7 +74,7 @@ olarak
   h(x,y)\simeq\Proj{2}{0}(g(y),\fn{Un}(x,x))
 \]
 yazabiliriz; burada $\Proj{2}{0}(z_0,z_1)=z_0$, hesaplanabilir olan ve
-$0$. argümanı döndüren iki yerli izdüşüm fonksiyonudur.
+$0$. argümanı döndüren $2$-yerli izdüşüm fonksiyonudur.
 
 $h$ kısmi hesaplanabilir fonksiyonların bir bileşkesidir ve sağ taraf tam
 olarak $\fn{Un}(x,x)$ ile $g(y)$ değerlerinin ikisi de tanımlı olduğunda
@@ -92,9 +92,9 @@ Daha biçimsel olarak $h$ kısmi hesaplanabilir olduğundan bazı $e$ indisi iç
 $\cfind{e}$ fonksiyonuna eşittir. $s$-$m$-$n$ teoremi uyarınca her $x$ için
 $\cfind{s(e,x)}(y)=h_x(y)$ olacak ilkel özyinelemeli bir $s$ fonksiyonu
 vardır. Artık her $x$ için $\cfind{x}(x)\fdefined$ ise
-$\cfind{s(e,x)}$, $g$ ile aynı fonksiyondur ve $s(e,x)\in A$ olur. Öte
+$\cfind{s(e,x)}$, $g$ ile aynı fonksiyondur ve $s(e,x)$, $A$ içinde olur. Öte
 yandan $\cfind{x}(x)\uparrow$ ise $\cfind{s(e,x)}$, $f$ ile aynı
-fonksiyondur ve $s(e,x)\notin A$ olur. Başka bir deyişle her $x$ için
+fonksiyondur ve $s(e,x)$, $A$ içinde değildir. Başka bir deyişle her $x$ için
 $x\in K$ ancak ve ancak $s(e,x)\in A$ olur. $A$ hesaplanabilir olsaydı
 $K$ de hesaplanabilir olurdu; bu bir çelişkidir. Dolayısıyla $A$
 hesaplanabilir değildir.

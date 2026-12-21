@@ -18,7 +18,7 @@ etiketli) oluşabilir. Bu düğüme ağacın \emph{kökü}, bağlı olduğu alt 
 ise ağacın \emph{dolaysız alt ağaçları} denir.
 
 Ağaçları özyinelemeli olarak $\tuple{k,d_1,\dots,d_k}$ dizisiyle kodlarız;
-burada $k$ dolaysız alt ağaçların sayısı, $d_1,\dots,d_k$ ise bu alt ağaçların
+burada $k$ dolaysız alt ağaçların sayısı, $d_1$, \dots,~$d_k$ ise bu alt ağaçların
 kodlarıdır. Düğümlerin etiketleri varsa dolaysız alt ağaçlardan sonra
 eklenebilir. Böylece yalnızca $l$ etiketli tek düğümden oluşan ağaç
 $\tuple{0,l}$ ile; $l_1$ etiketli bir kökün $l_2$ ve $l_3$ etiketli iki tek
@@ -37,10 +37,10 @@ $\tuple{2,\tuple{0,l_2},\tuple{0,l_3},l_1}$ ile kodlanır.
   özyinelemeli olduğuna ve $t$ ağacının dolaysız alt ağaçlarının kodlarını
   döndürdüğüne dikkat edin. Şimdi kökten $n$ düğüm uzakta bulunan bütün alt
   ağaçların dizisini hesaplayan yardımcı bir $\fn{hSubtreeSeq}(t,n)$
-  fonksiyonu tanımlayabiliriz. Kökten $0$ düğüm uzakta bulunan, başka bir
+  fonksiyonu tanımlayabiliriz. $t$'nin kökten $0$ düğüm uzakta bulunan, başka bir
   deyişle $t$'nin kökünde başlayan alt ağaçlar dizisi yalnızca $t$'den
-  oluşur. $t$'nin $(n+1)$. düzeydeki bütün alt ağaçlarının dizisini elde
-  etmek için $n$. düzeydeki alt ağaçların dizisini, bunların bütün dolaysız
+  oluşur. $t$'nin $n+1$. düzeydeki bütün alt ağaçlarının dizisini elde
+  etmek için $n$. düzeydeki alt ağaçların dizisini, $n$. düzeydeki alt ağaçların bütün dolaysız
   alt ağaçlarından oluşan diziyle art arda birleştiririz. Bunların tümünün
   listesini elde etmek için şu gözlemi kullanın: $f(x)$ dizi kodları döndüren
   ilkel özyinelemeli bir fonksiyonsa

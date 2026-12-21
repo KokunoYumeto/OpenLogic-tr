@@ -128,9 +128,9 @@ uyarınca bir $c$ için $\eq[(c'+b')][\num{n+1}']$ olur. $!Q_5$ aksiyomu
 uyarınca $\eq[(c'+b)'][\num{n+1}']$; $!Q_1$ uyarınca
 $\eq[(c'+b)][\num{n+1}]$ elde edilir. Dolayısıyla $!Q_8$ uyarınca
 $b<\num{n+1}$ olur. Tümevarım varsayımı uyarınca
-$\eq[b][\Obj 0]\lor\dots\lor\eq[b][\num n]$ olur. Buradan mantıkla
-$\eq[b'][\Obj 0']\lor\dots\lor\eq[b'][\num n']$ ve $\eq[a][b']$
-olduğundan $\eq[a][\num 1]\lor\dots\lor\eq[a][\num{n+1}]$ elde ederiz.
+$\eq[b][\Obj 0]\lor\dots\lor\eq[b][\num{n}]$ olur. Buradan mantıkla
+$\eq[b'][\Obj 0']\lor\dots\lor\eq[b'][\num{n}']$ ve $\eq[a][b']$
+olduğundan $\eq[a][\num{1}]\lor\dots\lor\eq[a][\num{n+1}]$ elde ederiz.
 \end{proof}
 
 \begin{lem}
@@ -169,27 +169,27 @@ $\eq[\num{m}'+a][\num{m+1}]$ ve dolayısıyla $!Q_8$ uyarınca
 $a<\num{m+1}$ elde ederiz.
 
 Şimdi ikinci durumu, $\eq[a][b']$ durumunu ele alın. Tümevarım varsayımı
-uyarınca $(b<\num m\lor\num m<b)\lor\eq[b][\num m]$ olur.
+uyarınca $(b<\num{m}\lor\num{m}<b)\lor\eq[b][\num{m}]$ olur.
 
-İlk ayrılan $b<\num m$, $!Q_8$ uyarınca
-$\lexists[z][\eq[(z'+b)][\num m]]$'ye denktir. $c$'nin bu özelliğe sahip
-olduğunu varsayın. $\eq[(c'+b)][\num m]$ ise
-$\eq[(c'+b)'][\num m']$ de olur. $!Q_5$ uyarınca
-$\eq[(c'+b)'][(c'+b')]$ olur. Dolayısıyla $\eq[(c'+b')][\num m']$ elde
+İlk ayrılan $b<\num{m}$, $!Q_8$ uyarınca
+$\lexists[z][\eq[(z'+b)][\num{m}]]$'ye denktir. $c$'nin bu özelliğe sahip
+olduğunu varsayın. $\eq[(c'+b)][\num{m}]$ ise
+$\eq[(c'+b)'][\num{m}']$ de olur. $!Q_5$ uyarınca
+$\eq[(c'+b)'][(c'+b')]$ olur. Dolayısıyla $\eq[(c'+b')][\num{m}']$ elde
 ederiz. $c'$ üzerinde varlıksal genelleme yaparak ve
-$\num m'\ident\num{m+1}$ olduğunu akılda tutarak
+$\num{m}'\ident\num{m+1}$ olduğunu akılda tutarak
 $\lexists[u][\eq[(u'+b')][\num{m+1}]]$ elde ederiz. Demek ki
-$b<\num m$ ise $b'<\num{m+1}$ ve dolayısıyla $a<\num{m+1}$ olur.
+$b<\num{m}$ ise $b'<\num{m+1}$ ve dolayısıyla $a<\num{m+1}$ olur.
 
-Şimdi $\num m<b$, yani $\lexists[z][\eq[(z'+\num m)][b]]$ olduğunu
-varsayın. $c$, böyle bir $z$, yani $\eq[(c'+\num m)][b]$ olsun. Mantık
-uyarınca $\eq[(c'+\num m)'][b']$ olur. $!Q_5$ uyarınca
-$\eq[(c'+\num m')][b']$ elde edilir. $\eq[a][b']$ ve
-$\num m'\ident\num{m+1}$ olduğundan $\eq[(c'+\num{m+1})][a]$ olur.
+Şimdi $\num{m}<b$, yani $\lexists[z][\eq[(z'+\num{m})][b]]$ olduğunu
+varsayın. $c$, böyle bir $z$, yani $\eq[(c'+\num{m})][b]$ olsun. Mantık
+uyarınca $\eq[(c'+\num{m})'][b']$ olur. $!Q_5$ uyarınca
+$\eq[(c'+\num{m}')][b']$ elde edilir. $\eq[a][b']$ ve
+$\num{m}'\ident\num{m+1}$ olduğundan $\eq[(c'+\num{m+1})][a]$ olur.
 $!Q_8$ uyarınca $\num{m+1}<a$ elde edilir.
 
-Son olarak $\eq[b][\num m]$ varsayalım. O zaman mantık uyarınca
-$\eq[b'][\num m']$ ve dolayısıyla $\eq[a][\num{m+1}]$ olur.
+Son olarak $\eq[b][\num{m}]$ varsayalım. O zaman mantık uyarınca
+$\eq[b'][\num{m}']$ ve dolayısıyla $\eq[a][\num{m+1}]$ olur.
 
 Böylece $m$ ve $b$ durumundaki her ayrık terimden, $m+1$ ve $a$ durumu için
 karşılık gelen ayrık terimi elde edebiliriz.
@@ -223,25 +223,25 @@ Bu, $m=0$ durumunda \olref{lem:less-zero}, öteki
 durumlarda ise \olref{lem:less-nsucc} uyarınca çıkar.
 
 Şimdi $f(n)=m$ ise
-$\Th{Q} \Proves \lforall[y][(!A_f(\num{n},y)\lif\eq[y][\num m])]$
+$\Th{Q} \Proves \lforall[y][(!A_f(\num{n},y)\lif\eq[y][\num{m}])]$
 olduğunu gösterelim. Savı yine biçimsel olmayan biçimde taslaklandırıp
 biçimselleştirmeyi okura bırakıyoruz.
 
-$!A_f(\num n,b)$ olduğunu varsayın. Buradan (a)
-$!A_g(b,\num n,\Obj 0)$ ve (b)
-$\lforall[w][(w<b\lif\lnot !A_g(w,\num n,\Obj 0))]$ elde ederiz.
+$!A_f(\num{n},b)$ olduğunu varsayın. Buradan (a)
+$!A_g(b,\num{n},\Obj 0)$ ve (b)
+$\lforall[w][(w<b\lif\lnot !A_g(w,\num{n},\Obj 0))]$ elde ederiz.
 \Olref{lem:trichotomy} uyarınca
-$(b<\num m\lor\num m<b)\lor\eq[b][\num m]$ olur. Hem $b<\num m$ hem de
-$\num m<b$ durumlarının çelişkiye yol açtığını göstereceğiz.
+$(b<\num{m}\lor\num{m}<b)\lor\eq[b][\num{m}]$ olur. Hem $b<\num{m}$ hem de
+$\num{m}<b$ durumlarının çelişkiye yol açtığını göstereceğiz.
 
-$\num m<b$ ise (b)'den $\lnot !A_g(\num m,\num n,\Obj 0)$ çıkar. Fakat
+$\num{m}<b$ ise (b)'den $\lnot !A_g(\num{m},\num{n},\Obj 0)$ çıkar. Fakat
 $m=f(n)$ olduğundan $g(m,n)=0$ olur; $!A_g$, $g$'yi temsil ettiği için de
-$\Th{Q} \Proves !A_g(\num m,\num n,\Obj 0)$ olur. Dolayısıyla bir çelişki
+$\Th{Q} \Proves !A_g(\num{m},\num{n},\Obj 0)$ olur. Dolayısıyla bir çelişki
 elde ederiz.
 
-Şimdi $b<\num m$ olduğunu varsayın. \Olref{rep-less} uyarınca
-$\Th{Q} \Proves \lforall[w][(w<\num m\lif\lnot
-!A_g(w,\num n,\Obj 0))]$ olduğundan $\lnot !A_g(b,\num n,\Obj 0)$ elde
+Şimdi $b<\num{m}$ olduğunu varsayın. \Olref{rep-less} uyarınca
+$\Th{Q} \Proves \lforall[w][(w<\num{m}\lif\lnot
+!A_g(w,\num{n},\Obj 0))]$ olduğundan $\lnot !A_g(b,\num{n},\Obj 0)$ elde
 ederiz. Bu da (a) ile çelişir.
 \end{proof}
 

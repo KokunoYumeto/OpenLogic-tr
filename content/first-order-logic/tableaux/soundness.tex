@@ -32,9 +32,9 @@ koymak son derece önemlidir.
 Bu ispat kuramsal özelliklerin tümü şu ya da bu tür kapalı !!{tableau}s
 üzerinden tanımlandığından yukarıdaki (1)--(3) maddelerini ispatlamak, kapalı
 !!{tableau}s{}nın semantik özellikleri hakkında bir şey
-ispatlamamızı gerektirir. Önce !!a{signed formula}{}ün uygun semantik nesne
+ispatlamamızı gerektirir. Önce !!a{signed formula}{}ün bir yapı
 tarafından sağlanmasının ne anlama geldiğini tanımlayacak, sonra !!{tableau}
-kapalıysa hiçbir semantik nesnenin bütün varsayımlarını sağlamadığını göstereceğiz. Ardından
+kapalıysa hiçbir yapının bütün varsayımlarını sağlamadığını göstereceğiz. Ardından
 (1)--(3) bu sonucun doğal sonuçları olarak elde edilecektir.
 \end{explain}
 
@@ -67,7 +67,7 @@ varsayımlardan oluşan !!{tableau}'ya çıkarım kurallarının uygulanmasıyla
 edilir. Dolayısıyla $\Gamma$ sağlanabilir olsaydı onun için her !!{tableau}
 sağlanabilir olurdu. Oysa kapalı bir !!{tableau}'nun sağlanabilir olmadığı
 açıktır: her dal hem $\sFmla{\True}{!A}$ hem de $\sFmla{\False}{!A}$ içerir
-ve hiçbir semantik nesnenin~$!A$'yı hem sağlaması hem de sağlamaması mümkün değildir.
+ve hiçbir yapının~$!A$'yı hem sağlaması hem de sağlamaması mümkün değildir.
 
 Sağlanabilir bir !!{tableau}, yani en az bir sağlanabilir dalı olan
 !!a{tableau} bulunduğunu varsayın. Bir çıkarım kuralının uygulanması ya dala
@@ -120,7 +120,7 @@ göstermeliyiz.
   anlamına gelir.
 
 \iftag{FOL}{%
-\item Dal, $\sFmla{\True}{\lforall[x][!A(x)]} \in \Gamma$ ifadesine
+\item Dal, $\sFmla{\True}{\lforall[x][!B(x)]} \in \Gamma$ ifadesine
   $\TRule{\True}{\lforall}$ uygulanarak genişletilir. Böylece dala yeni bir
   !!{signed formula}~$\sFmla{\True}{!A(t)}$ eklenir.
   $\Sat{M}{\Gamma}$, özellikle de $\Sat{M}{\lforall[x][!A(x)]}$ olduğunu
@@ -128,18 +128,18 @@ göstermeliyiz.
   $\Sat{M}{!A(t)}$. Dolayısıyla $\Struct{M}$,
   $\sFmla{\True}{!A(t)}$ ifadesini sağlar.
 
-\item Dal, $\sFmla{\False}{\lforall[x][!A(x)]} \in \Gamma$ ifadesine
+\item Dal, $\sFmla{\False}{\lforall[x][!B(x)]} \in \Gamma$ ifadesine
   $\TRule{\False}{\lforall}$ uygulanarak genişletilir. Böylece dala yeni bir
   !!{signed formula}~$\sFmla{\False}{!A(a)}$ eklenir; burada $a$,~$\Gamma$
   içinde geçmeyen !!a{constant}{}tir. $\Gamma$ sağlanabilir olduğundan
   $\Sat{M}{\Gamma}$, özellikle de
-  $\Sat/{M}{\lforall[x][!A(x)]}$ olacak biçimde bir $\Struct{M}$ vardır.
+  $\Sat/{M}{\lforall[x][!B(x)]}$ olacak biçimde bir $\Struct{M}$ vardır.
   $\Gamma \cup \{\sFmla{\False}{!A(a)}\}$ kümesinin sağlanabilir olduğunu
   göstermeliyiz. Bunun için uygun bir~$\Struct{M'}$ yapısını şöyle tanımlarız.
 
   \Olref[syn][ass]{prop:sat-quant} uyarınca
-  $\Sat/{M}{\lforall[x][!A(x)]}$ ancak ve ancak belirli bir $s$ için
-  $\Sat/{M}{!A(x)}[s]$ ise. Şimdi $\Struct{M'}$, yalnızca
+  $\Sat/{M}{\lforall[x][!B(x)]}$ ancak ve ancak belirli bir $s$ için
+  $\Sat/{M}{!B(x)}[s]$ ise. Şimdi $\Struct{M'}$, yalnızca
   $\Assign{a}{M'} = s(x)$ olması dışında $\Struct{M}$ ile aynı olsun.
   $a$,~$\Gamma$ içinde geçmediğinden
   \olref[syn][ext]{cor:extensionality-sent} uyarınca her

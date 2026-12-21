@@ -30,7 +30,7 @@ $!A\in\Gamma$ ya da $\lnot !A\in\Gamma$.
 Tam $\Sigma$-tutarlı $\Gamma$ kümelerinin bazı yararlı özellikleri vardır.
 Öncelikle türetim altında kapalıdırlar: $\Gamma\Proves[\Sigma]!A$ ise
 $!A\in\Gamma$. Özellikle bu, $!A\in\Sigma$ olan her !!a{formula}{}ün her
-örneğinin de $\Gamma$ içinde olması demektir. Ayrıca $\Gamma$'ya üyelik,
+örneğinin de $\in \Gamma$ olması demektir. Ayrıca $\Gamma$'ya üyelik,
 önerme bağlaçlarının doğruluk koşullarını yansıtır. Bu, ``kanonik modeli''
 tanımladığımızda önemli olacaktır.
 
@@ -102,20 +102,19 @@ tanımladığımızda önemli olacaktır.
       $!A\lif !B\notin\Gamma$ ise $\Gamma$ tam $\Sigma$-tutarlı olduğundan
       $\lnot(!A\lif !B)\in\Gamma$. $\lnot(!A\lif !B)\lif !A$ bir totoloji
       örneği olduğundan $!A\in\Gamma$; $\lnot(!A\lif !B)\lif\lnot !B$ bir
-      totoloji örneği olduğundan $\lnot!B\in\Gamma$. Tutarlılık gereğince
+      totoloji örneği olduğundan $\lnot!B\in\Gamma$. $\Gamma$ $\Sigma$-tutarlı olduğundan
       $!B\notin\Gamma$.}}{}
 
   \tagitem{prvIff}{\iftag{probIff}{Alıştırma.}{$!A\liff !B\in\Gamma$
       olsun. $!A\in\Gamma$ ise $(!A\liff !B)\lif(!A\lif !B)$ bir totoloji
       örneği olduğundan $!B\in\Gamma$. $!B\in\Gamma$ ise benzer biçimde
-      $!A\in\Gamma$. Böylece ya ikisi de $\Gamma$ içindedir ya da hiçbiri
-      değildir.
+      $!A\in\Gamma$. Böylece ya hem $!A \in \Gamma$ hem $!B \in \Gamma$, ya da ne $!A \in \Gamma$ ne de $!B \in \Gamma$.
 
-      Tersine $!A\liff !B\notin\Gamma$ olsun. $\Gamma$ tam
+      Tersine $!A\lif !B\notin\Gamma$ olsun. $\Gamma$ tam
       $\Sigma$-tutarlı olduğundan $\lnot(!A\liff !B)\in\Gamma$.
       $\lnot(!A\liff !B)\lif(!A\lif\lnot !B)$ bir totoloji örneği
-      olduğundan, $!A\in\Gamma$ ise $\lnot!B\in\Gamma$ ve tutarlılık
-      gereğince $!B\notin\Gamma$. Benzer biçimde $!B\in\Gamma$ ise
+      olduğundan, $!A\in\Gamma$ ise $\lnot!B\in\Gamma$ ve $\Gamma$ $\Sigma$-tutarlı olduğundan
+      $!B\notin\Gamma$. Benzer biçimde $!B\in\Gamma$ ise
       $!A\notin\Gamma$. Dolayısıyla ne $!A\in\Gamma$ ve $!B\in\Gamma$ ne
       de $!A\notin\Gamma$ ve $!B\notin\Gamma$ olur.}}{}
   \end{enumerate}

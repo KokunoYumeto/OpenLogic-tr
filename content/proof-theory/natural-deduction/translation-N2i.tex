@@ -11,7 +11,7 @@
 \olsection{\Log{N2}'den \Log{G2}'ye Çeviri}
 
 \begin{prop}\ollabel{prop:N2-to-G2} $\Log{N2c}\ (\Log{N2i}) \Proves
-\Gamma \Sequent !A$ ise $\Log{G2c}\ (\Log{G2i}) + \Cut \Proves \Gamma'
+\Gamma \Sequent !A$ ise $\Log{G2c}\ (\Log{N2i}) + \Cut \Proves \Gamma'
 \Sequent \Delta$ olur; burada $\Gamma'$, $\Gamma$'dan etiketlerin
 kaldırılmasıyla elde edilen !!{formula}s{}in çoklu kümesidir ve $!A$,
 $\lfalse$ değilse $\Delta = \{!A\}$, öyleyse $\Delta = \emptyset$'dir.
@@ -110,7 +110,7 @@ $\delta$ bir çıkarım kuralıyla bitiyorsa durumları ayırırız:
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma' \fCenter $
+  \Deduce$x: \lnot !A, \Gamma' \fCenter $
   \RightLabel{\Cut}
   \BinaryInf$\Gamma' \fCenter !A$
   \DisplayProof

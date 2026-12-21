@@ -55,9 +55,9 @@ $\Bin^\omega$ !!{nonenumerable}{}dır.
 \end{thm}
 
 \begin{proof}
-$\Bin^\omega$'nın !!{element}{}ından oluşan herhangi bir sonsuz listeyi düşünün.
-Her $s_n$'nin sonsuz bir $0$ ve $1$ dizgisi olduğu $s_0$, $s_1$, $s_2$,
-\dots{} listemiz olsun. $s_n(m)$, bu listedeki $n$'inci dizginin $m$'inci
+$\Bin^\omega$'nın bir alt kümesinin herhangi bir numaralandırmasını düşünün.
+Her $s_n$'nin sonsuz bir $0$ ve $1$ dizgisi olduğu $s_{0}$, $s_{1}$, $s_{2}$,
+\dots{} listemiz olsun. $s_n(m)$, bu listedeki $m$'inci dizginin $n$'inci
 basamağı olsun. Böylece listemizi, $s_n(m)$'nin $n$'inci satır ile $m$'inci
 sütuna yerleştirildiği bir dizi olarak düşünebiliriz:
 \[
@@ -74,7 +74,7 @@ sütuna yerleştirildiği bir dizi olarak düşünebiliriz:
 Bunu her girdisini, yani bütün $n\in\Nat$ için $d(n)$'yi belirleyerek
 yapacağız. Sezgisel olarak yukarıdaki dizinin köşegeni boyunca aşağı doğru
 okur (``köşegen yöntemi'' adı buradan gelir), sonra her $1$'i $0$ ve her
-$0$'ı~$1$ yaparız. Daha soyut olarak, köşegenin $n$'inci !!{element}{}ı
+$1$'i~$0$ yaparız. Daha soyut olarak, köşegenin $n$'inci !!{element}{}ı
 $s_n(n)$'nin $1$ ya da $0$ oluşuna göre $d(n)$'yi $0$ ya da $1$ tanımlarız:
 \[
 d(n) =
@@ -83,14 +83,14 @@ d(n) =
 0 & \text{$s_{n}(n) = 1$ ise.}
 \end{cases}
 \]
-$d$ sonsuz bir $0$ ve $1$ dizgisi olduğundan açıkça $d\in\Bin^\omega$'dır.
+Sonsuz bir $0$ ve $1$ dizgisi olduğundan açıkça $d\in\Bin^\omega$'dır.
 Fakat $d$'yi her $n\in\Nat$ için $d(n)\neq s_n(n)$ olacak biçimde kurduk.
 Yani $d$, $n$'inci girdisinde $s_n$'den farklıdır. Öyleyse her
 $n\in\Nat$ için $d\neq s_n$ ve $d$, $s_0$, $s_1$, $s_2$, \dots{} listesinde
 bulunamaz.
 
-$\Bin^\omega$'nın !!{element}{}ından oluşan gelişigüzel bir sonsuz liste
-verildiğinde, listenin $\Bin^\omega$'nın bazı !!{element}s{}ını
+$\Bin^\omega$'nın bir alt kümesinin gelişigüzel bir numaralandırması
+verildiğinde, bunun $\Bin^\omega$'nın bir !!{element}{}ını
 dışarıda bırakacağını gösterdik. Dolayısıyla $\Bin^\omega$ kümesinin bir
 numaralandırması yoktur; yani $\Bin^\omega$ !!{nonenumerable}{}dır.
 \end{proof}
@@ -111,8 +111,8 @@ $\Pow{\Nat}$ !!{enumerable} değildir.
 \begin{proof}
 Aynı biçimde ilerleyerek $\Nat$ alt kümelerinden oluşan her listenin bir
 $\Nat$ alt kümesini dışarıda bıraktığını gösteririz. $\Nat$ alt kümelerinin
-$N_0$, $N_1$, $N_2$, \ldots{} biçiminde bir listesi olduğunu varsayın. $D$
-kümesini $n\in D$ ancak ve ancak $n\notin N_n$ olacak biçimde tanımlayın:
+$N_0, N_1, N_2, \ldots$ biçiminde bir listesi olduğunu varsayın. $D$
+kümesini $n\in D$ ancak ve ancak $n\notin N_{n}$ olacak biçimde tanımlayın:
 \[
 D = \Setabs{n \in \Nat}{n \notin N_n}.
 \]

@@ -75,7 +75,7 @@ fonksiyondur. Bunu doğru yapmak için önce bağlı $y$ değişkenini
     $\Subst{\lambd[y][P]}{N}{x}$ tanımlı olduğundan
     $\lambd[y][\Subst{P}{N}{x}]$ olmak zorundadır. Dolayısıyla
     $\Subst{P}{N}{x}$ tanımlıdır; ayrıca $x\neq y$ ve
-    $x\notin\FV{P}$ olur. O hâlde:
+    $x \notin \FV{Q}$ olur. O hâlde:
     \begin{multline*}
       \FV{\Subst{\lambd[y][P]}{N}{x}} \\
     \begin{aligned}
@@ -104,7 +104,7 @@ fonksiyondur. Bunu doğru yapmak için önce bağlı $y$ değişkenini
   $M$'nin kuruluşu üzerinde tümevarımla.
   \begin{enumerate}
   \item $M$ bir değişkendir: alıştırma.
-  \item $M$, $PQ$ biçimindedir. $\Subst{(PQ)}{N}{x}$ tanımlı olduğundan,
+  \item $M$, $PQ$ biçimindedir. $\Subst{(PQ)}{N}{y}$ tanımlı olduğundan,
     her iki yerine koyma da tanımlı olmak üzere
     $(\Subst{P}{N}{x})(\Subst{Q}{N}{x})$ olmak zorundadır. Ayrıca
     $x\in\FV{PQ}$ olduğundan $x\in\FV{P}$ ya da $x\in\FV{Q}$, belki de
@@ -113,16 +113,16 @@ fonksiyondur. Bunu doğru yapmak için önce bağlı $y$ değişkenini
     $\Subst{\lambd[y][P]}{N}{x}$ tanımlı olduğundan
     $\lambd[y][\Subst{P}{N}{x}]$ olmak zorundadır; burada
     $\Subst{P}{N}{x}$ tanımlı, $x\neq y$ ve $y\notin\FV{N}$'dir.
-    $x\in\FV{\lambd[y][P]}$ olduğundan $x\in\FV{P}$ de geçerlidir. Şimdi:
+    $y \in \FV{\lambd[x][P]}$ olduğundan $y \in \FV{P}$ de geçerlidir. Şimdi:
     \begin{multline*}
       \FV{\Subst{(\lambd[y][P])}{N}{x}} \\
       \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\
-      & = ((\FV{P} \setminus \{x\}) \cup \FV{N}) \setminus \{y\}
+      & = ((\FV{P} \setminus \{y\}) \cup (\FV{N} \setminus \{x\})
        && \text{tümevarım varsayımı gereği} \\
       & = (\FV{P} \setminus \{x, y\}) \cup \FV{N}
-       && \text{$y \notin \FV{N}$ olduğundan} \\
+       && x \notin \FV{N} \\
       & = (\FV{\lambd[y][P]} \setminus \{x\}) \cup \FV{N}.
       \end{aligned}
       \end{multline*}
@@ -164,10 +164,10 @@ fonksiyondur. Bunu doğru yapmak için önce bağlı $y$ değişkenini
       &= (PQ) \text{ tümevarım varsayımı gereği.}
     \end{align*}
   \item $M$, $\lambd[z][N]$ biçimindedir.
-    $\Subst{\lambd[z][N]}{y}{x}$ tanımlı olduğundan $z\neq x$ ve
+    $\Subst{\lambd[z][N]}{y}{x}$ tanımlı olduğundan
     $z\neq y$ olduğunu biliriz. Dolayısıyla:
     \begin{align*}
-      \Subst{\Subst{(\lambd[z][N])}{y}{x}}{x}{y}
+      \Subst{\Subst{(\lambd[z][N])}{y}{x}}{x}{y}\\
       & = \Subst{(\lambd[z][\Subst{N}{y}{x}])}{x}{y} \\
       & = \lambd[z][\Subst{\Subst{N}{y}{x}}{x}{y}] \\
       &= \lambd[z][N] \text{ tümevarım varsayımı gereği.}

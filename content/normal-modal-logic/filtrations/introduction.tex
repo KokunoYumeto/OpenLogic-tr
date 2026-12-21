@@ -22,7 +22,7 @@ alt kümelerinin ataması önemlidir. Erişilebilirlik bağıntısı sabitse ola
 farklı $V(p)$ atamaları $W$'nin bütün alt kümeleridir; $\card{W}=n$ ise
 bunlardan $2^n$ tane vardır. $!A$ !!{formula}{}ümüz $m$ !!{propositional
 variable}s içeriyorsa $n$ dünyalı $2^{nm}$ farklı model vardır. Bunların her
-  birinde $!A$'nın bütün dünyalarda doğru olup olmadığını, her dünyadaki
+  birinde $!A$'nın bütün dünyalarda doğru olup olmadığını, her dünyada $!A$'nın
   doğruluk değerini hesaplayarak sınayabiliriz. Elbette bütün olası
 erişilebilirlik bağıntılarını da denetlemeliyiz; ancak $n$ dünya üzerinde de
 yalnızca sonlu sayıda bağıntı vardır (özellikle $W\times W$'nin alt kümeleri
@@ -75,17 +75,17 @@ $\mSat{M}{!A}[w]$ ancak ve ancak $\mSat{M^*}{!A}[{[w]}]$ olmalıdır. Bunun
 için hem bölümlemeyi hem $\mModel{M^*}$ modelinin erişilebilirlik bağıntısını
 doğru biçimde tanımlamalıyız.
 
-  Bunun nasıl işleyeceğini görmek için önce erişilebilirlik bağıntısının
-  tümel olduğu basitleştirilmiş durumu düşünün. $\mSat{M}{\Box!B}[w]$ ancak
-  ve ancak her $v\in W$ için $\mSat{M}{!B}[v]$; $\mModel{M^*}$ için de ancak
-  ve ancak $W^*$ içindeki her $[v]$ için $\mSat{M^*}{!B}[{[v]}]$ geçerli olsun. İlk
+  Bunun nasıl işleyeceğini görmek için önce hiçbir erişilebilirlik
+  bağıntımız olmadığını düşünün. $\mSat{M}{\Box!B}[w]$ ancak ve ancak
+  bazı $v\in W$ için $\mSat{M}{\Box!B}[v]$; $\mModel{M^*}$ için de aynısı,
+  yalnız $[w]$ ve $[v]$ ile geçerli olsun. İlk
   fikir olarak, $u$ ile $v$ dünyaları $\mModel{M}$ içindeki
 bütün !!{propositional variable}s konusunda uyuşuyorsa, yani
 $\mSat{M}{p}[u]$ ancak ve ancak $\mSat{M}{p}[v]$ ise denk (aynı bölümde)
 sayılsın. $V^*(p)=\Setabs{[w]}{\mSat{M}{p}[w]}$ olsun. Amacımız
 $\mSat{M}{!A}[w]$ ancak ve ancak $\mSat{M^*}{!A}[{[w]}]$ göstermektir.
 Bunu açıkça tümevarımla ispatlarız. Taban durumu $!A\equiv p$ olsun. Önce
-  $\mSat{M}{p}[w]$ varsayalım. Tanım gereğince $[w]\in V^*(p)$; dolayısıyla
+  $\mSat{M}{p}[w]$ varsayalım. Tanım gereğince $[w]\in V^*$; dolayısıyla
 $\mSat{M^*}{p}[{[w]}]$. Tersine $\mSat{M^*}{p}[{[w]}]$ varsayalım. Bu,
 $[w]\in V^*(p)$, yani $w$'ye denk bazı $v$ için $\mSat{M}{p}[v]$ demektir.
 Fakat ``$w$, $v$'ye denk'' demek, ``$w$ ile $v$ tam olarak aynı

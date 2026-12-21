@@ -30,14 +30,14 @@ Aslında iki gözlem yaparak $g$'yi doğrudan tanımlayabiliriz. Birincisi,
 $n$'inci satır ile $m$'inci sütun $v$ değerini içeriyorsa $(n+1)$'inci satır
 ile $(m-1)$'inci sütun $v+1$ değerini içerir. İkincisi,
 numaralandırmamızın ilk satırı $0$, $1$, $3$, $6$ vb. ile başlayan üçgensel
-sayılardan oluşur. $k$'inci üçgensel sayı, $k$'dan büyük olmayan doğal
+sayılardan oluşur. $k$'inci üçgensel sayı, $< k$ olan doğal
 sayıların toplamıdır ve $k(k+1)/2$ olarak hesaplanabilir. Bu iki gözlemi birleştirip şu
 fonksiyonu düşünün:
 \[
   g(n,m) = \frac{(n+m+1)(n+m)}{2} + n.
 \]
 Göze daha kolay geldiği için çoğu zaman $g(\tuple{n,m})$ yerine yalnızca
-$g(n,m)$ yazarız. Bu formül önce $(n+m)$'inci üçgensel sayıyı belirlemenizi,
+$g(n,m)$ yazarız. Bu formül önce $(n+m)^\text{inci}$ üçgensel sayıyı belirlemenizi,
 sonra buna $n$'yi eklemenizi söyler. Diziyi tam istediğimiz biçimde doldurur.
 Özellikle $\tuple{1,2}$ ikilisi $\frac{4 \times 3}{2}+1=7$'ye gönderilir.
 
@@ -46,7 +46,7 @@ Bu $g$ fonksiyonu, bir ikililer kümesinin numaralandırmasının
 \end{explain}
 
 \begin{defn}[İkileme fonksiyonu]
-  Bir $f\colon A \times B \to \Nat$ fonksiyonu bire bir ise aritmetik bir
+  Bir $f\colon A \times B \to \Nat$ fonksiyonu, $f$ bire bir ise aritmetik bir
   \emph{ikileme fonksiyonu}dur. Ayrıca $f$'nin $A \times B$'yi
   \emph{kodladığını}, $f(x,y)$'nin de $\tuple{x,y}$'nin \emph{kodu}
   olduğunu söyleriz.
@@ -95,16 +95,14 @@ olduğunu gösterin.
 
 \begin{prob}
 !!^{enumerable} kümelerin !!{enumerable} birleşiminin !!{enumerable} olduğunu
-gösterin. Yani $A_1$, $A_2$, \dots{} kümelerinin her biri !!{enumerable}
+gösterin. Yani $A_1$, $A_2$, \dots{} kümeler olup her $A_i$ !!{enumerable}
 olduğunda bunların tümünün birleşimi $\bigcup_{i=1}^\infty A_i$'nın da
 !!{enumerable} olduğunu gösterin. [Not: Bu zordur!]
 \end{prob}
 
 \begin{prob}
 $f\colon A\times B\to\Nat$ herhangi bir ikileme fonksiyonu olsun.
-$A\times B=\emptyset$ ise tanım gereği !!{enumerable}{}dir. $A\times B\neq
-\emptyset$ ise $f$'nin görüntü kümesinin bir numaralandırmasını $f$'nin
-tersiyle bileştirmenin $A\times B$'nin bir numaralandırmasını verdiğini gösterin.
+$f$'nin tersinin $A\times B$'nin bir numaralandırması olduğunu gösterin.
 \end{prob}
 
 \begin{prob}

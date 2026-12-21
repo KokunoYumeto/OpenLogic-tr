@@ -14,7 +14,7 @@ bileşkesini alabiliriz: $h(x)=f(g(x))$. Yeni $h(x)$ fonksiyonu $f$ ve
 $g$ fonksiyonlarından \emph{bileşke} yoluyla tanımlanır. Bunu birden
 çok girdili fonksiyonlara genellemek istiyoruz.
 
-Bunu yapmanın bir yolu şudur: $f$, $k$ yerli; $g_0,\dots,g_{k-1}$ ise
+Bunu yapmanın bir yolu şudur: $f$, $k$ yerli; $g_0$, \dots, $g_{k-1}$ ise
 hepsi $n$ yerli olan $k$ fonksiyon olsun. Yeni bir $n$ yerli $h$
 fonksiyonunu şöyle tanımlayabiliriz:
 \[
@@ -23,7 +23,7 @@ f(g_0(x_0, \dots, x_{n-1}), \dots, g_{k-1}(x_0, \dots, x_{n-1})).
 \]
 $f$ ve bütün $g_i$ fonksiyonları hesaplanabilirse $h$ de
 hesaplanabilirdir: $h(x_0,\dots,x_{n-1})$ hesaplamak için önce her
-$i=0,\dots,k-1$ için $y_i=g_i(x_0,\dots,x_{n-1})$ değerlerini
+$i=0$, \dots,~$k-1$ için $y_i=g_i(x_0,\dots,x_{n-1})$ değerlerini
 hesaplayın. Ardından bu değerleri $f$'ye girdi verip
 $h(x_0,\dots,x_{k-1})=f(y_0,\dots,y_{k-1})$ hesaplayın.
 
@@ -42,9 +42,9 @@ tanımlanabilir:
 \[
 g(x, y, z) = \Succ(\Proj{3}{2}(x, y, z)).
 \]
-Burada $f$ rolünü tek yerli $\Succ$ oynar; dolayısıyla $k=1$.
-$g_0$ rolünü oynayan tek bir üç yerli $\Proj{3}{2}$ fonksiyonumuz
-vardır. Sonuç, üçüncü girdinin ardılını döndüren üç yerli bir
+Burada $f$ rolünü $1$-yerli $\Succ$ oynar; dolayısıyla $k=1$.
+$g_0$ rolünü oynayan tek bir $3$-yerli $\Proj{3}{2}$ fonksiyonumuz
+vardır. Sonuç, üçüncü girdinin ardılını döndüren $3$-yerli bir
 fonksiyondur.
 
 İzdüşüm fonksiyonları, girdileri yeniden sıralayarak veya özdeşleyerek
@@ -66,15 +66,15 @@ h(x_0, x_1) = f(\Proj{2}{1}(x_0, x_1),\Proj{2}{0}(x_0, x_1))
 ile tanımlayabiliriz. Burada $k=2$, $n=2$; $g_0$ ve $g_1$ rollerini
 sırasıyla $\Proj{2}{1}$ ve $\Proj{2}{0}$ oynar.
 
-$g_0,\dots,g_{k-1}$ fonksiyonlarının tümünün aynı $n$ sayıda girdiye
+$g_0$, \dots,~$g_{k-1}$ fonksiyonlarının tümünün aynı $n$ sayıda girdiye
 sahip olması da kaygı uyandırabilir. (Bir fonksiyonun \emph{yer sayısı}
 girdi sayısıdır; $n$ yerli bir fonksiyonun yer sayısı $n$'dir.) Ancak
 izdüşüm fonksiyonlarını eklemek istenen esnekliği sağlar. Örneğin $f$
-ve $g$ üç yerli, $h$ ise
+ve $g$, $3$-yerli, $h$ ise
 \[
 h(x,y)=f(x,g(x,x,y),y)
 \]
-ile tanımlanan iki yerli bir fonksiyon olsun. $h$ tanımı izdüşüm
+ile tanımlanan $2$-yerli bir fonksiyon olsun. $h$ tanımı izdüşüm
 fonksiyonlarıyla şöyle yeniden yazılabilir:
 \[
 h(x,y) = f(\Proj{2}{0}(x,y), g(\Proj{2}{0}(x,y), \Proj{2}{0}(x,y),

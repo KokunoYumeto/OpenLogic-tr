@@ -62,9 +62,7 @@ $\Gamma \Proves !A \lif !B$.}{} \end{enumerate} \end{prop}
 
 \begin{proof}
 \begin{enumerate}
-\item Sonlu $\Gamma_0,\Gamma_1\subseteq\Gamma$ için
-$\Gamma_0 \cup \{!A\} \Proves \lfalse$ ile
-$\Gamma_1 \Proves !A$ olduğunu varsayın.
+\item $\Gamma_0 \cup \{!A\} \Proves \lfalse$ olduğunu varsayın.
 
 \begin{derivation}
 1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & varsayım \\
@@ -76,19 +74,16 @@ $\Gamma_0 \subseteq \Gamma$ ve $\Gamma_1 \subseteq \Gamma$ olduğundan
 $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$; dolayısıyla
 $\Gamma \Proves \lfalse$.
 
-\item Sonlu bir $\Gamma_0\subseteq\Gamma$ için
-$\Gamma_0 \cup\{!A\} \Proves \lfalse$ olduğunu varsayın.
+\item $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ olduğunu varsayın.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & varsayım \\
-2. & $\Gamma_0 \Proves !A \lif \lfalse$ & Tümdengelim Teoremi\\
-3. & $\Gamma_0 \Proves \lnot !A$ & $\lnot !A$ tanımı \\
+1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & varsayım \\
+2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & Tümdengelim Teoremi\\
+3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\
+4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\
 \end{derivation}
 
-Tekdüzelik uyarınca $\Gamma \Proves \lnot !A$.
-
-\item Sonlu $\Gamma_0,\Gamma_1\subseteq\Gamma$ için
-$\Gamma_0 \cup \{ !A \} \Proves \lfalse$ ve
+\item $\Gamma \cup \{ !A \} \Proves \lfalse$ ve
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ olduğunu varsayın.
 
 \begin{derivation}
@@ -100,8 +95,8 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ olduğunu varsayın.
 6. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & Kesme 3, 5 \\
 \end{derivation}
 
-$\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$ olduğundan
-$\Gamma \Proves \lfalse$.
+$\Gamma_0 \subseteq \Gamma$ ve $\Gamma_1 \subseteq \Gamma$ olduğundan
+$\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$. Dolayısıyla $\Gamma \Proves \lfalse$.
 
 % prop:provability-lor-left
 \tagitem{defOr}{}{
@@ -127,7 +122,7 @@ $\Gamma_0 \Proves !A \land !B$ olduğunu varsayın.
 \begin{derivation}
 1. & $\Gamma_0 \Proves !A \land !B$ & varsayım \\
 2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\
-3. & $\Gamma_0 \Proves !A$ & MP 1, 2 \\
+3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
 O halde $\Gamma \Proves !A$. Benzer bir !!{derivation},
@@ -138,12 +133,12 @@ $\Gamma \Proves !B$ olduğunu gösterir.}}
 
 % prop:provability-mp
 \tagitem{defIf}{}{ \iftag{probIf}{Alıştırma.}{
-$\Gamma_0 \Proves !A$ ve $\Gamma_1 \Proves !A \lif !B$ olsun.
+$\Gamma_0 \Proves !A$ ve $\Gamma_0 \Proves !A \lif !B$ olsun.
 
 \begin{derivation}
 1. & $\Gamma_0 \Proves !A$ & varsayım \\
-2. & $\Gamma_1 \Proves !A \lif !B $ & varsayım\\
-3. & $\Gamma_0\cup\Gamma_1 \Proves !B$ & MP 1, 2\\
+2. & $\Gamma_0 \Proves !A \lif !B $ & varsayım\\
+3. & $\Gamma_0 \Proves !B$ & MP 1, 2\\
 \end{derivation}
 
 $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$ olduğundan
@@ -206,7 +201,7 @@ $!A=!A_n$ olsun. $!A_1,\ldots,!A_n$ içinde bulunmayan bir $x$ değişkeni seçi
 $\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}$. Bu, $\Gamma$'dan
 $\Subst{!A}{x}{c}$'nin bir ispatıdır. Gerçekten her $i=1,\ldots,n$ için:
 \begin{itemize}
-\item $!A_i$ bir aksiyomsa $\Subst{!A_i}{x}{c}$ de aksiyomdur;
+\item $!A$ bir aksiyomsa $\Subst{!A_i}{x}{c}$ de aksiyomdur;
 \item $!A_i \in \Gamma$ ise $c$, $\Gamma$ içinde bulunmadığından
 $\Subst{!A_i}{x}{c} = !A_i \in \Gamma$;
 \item $!A_i$, $!A_j$ ile $!A_j \lif !A_i$'dan elde edilmişse
@@ -237,12 +232,12 @@ $x$, $!A$ içinde $c$ için serbest ve $y$, $!A$ içinde serbest değilse $x$,
 $\Subst{!A}{y}{c}$ içinde $y$ için !!{free for}{}dir.
 \end{lem}
 
-\begin{proof} $x$, $\Subst{!A}{y}{c}$ içinde $y$ için !!{free for} değilse
+\begin{proof} $x$, $\Subst{!A}{y}{x}$ içinde $y$ için !!{free for} değilse
 $\Subst{!A}{y}{c}$ içindeki serbest bir $y$ oluşumu bir $\lforall[x]$
 niceleyicisinin kapsamında kalır. Varsayım gereği $y$, $!A$ içinde serbest
 olmadığından bütün bu oluşumlar $\Subst{}{y}{c}$ yerine koymasından gelir.
 O halde $c$'nin bir oluşumu $\lforall[x]$ kapsamında kalır ve $x$, $!A$
-içinde $c$ için !!{free for} değildir; bu bir çelişkidir.
+içinde $c$ için !!{free for} değildir.
 \end{proof}
 
 \begin{lem}[Bağlı Değişken Değiştirme]
@@ -270,14 +265,14 @@ serbest değildir. Genelleme uyarınca
 $\lforall[x][\Subst{!A}{x}{c}] \Proves
 \lforall[y][\Subst{!A}{y}{c}]$; Tümdengelim Teoremi bir kez daha
 $\Proves \lforall[x][\Subst{!A}{x}{c}] \lif
-\lforall[y][\Subst{!A}{y}{c}]$ verir. Ters yönün ispatı bütünüyle
+\lforall[y][\Subst{!A}{y}{c}]$ verir. $\Proves \lforall[y][\Subst{!A}{y}{c}] \lif \lforall[x][\Subst{!A}{x}{c}]$ ispatı bütünüyle
 simetriktir; sonuç Taut ile çıkar.
 \end{proof}
 
 \begin{thm}[Sabitler Üzerinde Güçlü Genelleme]
 \ollabel{thm:StrongGen}
 $\Gamma \Proves !A$, !!{constant} $c$, $\Gamma$ içinde bulunmuyor, $x$ ise
-$!A$ içinde serbest olmayıp $c$ için !!{free for} ise
+$!A$ içinde serbest olmayıp $!A$ içinde $c$ için !!{free for} ise
 $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$.
 \end{thm}
 
@@ -285,8 +280,8 @@ $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$.
 $\Gamma \Proves !A$ ve $c$, $\Gamma$ içinde bulunmadığından Zayıf Genelleme
 uyarınca $!A$ içinde bulunmayan !!a{variable} $y$ için
 $\Gamma \Proves \lforall[y][\Subst{!A}{y}{c}]$. $y$, $!A$ içinde hiç
-bulunmadığından serbest değildir ve $c$ için !!{free for}{}dir. Varsayım gereği
-$x$ de $!A$ içinde serbest değil ve $c$ için !!{free for} olduğundan bağlı
+bulunmadığından $!A$ içinde serbest değildir ve $!A$ içinde $c$ için !!{free for}{}dir. Varsayım gereği
+$x$ de $!A$ içinde serbest değil ve $!A$ içinde $c$ için !!{free for} olduğundan bağlı
 !!{variable} değiştirme koşulları sağlanır. Dolayısıyla
 $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \lforall[y][\Subst{!A}{y}{c}]$ ve buradan

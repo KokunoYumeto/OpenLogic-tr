@@ -23,7 +23,7 @@ ilkel özyinelemeliyse \emph{ilkel özyinelemeli} denir.
 \end{defn}
 
 Başka bir deyişle ilkel özyinelemeli bir $R(\vec x)$ bağıntısından söz
-edildiğinde, her girdide $1$ veya $0$ döndüren ilkel özyinelemeli bir
+edildiğinde, her girdide 1 veya 0 döndüren ilkel özyinelemeli bir
 $\Char{R}$ fonksiyonu için $\Char{R}(\vec x)=1$ biçimindeki bir bağıntı
 kastedilir. Örneğin ancak ve ancak $x=0$ iken geçerli olan
 $\fn{IsZero}(x)$ bağıntısı, ilkel özyinelemeyle
@@ -36,9 +36,9 @@ olarak tanımlanan $\Char{\fn{IsZero}}$ fonksiyonuna karşılık gelir.
 Bağıntıların başka ilkel özyinelemeli fonksiyonlarla bileşkesinin
 alınabileceği açıktır. Dolayısıyla aşağıdakiler de ilkel özyinelemelidir:
 \begin{enumerate}
-\item $\fn{IsZero}(\lvert x-y\rvert)$ ile tanımlanan eşitlik bağıntısı
+\item $\fn{IsZero}(\left|x-y\right|)$ ile tanımlanan eşitlik bağıntısı
   $x=y$.
-\item $\fn{IsZero}(x\tsub y)$ ile tanımlanan küçük-eşit bağıntısı
+\item $\fn{IsZero}(x\tsub y)$ ile tanımlanan küçüktür bağıntısı
   $x\leq y$.
 \end{enumerate}
 
@@ -124,7 +124,7 @@ alınabileceği açıktır. Dolayısıyla aşağıdakiler de ilkel özyinelemeli
   ilkel özyinelemeli olduğunu gösterin.
 \end{prob}
 
-Bir başka yararlı ilkel özyinelemeli fonksiyon da
+Bir başka yararlı ilkel özyinelemeli fonksiyon da, yani $\fn{cond}(x,y,z)$,
 \begin{align*}
   \fn{cond}(x,y,z) & = \begin{cases}
     y & \text{$x=0$ ise}\\
@@ -139,15 +139,15 @@ durumlara ayrılarak yapılan ilkel özyinelemeli fonksiyon tanımlarını
 gerekçelendirmek için kullanılabilir.
 
 \begin{prop}
-$g_0(\vec x),\dots,g_m(\vec x)$ ilkel özyinelemeli fonksiyonlar ve
-$R_0(\vec x),\dots,R_{m-1}(\vec x)$ ilkel özyinelemeli bağıntılar olsun.
+$g_0(\vec x)$, \dots,~$g_m(\vec x)$ ilkel özyinelemeli fonksiyonlar ve
+$R_0(\vec x)$, \dots, $R_{m-1}(\vec x)$ ilkel özyinelemeli bağıntılar olsun.
 Şu biçimde tanımlanan $f$ fonksiyonu da ilkel özyinelemelidir:
 \[
   f(\vec x)=\begin{cases}
-    g_0(\vec x) & \text{$R_0(\vec x)$ ise}\\
-    g_1(\vec x) & \text{$R_1(\vec x)$ ve $\lnot R_0(\vec x)$ ise}\\
+    g_0(\vec x) & \text{$R_0(\vec{x})$ ise}\\
+    g_1(\vec x) & \text{$R_1(\vec{x})$ ise ve $R_0(\vec{x})$ değilse}\\
     \vdots & \\
-    g_{m-1}(\vec x) & \text{$R_{m-1}(\vec x)$ geçerli ve önceki
+    g_{m-1}(\vec x) & \text{$R_{m-1}(\vec{x})$ geçerli ve önceki
       koşulların hiçbiri geçerli değilse}\\
     g_m(\vec x) & \mbox{aksi durumda.}
   \end{cases}
@@ -159,7 +159,7 @@ $R_0(\vec x),\dots,R_{m-1}(\vec x)$ ilkel özyinelemeli bağıntılar olsun.
   \[
     f(\vec x)=\fn{cond}(\Char{\lnot R_0}(\vec x),g_0(\vec x),g_1(\vec x))
   \]
-  ile tanımlanan fonksiyondur. $m>1$ için bu biçimdeki tanımların bileşkesi
+  ile tanımlanan fonksiyondur. $1$'den büyük $m$ için bu biçimdeki tanımların bileşkesi
   alınır.
 \end{proof}
 \end{document}

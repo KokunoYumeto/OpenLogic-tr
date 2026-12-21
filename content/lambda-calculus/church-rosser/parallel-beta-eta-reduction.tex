@@ -19,14 +19,14 @@ olan paralel $\beta\eta$-indirgemenin Church--Rosser özelliğini ispatlıyoruz.
   tümevarımlı olarak şöyle tanımlanır:
   \begin{enumerate}
     \item \ollabel{defn:beredpar1} $x \beredpar x$.
-    \item \ollabel{defn:beredpar2} $N \beredpar N'$ ise
+    \item \ollabel{defn:beredpar2} $N \xrightarrow{\beta} N'$ ise
       $\lambd[x][N] \beredpar \lambd[x][N']$.
     \item \ollabel{defn:beredpar3} $P \beredpar P'$ ve $Q \beredpar Q'$ ise
       $PQ \beredpar P'Q'$.
     \item \ollabel{defn:beredpar4} $N \beredpar N'$ ve $Q \beredpar Q'$ ise
       $(\lambd[x][N])Q \beredpar \Subst{N'}{Q'}{x}$.
     \item \ollabel{defn:beredpar5} $N \beredpar N'$ ise ve
-      $x \notin \FV{N}$ olmak koşuluyla
+      $x \notin FV(N)$ olmak koşuluyla
       $\lambd[x][Nx] \beredpar N'$.
   \end{enumerate}
 \end{defn}
@@ -53,8 +53,8 @@ olan paralel $\beta\eta$-indirgemenin Church--Rosser özelliğini ispatlıyoruz.
     \ollabel{defn:becd3} \\
     \becd{((\lambd[x][N])Q)} &= \Subst{\becd{N}}{\becd{Q}}{x}
                              \ollabel{defn:becd4} \\
-    \becd{(\lambd[x][Nx])} &= \becd{N} \ollabel{defn:becd5} &&
-                             \text{$x\notin\FV{N}$ ise.}
+    \becd{(\lambd[x][Nx])} &= \becd{N} \ollabel{defn:becd5} &
+                             \text{$x \notin FV(N)$ ise}
   \end{align}
 \end{defn}
 
@@ -67,8 +67,8 @@ olan paralel $\beta\eta$-indirgemenin Church--Rosser özelliğini ispatlıyoruz.
   $M \beredpar M'$ !!{derivation} üzerinde tümevarımla.
 
   İlk dört durum \olref[pb]{lem:comp} içindeki durumların aynısıdır. Son kural
-  \olref{defn:beredpar5} ise bazı $x,N,N'$ için
-  $M=\lambd[x][Nx]$, $M'=N'$, $x\notin\FV{N}$ ve $N\beredpar N'$ olur.
+  \olref{defn:beredpar5} ise bazı $x$ ve~$N'$ için
+  $M$, $\lambd[x][Nx]$ ve $M'$, $N'$ olur; burada $x \notin FV(N)$ ve $N\beredpar N'$ geçerlidir.
   Göstermek istediğimiz
   $\Subst{(\lambd[x][Nx])}{R}{y}\beredpar\Subst{N'}{R'}{y}$, yani
   $\lambd[x][\Subst{N}{R}{y}x]\beredpar\Subst{N'}{R'}{y}$ bağıntısıdır.
@@ -84,8 +84,8 @@ olan paralel $\beta\eta$-indirgemenin Church--Rosser özelliğini ispatlıyoruz.
   $M \beredpar M'$ !!{derivation} üzerinde tümevarımla.
 
   İlk dört durum \olref[pb]{lem:cont} içindeki durumlara benzer. Son kural
-  \olref{defn:beredpar5} ise bazı $x,N,N'$ için
-  $M=\lambd[x][Nx]$, $M'=N'$, $x\notin\FV{N}$ ve $N\beredpar N'$ olur.
+  \olref{defn:beredpar5} ise bazı $x$, $N$, $N'$ için
+  $M$, $\lambd[x][Nx]$ ve $M'$, $N'$ olur; burada $x \notin FV(N)$ ve $N\beredpar N'$ geçerlidir.
   Göstermek istediğimiz $N'\beredpar\becd{(\lambd[x][Nx])}$, yani
   $N'\beredpar\becd{N}$ bağıntısıdır; bu da tümevarım varsayımından doğrudan
   çıkar.

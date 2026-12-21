@@ -199,7 +199,7 @@
   olmayan tek satırı, yani $3$.~satırdaki önekli !!{formula}
   $\sFmla{\True}{\Diamond(p \land q)}[1]$'i ele alırız. Kapalı tablonun
   kuruluşu, dalda kullanılan her önek, yani hem $1.1$ hem $1.2$ için
-  $\TRule{\False}{\Diamond}$ kuralını uygulamamızı söyler:
+  $\TRule{\True}{\Diamond}$ kuralını uygulamamızı söyler:
   \begin{oltableau}
     [\pFmla{\False}{\Diamond(p \land q) \lif (\Diamond p \land \Diamond q)}{1},
       just = \TAss, checked
@@ -275,7 +275,7 @@
   $W = \{1, 1.1, 1.2\}$ (açık dalda geçen yegâne önekler), erişilebilirlik
   bağıntısı $R = \{\tuple{1, 1.1}, \tuple{1, 1.2}\}$ ve değerlemesi
   $V(p)=\{1.1\}$ (çünkü 6.~satır $\sFmla{\True}{p}[1.1]$ içerir) ile
-  $V(q)=\{1.2\}$ (çünkü 7.~satır $\sFmla{\True}{q}[1.2]$ içerir) olan modeli
+  $V(q)=\{1.2\}$ (çünkü 7.~satır $\sFmla{\True}{q}[1.1]$ içerir) olan modeli
   tanımlarız. Model \olref{fig:counter-Diamond}'da gösterilmiştir ve bunun
   $(\Diamond p \land \Diamond q) \lif \Diamond (p \land q)$ için bir
   karşı-model olduğunu doğrulayabilirsiniz.

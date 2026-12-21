@@ -112,7 +112,7 @@ aksiyomsa) $!A \in \Gamma$ ve $\Gamma = \Gamma', !A$ ya da (sağ
 !!a{proof}{}ıdır ve \LeftR{\Contraction}'ın kabul edilebilirliği
 (\olref[seq][inv]{prop:G3c-cont-adm}) sayesinde
 $\Gamma \Sequent \Delta$'nın !!a{proof}{}ı vardır. İkinci durumda
-$\pi_1$, $\Gamma \Sequent \Delta', !A, !A$'nın !!a{proof}{}ıdır ve
+$\pi_2$, $\Gamma \Sequent \Delta', !A, !A$'nın !!a{proof}{}ıdır ve
 \RightR{\Contraction}'ın kabul edilebilirliği sayesinde
 $\Gamma \Sequent \Delta$'nın !!a{proof}{}ını elde ederiz.
 
@@ -173,7 +173,7 @@ Bu sırayı tersine çevirip $R$'nin \CutCS{}'yi izlediği bir
 \RightLabel{\CutCS}
 \BinaryInf$\Gamma, \Pi \fCenter \Delta', !D, \Lambda$
 \RightLabel{$R$}
-\UnaryInf$\Gamma \fCenter \Delta', !D, !D$
+\UnaryInf$\Gamma, \fCenter \Delta', !D, !D$
 \DisplayProof
 \]
 $\pi_1'$ ile $\pi_3'$yü sırasıyla $\pi_1$ ile $\pi_3$'ten elde etmek
@@ -268,7 +268,7 @@ için \olref[seq][inv]{prop:G3c-cont-adm}'i
 \UnaryInf$!A, \lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \RightSubproofLabel{$\pi_2$}
 \RightLabel{\CutCS}
-\BinaryInf$\lexists[x][!B(x)], \Gamma' \fCenter \Delta$
+\BinaryInf$\Gamma' \fCenter \Delta$
 \DisplayProof
 \]
 Tümevarım varsayımını yine
@@ -630,7 +630,7 @@ içeren bir !!a{proof}{}a dönüştürdük:
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \RightSubproofLabel{$\pi_1''$}
 \RightLabel{\CutCS}
-\BinaryInf$\Gamma \fCenter \Delta$
+\BinaryInf$!B, \Gamma \fCenter \Delta$
 \DisplayProof
 \]
 $\pi_1'$ ile $\pi_2''$ arasındaki üst \CutCS{}'nin hem kesme derecesi

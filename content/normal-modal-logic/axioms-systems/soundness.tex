@@ -12,13 +12,13 @@
 
 Bir !!a{derivation} sistemi, !!{derive} mümkün olan her şey geçerliyse sağlam
 olarak adlandırılır. Modal sistemleri ele alırken---yani !!{derivation}s
-içinde \Ax{K}'ye ek olarak bazı !!{formula}s $!A_1,\dots,!A_n$ örneklerini
+içinde \Ax{K}'ye ek olarak bazı !!{formula}s $!A_1$, \dots, $!A_n$ örneklerini
 de kullanabildiğimizde---her !!{derivable} formülün
-$!A_1,\dots,!A_n$'nin doğru olduğu her modelde doğru olmasını isteriz.
+$!A_1$, \dots, $!A_n$'nin doğru olduğu her modelde doğru olmasını isteriz.
 
 \begin{thm}[Sağlamlık Teoremi]\ollabel{thm:soundness}
-  $!A_1,\dots,!A_n$'nin her örneği sırasıyla
-  $\mClass{C}_1,\dots,\mClass{C}_n$ model sınıflarında geçerliyse,
+  $!A_1$, \dots, $!A_n$'nin her örneği sırasıyla
+  $\mClass{C}_1$, \dots, $\mClass{C}_n$ model sınıflarında geçerliyse,
   $\Log{K}!A_1\dots !A_n\Proves !B$ olması $!B$'nin
   $\mClass{C}_1\cap\dots\cap\mClass{C}_n$ model sınıfında geçerli olmasını
   gerektirir.
@@ -30,7 +30,7 @@ $!A_1,\dots,!A_n$'nin doğru olduğu her modelde doğru olmasını isteriz.
   \begin{enumerate}
   \item Tümevarım tabanı: $!B$'nin uzunluğu $1$ olan bir ispatı varsa $!B$
     ya bir totoloji örneği, \Ax{K}'nin\iftag{prvDiamond}{ ya da~\Dual{}'ın}{}
-    bir örneği veya $!A_1,\dots,!A_n$ formüllerinden birinin örneğidir.
+    bir örneği veya $!A_1$, \dots, $!A_n$ formüllerinden birinin örneğidir.
     İlk durumda $!B$, $\mClass{C}$ içinde geçerlidir; çünkü
     \olref[syn][tau]{prop:valid-taut} gereğince totoloji örnekleri
     \emph{herhangi bir} model sınıfında geçerlidir. İkinci durumda da
@@ -41,7 +41,7 @@ $!A_1,\dots,!A_n$'nin doğru olduğu her modelde doğru olmasını isteriz.
     \olref[syn][val]{prop:subset-class} gereğince $\mClass{C}$ içinde de
     geçerlidir.
   \item Tümevarım adımı: $!B$'nin uzunluğu $k>1$ olan bir ispatı olsun.
-    $!B$ bir totoloji örneği ya da $!A_1,\dots,!A_n$'den birinin örneğiyse
+    $!B$ bir totoloji örneği ya da $!A_1$, \dots, $!A_n$'den birinin örneğiyse
     önceki adımdaki gibi ilerleriz. Önceki !!{formula}s olan
     $!C\lif !B$ ve $!C$ kullanılarak $!B$'nin \MP{} ile elde edildiğini varsayalım.
     $!C\lif !B$ ile $!C$'nin uzunluğu $<k$ olan ispatları vardır; tümevarım varsayımıyla

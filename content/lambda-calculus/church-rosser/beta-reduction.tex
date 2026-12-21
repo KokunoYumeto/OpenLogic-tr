@@ -13,8 +13,8 @@
 \begin{lem}\ollabel{lem:one-par}
   $M \bredone M'$ ise $M \bredpar M'$.
 \end{lem}
-\begin{proof} $M \bredone M'$ ise bazı $x,N,Q$ için
-    $M=(\lambd[x][N])Q$ ve $M'=\Subst{N}{Q}{x}$ olur.
+\begin{proof} $M \bredone M'$ ise bazı $x$, $N$ ve~$Q$ için
+    $M$, $(\lambd[x][N])Q$ ve $M'$, $\Subst{N}{Q}{x}$ olur.
     \Olref[pb]{thm:refl} gereği $N\bredpar N$ ve $Q\bredpar Q$ olduğundan,
     \olref[pb]{defn:bredpar}\olref[pb]{defn:bredpar4} gereği doğrudan
     $(\lambd[x][N])Q\bredpar\Subst{N}{Q}{x}$ elde edilir.
@@ -28,18 +28,18 @@
   \begin{enumerate}
   \item Son kural \olref[pb]{defn:bredpar1} ise $M$ ile $M'$ aynı $x$
     değişkenidir ve $x\bred x$.
-  \item Son kural \olref[pb]{defn:bredpar2} ise bazı $x,N,N'$ için
-    $M=\lambd[x][N]$, $M'=\lambd[x][N']$ ve $N\bredpar N'$ olur.
+  \item Son kural \olref[pb]{defn:bredpar2} ise bazı $x$, $N$, $N'$ için
+    $M$, $\lambd[x][N]$ ve $M'$, $\lambd[x][N']$ olur; burada $N\bredpar N'$ geçerlidir.
     Tümevarım varsayımına göre $N\bred N'$. Dolayısıyla $N\bred N'$
     indirgemesindeki aynı $\bredone$ daraltmaları kullanılarak
     $\lambd[x][N]\bred\lambd[x][N']$ elde edilir.
-  \item Son kural \olref[pb]{defn:bredpar3} ise bazı $P,Q,P',Q'$ için
-    $M=PQ$, $M'=P'Q'$, $P\bredpar P'$ ve $Q\bredpar Q'$ olur. Tümevarım
+  \item Son kural \olref[pb]{defn:bredpar3} ise bazı $P$, $Q$, $P'$, $Q'$ için
+    $M$, $PQ$ ve $M'$, $P'Q'$ olur; burada $P\bredpar P'$ ve $Q\bredpar Q'$ geçerlidir. Tümevarım
     varsayımına göre $P\bred P'$ ve $Q\bred Q'$. Önce $P\bred P'$, sonra
     $Q\bred Q'$ indirgemesi uygulanarak $PQ\bred P'Q'$ elde edilir.
-  \item Son kural \olref[pb]{defn:bredpar4} ise bazı $x,N,N',Q,Q'$ için
-    $M=(\lambd[x][N])Q$, $M'=\Subst{N'}{Q'}{x}$,
-    $N\bredpar N'$ ve $Q\bredpar Q'$ olur. Tümevarım varsayımına göre
+  \item Son kural \olref[pb]{defn:bredpar4} ise bazı $x$, $N$, $M'$, $Q$, $Q'$ için
+    $M$, $(\lambd[x][N])Q$ ve $M'$, $\Subst{N'}{Q'}{x}$ olur; burada
+    $N\bredpar N'$ ve $Q\bredpar Q'$ geçerlidir. Tümevarım varsayımına göre
     $Q\bred Q'$ ve $N\bred N'$. Önce $N\bred N'$, sonra $Q\bred Q'$ ve
     son olarak $(\lambd[x][N'])Q'$ ifadesinin
     $\Subst{N'}{Q'}{x}$'e daraltılmasıyla

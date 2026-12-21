@@ -38,10 +38,10 @@ $\Gamma$~$\Lang L'$ içinde de tutarlıdır.
 \end{prop}
 
 \begin{defn}[Doygun küme]
-Bir $\Lang L$ dilindeki !!{formula}s kümesi~$\Gamma$, her
+Bir $\Lang {L}$ dilindeki !!{formula}s kümesi~$\Gamma$, her
 $!A(x)\in\Frm[L]$ !!{formula} ifadesi için---burada bir !!{variable}~$x$
 serbesttir---%
-öyle bir !!a{constant}~$c\in\Lang L$ varsa ki
+öyle bir !!a{constant}~$c\in\Lang{L}$ varsa ki
 \iftag{prvEx}
       {$\lexists[x][!A(x)]\lif !A(c)\in\Gamma$}
       {$\lnot\lforall[x][!A(x)]\lif\lnot !A(c)\in\Gamma$}
@@ -58,15 +58,15 @@ $!A_i(x_i)$ !!{formula}s{}in $!A_0(x_0)$, $!A_1(x_1)$, \dots\
 numaralandırmasını sabitleyelim. !!^{sentence}s~$!D_n$ ifadelerini~$n$
 üzerinde tümevarımla tanımlarız.
 
-$c_0$,~$\Lang L$ diline eklediğimiz $\Obj d_i$ simgeleri arasından
+$c_0$,~$\Lang{L}$ diline eklediğimiz $\Obj d_i$ simgeleri arasından
 $!A_0(x_0)$ içinde geçmeyen ilk !!{constant} olsun. $!D_0$, \dots,
 $!D_{n-1}$ ifadelerinin tanımlanmış olduğunu varsayarak $c_n$'yi, yeni
 $\Obj d_i$ !!{constant}s arasından ne $!D_0$, \dots,~$!D_{n-1}$
 ifadelerinde ne de $!A_n(x_n)$ içinde geçen ilk sabit olarak seçelim.
 
-Şimdi $!D_n$ şu !!{formula} olsun: \iftag{prvEx}
-{$\lexists[x_n][!A_n(x_n)]\lif !A_n(c_n)$}
-{$\lnot\lforall[x_n][!A_n(x_n)]\lif\lnot !A_n(c_n)$}.
+Şimdi $!D_{n}$ şu !!{formula} olsun: \iftag{prvEx}
+{$\lexists[x_{n}][!A_{n}(x_{n})]\lif !A_{n}(c_{n})$}
+{$\lnot\lforall[x_{n}][!A_{n}(x_{n})]\lif\lnot !A_{n}(c_{n})$}.
 \end{defn}
 
 \begin{lem}
@@ -76,9 +76,9 @@ genişletilebilir.
 \end{lem}
 
 \begin{proof}
-Bir~$\Lang L$ dilindeki tutarlı tümceler kümesi~$\Gamma$ verilsin.
+Bir~$\Lang{L}$ dilindeki tutarlı tümceler kümesi~$\Gamma$ verilsin.
 !!^a{denumerable} yeni !!{constant}s kümesi ekleyerek
-dili~$\Lang L'$ diline genişletelim. \Olref{prop:lang-exp} uyarınca
+dili~$\Lang{L'}$ diline genişletelim. \Olref{prop:lang-exp} uyarınca
 $\Gamma$ bu daha zengin dilde de tutarlıdır. Ayrıca $!D_i$ ifadeleri
 \olref{defn:henkin-exp}'teki gibi olsun. Şöyle tanımlayalım:
 \begin{align*}
@@ -86,7 +86,7 @@ $\Gamma$ bu daha zengin dilde de tutarlıdır. Ayrıca $!D_i$ ifadeleri
 \Gamma_{n+1} & = \Gamma_n \cup \{!D_n \}.
 \end{align*}
 Başka bir deyişle $\Gamma_{n+1}=\Gamma\cup\{!D_0,\dots,!D_n\}$ ve
-$\Gamma'=\bigcup_n\Gamma_n$ olsun. $\Gamma'$ açıkça doygundur.
+$\Gamma'=\bigcup_{n}\Gamma_n$ olsun. $\Gamma'$ açıkça doygundur.
 
 $\Gamma'$ tutarsız olsaydı bir~$n$ için $\Gamma_n$ tutarsız olurdu
 (Alıştırma: nedenini açıklayın). Dolayısıyla $\Gamma'$ kümesinin
@@ -94,13 +94,13 @@ tutarlı olduğunu göstermek için her~$\Gamma_n$ kümesinin tutarlı
 olduğunu~$n$ üzerinde tümevarımla göstermek yeterlidir.
 
 Tümevarımın temel durumu, teoremin varsayımı olan $\Gamma_0=\Gamma$
-kümesinin tutarlı olduğu savıdır. Tümevarım adımında $\Gamma_n$
+kümesinin tutarlı olduğu savıdır. Tümevarım adımında $\Gamma_{n}$
 tutarlı olduğu halde $\Gamma_{n+1}=\Gamma_n\cup\{!D_n\}$ kümesinin
 tutarsız olduğunu varsayalım. $!D_n$ ifadesinin
 \iftag{prvEx}
-{$\lexists[x_n][!A_n(x_n)]\lif !A_n(c_n)$}
-{$\lnot\lforall[x_n][!A_n(x_n)]\lif\lnot !A_n(c_n)$}
-olduğunu hatırlayalım; burada $!A_n(x_n)$,~$\Lang L'$ dilinde yalnızca
+{$\lexists[x_{n}][!A_{n}(x_n)]\lif !A_{n}(c_{n})$}
+{$\lnot\lforall[x_{n}][!A_{n}(x_n)]\lif\lnot !A_{n}(c_{n})$}
+olduğunu hatırlayalım; burada $!A_n(x_n)$,~$\Lang{L'}$ dilinde yalnızca
 $x_n$ değişkeninin serbest olduğu !!a{formula} ifadesidir.
 $c_n$'yi seçme biçimimizden ötürü (bkz. \Olref{defn:henkin-exp})
 $c_n$, ne $!A_n(x_n)$ içinde ne de~$\Gamma_n$ içinde geçer.

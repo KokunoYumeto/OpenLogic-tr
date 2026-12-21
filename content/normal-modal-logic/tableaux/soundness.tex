@@ -155,7 +155,7 @@ göstermeliyiz.
 \item Dal, $\sFmla{\False}{\Box !B}[\sigma] \in \Gamma$'ya
   $\TRule{\False}{\Box}$ uygulanarak genişletilsin:
   \iftag{probBox}{Alıştırma.}{Bunun sonucunda dala yeni bir !!{signed
-      formula} $\sFmla{\False}{!B}[\sigma.n]$ eklenir; burada $\sigma.n$
+      formula} $\sFmla{\False}{!A}[\sigma.n]$ eklenir; burada $\sigma.n$
     dalda yeni bir önektir, yani $\sigma.n \notin P(\Gamma)$. $\Gamma$
     sağlanabilir olduğundan, $\mSat{M}{\Gamma}[f]$ olacak biçimde bir
     $\mModel{M}$ ile $P(\Gamma)$'nın bir $f$ yorumu vardır; özellikle
@@ -179,7 +179,7 @@ göstermeliyiz.
 \item Dal, $\sFmla{\True}{\Diamond !B}[\sigma] \in \Gamma$'ya
   $\TRule{\True}{\Diamond}$ uygulanarak genişletilsin:
   \iftag{probDiamond}{Alıştırma.}{Bunun sonucunda dala yeni bir !!{signed
-      formula} $\sFmla{\True}{!B}[\sigma.n]$ eklenir; burada $\sigma.n$
+      formula} $\sFmla{\True}{!A}[\sigma.n]$ eklenir; burada $\sigma.n$
     dalda yeni bir önektir, yani $\sigma.n \notin P(\Gamma)$. $\Gamma$
     sağlanabilir olduğundan, $\mSat{M}{\Gamma}[f]$ olacak biçimde bir
     $\mModel{M}$ ile $P(\Gamma)$'nın bir $f$ yorumu vardır; özellikle
@@ -210,7 +210,7 @@ göstermeliyiz.
     $\sFmla{\False}{!B}[\sigma.n]$'yı sağlar.}
   }{}
 \end{enumerate}
-Şimdi iki sonuç dalı bulunan olası çıkarımları ele alalım.
+Şimdi iki öncüllü olası çıkarımları ele alalım.
 \begin{enumerate}
 \item Dal, $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$'ya
   $\TRule{\False}{\land}$ uygulanarak genişletilsin. Bunun sonucunda
@@ -248,7 +248,7 @@ $\Gamma \Proves !A$ ise $\Gamma \Entails !A$.
   $f$, $P(\Delta)$'nın $\mModel{M}$ içindeki bir yorumudur ve $\mModel{M}$,
   $\Delta$'yı $f$'ye göre sağlar. Fakat \olref{thm:tableau-soundness}
   gereğince $\Delta$, kapalı bir !!{tableau}{}ya sahip olduğu için sağlanamazdır;
-  çelişki. Dolayısıyla $\Gamma \Entails !A$ olmalıdır.
+  çelişki. Dolayısıyla $\Gamma \Proves !A$ olmalıdır.
 \end{proof}
 
 \begin{cor}

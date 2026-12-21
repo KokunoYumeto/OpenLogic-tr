@@ -73,7 +73,7 @@ $\Prop{X}{\lfalse} = \emptyset$.
 $!B \land !C$, $!B \lor !C$ ve $!B \lif !C$'nin dile getirdiği önermeler,
 $!B$ ile~$!C$'nin dile getirdikleriyle nasıl ilişkili olmalıdır ki sezgici
 bakımdan geçerli yasalar sağlansın, yani $!A \Proves !B$ ancak ve ancak
-$\Prop{X}{!A} \subseteq \Prop{X}{!B}$ olsun? $\lfalse \Proves !A$ olmasını
+$\Prop{X}{!A} \subset \Prop{X}{!B}$ olsun? $\lfalse \Proves !A$ olmasını
 her $!A$ için isteriz; bu sağlanır, çünkü $\emptyset \subseteq U$ olur ve bu
 tüm $U$'lar için geçerlidir. $!B \land !C \Proves !B$ olduğundan $\Prop{X}{!B \land !C}
 \subseteq \Prop{X}{!B}$ olmasını ve benzer biçimde $\Prop{X}{!B \land !C}
@@ -88,7 +88,7 @@ $\lif$ tanımı daha çetrefillidir: $!A \lif !B$,~$!A$ ile birleştirildiğinde
 $!B$'yi mantıksal olarak gerektiren en zayıf önermeyi dile getirir. $!A \lif
 !B$'nin $!A$ ile birleşince~$!B$'yi mantıksal olarak gerektirdiği, $(!A \lif
 !B) \land !A \Proves !B $ ifadesinden açıktır. Dolayısıyla $\Prop{X}{!A \lif
-!B}$, $\Prop{X}{!A \lif !B} \cap \Prop{X}{!A} \subseteq \Prop{X}{!B}$
+!B}$, $\Prop{X}{!A \lif !B} \cap \Prop{X}{!A} \subset \Prop{X}{!B}$
 koşulunu sağlayan en büyük açık küme olmalıdır; tanımımız buradan çıkar.
 
 \end{document}

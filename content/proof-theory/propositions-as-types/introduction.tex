@@ -19,16 +19,16 @@ değildir. $(\lambd[x][N]M)$ biçimindeki bir terimin $\Subst{N}{M}{x}$'e,
 yani $N$ içindeki her serbest $x$ geçişinin $M$ ile değiştirilmesi sonucuna
 $\beta$-büzüldüğü söylenir. $N'$; $N$'nin bir alt teriminin
 $\beta$-büzülmesiyle elde ediliyorsa $N$ terimi~$N'$'ye $\beta$-dönüşür ve
-$N \redone N'$ yazarız. Lambda kalkülüsündeki bir hesaplama $N \redone
+$N \redone N'$ yazarız. $\lambd$-kalkülüsündeki bir hesaplama $N \redone
 N_1 \redone N_2 \redone \dots$ dizisidir. Bu dizi, hiçbir alt terimi
 $\beta$-büzülemeyen bir $N_k$ teriminde bitiyorsa bu terime
-\emph{normal} ya da $N$'nin normal biçimi denir. Lambda kalkülüsündeki
+\emph{normal} ya da $N$'nin normal biçimi denir. $\lambd$-kalkülüsündeki
 hesaplamaları böyle diziler olarak düşünün. Normal biçime ulaşılırsa
 hesaplama durur ve normal biçim hesaplamanın sonucudur. Bu basit hesaplama
-modeli Turing-tamdır: her kısmi özyineli fonksiyon, lambda kalkülüsündeki
+modeli Turing-tamdır: her kısmi özyineli fonksiyon, $\lambd$-kalkülüsündeki
 bir terimle hesaplanabilir.
 
-Haskell Curry ile William Howard, doğal tümdengelim ve lambda kalkülüsü
+Haskell Curry ile William Howard, doğal tümdengelim ve $\lambd$-kalkülüsü
 arasında yakın bir benzerliği birbirlerinden bağımsız olarak keşfettiler.
 Sezgisel olarak $\lambd[x][N]$ terimi bir fonksiyondur: $x$ argümandır;
 $N$,~$x$ verildiğinde değerin nasıl hesaplanacağını söyler.
@@ -40,8 +40,8 @@ sahip fonksiyonlar olarak düşünün. $\lambd[x][N]$'nin tanım kümesi $A$,
 değer kümesi~$B$ ise $x$ değişkeninin yalnız~$A$'dan argümanlar aldığını,
 $N$'nin de~$B$'den değerler ürettiğini düşünmeliyiz. Dolayısıyla
 $(\lambd[x][N]M)$ ancak $\lambd[x][N]$, $A \to B$ fonksiyonu ve $M \in A$
-ise anlamlı olmalıdır. Bu bilgiyi lambda kalkülüsüne eklersek \emph{tipli}
-lambda kalkülüsünü elde ederiz. Tipli lambda kalkülüsünde her
+ise anlamlı olmalıdır. Bu bilgiyi $\lambd$-kalkülüsüne eklersek \emph{tipli}
+$\lambd$-kalkülüsünü elde ederiz. Tipli $\lambd$-kalkülüsünde her
 $(\lambd[x][N]M)$ ifadesi değil, yalnız $\lambd[x][N]$ ile $M$'nin
 ``tipleri'' birbirine uyan ifadeler yasaldır; yani $\lambd[x][N]$'nin tipi
 $A \lif B$, $M$'nin tipi~$A$ olmalıdır. $\lambd[x][N]$'nin tipi ancak
@@ -51,8 +51,8 @@ $M_2$'nin tipi~$A$ olan $(M_1M_2)$ terimleri yasaldır; bu durumda
 $(M_1M_2)$'nin tipi~$B$'dir.
 
 Bu tipleme kuralları artık doğal tümdengelimdeki !!{derivation}s{}e açıkça
-karşılık gelir: tipler !!{formula}s ile, !!{derivation}s ise lambda
-terimleriyle temsil edilir. Örneğin $!A \lif !B$'nin bir !!a{derivation}{}i,
+karşılık gelir: tipler !!{formula}s ile, !!{derivation}s ise $\lambd$-terimleriyle
+temsil edilir. Örneğin $!A \lif !B$'nin bir !!a{derivation}{}i,
 fonksiyon tipi $!A \lif !B$ olan $\lambd[\typeof{x}{!A}][N]$ terimine
 karşılık gelir. Doğal tümdengelimin çıkarım kuralları tipli lambda
 kalkülüsündeki tipleme kurallarına karşılık gelir; örneğin:
@@ -69,7 +69,7 @@ kalkülüsündeki tipleme kurallarına karşılık gelir; örneğin:
 Sağdaki kural, $x$'in tipi~$!A$ ve $N$'nin tipi~$!B$ ise
 $\lambd[\typeof{x}{!A}][N]$'nin tipinin~$!A \lif !B$ olduğu anlamına gelir.
 
-$\Elim\lif$ kuralı uygulama terimleri için tipleme kuralına karşılık gelir:
+$\Elim\lif$ kuralı bileşim terimleri için tipleme kuralına karşılık gelir:
 \[
   \AxiomC{$!A \lif !B$}
   \AxiomC{$!A$}

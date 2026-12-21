@@ -26,7 +26,7 @@ uzunluğu $1$ olan bir dizidir ve tek elemanı $(x)_0$, bir $\Obj v_i$
 !!{variable}{}inin kodudur; yani $x$, bir $i$ için
 $\tuple{\tuple{1, i}}$'dir. Benzer biçimde $x$, bir $i$ için
 $\Gn{\Obj c_i}$ ise $\fn{Const}(x)$ geçerlidir. Böyle bir $i$ varsa
-$i<x$ olmak zorunda olduğundan, bu bağıntıların ikisi de ilkel
+$< x$ olmak zorunda olduğundan, bu bağıntıların ikisi de ilkel
 özyinelemelidir:
 \begin{align*}
   \fn{Var}(x) & \defiff \bexists{i<x}{x = \tuple{\tuple{1, i}}}\\
@@ -57,7 +57,7 @@ olduğunu göstermek için bu koşulu ilkel özyinelemeli, yani ilkel özyinelem
 fonksiyonlar, bağıntılar ve sınırlı niceleme kullanarak ifade etmeliyiz.
 
 $y$'nin $s_0$, \dots, $s_{k-1}$ dizisini kodlayan sayı olduğunu, yani
-$y=\tuple{\Gn{s_0},\dots,\Gn{s_{k-1}}}$ olduğunu varsayalım. $y$, ancak ve
+$y=\tuple{\Gn{s_0},\dots,\Gn{s_{k-1}}}$ olduğunu varsayalım. Bu sayı, ancak ve
 ancak her $i<k$ için aşağıdakilerden biri geçerliyse Gödel numarası $x$ olan
 terimin bir kuruluş dizisini kodlar:
 \begin{enumerate}

@@ -19,15 +19,15 @@ $!A$ içinde gerçekten geçen dil ögelerine yapılan atamalardır.
 
 Kaplamsallığın doğrudan bir sonucu şudur: İki !!{structure}~$\Struct
 M$ ve $\Struct M'$ aynı evrene sahipse ve $!A$ tümcesinde geçen bütün
-dil ögeleri üzerinde uyuşuyorsa $!A$'nın doğru olup olmadığı konusunda
-da uyuşmak zorundadır.
+dil ögeleri üzerinde uyuşuyorsa, $\Struct M$ ve $\Struct M'$ de $!A$'nın
+doğru olup olmadığı konusunda uyuşmak zorundadır.
 \end{explain}
 
 \begin{prop}[Kaplamsallık]
   \ollabel{prop:extensionality}
   $!A$ !!a{formula}; $\Struct M_1$ ve $\Struct M_2$,
-  $\Domain{M_1}=\Domain{M_2}$ olan !!{structure}s; $s$ ise ortak
-  evren üzerinde bir değişken ataması olsun. $!A$ içinde geçen her
+  $\Domain{M_1}=\Domain{M_2}$ olan !!{structure}s; $s$ ise
+  $\Domain{M_1}=\Domain{M_2}$ üzerinde bir değişken ataması olsun. $!A$ içinde geçen her
   !!{constant}~$c$, bağıntı simgesi~$R$ ve !!{function}~$f$ için
   $\Assign{c}{M_1}=\Assign{c}{M_2}$,
   $\Assign{R}{M_1}=\Assign{R}{M_2}$ ve
@@ -49,7 +49,7 @@ ayrıntılı olarak verin.
 
 \begin{cor}[!!^{sentence}s için kaplamsallık]
   \ollabel{cor:extensionality-sent}
-  $!A$ !!a{sentence}; $\Struct M_1$ ve $\Struct M_2$ ise
+  $!A$ !!a{sentence}; $\Struct{M_1}$ ve $\Struct{M_2}$ ise
   \olref{prop:extensionality}'deki gibi olsun. O zaman
   $\Sat{M_1}{!A}$ ancak ve ancak $\Sat{M_2}{!A}$.
 \end{cor}
@@ -128,11 +128,11 @@ Alıştırma.
   bir $t'$ terimimiz olsun; $\Subst{t}{t'}{x}$ değerini ya da
   $\Subst{!A}{t'}{x}$ ifadesinin !!a{structure}~$\Struct M$ içinde
   !!a{variable} ataması~$s$'ye göre sağlanıp sağlanmadığını öğrenmek
-  isteyelim. Önce yerine koymayı yapıp ardından $\Struct M$ ve $s$'ye
+  isteyelim. Önce yerine koymayı yapıp ardından $\Struct{M}$ ve $s$'ye
   göre değeri veya sağlanmayı inceleyebiliriz. Ya da önce $t'$ teriminin
-  $\Struct M$ içinde $s$'ye göre $m=\Value{t'}{M}[s]$ değerini bulup
+  $\Struct{M}$ içinde $s$'ye göre $m=\Value{t'}{M}[s]$ değerini bulup
   !!{variable} atamasını $\Subst{s}{m}{x}$ olarak değiştirebilir ve
-  sonra $t$'nin $\Struct M$ ile $\Subst{s}{m}{x}$ içindeki değerine ya
+  sonra $t$'nin $\Struct{M}$ ile $\Subst{s}{m}{x}$ içindeki değerine ya
   da $\Sat{M}{!A}[\Subst{s}{m}{x}]$ olup olmadığına bakabiliriz.
   \zcref[S]{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas},
   hangi yolu seçersek seçelim yanıtın aynı olacağını güvence altına alır.

@@ -1,0 +1,31 @@
+\emph{İspat sistemleri}, tümceler arasındaki mantıksal sonucu ve
+bağdaşabilirliği karakterize etmek için tümüyle sözdizimsel yöntemler sağlar.
+\emph{Doğal tümdengelim} böyle bir ispat sistemidir. Bu sistemde bir
+\emph{türetim}, formüllerden oluşan bir ağaçtır. Bir !!a{derivation} içindeki
+en üst formüller \emph{varsayımlar}dır. !!{derivation}{}in doğru olması için
+öteki bütün formüllerin bir dizi \emph{çıkarım kuralından} biriyle doğru
+biçimde gerekçelendirilmesi gerekir. Bunlar çiftler hâlinde gelir: her bağlaç
+ve niceleyici için bir giriş ve bir giderme kuralı vardır. Örneğin bir~$!A$
+formülü bir $\Elim{\lif}$ kuralıyla gerekçelendirilmişse, ondan önceki
+formüller (\emph{öncüller}) (bir~$!B$ için) $!B \lif !A$ ve $!B$ olmalıdır.
+Bazı çıkarım kuralları varsayımların \emph{kapatılmasına} da olanak verir.
+Örneğin $!A \lif !B$, $\Intro{\lif}$ kullanılarak $!B$'den çıkarılırsa,~$!B$
+öncülüne giden !!{derivation} içindeki~$!A$ varsayım oluşumlarının herhangi
+biri kapatılabilir ve ona çıkarımda da kaydedilen bir etiket verilir.
+
+Son formülü~$!A$ olan ve bütün varsayımları kapatılmış bir !!a{derivation}
+varsa, $!A$'nın bir \emph{teorem} olduğunu söyler ve~$\Proves !A$ yazarız.
+Kapatılmamış bütün varsayımlar bir~$\Gamma$ kümesindeyse, $!A$'nın~$\Gamma$'dan
+\emph{türetilebilir} olduğunu söyler ve $\Gamma \Proves !A$ yazarız.
+$\Gamma \Proves \lfalse$ ise $\Gamma$'nın \emph{tutarsız}, aksi hâlde
+\emph{tutarlı} olduğunu söyleriz. Bu kavramlar birbirleriyle ilişkilidir;
+örneğin $\Gamma \Proves !A$ ancak ve ancak $\Gamma \cup \{\lnot !A\}$
+tutarsız ise. Ayrıca karşılık gelen semantik kavramlarla da ilişkilidirler;
+örneğin $\Gamma \Proves !A$ ise $\Gamma \Entails !A$. İspat sistemlerinin bu
+özelliği---$\Gamma$'dan türetilebilenin~$\Gamma$ tarafından mantıksal olarak
+gerektirilmesinin güvence altında olması---\emph{sağlamlık} olarak
+adlandırılır. \emph{Sağlamlık teoremi}, öncüllerinin kapatılmamış
+varsayımları tarafından mantıksal olarak gerektirilmesi koşuluyla her tekil
+çıkarımın sonucunun açık varsayımlardan mantıksal olarak gerektirilmesini
+koruduğu gösterilerek !!{derivation}s{}in uzunluğu üzerinde tümevarımla
+ispatlanır.

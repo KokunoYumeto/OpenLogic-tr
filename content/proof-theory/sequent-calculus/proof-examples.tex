@@ -23,7 +23,7 @@ eşleştirelim:
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \Gamma \fCenter \Delta, !A \lif !B $
 \DisplayProof\]
-Bu eşleştirme $\Gamma = \{(!C \land !D) \lif !E\}$, $\Delta = \emptyset$,
+Bu eşleştirme $\Gamma = \{!C \lif (!D \lif !E)\}$, $\Delta = \emptyset$,
 $!A \ident !C$ ve $!B \ident !D \lif !E$ almamız gerektiğini düşündürür.
 Öyleyse bir ispatın son çıkarımı şöyle olabilir:
 \[\Axiom$ !C, (!C \land !D) \lif !E \fCenter !D \lif !E$
@@ -143,8 +143,8 @@ Bir !!a{formula}{}ün \emph{derinliği}~$\depth{!A}$ şöyle tanımlanır:
   \item $!A$ atomikse $\depth{!A} = 0$.
   \item $!A \ident \lnot !B$, $!A \ident \lforall[x][A]$ ya da
   $!A \ident \lexists[x][A]$ ise $\depth{!A} = \depth{!B} + 1$.
-  \item $!A \ident (!B \land !C)$, $!A \ident (!B \lor !C)$ ya da
-  $!A \ident (!B \lif !C)$ ise $\depth{!A} =
+  \item $!A \ident (!B \land !C)$, $(!B \lor !C)$ ya da
+  $(!B \lif !C)$ ise $\depth{!A} =
   \max(\depth{!B},\depth{!C}) + 1$.
 \end{enumerate}
 \end{defn}
@@ -161,7 +161,7 @@ Bunu, aşağıdaki gibi bazı sonuçları $\depth{!A}$ üzerinde tümevarımla
 ispatlamak için kullanabiliriz.
 
 \begin{prop}\ollabel{prop:G1c-axioms}
-Her~$!A$ için \Log{G1c}'de $!A \Sequent !A$'nın bütün aksiyomları atomik
+Her~$!A$ için $\Log{G1c}$'de $!A \Sequent !A$'nın bütün aksiyomları atomik
 olan bir !!a{proof}{}ı vardır.
 \end{prop}
 
@@ -295,7 +295,7 @@ $\Lambda$ için $\Log{G3c} \Proves !D, \Pi \Sequent \Lambda, !D$.
 $!A \ident (!B \land !C)$ durumunu ele alalım. Tümevarım varsayımını iki
 kez kullanırız: $!D = !B$, $\Pi = !C, \Gamma$, $\Lambda = \Delta$ alarak
 $!B, !C, \Gamma \Sequent \Delta, !B$'nin bir !!a{proof}{}ı~$\pi_1$;
-$!D = !C$, $\Pi = !B, \Gamma$, $\Lambda = \Delta$ alarak $!B, !C,
+$!D = !C$, $\Pi = !B, \Lambda$, $\Lambda = \Delta$ alarak $!B, !C,
 \Gamma \Sequent \Delta, !C$'nin bir !!a{proof}{}ı~$\pi_2$ elde edilir.
 $!B \land !C, \Gamma \Sequent \Delta, !B \land !C$'nin !!{proof}{}ı
 şöyledir:
@@ -316,7 +316,7 @@ $!B \land !C, \Gamma \Sequent \Delta, !B \land !C$'nin !!{proof}{}ı
 \]
 
 $!A \ident \lforall[x][!B(x)]$ için $\lforall[x][!B(x)]$, $\Gamma$ ya da
-$\Delta$ içinde geçmeyen bir !!a{constant}~$c$ seçin. $!D = !B(c)$,
+$\Delta$ içinde geçmeyen bir !!a{constant} seçin. $!D = !B(c)$,
 $\Pi = \lforall[x][!B(x)], \Gamma$ ve $\Lambda = \Delta$ için tümevarım
 varsayımını uygulayın. Böylece $!B(c), \lforall[x][!B(x)], \Gamma
 \Sequent \Delta, !B(c)$'nin bir !!a{proof}{}ı~$\pi_1$ elde edilir ve bundan

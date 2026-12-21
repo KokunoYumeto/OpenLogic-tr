@@ -31,7 +31,7 @@ $V^+ = \{\True, \Undef\}$ koşulu konarak bir mantık elde edilir.
 \begin{defn}
 Halld\'en'in \emph{anlamsızlık mantığı}~$\LogHal$ şu matrisle tanımlanır:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$ ve bir-konumlu $+$ bağlacını
+  \item $\lnot$, $\land$, $\lor$, $\lif$ ve $1$-konumlu $+$ bağlacını
   içeren standart önerme dili $\Lang L_0$.
   \item Doğruluk değerleri kümesi $V = \{\True, \Undef, \False\}$.
   \item $\True$ ile $\Undef$ belirlenmiştir; yani
@@ -69,7 +69,7 @@ Doğruluk tablolarını paylaştıkları Kleene mantıklarının tersine bunlar�
   $\False$, $\LogLP$'nin belirlenmemiş olan tek doğruluk değeridir
   ($\LogLP$ ile~$\LogKs$ arasındaki tek fark budur). Dolayısıyla
   $\Entails/[\LogLP] !A$ ise bazı !!{valuation}~$\pAssign v$ için
-  $\pValue v(!A)[\LogLP] = \pValue v(!A)[\LogKs] = \False$ olur.
+  $\pValue v(!A)[\LogLP] = \pValue v[\LogKs](!A) = \False$ olur.
   İspatlamakta olduğumuz sav uyarınca
   $\pValue{v'}[\LogCL](!A) = \False$; yani
   $\Entails/[\LogCL] !A$.
@@ -78,7 +78,7 @@ Doğruluk tablolarını paylaştıkları Kleene mantıklarının tersine bunlar�
   \[
     \pAssign {v'}(p) = 
     \begin{cases}
-    \True & \text{$\pAssign {v}(p) \in \{\True, \Undef\}$ ise}\\
+    \True & \pAssign {v}(p) \in \{\True, \Undef\} \text{ ise}\\
     \False & \text{aksi durumda}
   \end{cases}
   \]
@@ -90,11 +90,8 @@ Doğruluk tablolarını paylaştıkları Kleene mantıklarının tersine bunlar�
   \begin{enumerate}
     \item Tümevarım temeli: $!A \ident p$.
     \Olref[syn][val]{defn:pValue} uyarınca
-    $\pValue v(!A)[\LogKs] = \pAssign v(p)$ ve
-    $\pValue {v'}(!A)[\LogCL] = \pAssign {v'}(p)$. İlk değer $\False$ ise
-    $\pAssign {v'}$ tanımı gereği ikinci değer de $\False$; ilk değer
-    $\True$ ise ikinci değer de $\True$ olur. Böylece hem (a) hem de (b)
-    elde edilir.
+    $\pValue v(!A)[\LogKs] = \pAssign v(p) = \pValue {v'}(!A)[\LogCL]$;
+    bu da hem (a) hem de~(b)'yi gerektirir.
     
     Tümevarım adımı için şu durumları ele alın:
     \item $!A \ident \lnot !B$. 
@@ -116,14 +113,14 @@ Doğruluk tablolarını paylaştıkları Kleene mantıklarının tersine bunlar�
       \item $\pValue v(!B \land !C)[\LogKs] = \False$ olduğunu varsayın.
       $\tf{\land}[\LogKs]$ tanımı gereği
       $\pValue v(!B)[\LogKs] = \False$ ya da
-      $\pValue v(!C)[\LogKs] = \False$. Tümevarım varsayımının (a)
+      $\pValue v(!B)[\LogKs] = \False$. Tümevarım varsayımının (a)
       durumundan $\pValue {v'}(!B)[\LogCL] = \False$ ya da
       $\pValue {v'}(!C)[\LogCL] = \False$ elde edilir; dolayısıyla
       $\pValue {v'}(!B \land !C)[\LogCL] = \False$.
       \item $\pValue v(!B \land !C)[\LogKs] = \True$ olduğunu varsayın.
       $\tf{\land}[\LogKs]$ tanımı gereği
       $\pValue v(!B)[\LogKs] = \True$ ve
-      $\pValue v(!C)[\LogKs] = \True$. Tümevarım varsayımının (b)
+      $\pValue v(!B)[\LogKs] = \True$. Tümevarım varsayımının (b)
       durumundan $\pValue {v'}(!B)[\LogCL] = \True$ ve
       $\pValue {v'}(!C)[\LogCL] = \True$ elde edilir; dolayısıyla
       $\pValue {v'}(!B \land !C)[\LogCL] = \True$.
@@ -195,7 +192,7 @@ $\LogLuk[3]$ içinde $\Undef$'ı belirlenmiş sayarsanız ne olur?
 
 Farklı doğruluk tabloları bazen yalnızca belirlenmiş değerler değiştirilerek
 aynı mantığı (gerektirme bağıntısını) üretebilir. Örneğin G\"odel mantığında
-$V^+ = \{\True\}$ yerine $V^+ = \{\True, \Undef\}$ alındığında böyle olur.
+$\{\True\}$ yerine $V^+ = \{\True, \Undef\}$ alındığında böyle olur.
 
 \begin{prop}\ollabel{prop:gl-udes}
   $V = \{\False, \Undef,\True\}$, $V^+=\{\True, \Undef\}$ ve $3$-değerli

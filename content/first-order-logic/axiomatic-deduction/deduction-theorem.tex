@@ -61,11 +61,11 @@ $\Gamma \cup \{!A\} \Proves !B$.
 Tümevarımın başlangıcında iddiayı uzunluğu~$1$ olan her !!{derivation} için
 ispatlarız. $\Gamma \cup \{!A\}$'dan $!B$ için uzunluğu~$1$ olan
 !!a{derivation}, tek başına $!B$'den oluşur; doğruysa $!B$ ya
-$\Gamma \cup \{!A\}$ içindedir ya da bir aksiyomdur. $!B \in \Gamma$ ise
-veya $!B$ bir aksiyomsa $\Gamma \Proves !B$. Ayrıca
+$\in \Gamma \cup \{!A\}$ ya da bir aksiyomdur. $!B \in \Gamma$ ise
+veya bir aksiyomsa $\Gamma \Proves !B$. Ayrıca
 \olref[prp]{ax:lif1} uyarınca $\Gamma \Proves !B \lif (!A \lif !B)$;
 \olref{prop:mp} de $\Gamma \Proves !A \lif !B$ verir. $!B \in \{!A\}$
-ise $!B$ ile $!A$ aynı formül olduğundan $\Gamma \Proves !A \lif !B$;
+ise $\Gamma \Proves !A \lif !B$, çünkü
 son !!{formula}~$!A \lif !B$,
 $!A \lif !A$ ile aynıdır; bunu \olref[pro]{ex:identity} içinde
 türettik.
@@ -73,9 +73,8 @@ türettik.
 Tümevarım adımında, $\Gamma \cup \{!A\}$'dan $!B$ için bir
 !!a{derivation} ele alalım ve bunun modus ponens ile gerekçelendirilen $!B$
 adımıyla bittiğini varsayalım. (Son adım modus ponensle gerekçelendirilmemişse,
-$!B$ bir aksiyom, $\Gamma$'nın elemanı ya da $!A$ olduğunda başlangıç
-adımındaki akıl yürütme geçerlidir; FOL'daki niceleyici kuralı durumu sonraki
-bölümde ayrıca ele alınır.) O zaman !!{derivation}
+$!B \in \Gamma$, $!B \ident !A$ ya da $!B$ bir aksiyomdur ve başlangıç
+adımındaki akıl yürütme geçerlidir.) O zaman !!{derivation}
 içindeki önceki adımlar, bir
 !!{formula}~$!C$ için $!C \lif !B$ ve $!C$'dir; yani
 $\Gamma \cup \{!A\} \Proves !C \lif !B$ ve

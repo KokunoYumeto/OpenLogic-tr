@@ -4,6 +4,8 @@
 
 **[Tam metni indirin (PDF)](https://github.com/KokunoYumeto/OpenLogic-tr/releases/latest/download/open-logic-complete-tr.pdf)**
 
+**Ders kitabı:** _[Kümeler, Mantık, Hesaplama](textbooks/sets-logic-computation)_, Richard Zach'ın _Sets, Logic, Computation_ kitabının çevirisi: [ekran sürümü (PDF)](https://github.com/KokunoYumeto/OpenLogic-tr/releases/latest/download/slc-screen-tr.pdf), [baskı sürümü (PDF)](https://github.com/KokunoYumeto/OpenLogic-tr/releases/latest/download/slc-print-tr.pdf), [kapak (PDF)](https://github.com/KokunoYumeto/OpenLogic-tr/releases/latest/download/slc-print-cover-tr.pdf).
+
 ## Derleme
 
 Bu depo, OpenLogic yerelleştirmelerinin düzenindedir ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): bir OpenLogic deposunun içine `locale/tr` olarak klonlanır. latexmk içeren güncel bir TeX dağıtımı gerekir. `latexmkrc` dosyası pdfLaTeX'i seçer ve PDF adlarına `-tr` ekler.

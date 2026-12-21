@@ -15,7 +15,7 @@
 \end{prop}
 
 \begin{proof}
-Ardıl fonksiyonunu $\lambd$ ile tanımlayan bir terim şudur:
+Şu terim ardıl fonksiyonunu !!{lambda define}:
 \begin{align*}
   \fn{Succ} & \ident \lambd[a][\lambd[fx][f ({a} f x)]].
   \intertext{Uzlaşımlarımıza göre bu, şunun kısaltmasıdır:}
@@ -26,7 +26,7 @@ Ardıl fonksiyonunu $\lambd$ ile tanımlayan bir terim şudur:
     olduğunda bir Church sayısına indirgenir:}
    (\lambd[a][\lambd[fx][f ({a} f x)]])\,\num{n} & \redone
    \lambd[fx][f ({\num{n}} f x)].
-   \intertext{İçteki $\num{n}fx$ terimi bir redex içerir; çünkü
+   \intertext{İçteki $\num{n}fx$ terimi bir redextir; çünkü
      $\num{n}$, $\lambd[fx][f^nx]$'tir. Dolayısıyla
      $\num{n}fx\redone f^nx$ ve bütün terim için}
    \fn{Succ}\, \num n & \red \lambd[fx][f(f^n(x))]
@@ -41,7 +41,7 @@ elde edilir; bu da $\num{n+1}$'dir.
     \fn{Succ}\, \num{0} & \ident (\lambd[a][\lambd[f][\lambd[x][(f (({a} f) x))]]])(\lambd[f][\lambd[x][x]])\\
     & \redone \lambd[f][\lambd[x][(f (({(\lambd[f][\lambd[x][x]])} f) x))]] \\
     & \redone \lambd[f][\lambd[x][(f ({(\lambd[x][x])} x))]] \\
-    & \redone \lambd[f][\lambd[x][(f x)]] \ident \num{1}.
+    & \redone \lambd[f][\lambd[x][(f x)]] \ident \num{1}\\
   \end{align*}
 \end{ex}
 
@@ -64,19 +64,19 @@ elde edilir; bu da $\num{n+1}$'dir.
   \fn{Add} & \ident \lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]]
 \intertext{ya da alternatif olarak}
   \fn{Add}' & \ident \lambd[{a}{b}][{a}\, \fn{Succ} \, {b}].
-\intertext{İlk tanım şöyle çalışır: $\fn{Add}$ önce iki $a,b$ sayısı alır.
-  Sonuç, $f,x$ argümanlarını alıp $af(bfx)$ döndüren bir fonksiyondur.
-  $a,b$ sırasıyla $\num n,\num m$ Church sayılarıysa bu,
-  $f^{n+m}(x)$'e, yani $f^n(f^m(x))$'e indirgenir. Daha ayrıntılı olarak:}
+\intertext{İlk tanım şöyle çalışır: $\fn{Add}$ önce iki ${a}$ ve ${b}$ sayısı alır.
+  Sonuç, $f$ ve $x$ argümanlarını alıp $af(bfx)$ döndüren bir fonksiyondur.
+  $a$ ile $b$ sırasıyla $\num{n}$ ile $\num{m}$ Church sayılarıysa bu,
+  $f^{n+m}(x)$'e, yani $f^{n}(f^{m}(x))$'e indirgenir. Daha ayrıntılı olarak:}
   (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \redone
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
   & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
   & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
 \intertext{İkinci toplama gösterimi $\fn{Add'}$ farklı çalışır. İki Church
-  sayısı $\num n,\num m$'ye uygulandığında}
+  sayısı $\num{n}$ ve $\num{m}$'ye uygulandığında}
 \fn{Add}' \num n \,\num m
 & \redone \num{n}\, \fn{Succ}\, \num{m}.
-\intertext{Ancak $\num n f x$ her zaman $f^n(x)$'e indirgenir. Dolayısıyla}
+\intertext{Ancak $\num{n} f x$ her zaman $f^n(x)$'e indirgenir. Dolayısıyla}
   \num{n}\,\fn{Succ}\,\num{m} & \red \fn{Succ}^n(\num{m}).
 \end{align*}
 $\fn{Succ}$ ardıl fonksiyonunu !!{lambda define}s ve ardıl fonksiyonunu
@@ -93,10 +93,10 @@ $\num{n+m}$'ye indirgenir.
 \end{prop}
 
 \begin{proof}
-  $\fn{Mult}$ terimini $\num n,\num m$ Church sayılarına uygulayalım.
-  $\fn{Mult}\,\num n\,\num m$, $\lambd[fx][\num n(\num m\,f)x]$'e
-  indirgenir. $\num m f$ terimi, $f$'yi argümanına $m$ kez uygulayan bir
-  fonksiyonu tanımlar. Dolayısıyla $\num n(\num m f)x$, ``$f$'yi $m$ kez
+  $\fn{Mult}$ terimini $\num{n}$ ve $\num{m}$ Church sayılarına uygulayalım.
+  $\fn{Mult}\,\num{n}\,\num{m}$, $\lambd[fx][\num{n}(\num{m}\,f)x]$'e
+  indirgenir. $\num{m} f$ terimi, $f$'yi argümanına $m$ kez uygulayan bir
+  fonksiyonu tanımlar. Dolayısıyla $\num{n}(\num{m} f)x$, ``$f$'yi $m$ kez
   uygula'' fonksiyonunu $x$'e $n$ kez uygular. Başka bir deyişle $f$, $x$'e
   $n\cdot m$ kez uygulanır. Ortaya çıkan normal terim $\num{nm}$ Church
   sayısıdır.
@@ -112,7 +112,7 @@ Ancak bunun için önce $\eta$-indirgemeyi açıklamak gerekir.
 \end{editorial}
 
 \begin{prop}\ollabel{prop:mult-exp-ld}
-Çarpma ve üs alma şu terimlerle $\lambd$ ile tanımlanır:
+Şu terimler çarpma ve üs almayı !!{lambda define}:
 \begin{align*}
   \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ ve}\\
   \fn{Exp}' & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].

@@ -32,7 +32,7 @@
   modelin evreni $\Nat$, yani sonsuzdu. Ama $M$, $w$ girdisinde gerçekten
   duruyorsa aynı yolla sonlu bir $\Struct M'$ modeli kurabiliriz. $M$'nin
   $w$ girdisinde başlatıldığında $k$ adım sonra durduğunu varsayalım.
-  $n$, $k+1$ ile $w$'nin uzunluğundan büyük olanı olmak üzere
+  $n$, $k$ ile $w$'nin uzunluğundan büyük olanı olmak üzere
   $\Domain{M'}$ evrenini $\{0,\dots,n\}$ kümesi olarak alın ve
   \[
     \Assign{\prime}{M'}(x) = 
@@ -66,7 +66,7 @@
 
   \begin{prob}
     $M$, tek durumu $q_0$ ve tek yönergesi
-    $\delta(q_0,\TMblank)=\tuple{q_0,\TMblank,\TMstay}$ olan bir Turing
+    $\delta(q_0,\TMblank)=\tuple{q,\TMblank,\TMstay}$ olan bir Turing
     makinesi olsun. $\Domain{M''}=\{0,1,2\}$,
     $\Assign{\prime}{M''}(0)=\Assign{\prime}{M'}(1)=1$ ve
     $\Assign{\prime}{M''}(2)=2$; ayrıca
@@ -117,7 +117,7 @@ $\delta(q_i,\sigma)=\tuple{q_j,\sigma',\TMleft}$ yönergesi için şu
 & \lforall[x][\lforall[y][
     ((\Obj Q_{q_i}(x', y) \land \Obj S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad   (\Obj Q_{q_j}(x, y') \land \Obj S_{\sigma'}(x', y') \land
-!A(x', y) \land !B(y'))) \land {}\\
+!A(x, y))) \land {}\\
 & \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
 & \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0},
@@ -180,14 +180,14 @@ bağlacı $!T'(M,w)$ olsun.
     \end{cases} \\
     \tuple{x,y} \in \Assign{<}{M'} &\text{ ancak ve ancak $x < y$ ya da $x = y = n$ ise,}
   \end{align*}
-  biçiminde olsun; burada $n=\max(k+1,\len{w})$ ve $k$, $w$ girdisinde
+  biçiminde olsun; burada $n=\max(k,\len{w})$ ve $k$, $w$ girdisinde
   başlatılan $M$'nin $k$ adım sonra durduğu en küçük sayıdır.
   $\Sat{M'}{!T'(M,w)\land !E(M,w)}$ olduğunun doğrulanmasını alıştırma olarak
   bırakıyoruz.
 \end{proof}
 
 \begin{prob}
-  $\Sat{M'}{!T'(M,w)\land !E(M,w)}$ olduğunu kanıtlayarak
+  $\Sat{M'}{!T(M,w)\land E(M,w)}$ olduğunu kanıtlayarak
   \olref[tur][und][tra]{lem:halts-sat} kanıtını tamamlayın.
 \end{prob}
 
@@ -199,7 +199,7 @@ bağlacı $!T'(M,w)$ olsun.
 \begin{proof}
   Karşıt tersini gösteriyoruz. $w$ girdisinde başlatılan $M$'nin durmadığını
   varsayalım. $!T'(M,w)\land !E(M,w)$'nin hiçbir modeli yoksa işimiz biter.
-  Bu yüzden $\Struct{M}$'nin $!T'(M,w)\land !E(M,w)$'nin bir modeli olduğunu
+  Bu yüzden $\Struct{M}$'nin $!T(M,w)\land !E(M,w)$'nin bir modeli olduğunu
   varsayalım. Onun sonlu olamayacağını göstermeliyiz.
   
   Tıpkı \olref[ver]{lem:config} içindeki gibi, $w$ girdisinde başlatılan $M$,
@@ -234,7 +234,7 @@ bağlacı $!T'(M,w)$ olsun.
   bulunduğunu varsayalım. O zaman herhangi bir $M$ Turing makinesi ve $w$
   girdisi verildiğinde $!T'(M,w)\land !E(M,w)$ tümcesini hesaplayıp sonlu bir
   modeli olup olmadığına $F$ ile karar verebilirdik.
-  \zcref[S]{tur:und:tra:lem:halts-sat,tur:und:tra:lem:sat-halts} gereği bu
+  Bu durumda \zcref{tur:und:tra:lem:halts-sat,tur:und:tra:lem:sat-halts} gereği bu
   tümcenin sonlu bir modeli ancak ve ancak $M$, $w$ girdisinde başlatıldığında
   durursa vardır. Böylece çözülemez olduğunu bildiğimiz durma problemini $F$
   ile çözebilirdik.

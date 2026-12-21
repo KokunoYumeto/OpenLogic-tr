@@ -35,9 +35,9 @@ yazarak başlarız.
 $\lnot \lforall[x][!A(x)]$ ifadesine uygulanacak belirgin bir kural
 olmadığından, \Elim{\lexists} kuralını kullanabileceğimiz biçimde
 !!{derivation} kurarak ilerleyeceğiz. Burada özdeğişken koşuluna dikkat
-etmeli ve $\lexists[x][\lnot !A(x)]$ öncülünde, sonuçta veya ilgili
-kapatılmamış varsayımlarda geçmeyen bir sabit seçmeliyiz. (!!{constant}s
-kümesi boş olduğundan herhangi bir seçim uygundur.)
+etmeli ve $\lexists[x][!A(x)]$ ifadesinde veya bağlı olduğu varsayımların
+hiçbirinde geçmeyen bir sabit seçmeliyiz. (Ancak hiçbir !!{constant}s
+geçmediğinden herhangi bir seçim uygundur.)
 \begin{prooftree}
 \AxiomC{$\Discharge{\lexists[x][\lnot !A(x)]}{1}$}
 \AxiomC{$\Discharge{\lnot !A(a)}{2}$}
@@ -86,8 +86,8 @@ etmek en uygunudur.
 
 Özellikle niceleyicilerle uğraşırken, bu aşamada özdeğişken koşulunun ihlal
 edilmediğini yeniden denetlemek önemlidir. Uyguladığımız ve özdeğişken
-koşuluna bağlı olan tek kural \Elim{\lexists} olduğundan ve özdeğişken~$a$
-çıkarımın bağlı olduğu kapatılmamış varsayımların hiçbirinde geçmediğinden bu, doğru bir
+koşuluna bağlı olan tek kural \Elim{\exists} olduğundan ve özdeğişken~$a$
+çıkarımın bağlı olduğu varsayımların hiçbirinde geçmediğinden bu, doğru bir
 !!{derivation} olur.
 \end{ex}
 

@@ -102,7 +102,7 @@ deyişle, bütün modelleri örtülmüş olan~$\Gamma$ kuramları var mıdır?
 Tıkızlık teoremi, $\Gamma$'nın sonsuz modelleri varsa bunun mümkün
 olmadığını gösterir. Şöyle görelim: $\Struct{M}$,~$\Gamma$'nın sonsuz
 bir modeli ve $c$,~$\Gamma$ dilinde bulunmayan !!a{constant} olsun.
-$\Delta$,~$\Gamma$'nın $\Lang L$ dilindeki her~$t$ terimi için bütün
+$\Delta$,~$\Gamma$'nın $\Lang{L}$ dilindeki her~$t$ terimi için bütün
 $\eq/[c][t]$ tümcelerinin kümesi olsun; yani
   \[
   \Delta = \Setabs{\eq/[c][t]}{t \in \Trm[L]}.
@@ -110,7 +110,7 @@ $\eq/[c][t]$ tümcelerinin kümesi olsun; yani
 $\Gamma\cup\Delta$ kümesinin sonlu bir alt kümesi, $\Gamma'\subseteq
 \Gamma$ ve $\Delta'\subseteq\Delta$ olmak üzere
 $\Gamma'\cup\Delta'$ biçiminde yazılabilir. $\Delta'$ sonlu olduğundan
-yalnızca sonlu sayıda terim içerebilir. $a\in\Domain{M}$ olsun ve $a$,
+yalnızca sonlu sayıda terim içerebilir. $a\in\Domain{M}$,
 $\Domain{M}$ içinde bunların hiçbirinin göstermediği !!a{element} olsun;
 $\Struct{M'}$ yapısını, $\Struct{M}$ ile aynı fakat ayrıca
 $\Assign{c}{M'}=a$ olacak
@@ -123,18 +123,18 @@ $\Sat{M'}{\Gamma'\cup\Delta'}$ olur. Demek ki $\Gamma\cup\Delta$'nın
 her sonlu alt kümesi sağlanabilirdir. Tıkızlık gereği
 $\Gamma\cup\Delta$'nın kendisi de sağlanabilirdir. Dolayısıyla
 $\Sat{M}{\Gamma\cup\Delta}$ olan modeller vardır. Böyle her~$\Struct{M}$,
-$\Gamma$'nın bir modelidir fakat örtülmüş değildir; çünkü~$\Lang L$
+$\Gamma$'nın bir modelidir fakat örtülmüş değildir; çünkü~$\Lang{L}$
 dilinin bütün~$t$ terimleri için
 $\Value{c}{M}\neq\Value{t}{M}$.
 \end{ex}
 
 \begin{ex}
-!!^a{language}~$\Lang L$; !!{predicate}~$<$, !!{constant}s~$\Obj{0}$ ve
+!!^a{language}~$\Lang{L}$; !!{predicate}~$<$, !!{constant}s~$\Obj{0}$ ve
 $\Obj{1}$ ile !!{function}s~$+$, $\times$ ve~$-$ simgelerini içersin.
 $\Gamma$, bütün !!{sentence}s{}in kümesi olsun: bu ifadeler
 bu !!{language} içinde olup evreni~$\Rat$ ve yorumları olağan olan
 !!{structure}~$\Struct{Q}$ içinde doğrudur. $\Gamma$, rasyonel sayılar
-hakkında doğru olan bütün~$\Lang L$ !!{sentence}s{}in kümesidir.
+hakkında doğru olan bütün~$\Lang{L}$ !!{sentence}s{}in kümesidir.
 Elbette~$\Rat$ içinde (hatta~$\Real$ içinde), $0$'dan
 büyük fakat her $k\in\PosInt$ için $1/k$'dan küçük hiçbir~$r$ sayısı
 yoktur. Böyle bir sayı var olsaydı \emph{sonsuz küçük} olurdu: sıfırdan
@@ -147,7 +147,7 @@ ancak ve ancak $r\cdot k<1$ ise geçerlidir. $c$ yeni bir !!{constant}
 olsun ve $\Delta$ şu küme olsun:
 \[
 \{\Obj{0}<c\}\cup
-\Setabs{c\times\num{k}<\Obj{1}}{k\in\PosInt}
+\Setabs{c\times\num k<\Obj{1}}{k\in\PosInt}
 \]
 (burada $\num{k}=(\Obj{1}+(\Obj{1}+\dots+(\Obj{1}+\Obj{1})\dots))$
 ve ifadede $k$ tane~$\Obj{1}$ vardır). $\Delta$'nın herhangi bir sonlu
@@ -197,7 +197,6 @@ sağlandığını varsayalım. O zaman $\Delta\cup\Lambda$ sonlu olarak
 sağlanabilirdir. Neden? $\Delta'\subseteq\Delta$ ve
 $\Lambda'\subseteq\Lambda$ olmak üzere sonlu bir
 $\Delta'\cup\Lambda'\subseteq\Delta\cup\Lambda$ alalım.
-$\Delta'$ boşsa $n=1$ alalım; değilse
 $!A_{\ge n}\in\Delta'$ olacak biçimdeki en büyük sayıya~$n$ diyelim.
 Bütün sonlu yapılarda sağlanan~$\Lambda$, sonlu fakat $\ge n$
 !!{element}s içeren bir~$\Struct{M}$ modeline sahiptir. O zaman

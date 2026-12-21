@@ -39,11 +39,9 @@ $\cardle{A}{B}$ ve $\cardneq{A}{B}$.
 \end{defn}
 
 Bu bağıntının yansımasız ve geçişli olduğu açıktır. (Bu bir alıştırma olarak
-bırakılmıştır.) Bu gösterimle $A$ kümesinin !!{enumerable} olmasını
-$\cardle{A}{\Nat}$ ile ifade edebiliriz. $A$'nın !!{nonenumerable} olmasıyla
-$\cardless{\Nat}{A}$ eşdeğerliği ise kümelerin ilgili büyüklüklerinin
-karşılaştırılabilirliği ve kullanılan küme teorisindeki seçim ilkeleri
-altında okunmalıdır. Bu gösterim,
+bırakılmıştır.) Bu gösterimle bir $A$ kümesinin ancak ve ancak
+$\cardle{A}{\Nat}$ ise !!{enumerable} olduğunu ve $A$'nın ancak ve ancak
+$\cardless{\Nat}{A}$ ise !!{nonenumerable} olduğunu söyleyebiliriz. Bu,
 \oliflabeldef{sfr:siz:nen-alt:thm:nonenum-pownat}{%
 \olref[sfr][siz][nen-alt]{thm:nonenum-pownat}'yi
 $\cardless{\Nat}{\Pow{\Nat}}$ gözlemi olarak}{%
@@ -83,7 +81,7 @@ $f\colon A\to\Pow{A}$'dır. Öyleyse $\cardle{A}{\Pow{A}}$.
   $x\in g(x)$ ise $x\notin g(x)$ koşulunu sağlamaz ve $\overline{A}$'nın
   tanımı gereği $x\notin\overline{A}$ olur. $x\in\overline{A}$ ise
   $\overline{A}$'nın tanımlayıcı özelliğini sağlamalıdır; yani $x\in A$ ve
-  $x\notin g(x)$ olur. $x$ gelişigüzel olduğundan her $x\in A$ için
+  $x\notin g(x)$ olur. $x$ gelişigüzel olduğundan her $x\in\overline{A}$ için
   $x\in g(x)$ ancak ve ancak $x\notin\overline{A}$ olur ve dolayısıyla
   $g(x)\neq\overline{A}$. Başka bir deyişle $\overline{A}$, $g$'nin
   görüntü kümesinde bulunamaz; bu da $g$'nin örten olduğu varsayımıyla
@@ -112,7 +110,7 @@ $f\colon A\to\Pow{A}$'dır. Öyleyse $\cardle{A}{\Pow{A}}$.
   her $n\in\PosInt$ için $n\in Z_n$ ancak ve ancak
   $n\notin\overline{Z}$ olmasından kaynaklanıyordu. Böylece $Z_n$ ile
   $\overline{Z}$'den birinin !!a{element}{}ı olup diğerinin olmayan bir sayı
-  her zaman vardır. Burada da aynı fikri izleriz; yalnız indisler artık
+  her zaman vardır. Burada da aynı fikri izleriz; yalnız $n$ indisleri artık
   $\PosInt$ yerine $A$'nın !!{element}{}ıdır. $\overline{A}$, her $x\in A$
   için $g(x)$'ten farklı olacak biçimde tanımlanır; çünkü $x\in g(x)$ ancak
   ve ancak $x\notin\overline{A}$'dır. Yine her zaman $g(x)$ ile
@@ -126,7 +124,7 @@ $f\colon A\to\Pow{A}$'dır. Öyleyse $\cardle{A}{\Pow{A}}$.
   $N_2$, \dots{} listesinden, listede bulunmadığı güvence altında olan bir
   sayı kümesi $D$ kurabildiğimizi gösterdik. Her $n\in\Nat$ için $n\in N_n$
   ancak ve ancak $n\notin D$ olduğundan bu kümenin listede bulunmadığı
-  güvence altındaydı. Burada da aynı fikri izleriz; yalnız indisler artık
+  güvence altındaydı. Burada da aynı fikri izleriz; yalnız $n$ indisleri artık
   $\Nat$ yerine $A$'nın !!{element}{}ıdır. $D$, her $x\in A$ için
   $g(x)$'ten farklı olacak biçimde tanımlanır; çünkü $x\in g(x)$ ancak ve
   ancak $x\notin D$'dir.}{}

@@ -45,8 +45,8 @@ kullanacağız:
 \end{defn}
 
 \begin{lem}[Lindenbaum Lemması]
-  \ollabel{lem:lindenbaum} $\Gamma\Proves/ !A$ ise asal olan ve
-  $\Gamma^*\Proves/ !A$ koşulunu sağlayan bir
+  \ollabel{lem:lindenbaum} $\Gamma\Proves/ !A$ ise $\Gamma^*$ asal ve
+  $\Gamma^*\Proves/ !A$ olacak biçimde bir
   $\Gamma^*\supseteq\Gamma$ vardır.
 \end{lem}
 
@@ -81,7 +81,7 @@ kullanacağız:
   $i(n)$ tanımsızsa, yani $\Gamma_n\Proves !B\lor !C$ olduğunda her zaman
   $!B\in\Gamma_n$ ya da $!C\in\Gamma_n$ oluyorsa
   $\Gamma_{n+1}=\Gamma_n$ alırız. Şimdi
-  $\Gamma^*=\bigcup_{n=0}^{\infty}\Gamma_n$ olsun.
+  $\Gamma^*=\bigcup_{n=0}^\infty\Gamma_n$ olsun.
 
   Önce her $n$ için $\Gamma_n\Proves/ !A$ olduğunu gösteriyoruz. $n$
   üzerinde tümevarımla ilerleyelim. $n=0$ için iddia teoremin varsayımı,
@@ -100,15 +100,14 @@ kullanacağız:
   $\Gamma_{n+1}=\Gamma_n\cup\{!C_i\}$ olur. $i(n)$ tanımı gereği
   $\Gamma_n\Proves !B_i\lor !C_i$ vardır. Hem
   $\Gamma_n\cup\{!B_i\}\Proves !A$ hem de
-  $\Gamma_n\cup\{!C_i\}=\Gamma_{n+1}\Proves !A$ vardır. Dolayısıyla
+  $\Gamma_{n+1}=\Gamma_n\cup\{!C_i\}\Proves !A$ vardır. Dolayısıyla
   durumlara ayırarak $\Gamma_n\Proves !A$ elde edilir; göstermek
   istediğimiz buydu.
 
   $\Gamma^*\Proves !A$ olsaydı, $\Gamma'\Proves !A$ olan sonlu bir
-  $\Gamma'\subseteq\Gamma^*$ bulunurdu. $\Gamma'=\emptyset$ ise zaten
-  $\Gamma_0\Proves !A$ olurdu. Değilse $\Gamma'$ içindeki her $!D$ bir
+  $\Gamma'\subseteq\Gamma^*$ bulunurdu. Her $!D \in \Gamma'$ bir
   $i$ için $\Gamma_i$ içinde bulunur. Bunların en büyüğü $n$ olsun.
-  $i\leq n$ ise $\Gamma_i\subseteq\Gamma_n$ olduğundan
+  $i \le n$ ise $\Gamma_i\subseteq\Gamma_n$ olduğundan
   $\Gamma'\subseteq\Gamma_n$ olur. Fakat o zaman
   $\Gamma_n\Proves !A$ elde edilir; bu, yukarıda ispatladığımız
   $\Gamma_n\Proves/ !A$ sonucuna aykırıdır.
@@ -125,13 +124,13 @@ kullanacağız:
   ispatlar; çünkü $!B\lor !C\in\Gamma^*$ ise ayrıca
   $\Gamma^*\Proves !B\lor !C$ olur. O hâlde
   $\Gamma^*\Proves !B\lor !C$ iken $!B\notin\Gamma^*$ ve
-  $!C\notin\Gamma^*$ olduğunu varsayın. Bir $n$ için
+  $!C\notin\Gamma^*$ olduğunu varsayın. $\Gamma^*\Proves !B\lor !C$ olduğundan, bir $n$ için
   $\Gamma_n\Proves !B\lor !C$ olur. $!B\lor !C$, bütün ayrımların
   numaralandırmasında, diyelim ki $!B_j\lor !C_j$ olarak geçer.
   $!B_j\lor !C_j$, $i(n)$ tanımındaki özellikleri sağlar: elimizde
   $\Gamma_n\Proves !B_j\lor !C_j$ varken $!B_j\notin\Gamma_n$ ve
-  $!C_j\notin\Gamma_n$ olur. Her aşamada koşulları sağlayan daha küçük
-  indekslerden en az biri elenir (çünkü $!B_i$ ya da $!C_i$ eklenir);
+  $!C_j\notin\Gamma_n$ olur. Her aşamada koşulları sağlayan en az bir
+  $!B_i\lor !C_i$ ayrımı daha az olur (çünkü her aşamada ya $!B_i$ ya da $!C_i$ eklenir);
   dolayısıyla bir $m$ aşamasında $j=i(m)$ olur. Fakat o zaman ya
   $!B\in\Gamma_{m+1}$ ya da $!C\in\Gamma_{m+1}$ olur; bu da
   $!B\notin\Gamma^*$ ve $!C\notin\Gamma^*$ varsayımına aykırıdır.

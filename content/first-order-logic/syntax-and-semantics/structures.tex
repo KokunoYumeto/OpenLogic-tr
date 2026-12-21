@@ -28,37 +28,37 @@ Literatürde bunlara farklı biçimlerde ``yapılar'', ``yorumlar'' ya da
 
 \begin{defn}[!!^{structure}s]
 Bir \Article{structure} \emph{!!{structure}}~$\Struct M$, birinci
-dereceden mantığın~$\Lang L$ dili için aşağıdaki öğelerden oluşur:
+dereceden mantığın~$\Lang{L}$ dili için aşağıdaki öğelerden oluşur:
 \begin{enumerate}
 \item \emph{Evren:} boş olmayan bir küme, $\Domain M$.
-\item \emph{!!^{constant}s yorumu:} $\Lang L$ dilindeki her
-  !!{constant}~$c$ için !!a{element}~$\Assign cM\in\Domain M$.
-\item \emph{!!^{predicate}s yorumu:} $\Lang L$ dilindeki ($\eq$
+\item \emph{!!^{constant}s yorumu:} $\Lang{L}$ dilindeki her
+  !!{constant}~$c$ için !!a{element}~$\Assign{c}{M}\in\Domain M$.
+\item \emph{!!^{predicate}s yorumu:} $\Lang{L}$ dilindeki ($\eq$
   dışındaki) her $n$-li !!{predicate}~$R$ için $n$-li bir bağıntı
-  $\Assign RM\subseteq\Domain M^n$.
-\item \emph{!!^{function}s yorumu:} $\Lang L$ dilindeki her $n$-li
+  $\Assign{R}{M}\subseteq\Domain{M}^n$.
+\item \emph{!!^{function}s yorumu:} $\Lang{L}$ dilindeki her $n$-li
   !!{function}~$f$ için $n$-li bir fonksiyon
-  $\Assign fM\colon\Domain M^n\to\Domain M$.
+  $\Assign{f}{M}\colon\Domain{M}^n\to\Domain{M}$.
 \end{enumerate}
 \end{defn}
 
 \begin{ex}
 Aritmetik diline ilişkin !!a{structure}~$\Struct M$ şunlardan oluşur:
 bir küme; !!{constant}~$\Obj0$ simgesinin yorumu olarak
-$\Domain M$ içindeki $\Assign{\Obj0}M$ elemanı; bir-li
-$\Assign{\Obj\prime}M\colon\Domain M\to\Domain M$ fonksiyonu;
-iki-li $\Assign{\Obj+}M$ ve $\Assign{\Obj\times}M$ fonksiyonları
+$\Domain M$ içindeki $\Assign{\Obj 0}{M}$ elemanı; bir-li
+$\Assign{\Obj \prime}{M}\colon\Domain{M}\to\Domain M$ fonksiyonu;
+iki-li $\Assign{\Obj +}{M}$ ve $\Assign{\Obj \times}{M}$ fonksiyonları
 (ikisi de $\Domain M^2\to\Domain M$); ve iki-li
-$\Assign{\Obj<}M\subseteq\Domain M^2$ bağıntısı.
+$\Assign{\Obj <}{M}\subseteq\Domain{M}^2$ bağıntısı.
 
 Böyle bir yapının apaçık bir örneği şudur:
 \begin{enumerate}
 \item $\Domain N=\Nat$;
-\item $\Assign{\Obj0}N=0$;
-\item bütün $n\in\Nat$ için $\Assign{\Obj\prime}N(n)=n+1$;
-\item bütün $n,m\in\Nat$ için $\Assign{\Obj+}N(n,m)=n+m$;
-\item bütün $n,m\in\Nat$ için $\Assign{\Obj\times}N(n,m)=n\cdot m$;
-\item $\Assign{\Obj<}N=\Setabs{\tuple{n,m}}{n\in\Nat,m\in\Nat,n<m}$.
+\item $\Assign{\Obj 0}{N}=0$;
+\item bütün $n\in\Nat$ için $\Assign{\Obj \prime}{N}(n)=n+1$;
+\item bütün $n,m\in\Nat$ için $\Assign{\Obj +}{N}(n,m)=n+m$;
+\item bütün $n,m\in\Nat$ için $\Assign{\Obj \times}{N}(n,m)=n\cdot m$;
+\item $\Assign{\Obj <}{N}=\Setabs{\tuple{n,m}}{n\in\Nat,m\in\Nat,n<m}$.
 \end{enumerate}
 Bu biçimde tanımlanan~$\Lang L_A$ yapısı~$\Struct N$,
 $\Lang L_A$ dilinin mantıksal olmayan sabitlerini tam beklendiği gibi
@@ -75,7 +75,7 @@ sayılarla uzaktan yakından ilgisi olmayan yapılar da tanımlayabiliriz.
 Küme kuramının~$\Lang L_Z$ dili için bir~$\Struct M$ yapısı yalnızca
 bir küme ve tek bir iki-li bağıntı gerektirir. Dolayısıyla örneğin
 insanlar kümesiyle ``$x$,~$y$'den yaşlıdır'' bağıntısı ya da~$\Nat$
-ile $n,m\in\Nat$ için $n\geq m$ bağıntısı,~$\Lang L_Z$ için
+ile $n,m\in\Nat$ için $n\ge m$ bağıntısı,~$\Lang L_Z$ için
 !!a{structure} olarak kullanılabilir.
 
 $\Lang L_Z$ için özellikle ilginç bir !!{structure}, evrendeki
@@ -84,10 +84,10 @@ yorumunun gerçekten ``$x$,~$y$'nin !!a{element}{}ıdır'' bağıntısı
 olduğu \emph{kalıtsal sonlu kümeler} $\Struct{{HF}}$
 yapısıdır:
 \begin{enumerate}
-\item $\Domain{{HF}}=\emptyset\cup\Pow\emptyset\cup
-  \Pow{\Pow\emptyset}\cup\Pow{\Pow{\Pow\emptyset}}\cup\dots$;
-\item $\Assign{\Obj\in}{{HF}}=
-  \Setabs{\tuple{x,y}}{x,y\in\Domain{{HF}},x\in y}$.
+\item $\Domain{{{HF}}}=\emptyset\cup\Pow{\emptyset}\cup
+  \Pow{\Pow{\emptyset}}\cup\Pow{\Pow{\Pow{\emptyset}}}\cup\dots$;
+\item $\Assign{\Obj \in}{{{HF}}}=
+  \Setabs{\tuple{x,y}}{x,y\in\Domain{{{HF}}},x\in y}$.
 \end{enumerate}
 \end{ex}
 

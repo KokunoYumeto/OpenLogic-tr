@@ -1,0 +1,31 @@
+Bir \emph{Turing makinesi}, idealleştirilmiş bir tür hesaplama
+düzeneğidir. Her biri önceden belirlenmiş bir alfabeden bir \emph{simge}
+içerebilen karelere bölünmüş, tek yönlü sonsuz bir \emph{şeritten} oluşur.
+Makine bir \emph{okuma-yazma kafasını} şerit boyunca hareket ettirerek
+çalışır. Ayrıca önceden belirlenmiş sayıda \emph{durumdan} birinde
+bulunabilir. Okuma-yazma kafasının eylemleri bir yönerge kümesi tarafından
+belirlenir; her yönerge makinenin belirli bir durumda olmasına ve belirli bir
+simgeyi okumasına bağlıdır ve makinenin o anki kareye hangi simgeyi
+yazacağını, okuma-yazma kafasını bir kare sola mı, sağa mı hareket ettireceğini
+yoksa yerinde mi bırakacağını ve hangi duruma geçeceğini belirtir. Şerit,
+şerit üzerinde bir simge dizisi olarak gösterilen belirli bir \emph{girdi}
+içeriyorsa ve makine, okuma-yazma kafası girdinin en soldaki karesini
+okuyacak biçimde belirlenmiş başlangıç durumuna getirilirse, yönerge kümesi
+adım adım makinenin bir \emph{konfigürasyonlar} dizisini belirler: şeridin
+içeriği, okuma-yazma kafasının konumu ve makinenin durumu. Makine, yönerge
+kümesinin o anki okunan simge/durum birleşimi için hiçbir yönerge içermediği
+bir konfigürasyonla karşılaşırsa makine \emph{durur} ve şeridin içeriği
+\emph{çıktıdır}.
+
+Sayılar, bir Turing makinesinin şeridi üzerinde çizgi dizileri olarak çok
+kolayca gösterilebilir. Bir $\Nat \to \Nat$ fonksiyonunun, ne zaman~$n$'nin
+tekli gösterimi girdi olarak verilerek başlatılsa sonunda şeridinde~$f(n)$'nin
+tekli gösterimi çıktı olarak bulunacak biçimde duran bir Turing makinesi
+varsa \emph{Turing hesaplanabilir} olduğunu söyleriz. Pek çok tanıdık
+aritmetik fonksiyonun Turing hesaplanabilir olduğu kolayca (ya da pek de
+kolay olmayarak) gösterilir. Turing makineleri dışında pek çok başka
+hesaplama modeli önerilmiştir ve bunlarda hesaplanabilen aritmetik
+fonksiyonların da her zaman Turing hesaplanabilir olduğu ortaya çıkmıştır.
+Bu, etkili biçimde hesaplanabilen her aritmetik fonksiyonun Turing
+hesaplanabilir olduğunu söyleyen \emph{Church--Turing Tezi} için bir destek
+olarak görülür.

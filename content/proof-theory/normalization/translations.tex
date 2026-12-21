@@ -11,7 +11,7 @@
 \olsection{Normal \Log{N2i}-\usetoken{P}{proof} ile \Log{G2i} Arasında Çeviri}
 
 \Log{N2i} içindeki !!{proof} örnekleri, \Log{G2i} içindeki !!{proof} biçimine
-ve bunun tersi yönde çevrilebilir. Öncelikle, kesmesiz \Log{G2i}
+ve bunun tersi yönde çevrilebilir. Öncelikle, kesmesiz \Log{2i}
 !!{proof} örnekleri çevrildiğinde normal \Log{N2i}-!!{proof} örnekleri elde edilir.
 
 Sonucu ifade etmek için \Log{N2i} ve \Log{G2i} içindeki sekantların
@@ -23,8 +23,8 @@ $\Gamma'$ içinde $x : !A$ biçimindeki !!{element} sayısı, $!A$'nın
 $\Gamma$ içindeki katlılığından küçük ya da ona eşittir.
 
 \begin{cor}
-$\Log{G2i} \Proves \Gamma \Sequent !C$ ise $\Gamma' \Sequent !C$
-için normal bir \Log{N2i}-!!{proof}~$\delta$ vardır; burada etiketli
+$\Log{G2i} \Proves \Gamma \Sequent \Delta$ ise $\Gamma' \Sequent !C$
+için normal bir \Log{N2c}-!!{proof}~$\delta$ vardır; burada etiketli
 !!{formula} biçimlerinden oluşan $\Gamma'$ kümesi $\Gamma$ çoklu kümesine
 karşılık gelir. Başka bir deyişle, her $!A$ !!{formula} için,
 $\Gamma'$ içinde $x : !A$ biçimindeki !!{element} sayısı $!A$'nın
@@ -89,7 +89,7 @@ $\delta$ bir çıkarım kuralında bitiyorsa durumları ayırırız:
   tam olarak \olref[nat][tni]{prop:N2-to-G2} ispatındaki gibi ilerler
   ve \Cut{} gerektirmez.
 
-  $\delta$'nın son kuralı $R$, !!a{elimination} kuralıysa şunlara
+  \item $\delta$'nın son kuralı $R$, !!a{elimination} kuralıysa şunlara
   dikkat edin:
   \begin{enumerate}
     \item $\delta$'nın bir ana dalı hiçbir !!{introduction} kuralından
@@ -152,7 +152,7 @@ $\delta$ bir çıkarım kuralında bitiyorsa durumları ayırırız:
   \Deduce$x:!D, \Gamma_1 \fCenter !A$
   \DisplayProof
   \]
-  $\delta$ içindeki çıkarım sayısı $\delta_1$ içindeki çıkarım
+  $\delta$ içindeki çıkarım sayısı $\delta'$ içindeki çıkarım
   sayısından $1$ fazla olduğundan tümevarım varsayımı $\delta_1$ için
   geçerlidir.
 
@@ -270,7 +270,7 @@ $\delta$ bir çıkarım kuralında bitiyorsa durumları ayırırız:
   çıkarım sayılarının toplamına ana dalın başlangıcındaki \Elim{\lif}
   çıkarımı için $1$ eklenmesiyle elde edildiğinden, tümevarım varsayımı
   $\delta_1$ ve $\delta_2'$ için geçerlidir. (Bu çıkarım aynı zamanda
-  $\delta$ içindeki son çıkarım $R$ ise $\delta_1$ sıfır çıkarım içerir.)
+  $\delta$ içindeki son çıkarım $R$ ise $\delta_1$, $0$ çıkarım içerir.)
 
   Tümevarım varsayımına göre $\Gamma_1 \Sequent !D$ ve $!E, \Gamma_1'
   \Sequent !A$ için \Log{G2i}-!!{proof} örnekleri $\pi_1$ ve $\pi_2$ vardır.

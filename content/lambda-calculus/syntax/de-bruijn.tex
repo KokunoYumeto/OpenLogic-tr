@@ -30,7 +30,7 @@ $\lambd[][\lambd[][0\,1]]$ yazarız.
 \begin{defn}
   De Bruijn terimleri tümevarımlı olarak şöyle tanımlanır:
   \begin{enumerate}
-  \item Herhangi bir doğal sayı $n$;
+  \item $n$ herhangi bir doğal sayı olmak üzere $n$;
   \item $P$ ve $Q$ birer De Bruijn terimi olmak üzere $PQ$;
   \item $N$ bir De Bruijn terimi olmak üzere $\lambd[][N]$.
   \end{enumerate}
@@ -46,7 +46,7 @@ Alışılmış lambda terimlerinden De Bruijn indisli terimlere biçimselleştir
   \end{align*}
   Burada $\Gamma$, sıfırdan başlayarak indislenmiş bir değişkenler listesidir;
   $\Gamma(x)$, $x$ değişkeninin $\Gamma$ içindeki konumunu gösterir. Örneğin
-  $\Gamma$ listesi $x,y,z$ ise $\Gamma(x)=0$ ve $\Gamma(z)=2$ olur.
+  $\Gamma$ listesi $x,y,z$ ise $\Gamma(x)$ değeri $0$ ve $\Gamma(z)$ değeri $2$ olur.
 
   $x,\Gamma$, $x$'in $\Gamma$ listesinin başına eklenmesiyle elde edilen
   listeyi gösterir. Örneğin yukarıdaki $\Gamma$ için $w,\Gamma$ listesi
@@ -64,7 +64,7 @@ Bir De Bruijn teriminden standart lambda terimini geri elde etme işlemi
   \end{align*}
   Burada $\Gamma$ yine sıfırdan başlayarak indislenmiş bir değişkenler
   listesidir; $\Gamma[n]$, $n$ konumundaki değişkeni gösterir. Örneğin
-  $\Gamma$ listesi $x,y,z$ ise $\Gamma[1]=y$ olur.
+  $\Gamma$ listesi $x,y,z$ ise $\Gamma[1]$ değeri $y$ olur.
 
   Son eşitlikteki $x$, $\Gamma$ içinde bulunmayan herhangi bir değişken olarak
   seçilir.

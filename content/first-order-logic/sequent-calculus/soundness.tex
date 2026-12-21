@@ -39,9 +39,9 @@ göstereceğiz. (1)--(3) de bu sonucun doğal sonuçları olacaktır.
 
 \begin{defn}
 \iftag{FOL}{!!^a{structure}~$\Struct M$}{!!^a{valuation}~$\pAssign{v}$},
-  $\Gamma\Sequent\Delta$ sekantını ancak ve ancak $!A\in\Gamma$ olan bir
-  $!A$ için $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ veya $!A\in\Delta$ olan
-  bir $!A$ için $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ ise \emph{sağlar}.
+  $\Gamma\Sequent\Delta$ sekantını ancak ve ancak bir $!A\in\Gamma$
+  için $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ veya bir $!A\in\Delta$
+  için $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ ise \emph{sağlar}.
 
 Bir sekant, ancak ve ancak her \iftag{FOL}{!!{structure}~$\Struct
   M$}{!!{valuation}~$\pAssign{v}$} onu sağlıyorsa \emph{geçerlidir}.
@@ -61,10 +61,6 @@ başlangıç sekantı $!A\Sequent !A$ açıkça geçerlidir; çünkü her
 \iftag{FOL}{$\Struct M$}{$\pAssign{v}$} için ya
 $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ ya da
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
-\iftag{prvTrue}{$\quad\Sequent\ltrue$ başlangıç sekantı da geçerlidir;
-çünkü $\ltrue$ her \iftag{FOL}{$\Struct M$}{$\pAssign{v}$} için doğrudur.}{}
-\iftag{prvFalse}{$\lfalse\Sequent\quad$ başlangıç sekantı da geçerlidir;
-çünkü $\lfalse$ her \iftag{FOL}{$\Struct M$}{$\pAssign{v}$} için yanlıştır.}{}
 
 Çıkarım sayısı 0'dan büyükse en alttaki çıkarımın türüne göre durumlara
 ayırırız. Tümevarım hipotezine göre bu çıkarımın öncüllerinin geçerli olduğunu
@@ -118,7 +114,7 @@ $n$'den küçüktür.
   bir $!C\in\Delta$ için $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ ya da
   (c) $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. $\Theta\Sequent\Xi$'nin de
   geçerli olduğunu göstermek istiyoruz. \iftag{FOL}{Bir
-  !!a{structure}~$\Struct M$}{Bir !!a{valuation}~$\pAssign{v}$} alalım.
+  !!a{structure}~$\Struct{M}$}{Bir !!a{valuation}~$\pAssign{v}$} alalım.
   (a) geçerliyse bir $!C\in\Gamma$ için
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ ve ayrıca $!C\in\Theta$ olur.
   (b) geçerliyse bir $!C\in\Delta$ için
@@ -145,8 +141,8 @@ $n$'den küçüktür.
   $!C\in\Gamma$ için $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ ya da (c) bir
   $!C\in\Delta$ için $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$. (a) durumunda
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A\land !B}$; dolayısıyla
-  $!C=!A\land !B$ seçimi için $!C\in\Theta$ ve
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$. (b)
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ olacak bir $!C\in\Theta$
+  (yani $!A\land !B$) vardır. (b)
   durumunda bir $!C\in\Gamma$ için
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ ve ayrıca $!C\in\Theta$ olur.
   (c) durumunda bir $!C\in\Delta$ için
@@ -220,7 +216,7 @@ $n$'den küçüktür.
   \olref[syn][sem]{prop:quant-terms} uyarınca
   $\Sat{M}{\lforall[x][!A(x)]}$ ise $\Sat{M}{!A(t)}$. $\Sat/{M}{!A(t)}$
   olduğundan $\Sat/{M}{\lforall[x][!A(x)]}$. (b) ve (c) durumlarında da
-  $\Struct M$, $\lforall[x][!A(x)],\Gamma\Sequent\Delta$ sekantını sağlar.
+  $\Struct{M}$, $\lforall[x][!A(x)],\Gamma\Sequent\Delta$ sekantını sağlar.
   $\Struct M$ keyfî olduğundan $\lforall[x][!A(x)],\Gamma\Sequent\Delta$,
   yani $\Theta \Sequent \Xi$, geçerlidir.
 \item Son çıkarım \RightR{\lexists} olsun: Alıştırma.
@@ -239,14 +235,14 @@ $n$'den küçüktür.
   (b) bir $!C\in\Gamma$ için $\Sat/{M}{!C}$ ya da (c) bir $!C\in\Delta$
   için $\Sat{M}{!C}$ olmalıdır.
 
-  $\Struct M$ keyfî bir !!{structure} olsun. (b) veya (c) geçerliyse işimiz
+  $\Struct{M}$ keyfî bir !!{structure} olsun. (b) veya (c) geçerliyse işimiz
   bitmiştir; dolayısıyla hiçbirinin geçerli olmadığını varsayalım: her
   $!C\in\Gamma$ için $\Sat{M}{!C}$ ve her $!C\in\Delta$ için
   $\Sat/{M}{!C}$. (a)'nın, yani $\Sat{M}{\lforall[x][!A(x)]}$ ifadesinin
   geçerli olduğunu göstermeliyiz. \Olref[syn][ass]{prop:sat-quant} uyarınca
   her değişken ataması $s$ için $\Sat{M}{!A(x)}[s]$ olduğunu göstermek
   yeterlidir. O hâlde $s$ keyfî bir değişken ataması olsun. $\Struct{M'}$,
-  $\Assign{a}{M'}=s(x)$ olması dışında $\Struct M$ ile aynı yapı olsun.
+  $\Assign{a}{M'}=s(x)$ olması dışında $\Struct{M}$ ile aynı yapı olsun.
   \Olref[syn][ext]{cor:extensionality-sent} uyarınca, $a$ $\Gamma$ içinde
   bulunmadığından her $!C\in\Gamma$ için $\Sat{M'}{!C}$ ve her
   $!C\in\Delta$ için $\Sat/{M'}{!C}$. Ancak öncül geçerli olduğundan
@@ -273,16 +269,16 @@ $n$'den küçüktür.
     \RightLabel{\Cut}
     \BinaryInf$\Gamma, \Pi \fCenter \Delta, \Lambda$
   \end{prooftree}
-  \iftag{FOL}{Bir !!a{structure}~$\Struct M$}{Bir !!a{valuation}~$\pAssign{v}$}
+  \iftag{FOL}{Bir !!a{structure}~$\Struct{M}$}{Bir !!a{valuation}~$\pAssign{v}$}
   alalım. Tümevarım hipotezine göre öncüller geçerlidir;
-  dolayısıyla \iftag{FOL}{$\Struct M$}{$\pAssign{v}$} iki öncülü de sağlar.
+  dolayısıyla \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} iki öncülü de sağlar.
   İki duruma ayıralım: (a) $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ ve (b)
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. (a) durumunda
-  \iftag{FOL}{$\Struct M$}{$\pAssign{v}$}'nin sol öncülü sağlaması için
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}'nin sol öncülü sağlaması için
   $\Gamma\Sequent\Delta$ sekantını sağlaması gerekir. O zaman sonucu da
-  sağlar. (b) durumunda \iftag{FOL}{$\Struct M$}{$\pAssign{v}$}'nin sağ
+  sağlar. (b) durumunda \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}'nin sağ
   öncülü sağlaması için $\Pi\Sequent\Lambda$ sekantını sağlaması gerekir.
-  Yine \iftag{FOL}{$\Struct M$}{$\pAssign{v}$} sonucu sağlar.
+  Yine \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} sonucu sağlar.
 \item Son çıkarım \RightR{\land} olsun. O zaman $\pi$ şöyle biter:
   \begin{prooftree}
     \AxiomC{}
@@ -293,7 +289,7 @@ $n$'den küçüktür.
     \BinaryInf$\Gamma \fCenter \Delta, !A \land !B$
   \end{prooftree}
   Bir \iftag{FOL}{!!a{structure}~$\Struct M$}{!!a{valuation}~$\pAssign{v}$}
-  ele alalım. \iftag{FOL}{$\Struct M$}{$\pAssign{v}$},
+  ele alalım. \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$},
   $\Gamma\Sequent\Delta$ sekantını sağlıyorsa işimiz bitmiştir. Sağlamadığını
   varsayalım. Tümevarım hipotezine göre $\Gamma\Sequent\Delta,!A$ geçerli
   olduğundan $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. Benzer biçimde
@@ -310,11 +306,11 @@ $n$'den küçüktür.
     \RightLabel{\LeftR{\lif}}
     \BinaryInf$!A \lif !B, \Gamma, \Pi \fCenter \Delta, \Lambda$
   \end{prooftree}
-  Yine bir \iftag{FOL}{!!a{structure}~$\Struct M$}{!!a{valuation}~$\pAssign{v}$}
-  ele alalım ve \iftag{FOL}{$\Struct M$}{$\pAssign{v}$}'nin
+  Yine bir \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
+  ele alalım ve \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}'nin
   $\Gamma,\Pi\Sequent\Delta,\Lambda$ sekantını sağlamadığını varsayalım.
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A\lif !B}$ olduğunu göstermeliyiz.
-  \iftag{FOL}{$\Struct M$}{$\pAssign{v}$}, $\Gamma,\Pi\Sequent
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}, $\Gamma,\Pi\Sequent
   \Delta,\Lambda$ sekantını sağlamıyorsa ne $\Gamma\Sequent\Delta$ ne de
   $\Pi\Sequent\Lambda$ sekantını sağlar. $\Gamma\Sequent\Delta,!A$ geçerli
   olduğundan $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. $!B,\Pi\Sequent\Lambda$
@@ -350,8 +346,8 @@ $\Gamma\Proves !A$ ise $\Gamma\Entails !A$.
 $\Gamma\Proves !A$ ise sonlu bir $\Gamma_0\subseteq\Gamma$ için
 $\Gamma_0\Sequent !A$ sekantının bir !!a{derivation}{}i vardır.
 \Olref{thm:sequent-soundness} uyarınca her
-\iftag{FOL}{!!{structure}~$\Struct M$}{!!{valuation}~$\pAssign{v}$} ya
-  $!B\in\Gamma_0$ olan bir $!B$'yi yanlış yapar ya da $!A$'yı doğru yapar.
+\iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$} ya
+  bir $!B\in\Gamma_0$'ı yanlış yapar ya da $!A$'yı doğru yapar.
 Dolayısıyla $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ ise
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
 \end{proof}
@@ -366,11 +362,11 @@ Karşıt tersini ispatlayalım. $\Gamma$'nın tutarlı olmadığını varsayalı
 zaman sonlu bir $\Gamma_0\subseteq\Gamma$ ve $\Gamma_0\Sequent\quad$
 sekantının bir !!a{derivation}{}i vardır. \Olref{thm:sequent-soundness}
 uyarınca $\Gamma_0\Sequent\quad$ geçerlidir. Başka bir deyişle her
-\iftag{FOL}{!!{structure}~$\Struct M$}{!!{valuation}~$\pAssign{v}$} için
-  $!C\in\Gamma_0$ olan ve $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ koşulunu
-  sağlayan bir $!C$
+\iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$} için
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ koşulunu sağlayan bir
+  $!C\in\Gamma_0$
 vardır; $\Gamma_0\subseteq\Gamma$ olduğundan bu $!C$, $\Gamma$ içinde de
-bulunur. Dolayısıyla hiçbir \iftag{FOL}{$\Struct M$}{$\pAssign{v}$},
+bulunur. Dolayısıyla hiçbir \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$},
 $\Gamma$'yı sağlamaz ve $\Gamma$ sağlanabilir değildir.
 \end{proof}
 

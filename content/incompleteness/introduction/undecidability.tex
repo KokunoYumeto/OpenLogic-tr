@@ -18,15 +18,13 @@ edebiliriz. İspat, durma probleminin karar verilemezliği ispatına benzer bir
 köşegen savıdır.
 
 \begin{thm}
-$\Gamma$ her bağıntıyı temsil eden tutarlı bir kuramsa---burada
-``her bağıntı'' ile her !!{decidable} bağıntı kastedilmektedir---$\Gamma$
+$\Gamma$ her !!{decidable} bağıntıyı temsil eden tutarlı bir kuramsa $\Gamma$
 !!{decidable} olma özelliğini taşımaz.
 \end{thm}
 
 \begin{proof}
-$\Gamma$'nın !!{decidable} olduğunu varsayalım. $\Gamma$ her bağıntıyı
-temsil ediyorsa---yine !!{decidable} bağıntıları kastediyoruz---%
-tutarsız olmak zorunda olduğunu göstereceğiz.
+$\Gamma$'nın !!{decidable} olduğunu varsayalım. $\Gamma$ her !!{decidable} bağıntıyı
+temsil ediyorsa tutarsız olmak zorunda olduğunu göstereceğiz.
 
 !!^{decidable} özellikler (tek yerli bağıntılar), tek bir serbest değişkeni
 olan !!{formula}s{}le temsil edilir. $!A_0(x)$, $!A_1(x)$, \dots, böyle
@@ -38,9 +36,9 @@ D = \Setabs{n}{\Gamma \Proves \lnot !A_n(\num{n})}
 $D$ kümesi !!{decidable} olur; çünkü $n \in D$ olup olmadığını önce
 $!A_n(x)$'i ve bundan da $\lnot !A_n(\num{n})$'i hesaplayarak sınayabiliriz.
 Açıkça $!A_n(x)$ içindeki her serbest $x$ geçişi yerine $\num{n}$ terimini
-koymak ve $!A_n(\num{n})$'in başına $\lnot$ getirmek mekanik bir iştir.
+koymak ve $!A(\num{n})$'in başına $\lnot$ getirmek mekanik bir iştir.
 Varsayım gereği $\Gamma$ !!{decidable} olduğundan
-$\lnot !A_n(\num{n}) \in \Gamma$ olup olmadığını sınayabiliriz. Öyleyse
+$\lnot !A(\num{n}) \in \Gamma$ olup olmadığını sınayabiliriz. Öyleyse
 $n \in D$; değilse $n \notin D$ olur. Dolayısıyla $D$ de !!{decidable} olur.
 
 $\Gamma$ bütün özellikleri temsil ettiğine ve söz konusu özellikler
@@ -62,8 +60,7 @@ olur. O hâlde $\Gamma$ tutarsızdır.
 \begin{explain}
 Önceki teorem, bütün bağıntıları temsil eden hiçbir tutarlı kuramın,
 bu bağıntılar !!{decidable} olduğunda, !!{decidable} olamayacağını gösterir.
-$\Th{Q}$'nun bütün bağıntıları temsil ettiğini---burada
-!!{decidable} bağıntıları kastediyoruz---göstereceğiz; bu,
+$\Th{Q}$'nun bütün !!{decidable} bağıntıları temsil ettiğini göstereceğiz; bu,
 $\Th{PA}$ ve $\Th{TA}$ gibi $\Th{Q}$'yu içeren bütün kuramların da bunları
 temsil ettiği ve dolayısıyla !!{decidable} olmadığı anlamına gelir.
 (Bu kuramların hepsi standart modelde doğru olduğundan hepsi tutarlıdır.)
@@ -103,7 +100,7 @@ bir yanıt üretir.
 
 \begin{cor}
 \ollabel{cor:incompleteness}
-$\Gamma$ tutarlı ve !!{axiomatizable} olup her özelliği temsil ediyorsa---bu özellikler !!{decidable} sayılır---!!{complete} değildir.
+$\Gamma$ tutarlı ve !!{axiomatizable} olup her !!{decidable} özelliği temsil ediyorsa !!{complete} değildir.
 \end{cor}
 
 \begin{proof}
@@ -119,14 +116,12 @@ gösterin. $\Th{TA}$'nın bütün karar verilebilir özellikleri temsil ettiğin
 varsayabilirsiniz.
 \end{prob}
 
-Örneğin $\Th{Q}$'nun bütün özellikleri temsil ettiğini---burada
-!!{decidable} özellikleri kastediyoruz---kurduğumuzda, sonuç $\Th{Q}$'nun
+Örneğin $\Th{Q}$'nun bütün !!{decidable} özellikleri temsil ettiğini kurduğumuzda, sonuç $\Th{Q}$'nun
 eksik olmak zorunda olduğunu söyler. Ancak
 ispatı bağımsız bir !!{sentence} örneği vermez; yalnızca böyle !!a{sentence}{}nin
 var olmak zorunda olduğunu gösterir. Bunun için sözdizimi aritmetikleştirmeli
 ve G\"odel'in özgün ispat düşüncesini izlemeliyiz. Elbette ilk iddiayı, yani
-$\Th{Q}$'nun gerçekten bütün özellikleri temsil ettiğini---burada da
-!!{decidable} özellikleri kastediyoruz---hâlâ göstermemiz gerekir.
+$\Th{Q}$'nun gerçekten bütün !!{decidable} özellikleri temsil ettiğini hâlâ göstermemiz gerekir.
 
 Her \emph{ilginç} kuramın eksik veya karar verilemez olmadığı belirtilmelidir.
 İlginç matematiksel olguları betimleyecek kadar güçlü olup G\"odel sonucunun

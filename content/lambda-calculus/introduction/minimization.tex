@@ -33,8 +33,8 @@ h_x(n+1) & \text{değilse.}
 Ayrıntılar şöyledir. $f$ ilkel özyinelemeli olduğundan bir $F$ terimi
 tarafından !!{lambda defined}. Ayrıca $D(M,N,\bar{0})\red M$ ve
 $D(M,N,\bar{1})\red N$ olacak biçimde bir $D$ lambda terimimiz olduğunu
-anımsayın. Şimdilik $x$'i sabitleyerek $h_x$'i $\lambd$ ile tanımlamak için
-$x$'e bağlı, şu koşulu taşıyan bir $H$ terimi bulmak isteriz:
+anımsayın. Şimdilik $x$'i sabitleyerek, $x$'e bağlı ve şu koşulu taşıyan
+öyle bir $H$ terimi bulmak isteriz ki $h_x$'i !!{lambda define}:
 \[
 H(\num{n}) \equiv D(\num{n}, H(S(\num{n})), F(x, \num{n})).
 \]
@@ -56,8 +56,8 @@ H(\num{n}) & \equiv U(H, \num{n}) \\
 & \red D(\num{n}, H(S(\num{n})), F(x, \num{n})),
 \end{align*}
 istendiği gibi. Son satırda $x$ yerine $\num{m}$ koyarsanız, ifade
-$F(\num{m},\num{n})$, $\num{0}$'a indirgeniyorsa $\num{n}$'ye; başka
-herhangi bir sayıya indirgeniyorsa $H(S(\num{n}))$'ye indirgenir.
+$F(\num{m},\num{n})$, $\num{0}$'a indirgeniyorsa $\num{n}$'ye;
+$F(\num{m},\num{n})$ başka herhangi bir sayıya indirgeniyorsa $H(S(\num{n}))$'ye indirgenir.
 
 İspatı bitirmek için $G$, $\lambd[x][H(\num 0)]$ olsun. O zaman $G$, $g$'yi
 !!{lambda define}s; başka bir deyişle her $m$ için $G(\num m)$, $g(m)$

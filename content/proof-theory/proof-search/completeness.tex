@@ -20,8 +20,8 @@ bütün !!{formula} biçimleri ise~$\Struct M$ içinde yanlıştır; dolayısıy
 \Sequent \Delta$ geçerli değildir. \Log{G3c} sağlam olduğundan $\Gamma
 \Sequent \Delta$ için !!{proof} yoktur.
 
-$\Struct{M}$'yi, !!{formula} biçimlerinden oluşan iki küme~$\Theta$, $\Xi$ ile
-!!{constant} simgelerinden oluşan bir küme~$C$ üzerinden tanımlarız. $\Theta$, $\Xi$ ve~$C$'yi,
+$\Struct{M}$'yi, !!{formula} biçimlerinden oluşan iki küme~$\Theta, \Xi$ ile
+!!{constant} simgelerinden oluşan bir küme~$C$ üzerinden tanımlarız. $\Theta, \Xi$ ve~$C$'yi,
 başarısız olmuş (başarısız olarak durmuş ya da hiç sona ermemiş) ispat
 aramasının bir \emph{başarısızlık dalı}ndan elde ederiz. Başarısızlık dalı,
 $\Pi_n \Sequent \Lambda_n$ sekantları ve !!{constant} simgesi kümeleri~$C_n$
@@ -30,7 +30,7 @@ dizisidir; burada $\Pi_0 \Sequent \Lambda_0$, son sekant~$\Gamma \Sequent
 \Sequent \Lambda_n$ için üretilen ve algoritmanın !!a{proof} bulamadığı bir
 öncüldür. Aksi hâlde algoritma !!a{proof} bulmuş olacağından her~$n$ için
 böyle bir öncülün var olması gerektiği açıktır. $C_n$,~$\Pi_n \Sequent
-\Lambda_n$ ile ilişkilendirilmiş !!{constant} simgesi kümesi olsun.
+\Delta_n$ ile ilişkilendirilmiş !!{constant} simgesi kümesi olsun.
 
 Algoritma yalnızca atomik !!{formula} biçimleri içeren bir en üst sekantta başarısız
 olarak durursa o sekantta biten dal bir başarısızlık dalıdır. Algoritma hiç
@@ -55,16 +55,16 @@ terimler kümesidir.
 \item $c \in \Domain{M}$ ise $\Assign{c}{M} = c$.
 \item $f$,~$\Gamma \Sequent \Delta$ içinde geçen $m$-konumlu bir
 !!{function} ve $t_1$, \dots, $t_m \in \Domain{M}$ ise
-$\Assign{f}{M}(t_1, \dots, t_m) = f(t_1, \dots, t_m)$.
+$\Assign{f}{M}(t_1, \dots, t_m) = f(t_1, \dots, t_n)$.
 \item $R$,~$\Gamma \Sequent \Delta$ içinde geçen $m$-konumlu bir
 !!{predicate} ise $\Assign{R}{M} = \Setabs{\tuple{t_1, \dots, t_m} \in
-\Domain{M}^m}{R(t_1, \dots, t_m) \in \Theta}$.
+\Domain{M}^n}{R(t_1, \dots, t_n) \in \Theta}$.
 \end{enumerate}
 $\Struct{M}$, evreni bir terimler kümesi olduğu ve !!{constant} ile
 !!{function} simgelerinin $\Value{t}{M} = t$ olmasını güvence altına alacak biçimde
 yorumlandığı için bir \emph{terim modeli}dir. $\Theta$ içindeki atomik
-!!{formula} biçimleri, $\Assign{R}{M}$'yi $\Sat{M}{R(t_1, \dots, t_m)}$ ancak ve
-ancak $R(t_1, \dots, t_m) \in \Theta$ ise geçerli olacak biçimde tanımlamak
+!!{formula} biçimleri, $\Assign{R}{M}$'yi $\Sat{M}{R(t_1, \dots, t_n)}$ ancak ve
+ancak $R(t_1, \dots, t_n) \in \Theta$ ise geçerli olacak biçimde tanımlamak
 için kullanılır.
 
 \begin{lem}\ollabel{lem:truth}
@@ -116,15 +116,15 @@ küçük indistir. $!A \in \Xi$ ise bazı $n$ için $\Lambda_n = \Lambda_n',
   \item $!A \in \Theta$ ve $!A \ident !B \land !C$. O zaman bazı $n$ için
   $\Pi_n = \Pi_n', (!B \land !C)^i$. $\Pi_{n+1} \Sequent \Lambda_{n+1}$,
   \LeftR{\land} kuralının karşılık gelen öncülüdür; yani $\Pi_{n+1} =
-  \Pi_n', !B^{k+1}, !C^{k+2}$. Dolayısıyla $!B, !C \in \Theta$.
+  \Pi_n', !B^k, !C^{k+1}$. Dolayısıyla $!B, !C \in \Theta$.
   Tümevarım varsayımı gereği $\Sat{M}{!B}$ ve $\Sat{M}{!C}$. $\Sat{M}{}$
   tanımı gereği $\Sat{M}{!B \land !C}$ elde edilir.
 
   \item $!A \in \Xi$ ve $!A \ident !B \land !C$. O zaman bazı $n$ için
-  $\Lambda_n = \Lambda_n', (!B \land !C)^i$. $\Pi_{n+1} \Sequent
-  \Lambda_{n+1}$, sonucu $\Pi_n \Sequent \Lambda'_n, (!B \land !C)^i$ olan
+  $\Lambda_n = \Lambda_n', !B \land !C$. $\Pi_{n+1} \Sequent
+  \Lambda_{n+1}$, sonucu $\Pi_n \Sequent \Lambda'_n, !B \land !C$ olan
   \RightR{\land} kuralının iki öncülünden biridir; yani $\Lambda_{n+1} =
-  \Lambda_n', !B^{k+1}$ ya da $\Lambda_{n+1} = \Lambda_n', !C^{k+1}$.
+  \Lambda_n', !B^k$ ya da $\Lambda_{n+1} = \Lambda_n', !C^k$.
   Dolayısıyla ya $!B \in \Xi$ ya da $!C \in \Xi$. Tümevarım varsayımı
   gereği ya $\Sat/{M}{!B}$ ya da $\Sat/{M}{!C}$. $\Sat{M}{}$ tanımı gereği
   $\Sat/{M}{!B \land !C}$ elde edilir.
@@ -135,15 +135,15 @@ küçük indistir. $!A \in \Xi$ ise bazı $n$ için $\Lambda_n = \Lambda_n',
   \item $!A \in \Theta$ ve $!A \ident \lexists[x][!B(x)]$. O zaman bazı
   $n$ için $\Pi_n = \Pi_n', \lexists[x][!B(x)]^i$. $\Pi_{n+1} \Sequent
   \Lambda_{n+1}$, \LeftR{\lexists} kuralının karşılık gelen öncülüdür;
-  yani bazı~$c$ için $\Pi_{n+1} = \Pi_n', !B(c)^{k+1}$. Dolayısıyla
+  yani bazı~$c$ için $\Pi_{n+1} = \Pi_n', !B(c)^k$. Dolayısıyla
   $!B(c) \in \Theta$ ve~$c \in C$. Tümevarım varsayımı gereği
   $\Sat{M}{!B(c)}$. $\Sat{M}{}$ tanımı gereği
   $\Sat{M}{\lexists[x][!B(x)]}$ elde edilir.
 
   \item $!A \in \Xi$ ve $!A \ident \lexists[x][!B(x)]$. O zaman bazı $n$
   için $\Lambda_n = \Lambda_n', \lexists[x][!B(x)]^i$. $\lexists[x][!B(x)]$
-  her indirgendiğinde yeni bir indisle öncül sekantının sağında kaldığından,
-  bir başarısızlık dalında sağda geçiyorsa sağ tarafta sonsuz kez indirgenir.
+  her indirgendiğinde $\lexists[x][!B(x)]$ yeni bir indisle öncül sekantının sağında kaldığından,
+  bir başarısızlık dalında sağda geçiyorsa $\lexists[x][!B(x)]$ sağ tarafta sonsuz kez indirgenir.
   Her $t \in \Domain{M}$ sonunda bir başarısızlık dalında ``yalnızca~$C_n$
   içindeki sabitleri içeren ve $\lexists[x][!B(x)]$ sağda indirgenirken daha
   önce kullanılmamış ilk terim'' olur. Dolayısıyla bütün $t \in \Domain{M}$

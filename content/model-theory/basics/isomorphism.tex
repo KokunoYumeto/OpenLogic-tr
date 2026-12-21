@@ -25,24 +25,24 @@ dışında yapısal özellikleri bakımından farklılık göstermemeleri; yani
 
 \begin{defn}
 \ollabel{defn:elem-equiv}
-Aynı !!{language}~$\Lang L$ için iki !!{structure}~$\Struct M$ ve
-$\Struct M'$ verilsin. $\Lang L$ dilinin her !!{sentence}~$!A$ ifadesi
-için $\Sat{M}{!A}$ ancak ve ancak $\Sat{M'}{!A}$ ise $\Struct M$
+Aynı !!{language}~$\Lang{L}$ için iki !!{structure}~$\Struct{M}$ ve
+$\Struct M'$ verilsin. $\Lang{L}$ dilinin her !!{sentence}~$!A$ ifadesi
+için $\Sat{M}{!A}$ ancak ve ancak $\Sat{M'}{!A}$ ise $\Struct{M}$
 yapısının $\Struct M'$ yapısına \emph{elementer eşdeğer} olduğunu
-söyler ve $\Struct M\equiv\Struct M'$ yazarız.
+söyler ve $\Struct{M} \equiv \Struct M'$ yazarız.
 \end{defn}
 
 \begin{defn}
 \ollabel{defn:isomorphism}
-Aynı !!{language}~$\Lang L$ için iki !!{structure}~$\Struct M$ ve
+Aynı !!{language}~$\Lang L$ için iki !!{structure}~$\Struct{M}$ ve
 $\Struct M'$ verilsin. Aşağıdaki koşulları sağlayan bir
-$h\colon\Domain M\to\Domain{M'}$ fonksiyonu varsa ve ancak varsa
-$\Struct M$ yapısının $\Struct M'$ yapısına \emph{izomorf} olduğunu
-söyler ve $\Struct M\simeq\Struct M'$ yazarız:
+$h \colon \Domain{M} \to \Domain{M'}$ fonksiyonu varsa ve ancak varsa
+$\Struct{M}$ yapısının $\Struct M'$ yapısına \emph{izomorf} olduğunu
+söyler ve $\Struct{M} \simeq \Struct M'$ yazarız:
 \begin{enumerate}
 \item $h$ !!{injective}: $h(x)=h(y)$ ise $x=y$;
 \item $h$ !!{surjective}: Her $y\in\Domain{M'}$ için $h(x)=y$ olacak
-  bir $x\in\Domain M$ vardır;
+  bir $x \in \Domain{M}$ vardır;
 \item \ollabel{defn:iso-const}her !!{constant}~$c$ için
   $h(\Assign{c}{M})=\Assign{c}{M'}$;
 \item \ollabel{defn:iso-pred}her $n$ yerli !!{predicate}~$P$ için
@@ -60,13 +60,13 @@ söyler ve $\Struct M\simeq\Struct M'$ yazarız:
 
 \begin{thm}
 \ollabel{thm:isom}
-$\Struct M\iso\Struct M'$ ise $\Struct M\elemequiv\Struct{M'}$.
+$\Struct{M} \iso \Struct M'$ ise $\Struct{M} \elemequiv \Struct{M'}$.
 \end{thm}
 
 \begin{proof}
-$h$, $\Struct M$ yapısından $\Struct M'$ yapısına bir izomorfizma
+$h$, $\Struct{M}$ yapısından $\Struct M'$ yapısına bir izomorfizma
 olsun. Her atama~$s$ için $h\circ s$, $h$ ile $s$'nin bileşkesidir;
-yani $\Struct M'$ içindeki $(h\circ s)(x)=h(s(x))$ atamasıdır. $t$ ve
+yani $\Struct{M'}$ içindeki $(h\circ s)(x)=h(s(x))$ atamasıdır. $t$ ve
 $!A$ üzerinde tümevarımla şu daha güçlü savlar ispatlanabilir:
 \begin{enumerate}
   \item[a.] $h(\Value{t}{M}[s]) = \Value{t}{M'}[h\circ s]$.
@@ -119,13 +119,13 @@ kullanıldığını belirtin.
 \end{prob}
 
 \begin{defn}
-Bir $\Struct M$ yapısının \emph{otomorfizması}, $\Struct M$ yapısından
+Bir $\Struct{M}$ yapısının \emph{otomorfizması}, $\Struct{M}$ yapısından
 kendisine bir izomorfizmadır.
 \end{defn}
 
 \begin{prob}
-Herhangi bir $\Struct M$ yapısı için $X$, $\Struct M$ içinde
-tanımlanabilir bir alt küme ve $h$, $\Struct M$ yapısının bir
+Herhangi bir $\Struct{M}$ yapısı için $X$, $\Struct{M}$ içinde
+tanımlanabilir bir alt küme ve $h$, $\Struct{M}$ yapısının bir
 otomorfizmasıysa $X=\Setabs{h(x)}{x\in X}$ olduğunu (yani $X$'in $h$
 altında değişmez kaldığını) gösterin.
 \end{prob}

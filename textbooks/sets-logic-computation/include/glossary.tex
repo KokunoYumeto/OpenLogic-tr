@@ -1,0 +1,550 @@
+\newglossaryentry{dtheorem}{
+  name = {tümdengelim teoremi},
+  sort = {tuzmdengelim teoremi},
+  description = {Bir tümcenin bir varsayımdan mantıksal olarak gerektirilmesini
+    ve ispatlanabilirliğini, karşılık gelen maddi koşulunkilerle ilişkilendirir.
+    Semantik biçiminde (\olref[fol][syn][sem]{thm:sem-deduction}),
+    $\Gamma \cup \{!A\} \Entails !B$ ancak ve ancak $\Gamma \Entails !A \lif !B$
+    olduğunu belirtir. İspat kuramsal biçiminde ise
+    $\Gamma \cup \{!A\} \Proves !B$ ancak ve ancak $\Gamma \Proves !A \lif !B$
+    olduğunu belirtir}}
+
+\newglossaryentry{set-extensionality} {
+  name = {kaplamsallık (kümelerin)},
+  sort = {kaplamsallik (kumelerin)},
+  description = {$A$ ve~$B$ kümeleri ancak ve ancak~$A$'nın her elemanı aynı
+    zamanda~$B$'nin de bir elemanıysa ve tersi de geçerliyse özdeştir, $A = B$
+    (bkz.~\olref[sfr][set][bas]{sec})}}
+
+\newglossaryentry{sat-extensionality}{
+  name = {kaplamsallık (sağlamanın)},
+  sort = {kaplamsallik (saglamanin)},
+  description = {Bir~$!A$ formülünün sağlanıp sağlanmaması yalnızca~$!A$
+    içinde gerçekten geçen mantıksal olmayan simgelere ve serbest değişkenlere
+    yapılan atamalara bağlıdır}}
+
+\newglossaryentry{set} {
+  name = küme,
+  sort = {kuzme},
+  description = {Nasıl belirtildiğinden, içindeki nesnelerin sırasından ve
+    tekrar sayılarından bağımsız olarak ele alınan nesneler topluluğu
+    (bkz.~\olref[sfr][set][bas]{sec})}}
+
+\newglossaryentry{symmetric} {
+  name = simetrik,
+  description = {$R$, ancak ve ancak $Rxy$ geçerli olduğunda $Ryx$ de
+    geçerliyse simetriktir (bkz.~\olref[sfr][rel][prp]{sec})}}
+
+\newglossaryentry{cp} {
+  name = Kartezyen çarpım,
+  sort = {kartezyen carpim},
+  symbol = {\ensuremath{A \times B}},
+  description = {$A$ ve $B$ elemanlarının bütün ikililerinin kümesi;
+    $A \times B = \Setabs{\tuple{x, y}}{x \in A \text{ ve } y \in B}$
+    (bkz.~\olref[sfr][set][pai]{sec})}}
+
+\newglossaryentry{subset} {
+  name = alt küme,
+  plural = alt kümeler,
+  sort = {alt kume},
+  symbol = {\ensuremath{A \subseteq B}},
+  description = {Her elemanı verilen bir~$B$ kümesinin elemanı olan küme
+    (bkz.~\olref[sfr][set][sub]{sec})}}
+
+\newglossaryentry{finsequence} {
+  name = {dizi (sonlu)},
+  symbol = {\ensuremath{A^*}},
+  description = {$A$'nın elemanlarından oluşan sonlu bir dizgi; bir $n$ için
+    $A^n$'nin bir elemanı (bkz.~\olref[sfr][set][imp]{sec})}}
+
+\newglossaryentry{infsequence} {
+  name = {dizi (sonsuz)},
+  symbol = {\ensuremath{A^\omega}},
+  description = {$A$'nın elemanlarından oluşan boşluksuz, sonu olmayan bir
+    dizi; biçimsel olarak bir $s\colon \PosInt \to A$ fonksiyonu
+    (bkz.~\olref[sfr][set][imp]{sec})}}
+
+\newglossaryentry{ps} {
+  name = kuvvet kümesi,
+  sort = {kuvvet kumesi},
+  symbol = {\ensuremath{\Pow{A}}},
+  description = {Bir~$A$ kümesinin bütün \glspl{subset}inden oluşan küme,
+    $\Pow{A} = \Setabs{x}{x \subseteq A}$ (bkz.~\olref[sfr][set][sub]{sec})}}
+
+\newglossaryentry{union} {
+  name = birleşim,
+  sort = {birlesim},
+  symbol = {\ensuremath{A \cup B}},
+  description = {$A$ ve $B$'nin birlikte bütün elemanlarının kümesi:
+    $A \cup B = \Setabs{x}{x \in A \lor x\in B}$
+    (bkz.~\olref[sfr][set][uni]{sec})}}
+
+\newglossaryentry{intersection} {
+  name = kesişim,
+  sort = {kesisim},
+  symbol = {\ensuremath{A \cap B}},
+  description = {Hem $A$'nın hem de~$B$'nin elemanı olan bütün şeylerin
+    kümesi: $A \cap B = \Setabs{x}{x \in A \land x\in B}$
+    (bkz.~\olref[sfr][set][uni]{sec})}}
+
+\newglossaryentry{difference} {
+  name = fark,
+  symbol = {\ensuremath{A \setminus B}},
+  description = {$A$'nın aynı zamanda~$B$'nin elemanı olmayan bütün
+    elemanlarının kümesi:
+    $A \setminus B = \Setabs{x}{x \in A \text{ ve } x \notin B}$
+    (bkz.~\olref[sfr][set][uni]{sec})}}
+
+\newglossaryentry{disjoint}{
+  name = ayrık,
+  sort = {ayrik},
+  description = {ortak hiçbir elemanı olmayan iki küme
+    (bkz.~\olref[sfr][set][uni]{sec})}}
+
+\newglossaryentry{composition} {
+  name = bileşke,
+  sort = {bileske},
+  symbol = {\ensuremath{g \circ f}},
+  description = {$f$ ile $g$'nin ``art arda zincirlenmesi'' sonucunda oluşan
+    fonksiyon; $(g \circ f)(x) = g(f(x))$ (bkz.~\olref[sfr][fun][cmp]{sec})}}
+
+\newglossaryentry{function} {
+  name = fonksiyon,
+  plural = fonksiyonlar,
+  symbol = {\ensuremath{f \colon A \to B}},
+  description = {Bir \gls{fdomain}~$A$'nın her elemanını değer kümesi~$B$'nin
+    bir elemanına eşleyen bir eşleme (bkz.~\olref[sfr][fun][bas]{sec})}}
+
+\newglossaryentry{fdomain} {
+  name = {tanım kümesi (bir fonksiyonun)},
+  text = {tanım kümesi},
+  sort = {tanim kumesi (bir fonksiyonun)},
+  symbol = {\ensuremath{\dom{f}}},
+  description = {Bir (kısmi) fonksiyonun tanımlı olduğu nesneler kümesi
+    (bkz.~\olref[sfr][fun][bas]{sec})}}
+
+\newglossaryentry{range}{
+  name = görüntü kümesi,
+  sort = {goruntu kumesi},
+  symbol = {\ensuremath{\ran{f}}},
+  description = {değer kümesinin $f$ tarafından gerçekten çıktı olarak verilen
+    alt kümesi;
+    $\ran{f} = \Setabs{y \in B}{f(x) = y \text{ (en az bir $x \in A$ için)}}$
+    (bkz.~\olref[sfr][fun][bas]{sec})}}
+
+\newglossaryentry{graph} {
+  name = grafik (bir fonksiyonun),
+  description = {$f\colon A \pto B$ ise $R_f = \Setabs{\tuple{x,y}}{f(x) = y}$
+    eşitliğiyle tanımlanan $R_f \subseteq A \times B$ bağıntısı
+    (bkz.~\olref[sfr][fun][rel]{sec})}}
+
+\newglossaryentry{inverse} {
+  name = ters fonksiyon,
+  description = {$f\colon A \to B$ bir \gls{bijection} ise,
+    $f^{-1} \colon B \to A$, $f^-1(y)$ değeri $f(x) = y$ koşulunu sağlayan tek
+    $x \in A$ olan fonksiyondur (bkz.~\olref[sfr][fun][inv]{sec})}}
+
+\newglossaryentry{pf} {
+  name = kısmi fonksiyon,
+  sort = {kismi fonksiyon},
+  symbol = {\ensuremath{f \colon A \pto B}},
+  description = {Bir kısmi fonksiyon,~$A$'nın her elemanına~$B$'nin en fazla
+    bir elemanını atayan bir eşlemedir. $f$, $x \in A$ elemanına~$B$'nin bir
+    elemanını atıyorsa $f(x)$ tanımlıdır, aksi hâlde tanımsızdır
+    (bkz.~\olref[sfr][fun][par]{sec})}}
+
+\newglossaryentry{tc} {
+  name = geçişli kapanış,
+  sort = {gecisli kapanis},
+  symbol = {\ensuremath{R^+}},
+  description = {$R$'yi içeren en küçük \gls{transitive} bağıntı
+    (bkz.~\olref[sfr][rel][ops]{sec})}}
+
+\newglossaryentry{ir} {
+  name = ters bağıntı,
+  sort = {ters baginti},
+  symbol = {\ensuremath{R^{-1}}},
+  description = {``Tersine çevrilmiş'' $R$ bağıntısı;
+    $R^{-1} = \Setabs{\tuple{y, x}}{\tuple{x, y} \in R}$
+    (bkz.~\olref[sfr][rel][ops]{sec})}}
+
+\newglossaryentry{preorder} {
+  name = ön sıralama,
+  sort = {on siralama},
+  description = {\Gls{reflexive} ve \gls{transitive} bir bağıntı
+    (bkz.~\olref[sfr][rel][ord]{sec})}}
+
+\newglossaryentry{po} {
+  name = kısmi sıralama,
+  sort = {kismi siralama},
+  description = {\Gls{reflexive}, \gls{anti-symmetric} ve \gls{transitive} bir
+    bağıntı (bkz.~\olref[sfr][rel][ord]{sec})}}
+
+\newglossaryentry{to} {
+  name = tam sıralama,
+  sort = {tam siralama},
+  description = {bkz.~\gls{lo}}}
+
+\newglossaryentry{irreflexive} {
+  name = yansımasız,
+  sort = {yansimasiz},
+  description = {$R$, hiçbir $x \in A$ için $Rxx$ geçerli değilse
+    yansımasızdır (bkz.~\olref[sfr][rel][ord]{sec})}}
+
+\newglossaryentry{asymmetric} {
+  name = asimetrik,
+  description = {$R$, hiçbir $x,y\in A$ ikilisi için $Rxy$ ve $Ryx$ birlikte
+    geçerli değilse asimetriktir (bkz.~\olref[sfr][rel][ord]{sec})}}
+
+\newglossaryentry{so} {
+  name = sıkı sıralama,
+  sort = {siki siralama},
+  description = {\Gls{irreflexive}, \gls{asymmetric} ve \gls{transitive} bir
+    bağıntı (bkz.~\olref[sfr][rel][ord]{sec})}}
+
+\newglossaryentry{slo} {
+  name = sıkı doğrusal sıralama,
+  sort = {siki dogrusal siralama},
+  description = {Bağlantılı bir \gls{so} (bkz.~\olref[sfr][rel][ord]{sec})}}
+
+\newglossaryentry{lo} {
+  name = doğrusal sıralama,
+  sort = {dogrusal siralama},
+  description = {Bağlantılı bir \gls{po} (bkz.~\olref[sfr][rel][ord]{sec})}}
+
+\newglossaryentry{br} {
+  name = ikili bağıntı,
+  sort = {ikili baginti},
+  description = {$A^{2}$'nin bir alt kümesi; $\tuple{x, y} \in R$ yerine $Rxy$
+    (veya $xRy$) yazarız (bkz.~\olref[sfr][rel][set]{sec})}}
+
+\newglossaryentry{reflexive} {
+  name = yansımalı,
+  sort = {yansimali},
+  description = {$R$, ancak ve ancak her $x \in A$ için $Rxx$ geçerliyse
+    yansımalıdır (bkz.~\olref[sfr][rel][prp]{sec})}}
+
+\newglossaryentry{transitive} {
+  name = geçişli,
+  sort = {gecisli},
+  description = {$R$, ancak ve ancak $Rxy$ ve $Ryz$ geçerli olduğunda $Rxz$ de
+    geçerliyse geçişlidir (bkz.~\olref[sfr][rel][prp]{sec})}}
+
+\newglossaryentry{anti-symmetric} {
+  name = ters simetrik,
+  description = {$R$, ancak ve ancak hem $Rxy$ hem de $Ryx$ geçerli olduğunda
+    $x=y$ ise ters simetriktir; başka bir deyişle $x\neq y$ ise ya $Rxy$ değil
+    ya da $Ryx$ değildir (bkz.~\olref[sfr][rel][prp]{sec})}}
+
+\newglossaryentry{connected} {
+  name = bağlantılı,
+  sort = {baglantili},
+  description = {$R$, $x \neq y$ olan bütün $x, y\in A$ için ya $Rxy$ ya
+    da~$Ryx$ geçerliyse bağlantılıdır (bkz.~\olref[sfr][rel][prp]{sec})}}
+
+\newglossaryentry{er} {
+  name = {denklik bağıntısı},
+  sort = {denklik bagintisi},
+  description = {yansımalı, simetrik ve geçişli bir bağıntı
+    (bkz.~\olref[sfr][rel][prp]{sec})}}
+
+\newglossaryentry{sf} {
+  name = {örten},
+  sort = {orten},
+  description = {$f \colon A \to B$, ancak ve ancak~$f$'nin görüntü kümesi
+    bütün~$B$ ise, yani her $y \in B$ için~$f(x) = y$ olacak biçimde en az bir
+    $x \in A$ varsa örtendir (bkz.~\olref[sfr][fun][kin]{sec})}}
+
+\newglossaryentry{if} {
+  name = {bire bir},
+  description = {$f \colon A \to B$, ancak ve ancak her $y \in B$ için
+    $f(x) = y$ olacak biçimde en fazla bir $x \in A$ varsa; eşdeğer olarak
+    $x \neq x'$ olduğunda $f(x) \neq f(x')$ ise bire birdir
+    (bkz.~\olref[sfr][fun][kin]{sec})}}
+
+\newglossaryentry{bijection} {
+  name = {bire bir örten fonksiyon},
+  sort = {bire bir orten fonksiyon},
+  description = {Hem örten hem de bire bir olan bir fonksiyon
+    (bkz.~\olref[sfr][fun][kin]{sec})}}
+
+\newglossaryentry{enumeration} {
+  name = numaralandırma,
+  sort = {numaralandirma},
+  description = {Bir~$A$ kümesinin bütün elemanlarının sonsuz da olabilen bir
+    listesi; biçimsel olarak örten bir $f\colon \Nat \to A$ fonksiyonu
+    (bkz.~\olref[sfr][siz][enm]{sec})}}
+
+\newglossaryentry{equinumerous} {
+  name = eş güçlü,
+  sort = {es guclu},
+  description = {$A$ ile $B$, ancak ve ancak $A$'dan $B$'ye tümel bir bire bir
+    örten fonksiyon varsa eş güçlüdür (bkz.~\olref[sfr][siz][equ]{sec})}}
+
+\newglossaryentry{finitely satisfiable} {
+  name = {sonlu olarak sağlanabilir},
+  sort = {sonlu olarak saglanabilir},
+  description = {$\Gamma$, ancak ve ancak her sonlu $\Gamma_0 \subseteq \Gamma$
+    sağlanabilir ise sonlu olarak sağlanabilirdir
+    (bkz.~\olref[fol][com][com]{sec})}}
+
+\newglossaryentry{mcs} {
+  name = tam ve tutarlı küme,
+  sort = {tam ve tutarli kume},
+  description = {Bir tümceler kümesi, ancak ve ancak tutarlıysa ve her~$!A$
+    tümcesi için ya $!A$ ya da $\lnot !A$ kümede bulunuyorsa tam ve tutarlıdır
+    (bkz.~\olref[fol][com][ccs]{sec})}}
+
+\newglossaryentry{mos} {
+  name = model,
+  description = {$\Gamma$'daki her tümcenin doğru olduğu bir yapı,~$\Gamma$'nın
+    bir modelidir (bkz.~\olref[fol][mat][exs]{sec})}}
+
+\newglossaryentry{closed} {
+  name = kapalı,
+  sort = {kapali},
+  description = {Bir tümceler kümesi~$\Gamma$, ancak ve ancak
+    $\Gamma \Entails !A$ olduğunda $!A \in \Gamma$ ise kapalıdır.
+    $\Setabs{!A}{\Gamma \Entails !A}$ kümesi~$\Gamma$'nın kapanışıdır
+    (bkz.~\olref[fol][mat][int]{sec})}}
+
+\newglossaryentry{derivability} {
+  name = türetilebilirlik,
+  sort = {tuzretilebilirlik},
+  symbol = {\ensuremath{\Gamma \Proves !A}},
+  description = {Sekant hesabında, $\Gamma_0 \subseteq \Gamma$ sonlu bir
+    $\Gamma$ tümceleri dizisi olmak üzere bir \gls{sequent} olan
+    $\Gamma_0 \Sequent !A$ için bir \gls{derivation} varsa $!A$,~$\Gamma$'dan
+    türetilebilirdir (bkz.~\olref[fol][seq][ptn]{sec}). Doğal tümdengelimde,
+    son formülü~$!A$ olan ve her varsayımın ya kapatılmış olduğu ya
+    da~$\Gamma$'da bulunduğu bir türetim varsa $!A$,~$\Gamma$'dan
+    türetilebilirdir (bkz.~\olref[fol][ntd][ptn]{sec})}}
+
+\newglossaryentry{theorem} {
+  name = {teorem},
+  symbol = {\ensuremath{\Proves !A}},
+  description = {Sekant hesabında, $\Sequent !A$ sekantının bir türetimi varsa
+    bir~$!A$ formülü (mantığın) bir teoremidir
+    (bkz.~\olref[fol][seq][ptn]{sec}). Doğal tümdengelimde, bütün varsayımları
+    \gls{discharged} olan bir $!A$ türetimi varsa bir~$!A$ formülü bir
+    teoremdir (bkz.~\olref[fol][ntd][ptn]{sec}). Ayrıca $\Gamma \Proves !A$ ise
+    $!A$'nın bir~$\Gamma$ kuramının teoremi olduğunu da söyleriz}}
+
+\newglossaryentry{consistent} {
+  name = tutarlı,
+  sort = {tutarli},
+  description = {Sekant hesabında, bir tümceler kümesi~$\Gamma$, ancak ve ancak
+    $\Gamma_0 \subseteq \Gamma$ olmak üzere bir \gls{sequent} olan
+    $\Gamma_0 \Sequent \quad$ için hiçbir \gls{derivation} yoksa tutarlıdır
+    (bkz.~\olref[fol][seq][ptn]{sec}). Doğal tümdengelimde, $\Gamma$ ancak ve
+    ancak $\Gamma \Proves/ \lfalse$ ise tutarlıdır
+    (bkz.~\olref[fol][ntd][ptn]{sec}). $\Gamma$ tutarlı değilse tutarsızdır.}}
+
+\newglossaryentry{inconsistent} {
+  name = tutarsız,
+  sort = {tutarsiz},
+  description = {bkz.~\gls{consistent}}}
+
+\newglossaryentry{derivation} {
+  name = türetim,
+  plural = türetimler,
+  sort = {tuzretim},
+  description = {Sekant hesabında, her sekantın ya bir başlangıç sekantı olduğu
+    ya da hemen üstündeki sekantlardan bir çıkarım kuralıyla çıktığı bir sekant
+    ağacı (bkz.~\olref[fol][seq][rul]{sec}). Doğal tümdengelimde, her formülün
+    ya bir varsayım olduğu ya da hemen üstündeki formüllerden bir çıkarım
+    kuralıyla çıktığı bir formül ağacı (bkz.~\olref[fol][ntd][rul]{sec})}}
+
+\newglossaryentry{eigenvariable}{
+  name = özdeğişken,
+  sort = {ozdegisken},
+  description = {Sekant hesabında, bir $\LeftR{\lexists}$ ya da
+    $\RightR{\lforall}$ çıkarımının bir öncülünde bulunan ve sonuçta geçemeyen
+    özel bir sabit simgesi (bkz.~\olref[fol][seq][rul]{sec}). Doğal
+    tümdengelimde, bir $\Elim{\lexists}$ ya da $\Intro{\lforall}$ çıkarımının
+    bir öncülünde bulunan ve sonuçta ya da \gls{undischarged} herhangi bir
+    varsayımda geçemeyen özel bir sabit simgesi
+    (bkz.~\olref[fol][ntd][rul]{sec})}}
+
+\newglossaryentry{discharged}{
+  name = {kapatılmış},
+  sort = {kapatilmis},
+  description = {Bir !!a{derivation} içindeki bir \gls{assumption}, altındaki
+    bir çıkarım kuralı tarafından kapatılabilir (bu durumda kurala ve varsayıma
+    eşleşen bir etiket verilir, örneğin $[!A]^2$). Kapatılmamışsa, ona
+    kapatılmamış denir (bkz.~\olref[fol][ntd][rul]{sec})}}
+
+\newglossaryentry{undischarged}{
+  name = {kapatılmamış},
+  sort = {kapatilmamis},
+  description = {bkz.~\gls{discharged}}}
+
+\newglossaryentry{assumption}{
+  name = {varsayım},
+  sort = {varsayim},
+  description = {Bir !!a{derivation} içinde en üstte duran ve başlangıç
+    formülü olarak da adlandırılan formül. \Gls{discharged} ya da kapatılmamış
+    olabilir (bkz.~\olref[fol][ntd][rul]{sec})}}
+
+\newglossaryentry{soundness} {
+  name = sağlamlık,
+  sort = {saglamlik},
+  description = {Bir !!a{derivation} sisteminin özelliği: $\Gamma \Proves !A$
+    olduğunda $\Gamma \Entails !A$ ise sistem sağlamdır
+    (bkz.~\olref[fol][seq][sou]{sec} ve \olref[fol][ntd][sou]{sec})}}
+
+\newglossaryentry{sequent}{
+  name = sekant,
+  description = {$\Gamma$ ve $\Delta$'nın sonlu tümce dizileri olduğu
+    $\Gamma \Sequent \Delta$ biçimindeki ifade
+    (bkz.~\olref[fol][seq][rul]{sec})}}
+
+\newglossaryentry{sentence} {
+  name = tümce,
+  plural = tümceler,
+  sort = {tuzmce},
+  description = {Hiçbir \gls{free} değişken içermeyen formül.
+    (bkz.~\olref[fol][syn][fvs]{sec})}}
+
+\newglossaryentry{variable assignment} {
+  name = değişken ataması,
+  plural = değişken atamaları,
+  sort = {degisken atamasi},
+  description = {Her değişkeni~$\Domain M$'nin bir elemanına eşleyen bir
+    \gls{function} (bkz.~\olref[fol][syn][sat]{sec})}}
+
+\newglossaryentry{$x$-variant} {
+  name = $x$-varyantı,
+  sort = {x-varyanti},
+  description = {İki \gls{variable assignment}, en çok~$x$'e atadıkları değer
+    bakımından ayrılıyorlarsa $x$-varyantıdır, $s \sim_x s'$
+    (bkz.~\olref[fol][syn][sat]{sec})}}
+
+\newglossaryentry{valid} {
+  name = geçerli,
+  sort = {gecerli},
+  symbol = {\ensuremath{\Entails !A}},
+  description = {Bir $!A$ tümcesi, ancak ve ancak her \gls{structure}~$\Struct M$
+    için $\Sat{M}{!A}$ ise \emph{geçerlidir} (bkz.~\olref[fol][syn][sem]{sec})}}
+
+\newglossaryentry{entailment} {
+  name = mantıksal gerektirme,
+  sort = {mantiksal gerektirme},
+  symbol = {\ensuremath{\Gamma \Entails !A}},
+  description = {Bir tümceler kümesi~$\Gamma$, ancak ve ancak $\Sat{M}{\Gamma}$
+    olan her \gls{structure}~$\Struct M$ için $\Sat{M}{!A}$ ise bir~$!A$
+    tümcesini mantıksal olarak gerektirir (bkz.~\olref[fol][syn][sem]{sec})}}
+
+\newglossaryentry{satisfiable} {
+  name = sağlanabilir,
+  sort = {saglanabilir},
+  description = {Bir tümceler kümesi~$\Gamma$, en az bir
+    \gls{structure}~$\Struct M$ için $\Sat{M}{\Gamma}$ ise sağlanabilirdir, aksi
+    hâlde sağlanamazdır (bkz.~\olref[fol][syn][sem]{sec})}}
+
+\newglossaryentry{cs} {
+  name = örtülmüş,
+  sort = {ortulmus},
+  description = {Evrenindeki her elemanın kapalı bir terimin değeri olduğu bir
+    \gls{structure} (bkz.~\olref[fol][syn][str]{sec})}}
+
+\newglossaryentry{subformula} {
+  name = {alt formül},
+  sort = {alt formul},
+  description = {Bir formülün kendisi de formül olan parçası
+    (bkz.~\olref[fol][syn][sbf]{sec})}}
+
+\newglossaryentry{free for} {
+  name = yerine koymaya elverişli,
+  sort = {yerine koymaya elverisli},
+  description = {Bir~$t$ terimi, $!A$ içindeki \gls{free}~$x$ oluşumlarının
+    hiçbiri~$t$ içindeki bir değişkeni bağlayan bir niceleyicinin kapsamında
+    geçmiyorsa $!A$ içinde $x$ için yerine koymaya elverişlidir
+    (bkz.~\olref[fol][syn][sub]{sec})}}
+
+\newglossaryentry{church-turing thesis} {
+  name = Church--Turing Tezi,
+  sort = {church-turing tezi},
+  description = {etkili bir yöntemle hesaplanabilen her şeyin Turing
+    hesaplanabilir olduğunu belirtir (bkz.~\olref[tur][mac][ctt]{sec})}}
+
+\newglossaryentry{completeness} {
+  name = tamlık,
+  sort = {tamlik},
+  description = {Bir !!a{derivation} sisteminin özelliği: $\Gamma$, $!A$'yı
+    mantıksal olarak gerektirdiğinde $\Gamma \Proves !A$ olduğunu ortaya koyan
+    bir türetim de varsa sistem tamdır; eşdeğer olarak, ancak ve ancak her
+    \gls{consistent} tümceler kümesi \gls{satisfiable} ise
+    (bkz.~\olref[fol][com][int]{sec})}}
+
+\newglossaryentry{formula} {
+  name = {formül},
+  sort = {formul},
+  description = {Birinci dereceden bir~$\Lang L$ dilinin, bağıntıları ya da
+    özellikleri ifade eden veya doğru ya da yanlış olan ifadeleri
+    (bkz.~\olref[fol][syn][frm]{sec})}}
+
+\newglossaryentry{structure} {
+  name = {yapı},
+  sort = {yapi},
+  symbol = {\ensuremath{\Struct{M}}},
+  description = {Birinci dereceden bir dilin, bir \gls{sdomain} ile dilin
+    sabit, yüklem ve fonksiyon simgelerine yapılan atamalardan oluşan yorumu
+    (bkz.~\olref[fol][syn][str]{sec})}}
+
+\newglossaryentry{sdomain} {
+  name = {evren (bir yapının)},
+  text = {evren},
+  sort = {evren (bir yapinin)},
+  symbol = {\ensuremath{\Domain{M}}},
+  description = {Bir \gls{structure}nın atamaları ve değişkenlerin değerlerini
+    aldığı boş olmayan küme (bkz.~\olref[fol][syn][str]{sec})}}
+
+\newglossaryentry{halting problem} {
+  name = durma problemi,
+  description = {(Herhangi $e$, $n$ için)~$M_e$ Turing makinesinin~$n$ çizgili
+    bir girdide durup durmadığını belirleme problemi
+    (bkz.~\olref[tur][und][hal]{sec})}}
+
+\newglossaryentry{bound} {
+  name = bağlı,
+  sort = {bagli},
+  description = {Bir değişkenin, aynı değişkeni kullanan bir niceleyicinin
+    kapsamındaki oluşumu (bkz.~\olref[fol][syn][fvs]{sec})}}
+
+\newglossaryentry{free} {
+  name = serbest,
+  description = {\Gls{bound} olmayan bir değişken oluşumu
+    (bkz.~\olref[fol][syn][fvs]{sec})}}
+
+\newglossaryentry{compactness theorem} {
+  name = {tıkızlık teoremi},
+  sort = {tikizlik teoremi},
+  description = {\Gls{finitely satisfiable} her tümceler kümesinin sağlanabilir
+    olduğunu belirtir (bkz.~\olref[fol][com][com]{sec})}}
+
+\newglossaryentry{ls}{
+  name = {Löwenheim--Skolem Teoremi},
+  sort = {lowenheim-skolem teoremi},
+  description = {Sağlanabilir her tümceler kümesinin sayılabilir bir modeli
+    olduğunu belirtir (bkz.~\olref[fol][com][dls]{sec})}}
+
+\newglossaryentry{Church-Turing Theorem}{
+  name = {Church--Turing Teoremi},
+  sort = {church-turing teoremi},
+  description = {Birinci dereceden mantığın verilen bir tümcesinin \gls{valid}
+    olup olmadığına karar veren hiçbir Turing makinesinin bulunmadığını
+    belirtir (bkz.~\olref[tur][und][uns]{sec})}}
+
+\newglossaryentry{decision problem}{
+  name = {karar problemi},
+  description = {Birinci dereceden mantığın verilen bir tümcesinin \gls{valid}
+    olup olmadığına karar verme problemi
+    (bkz.~\gls{Church-Turing
+    Theorem})}}
+
+\newglossaryentry{completeness-theorem}{
+  name = {tamlık teoremi},
+  sort = {tamlik teoremi},
+  description = {Birinci dereceden mantığın tam olduğunu belirtir: her
+    \gls{consistent} tümceler kümesi \gls{satisfiable}dir}}

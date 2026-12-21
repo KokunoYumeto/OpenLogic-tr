@@ -30,14 +30,14 @@ tersi de doğrudur. Yani bütün !!{lambda definable} fonksiyonlar kısmi
   $\fn{fromChurch}$ fonksiyonlarını tanımlarız.
 
   Bu özyinelemeli fonksiyonları kullanarak $f$'yi kısmi özyinelemeli bir
-  fonksiyon olarak tanımlayabiliriz. $f$'yi $\lambd$ ile tanımlayan bir
-  $\lambd$-terimi $F$ vardır. $f(n_1,\dots,n_k)$'yi hesaplamak için önce
+  fonksiyon olarak tanımlayabiliriz. Öyle bir $\lambd$-terimi $F$ vardır ki
+  $f$'yi !!{lambda define}. $f(n_1,\dots,n_k)$'yi hesaplamak için önce
   $\fn{toChurch}(n_i)$ ile karşılık gelen Church sayılarının Gödel sayılarını
   elde ederiz; bunları $\Gn{F}$'ye ekleyerek
   $F\num{n_1}\dots\num{n_k}$ teriminin Gödel sayısını kurarız. Şimdi bu
   Gödel sayısına $\fn{normalize}$ uygularız. $f(n_1,\dots,n_k)$ tanımlıysa
   $F\num{n_1}\dots\num{n_k}$ bir normal biçime sahiptir ve bu normal biçim
-  bir Church sayısı olmak zorundadır. $f(n_1,\dots,n_k)$ tanımsızsa normal
+  bir Church sayısı olmak zorundadır. Aksi durumda normal
   biçim yoktur; dolayısıyla
   \[
   \fn{normalize}(\Gn{F\num{n_1}\dots\num{n_k}})

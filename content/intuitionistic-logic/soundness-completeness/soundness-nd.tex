@@ -39,7 +39,7 @@ olarak gerektirdiğini göstereceğiz.
       olduğunu gösterir. Tümevarım varsayımı gereği
       $\Gamma \Entails !B$ ve $\Delta \Entails !C$ olur. Bütün !!{undischarged} varsayımlar bu !!{derivation} içinde
       $\Gamma$ ile $\Delta$'nın birleşimi olduğundan
-      $\Gamma\cup\Delta\Entails !B\land !C$
+      $\Gamma\cup\Delta\Entails !A\land !B$
       göstermeliyiz. $\mSat{M}{\Gamma\cup\Delta}[w]$ varsayın. O zaman
       $\mSat{M}{\Gamma}[w]$ da olur. $\Gamma\Entails !B$ olduğundan
       $\mSat{M}{!B}[w]$; benzer biçimde $\mSat{M}{!C}[w]$ olur. Böylece
@@ -89,7 +89,7 @@ olarak gerektirdiğini göstereceğiz.
     $\Delta_1\cup\{!B\}\Entails !D$ olduğundan $\mSat{M}{!D}[w]$.
     (b)~$\mSat{M}{!C}[w]$. O zaman
     $\mSat{M}{\Delta_2\cup\{!C\}}[w]$. Ayrıca
-    $\Delta_2\cup\{!C\}\Entails !D$ olduğundan $\mSat{M}{!D}[w]$.
+    $\Delta_2\cup !C\Entails !D$ olduğundan $\mSat{M}{!D}[w]$.
     Her iki durumda da istediğimiz gibi $\mSat{M}{!D}[w]$ olur.}
 
   \item !!^{derivation}, $!B\lif !C$ sonucunu veren $\Intro{\lif}$ ile

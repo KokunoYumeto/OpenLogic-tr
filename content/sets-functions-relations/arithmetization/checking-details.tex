@@ -67,7 +67,7 @@ Benzer biçimde, \emph{Toplamsal ters} özelliği şöyle ispatlanır:
 $i \in \Int$ sabit olsun; dolayısıyla bazı $a,b \in \Nat$ için
 $i = \equivrep{a,b}{}$ olur. $j = \equivrep{b,a}{} \in \Int$ olsun.
 Doğal sayıların davranışından yararlanırsak $(a+b) + 0 = 0 + (a+b)$ olur;
-tanım gereği $\tuple{a+b, b+a} \Intequiv \tuple{0,0}$ ve dolayısıyla
+tanım gereği $\tuple{a+b, b+a} \sim_\Int \tuple{0,0}$ ve dolayısıyla
 $\equivrep{a+b, b+a}{} = \equivrep{0, 0}{} = 0_\Int$ elde edilir. Öyleyse
 $i + j = \equivrep{a,b}{}+\equivrep{b,a}{}=\equivrep{a+b, b+a}{}
 = \equivrep{0, 0}{} = 0_\Int$.
@@ -108,7 +108,7 @@ oluşturduğunu göstermeliyiz.\footnote{\Olref[sfr][rel][ord]{def:linearorder}'
 hatırlayın: tam sıralama; yansımalı, geçişli, ters simetrik ve bağlantılı bir
 bağıntıdır. Sıralama bağıntıları bağlamında bağlantılılığa bazen
 \emph{üçleme} denir; çünkü her $a$ ve $b$ için
-$a < b,\ a = b,\ a > b$ seçeneklerinden tam biri geçerlidir.}
+$a \leq b \lor a = b \lor a \geq b$ geçerlidir.}
 
 \begin{defn}
 Bir \emph{sıralı halka}, ayrıca bir $\leq$ tam sıralama bağıntısına sahip olan
@@ -171,7 +171,7 @@ $p + q < p_1 + q_1 \in \alpha + \beta$ olur; öyleyse
 $\alpha + \beta$'nın en büyük elemanı yoktur.
 \end{proof}
 
-Benzer çabalar, uygun çıkarma ve bölme işlemleri ayrıca tanımlandıktan sonra
+Benzer çabalar
 $\alpha - \beta$, $\alpha \times \beta$ ve $\alpha \div \beta$'nın kesim
 olduğunu denetlemenizi sağlar (son durumda $\beta$'nın sıfır kesimi olduğu
 durumu dışarıda bırakırız). Bunu yine size bırakacağız.

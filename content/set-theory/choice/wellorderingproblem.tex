@@ -27,8 +27,8 @@ $\dom{f}=A\setminus\{\emptyset\}$ ise ve ancak o zaman $f$'ye
 \emph{$A$ için bir seçim fonksiyonu} deriz.
 \end{defn}
 
-Sezgisel olarak $A$ için bir seçim fonksiyonu, her (boş olmayan)
-$x\in A$ kümesinden belirli bir $f(x)$ elemanını \emph{seçer}. Öyleyse
+Sezgisel olarak, her (boş olmayan) $x\in A$ kümesi için $A$'ya yönelik
+bir seçim fonksiyonu, $x$'ten belirli bir $f(x)$ elemanını \emph{seçer}. Öyleyse
 Seçim Aksiyomu şudur:
 
 \begin{axiom}[Seçim]
@@ -45,11 +45,10 @@ Zermelo, Seçim'in iyi sıralamayı gerektirdiğini ve tersini gösterdi:
 \emph{Soldan sağa.} $A$ bir kümeler kümesi olsun. Birleşim Aksiyomu
 gereği $\bigcup A$ vardır; dolayısıyla İyi Sıralama gereği
 $\bigcup A$'yı iyi sıralayan bir $<$ bağıntısı vardır. Şimdi
-$f(x)=\text{$x$'in $<$-en küçük elemanı}$ olsun. Bu, $A$ için bir seçim
+$f(x) = \text{$<$-en küçük elemanı (}x\text{ kümesinin)}$ olsun. Bu, $A$ için bir seçim
 fonksiyonudur.
 
-\emph{Sağdan sola.} $A$ sabit olsun. $A=\emptyset$ ise sonuç açıktır;
-bundan sonra $A\neq\emptyset$ varsayın. Seçim gereği
+\emph{Sağdan sola.} $A$ sabit olsun. Seçim gereği
 $\Pow{A}\setminus\{\emptyset\}$ için bir $f$ seçim fonksiyonu vardır.
 Sonlu Ötesi Özyineleme'yi kullanarak bir fonksiyon tanımlayın:
 \begin{align*}
@@ -62,30 +61,30 @@ Sonlu Ötesi Özyineleme'yi kullanarak bir fonksiyon tanımlayın:
 \end{align*}
 ``Dur!'' yönergesi, aksi hâlde daha uzun olacak bir tanımın yalnızca
 kısaltmasıdır. Yani $A=\funimage{g}{\alpha}$ ilk kez olduğunda bütün
-$\alpha\leq\delta$ için $g(\delta)=A$ olsun. İlk aşamada bunun yalnızca
+$\delta \leq \alpha$ için $g(\delta)=A$ olsun. İlk aşamada bunun yalnızca
 bir \emph{terim} tanımladığından emin olabiliriz (bkz.
 \Olref[sth][spine][recursion]{transrecursionschema} sonrasındaki
 açıklamalar); fakat gerçekten gereksinim duyduğumuz fonksiyonu elde
 ettiğimizi göstereceğiz.
 
-$f$ bir seçim fonksiyonu olduğundan her $\alpha$ için (durmadan önce)
+$f$ bir seçim fonksiyonu olduğundan her $\alpha$ için (tanımlı olduğunda)
 $g(\alpha)=f(A\setminus\funimage{g}{\alpha})\in
 A\setminus\funimage{g}{\alpha}$; yani
 $g(\alpha)\notin\funimage{g}{\alpha}$ olur. Dolayısıyla
 $g(\alpha)=g(\beta)$ ise
 $g(\beta)\notin\funimage{g}{\alpha}$, yani $\beta\notin\alpha$ olur;
 benzer biçimde $\alpha\notin\beta$. Üçlü Karşılaştırma gereği
-$\alpha=\beta$. Öyleyse $g$, durmadan önce !!{injective}.
+$\alpha=\beta$. Öyleyse $g$ !!{injective}.
 
 Sonra gerçekten durduğumuzu, yani $A=g[\alpha]$ olan (en küçük) bir
 $\alpha$ sıra sayısının bulunduğunu gözlemleyin. Tersini varsayalım;
 o zaman $g$ !!{injective} olduğundan her $\alpha$ sıra sayısı için
-$\cardless{\alpha}{A}$ olurdu; bu ise \olref[hartogs]{HartogsLemma} ile
-çelişir. Dolayısıyla ayrıca $\ran{g\restriction\alpha}=A$ olur.
+$\cardless{\alpha}{\Pow{A} \setminus \{\emptyset\}}$ olurdu; bu ise \olref[hartogs]{HartogsLemma} ile
+çelişir. Dolayısıyla ayrıca $\ran{g} = A$ olur.
 
-Bu olgular bir araya getirildiğinde $g\restriction\alpha$, bir sıra
+Bu olgular bir araya getirildiğinde $g$, bir sıra
 sayısından $A$'ya giden bir !!a{bijection} olur. Artık
-$g\restriction\alpha$, $A$'yı iyi sıralamak için kullanılabilir.
+$g$, $A$'yı iyi sıralamak için kullanılabilir.
 \end{proof}
 
 Dolayısıyla İyi Sıralama ve Seçim birlikte ayakta kalır ya da birlikte

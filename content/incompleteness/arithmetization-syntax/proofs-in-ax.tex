@@ -84,9 +84,9 @@ göstermeliyiz.
   birleştirdiğimizde $!A$'yı elde ettiğimiz !!{formula}s $!B$ ile $!C$ varsa,
   $!A$ bu aksiyom şemasının bir örneklemesidir. $!A$'nın Gödel numarası $n$
   üzerinde karşılık gelen özelliği sınayabiliriz; çünkü dizilerin
-  birleştirilmesi ilkel özyinelemelidir. Ayrıca bağıntı geçerli olduğunda
-  $!B$ ile $!C$, $!A$'nın alt-!!{formula}s{}i oldukları için Gödel numaraları
-  $!A$'nın Gödel numarasından küçük olmalıdır. Dolayısıyla şöyle
+  birleştirilmesi ilkel özyinelemelidir ve $!B$ ile $!C$'nin Gödel numaraları
+  $!A$'nın Gödel numarasından küçük olmalıdır, çünkü bağıntı geçerli olduğunda
+  hem $!B$ hem de $!C$, $!A$'nın alt-!!{formula}s{}idir. Dolayısıyla şöyle
   tanımlayabiliriz:
   \begin{multline*}
   \fn{IsAx}_{!B \lif (!C \lif !B)}(n) \defiff \bexists{b< n}{
@@ -97,9 +97,9 @@ göstermeliyiz.
   Her aksiyom şeması için böyle bir tanımımız varsa bunların ayrışımı,
   ``$n$ bir aksiyomun Gödel numarasıdır'' biçimindeki $\fn{IsAx}(n)$
   özelliğini tanımlar.
-\item $\delta$'nın $i$'inci satırı, ancak ve ancak $j,k<i$ olan ve $j$'inci
+\item $\delta$'nın $i$'inci satırı, ancak ve ancak $j$'inci
   satırdaki !!{sentence} bir $!A$ formülü, $k$'ıncı satırdaki tümce
-  $!A \lif !B$, $i$'inci satırdaki tümce de $!B$ olacak biçimde $j$ ile $k$
+  $!A \lif !B$, $i$'inci satırdaki tümce de $!B$ olacak biçimde $j$ ve $k < i$
   satırları varsa modus ponens ile gerekçelendirilmiştir:
   \begin{multline*}
     \fn{MP}(d, i) \defiff \bexists{j < i}{\bexists{k < i}{}}\\
@@ -117,13 +117,13 @@ göstermeliyiz.
   \item yalnızca tek bir $x$ değişkeninin serbest olduğu !!a{formula}~$!A(x)$
     vardır ve
   \item $i$'inci satır $!B \lif \lforall[x][!A(x)]$ içerir,
-  \item bir $c$ sabiti için $j<i$ olan bir $j$ satırı
+  \item bir $c$ sabiti için $j < i$ olan bir satır
     $!B \lif \Subst{!A}{c}{x}$ içerir,
-  \item ayrıca $c$, $!B$ içinde geçmez.
+  \item ayrıca $!B$ içinde geçmez.
   \end{enumerate}
   Bunların tümü ilkel özyinelemeli biçimde sınanabilir. Çünkü $!B$, $!A(x)$
   ve $x$'in Gödel numaraları $i$'inci satırdaki formülün Gödel numarasından,
-  $c$'nin Gödel numarası da $j$'inci satırdaki formülün Gödel numarasından
+  $a$'nın Gödel numarası da $j$'inci satırdaki formülün Gödel numarasından
   küçüktür:
   \begin{multline*}
     \fn{QR}_1(d, i) \defiff \bexists{b < (d)_i}{\bexists{x <
@@ -196,7 +196,7 @@ göre bu, $\Proves (!B_1 \lif (!B_2 \lif
 !!a{sentence}{}nin bu biçimde olup olmadığı ilkel özyinelemeli biçimde
 sınanabilir. Böylece $x$'i, Gödel numarası $y$ olan !!{sentence}{}nin
 \emph{$\Gamma$'dan} !!a{derivation}{}inin Gödel numarası olarak görmek yerine,
-yukarıdaki biçimde iç içe geçmiş bir koşullunun $\emptyset$'tan
+$x$'i yukarıdaki biçimde iç içe geçmiş bir koşullunun $\emptyset$'tan
 !!a{derivation}{}inin Gödel numarası olarak görürüz.
 
 Önce bir !!{sentence}s dizimiz varsa bütün bu tümceleri önbileşen, verilmiş

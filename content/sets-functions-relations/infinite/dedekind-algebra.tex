@@ -39,25 +39,25 @@ ifade etmekti:
 Ancak bunu ağır ağır açmamız gerekecek.
 
 \begin{defn}\ollabel{Closure}
-	Her $A$ kümesi, her $f\colon A\to A$ fonksiyonu ve her $X\subseteq A$ için, $X$'e ancak
+	Her $f$ fonksiyonu için, $X$ kümesine ancak
 	ve ancak $(\forall x\in X)f(x)\in X$ ise \emph{$f$ altında kapalı} denir.
-	Şimdi her $o\in A$ için şöyle tanımlayalım:
-	$$\closureofunder{f}{o} = \bigcap\Setabs{X}{X\subseteq A,\ o \in X
-\text{ ve $X$, $f$ altında kapalıdır}}$$
+	Şimdi her $o$ için şöyle tanımlayalım:
+	$$\closureofunder{f}{o} = \bigcap\Setabs{X}{o \in X\text{ ve }X
+\text{, $f$ altında kapalıdır}}$$
 \end{defn}
 
 Böylece $\closureofunder{f}{o}$, $o$'yu !!a{element} olarak içeren ve $f$
-altında kapalı olan bütün $A$ alt kümelerinin kesişimidir. Dolayısıyla sezgisel
+altında kapalı olan bütün kümelerin kesişimidir. Dolayısıyla sezgisel
 olarak $\closureofunder{f}{o}$, $o$'yu !!a{element} olarak içeren \emph{en
 küçük} $f$ altında kapalı kümedir. Sıradaki sonuç bu sezgisel düşünceyi
 kesinleştirir:
 \begin{lem}\ollabel{closureproperties}
-	Her $A$ kümesi, her $f\colon A\to A$ fonksiyonu ve her $o\in A$ için:
+	Her $f$ fonksiyonu ve her $o\in A$ için:
 	\begin{enumerate}
 		\item\ollabel{closurehaselem} $o \in \closureofunder{f}{o}$; ve
 		\item\ollabel{closureclosed} $\closureofunder{f}{o}$, $f$ altında
 		kapalıdır; ve
-		\item\ollabel{closuresmallest} $X\subseteq A$, $f$ altında kapalı ve
+		\item\ollabel{closuresmallest} $X$, $f$ altında kapalı ve
 		$o\in X$ ise $\closureofunder{f}{o} \subseteq X$.
 	\end{enumerate}
 \end{lem}
@@ -118,7 +118,7 @@ olduğundan $o\notin\ran{f}$.
 $f\subseteq g$ de bire bir olmalıdır.
 
 \Olref{ded:closure} için: \olref{closureproperties}'e göre $A$, $g$ altında
-kapalıdır; dolayısıyla özellikle $f$ altında da kapalıdır. Bu yüzden yine
+kapalıdır; dolayısıyla özellikle $A$, $f$ altında da kapalıdır. Bu yüzden yine
 \olref{closureproperties}'e göre $\closureofunder{f}{o}\subseteq A$.
 Ayrıca $\closureofunder{f}{o}$, $f$ altında kapalı ve
 $f=\funrestrictionto{g}{A}$ olduğundan $g$ altında da kapalıdır. Dolayısıyla

@@ -47,12 +47,12 @@ için $g$'yi nasıl kullanabileceğinizi göstererek yapın.
 
 \begin{proof}[{\Olref[nen-alt]{thm:nonenum-pownat}}'nin indirgemeyle ispatı]
 Bir indirgeme için $\Pow{\Nat}$'nin !!{enumerable} olduğunu ve dolayısıyla
-$N_1$, $N_2$, $N_3$, \dots{} biçiminde bir numaralandırmasının bulunduğunu
+$N_{1}$, $N_{2}$, $N_{3}$, \dots{} biçiminde bir numaralandırmasının bulunduğunu
 varsayın.
 
-$f\colon\Pow{\Nat}\to\Bin^\omega$ fonksiyonunu, $f(N)$ bütün
-$n\in\Nat$ için $s(n)=1$ ancak ve ancak $n\in N$, aksi hâlde $s(n)=0$ olacak
-biçimdeki $s$ dizgisi olsun diyerek tanımlayın.
+$f\colon\Pow{\Nat}\to\Bin^\omega$ fonksiyonunu, $f(N)$
+$s_{k}(n)=1$ ancak ve ancak $n\in N$, aksi hâlde $s_k(n)=0$ olacak
+biçimdeki $s_{k}$ dizgisi olsun diyerek tanımlayın.
 
 Bu açıkça bir fonksiyon tanımlar; çünkü $N\subseteq\Nat$ olduğunda herhangi
 bir $n\in\Nat$ ya $N$'nin bir !!a{element}{}ıdır ya da değildir. Örneğin çift
@@ -83,7 +83,6 @@ Dolayısıyla $\Pow{\Nat}$ !!{enumerable} olsaydı $\Bin^\omega$ da
 !!{nonenumerable}{}dır.
 \end{proof}
 
-% Aşağıdaki açıklama kaynakta yorum satırları içinde tutulmuştur.
 %\begin{explain}
 %İndirgemenin hangi yönde yapıldığı konusunda kafa karışıklığı yaşamak
 %kolaydır. Örneğin bir !!{surjective} $g\colon\Bin^\omega\to X$ fonksiyonu
@@ -95,12 +94,12 @@ Dolayısıyla $\Pow{\Nat}$ !!{enumerable} olsaydı $\Bin^\omega$ da
 %listesinin $Y$'nin bütün !!{element}{}ını içereceği güvence altında olmaz.
 %Örneğin $h\colon\Nat\to\Bin^\omega$,
 %\[
-%h(n)=\underbrace{00\dots0}_{\text{$n$ tane $0$}}111\dots
+%h(n)=\underbrace{000\dots0}_{\text{$n$ tane $0$}}
 %\]
 %ile tanımlanan bir fonksiyondur; fakat $\Nat$ !!{enumerable}{}dir.
 %\end{explain}
 
-\begin{prob}\label{sfr:siz:red-alt:prob:nat-nat}
+\begin{prob}\label{sfr:siz:red:prob:nat-nat}
   Bütün $f\colon\Nat\to\Nat$ fonksiyonlarının kümesi $X$'in bir indirgeme
   argümanıyla !!{nonenumerable} olduğunu gösterin. (İpucu: $X$'ten
   $\Bin^\omega$'ya örten bir fonksiyon verin.)
@@ -117,7 +116,6 @@ Doğal sayıların sonsuz dizileri kümesi $\Nat^\omega$'nın bir indirgeme
 argümanıyla !!{nonenumerable} olduğunu gösterin.
 \end{prob}
 
-% Aşağıdaki problem kaynakta yorum satırları içinde tutulmuştur.
 %\begin{prob}
 %$P$, $\Nat$'den $\{0\}$'a giden fonksiyonlar kümesi; $Q$ da pozitif tam
 %sayılardan $\{0\}$'a giden \emph{kısmi} fonksiyonlar kümesi olsun. $P$'nin

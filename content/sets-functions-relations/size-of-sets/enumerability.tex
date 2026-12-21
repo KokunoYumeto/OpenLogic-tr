@@ -72,7 +72,7 @@ Numaralandırmalarla ilgili birkaç nokta:
   !!{element}s{}ı çıkararak bir numaralandırmadaki tekrarları kaldırabiliriz.
   Örneğin numaralandırmayı, $x_i$ eğer $x_1$, \dots, $x_{i-1}$ arasında
   bulunmayan bir $A$ !!a{element}{}ı ise onu listelediğimiz, zaten $x_1$,
-  \dots,~$x_{i-1}$ arasında yer alıyorsa da listeden çıkardığımız yeni bir
+  \dots,~$x_{i-1}$ arasında yer alıyorsa da $x_i$'yi listeden çıkardığımız yeni bir
   numaralandırmaya dönüştürebiliriz.
 \end{proof}
 
@@ -81,7 +81,7 @@ bunlara ilişkin sonuçları ispatlamak için daha kesin bir tanıma ihtiyacım�
 olduğunu gösterir. Aşağıdaki tanım bunu sağlar.
 
 \begin{defn}[Numaralandırma, biçimsel tanım]
-Boş olmayan, yani $A\neq\emptyset$ olan bir $A$ kümesinin bir
+Bir $A\neq\emptyset$ kümesinin bir
 \emph{numaralandırması}, herhangi bir
 !!{surjective} $f \colon \PosInt \to A$ fonksiyonudur.
 \end{defn}
@@ -113,8 +113,8 @@ fonksiyonu belirler.
 \end{defn}
 
 \begin{ex}
-Pozitif tam sayıların bir numaralandırması, $f(n)=n$ ile verilen özdeşlik
-fonksiyonudur. Doğal sayıların bir numaralandırması ise $g(n)=n-1$
+Pozitif tam sayıların ($\PosInt$) bir numaralandırması, $f(n)=n$ ile verilen özdeşlik
+fonksiyonudur. Doğal sayılar $\Nat$'nin bir numaralandırması ise $g(n)=n-1$
 fonksiyonudur.
 \end{ex}
 
@@ -163,7 +163,7 @@ f(n) = \begin{cases}
   gösterin. Bunun için !!{surjective} $f\colon \PosInt \to A$ ve $g\colon
   \PosInt \to B$ fonksiyonlarının bulunduğunu varsayın; bir !!{surjective}
   $h\colon \PosInt \to A \cup B$ fonksiyonu tanımlayıp !!{surjective}
-  olduğunu ispatlayın. $A$ ya da $B$'nin $\emptyset$ olduğu durumları da ele
+  olduğunu ispatlayın. $A$ ya da $B = \emptyset$ olduğu durumları da ele
   alın.
 \end{prob}
 
@@ -182,7 +182,7 @@ f(n) = \begin{cases}
   !!{enumerable} olduğu olgusunu varsayabilirsiniz.
 \end{prob}
 
-Bir kümenin !!{element}{}ını listelerken saymaya ilk !!{element}{}dan başlamak
+Bir kümenin !!{element}{}ını listelerken saymaya $1$'inci !!{element}{}dan başlamak
 belki daha doğal olsa da matematikçiler nesneleri saymak için doğal
 sayıları~$\Nat$ kullanmayı sever. Bir listenin $0$'ıncı, $1$'inci, $2$'nci
 vb. !!{element}s{}ından söz ederler. Buna uygun olarak bir numaralandırmayı
@@ -241,7 +241,7 @@ $g\colon Z \to A$ vardır.
 
   $A$'nın her elemanı $f(1)$, $f(2)$, \dots{} arasında bulunduğu ($f$
   !!{surjective} olduğu) ve dolayısıyla sonunda bazı $i$ için $g(i)$'nin bir
-  değeri olacağı için $g$ !!{surjective}{}dir. $g$ aynı zamanda
+  değeri olacağı için $g$ !!{surjective}{}dir. Aynı zamanda
   !!{injective}{}dir; çünkü $g(j)=g(i)$ olacak biçimde bir $j<i$ bulunsaydı
   $g(i)$ zaten $g(1)$, \dots, $g(i-1)$ arasında olurdu; bu da $g$'yi
   tanımlama biçimimize aykırıdır.
