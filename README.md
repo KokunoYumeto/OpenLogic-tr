@@ -4,7 +4,7 @@
 
 **[Tam metni indirin (PDF)](https://github.com/KokunoYumeto/OpenLogic-tr/releases/latest/download/open-logic-complete-tr.pdf)**
 
-**Ders kitabı:**
+**Ders kitapları:**
 
 - _[Kümeler, Mantık, Hesaplama](textbooks/sets-logic-computation)_, Richard Zach'ın _Sets, Logic, Computation_ kitabının çevirisi: [ekran sürümü (PDF)](https://github.com/KokunoYumeto/OpenLogic-tr/releases/latest/download/slc-screen-tr.pdf), [baskı sürümü (PDF)](https://github.com/KokunoYumeto/OpenLogic-tr/releases/latest/download/slc-print-tr.pdf), [kapak (PDF)](https://github.com/KokunoYumeto/OpenLogic-tr/releases/latest/download/slc-print-cover-tr.pdf).
 - _[Eksiklik ve Hesaplanabilirlik](textbooks/incompleteness-computability)_ (_Incompleteness and Computability_): [ekran sürümü (PDF)](https://github.com/KokunoYumeto/OpenLogic-tr/releases/latest/download/ic-screen-tr.pdf), [baskı sürümü (PDF)](https://github.com/KokunoYumeto/OpenLogic-tr/releases/latest/download/ic-print-tr.pdf), [kapak (PDF)](https://github.com/KokunoYumeto/OpenLogic-tr/releases/latest/download/ic-print-cover-tr.pdf).
