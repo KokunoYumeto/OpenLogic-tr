@@ -245,6 +245,12 @@
 \AddToHook{env/reading/begin}{\OLP@wfclear}
 \expandafter\pretocmd\csname\string\olphoto\endcsname{\OLP@wfclear}{}%
   {\PackageWarning{OpenLogic}{photos: the space below a portrait is left as it is}}
+% a biography that begins near the foot of a page, where its portrait does not fit: wrapfig breaks the page right after
+% the heading, which stays behind alone. A biography's heading needs the room of a few lines of its text, or it goes to
+% the next page with them; a portrait still beside the text above ends first (Codex found two such headings, 21 Dec 2026)
+\RequirePackage{needspace}
+\def\OLP@bio{bio}
+\AddToHook{cmd/section/before}{\edef\OLP@tmp{\theolchapter}\ifx\OLP@tmp\OLP@bio\OLP@wfclear\Needspace{8\baselineskip}\fi}
 \makeatother
 
 \begin{document}
