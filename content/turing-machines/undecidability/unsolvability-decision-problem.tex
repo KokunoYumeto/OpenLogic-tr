@@ -12,7 +12,7 @@
 \begin{thm}
 \ollabel{thm:decision-prob}
 Karar problemi çözülemezdir: Öyle bir Turing makinesi~$D$ yoktur ki birinci
-dereceden mantığın !!a{sentence}~$!B$ şeridinde girdi olarak verildiğinde
+dereceden mantığın bir !!{sentence}{}si~$!B$ şeridinde girdi olarak verildiğinde
 sonunda dursun ve ancak ve ancak $!B$ geçerliyse $1$, aksi durumda $0$
 çıktısını versin.
 \end{thm}
@@ -36,24 +36,24 @@ Turing makinesinin bulunamayacağını biliyoruz.
 \end{proof}
 
 \begin{cor}\ollabel{cor:undecidable-sat}%
-Birinci dereceden mantığın keyfî bir !!{sentence}{}nin doyurulabilir olup
+Birinci dereceden mantığın keyfî bir !!{sentence}{}nin sağlanabilir olup
 olmadığı karar verilemezdir.
 \end{cor}
 
 \begin{proof}
-  Doyurulabilirliğe bir $S$ Turing makinesince karar verilebildiğini
+  Sağlanabilirliğe bir $S$ Turing makinesince karar verilebildiğini
   varsayalım. O zaman karar problemini şöyle çözebilirdik: Girdi olarak
   !!a{sentence}~$!B$ verildiğinde $!B$'yi bir kare sağa taşıyın. $1$. kareye
   dönüp $\lnot$ simgesini yazın.
 
   Şimdi $S$ Turing makinesini çalıştırın. Makine sonunda şeritte ya $1$
-  ($\lnot !B$ doyurulabilir ise) ya da $0$ ($\lnot !B$ doyurulamaz ise)
+  ($\lnot !B$ sağlanabilir ise) ya da $0$ ($\lnot !B$ sağlanamaz ise)
   çıktısıyla durur. $1$. karede bir~$\TMstroke$ varsa onu silin; $1$. kare
   boşsa bir~$\TMstroke$ yazıp durun.
 
   Bu Turing makinesi her zaman durur ve ancak ve ancak $\lnot !B$
-  doyurulamazsa $1$, aksi durumda $0$ çıktısını verir. $!B$ ancak ve ancak
-  $\lnot !B$ doyurulamazsa geçerli olduğundan makine ancak ve ancak $!B$
+  sağlanamazsa $1$, aksi durumda $0$ çıktısını verir. $!B$ ancak ve ancak
+  $\lnot !B$ sağlanamazsa geçerli olduğundan makine ancak ve ancak $!B$
   geçerliyse $1$, aksi durumda $0$ çıktısını verir; yani karar problemini
   çözerdi.
 \end{proof}
@@ -71,7 +71,7 @@ veren, ama yanıt ``hayır'' ise yalnızca durmayan bir Turing makinesi
   \ollabel{thm:valid-ce}%
   Birinci dereceden !!{sentence}s{}in geçerliliği yarı karar verilebilirdir:
   Bir $E$ Turing makinesi vardır: Birinci dereceden mantığın
-  !!a{sentence}~$!B$ şeridinde girdi olarak
+  bir !!{sentence}{}si~$!B$ şeridinde girdi olarak
   verildiğinde ancak ve ancak $!B$ geçerliyse sonunda durup $1$ çıktısını
   verir; aksi durumda durmaz.
 \end{thm}

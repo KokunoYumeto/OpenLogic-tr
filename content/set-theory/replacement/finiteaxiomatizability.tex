@@ -20,7 +20,7 @@ $\ZF$ \emph{hakkında} bir ispat olduğuna dikkat edin:
 	$\Th{T} \Proves \ZF$ olacak biçimde sonlu bir $\Th{T}$ sabit olsun.
 	Dolayısıyla $\Th{T}$ Yansıma'yı, yani
 	\olref[sth][replacement][ref]{reflectionschema}'yi ispatlar.
-	$\Th{T}$ sonlu olduğundan onu tek bir $\theta$ evetlemesi olarak
+	$\Th{T}$ sonlu olduğundan onu tek bir $\theta$ ve bağlacı olarak
 	yeniden yazabiliriz. Bu formülle yansıma yapınca $\Th{T} \Proves \exists
 	\beta(\theta \liff \theta^{V_\beta})$ olur. Önemsiz biçimde
 	$\Th{T} \Proves \theta$ olduğundan $\Th{T} \Proves \exists \beta\
@@ -37,7 +37,7 @@ $\ZF$ \emph{hakkında} bir ispat olduğuna dikkat edin:
 	\begin{equation}
 		\Th{T} \Proves \exists M \psi(M). \tag{*}\label{Mpsi}
 	\end{equation}
-	$\psi(X)$'in ilk evetlenenini kullanırsak, $\Th{T} \Proves \sigma$
+	$\psi(X)$'in ilk bileşenini kullanırsak, $\Th{T} \Proves \sigma$
 	olduğu her durumda $\Th{T} \Proves \forall X(\psi(X) \lif \sigma^X)$
 	elde ederiz. Dolayısıyla \eqref{Mpsi} gereği:
 	\begin{align*}
@@ -63,7 +63,7 @@ $\ZF$ \emph{hakkında} bir ispat olduğuna dikkat edin:
 \end{prop}
 \begin{proof}
 	Ayırma'nın (sonsuz sayıdaki) örnekleri \emph{dışında} $\Th{T}$'nin bütün
-	aksiyomlarının evetlemesi için $\theta$ kullanın. $\psi$'yi
+	aksiyomlarının ve bağlacı için $\theta$ kullanın. $\psi$'yi
 	\olref{zfnotfinitely} içindeki gibi $\theta$'dan tanımlayarak
 	$\Th{T} \Proves \exists M \psi(M)$ olduğunu gösterebiliriz.
 	
@@ -74,7 +74,7 @@ $\ZF$ \emph{hakkında} bir ispat olduğuna dikkat edin:
 	
 	Ancak şemayı kurmak \olref{zfnotfinitely} içindekinden biraz daha fazla
 	çalışma gerektirir. Sonuçta Ayırma örnekleri $\Th{T}$ içindedir, ama
-	$\theta$'nın evetlenenleri değildir. Yine de her Ayırma örneği
+	$\theta$'nın bileşenleri değildir. Yine de her Ayırma örneği
 	$\sigma$ için $\Th{T} \Proves \forall X(X\text{ geçişlidir} \lif
 	\sigma^X)$ olduğunu ispatlayarak bu engeli aşabiliriz. Bunu okura
 	bırakıyoruz.

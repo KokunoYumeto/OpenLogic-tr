@@ -23,8 +23,8 @@ Kapalı bir !!{tableau}'yu, !!{sentence} $(!A \land !B) \lif !A$ için bulalım.
 
 Yalnızca bir varsayım, dolayısıyla kural uygulayabileceğimiz yalnızca bir
 !!{signed formula} vardır. (Her !!{signed formula} için uygulanabilecek en
-fazla bir kural bulunur: bu, karşılık gelen işaret ve !!{main operator} için
-kuraldır; söz konusu ifade bir !!{sentence}{}dir.) Bu durumda
+fazla bir kural bulunur: bu, karşılık gelen işarete ve !!{sentence}{}nin
+ana işlecine ait kuraldır.) Bu durumda
 $\TRule{\False}{\lif}$ kuralını uygulamamız gerekir.
 \begin{oltableau}
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}},
@@ -41,7 +41,7 @@ izlemek için tümcenin yanına bir onay işareti koyarız. Ancak onay işaretin
 !!^a{signed formula}{}e karşılık gelen kural her açık dalda bir kez uygulandıktan sonra
 ona dönüp kuralı yeniden uygulamamız gerekmez. Burada yalnızca bir dal
 olduğundan kuralın yalnızca bir kez uygulanması gerekir. (Onay işaretlerinin
-tableau ağaçlarını kurmaya yardımcı olduğunu ve tableau sözdiziminin resmî
+tableau ağaçlarını kurmayı yalnızca kolaylaştırdığını ve tableau sözdiziminin resmî
 bir parçası olmadığını unutmayın.)
 
 Kural uygulayabileceğimiz yeni bir !!{signed formula} vardır: $2$.~satırdaki
@@ -76,7 +76,7 @@ Karşılık gelen varsayımla başlarız:
   [\sFmla{\False}{(\lnot \formula{A} \lor \formula{B}) \lif
       (\formula{A} \lif \formula{B})}, just=\TAss]
 \end{oltableau}
-Tek !!{signed formula}, bu !!{tableau} içinde !!{main operator}~$\lif$,
+Bu !!{tableau} içindeki tek !!{signed formula}{}ün ana işleci~$\lif$,
 işaretiyse~$\False$ olduğundan ona $\TRule{\False}{\lif}$ kuralını
 uygular ve şunu elde ederiz:
 \begin{oltableau}
@@ -359,7 +359,7 @@ $\TRule{\True}{\land}$ kuralını uygularız:
   ]
 \end{oltableau}
 
-Karşılaştırmak için, aynı varsayım kümesine ait kuralların farklı bir
+Karşılaştırmak için, aynı varsayım kümesi için kuralların farklı bir
 sırada uygulandığı kapalı bir !!{tableau} şöyledir:
 \begin{oltableau}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},

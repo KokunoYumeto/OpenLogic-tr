@@ -11,7 +11,7 @@
 
 \begin{explain}
 Turing makinelerini ve davranışlarını birinci dereceden mantığın
-!!a{sentence} ile göstermek için uygun bir dil tanımlamamız gerekir. Dil iki
+bir !!{sentence}{}siyle göstermek için uygun bir dil tanımlamamız gerekir. Dil iki
 bölümden oluşur: Makinenin konfigürasyonlarını betimleyen !!{predicate}s ve
 çalıştırma adımlarını (``anları'') ve şeritteki konumları numaralandıran
 ifadeler.
@@ -113,7 +113,7 @@ Aşağıdakiler için $!A(x,y)$, $\sigma\in\Sigma$ olmak üzere
   (((z < x \lor x < z) \land \Obj S_\sigma(z, y))
   \lif \Obj S_\sigma(z, y'))]
 \]
-biçimindeki bütün !!{sentence}s{}in bağlacı olsun. $!A(\num{m},\num{n})$'yi,
+biçimindeki bütün !!{sentence}s{}in ve bağlacı olsun. $!A(\num{m},\num{n})$'yi,
 ``$m$. kare dışında şerit $n+1$ adım sonrasında $n$ adım sonrasıyla aynıdır''
 ifadesini dile getirmek için kullanırız.
 \begin{enumerate}
@@ -152,7 +152,7 @@ yaparız.
 
 $x+1$ biçimindeki sayıların $1$, $2$, \dots{} olduğuna dikkat edin; yani bu,
 makinenin $0$. kareyi tarayıp sola gitmesi gereken durumu kapsamaz (elbette
-bunu yapamaz, yalnızca yerinde kalır). Bu özel durum ikinci bağlaçla kapsanır:
+bunu yapamaz, yalnızca yerinde kalır). Bu özel durum ikinci bileşenle kapsanır:
 Makine $y$ adım sonra $q_i$ durumunda $0$. kareyi tarıyor ve $0$. kare
 $\sigma$ simgesini içeriyorsa $y+1$ adım sonra hâlâ $0$. kareyi taradığını,
 artık $q_j$ durumunda olduğunu, $0$. karedeki simgenin $\sigma'$ olduğunu ve
@@ -169,8 +169,8 @@ $\delta(q_i,\sigma)=\tuple{q_j,\sigma',\TMstay}$ yönergesi için şu
 \end{align*}
 \end{enumerate}
 \end{enumerate}
-Turing makinesi~$M$ ile $w$ girdisi için yukarıdaki bütün !!{sentence}s
-bağlacı $!T(M,w)$ olsun.
+Turing makinesi~$M$ ile $w$ girdisi için yukarıdaki bütün !!{sentence}s{}in
+ve bağlacı $!T(M,w)$ olsun.
 
 $M$'nin sonunda durduğunu ifade etmek için ``belirli sayıda adımdan sonra
 geçiş fonksiyonu tanımsız olacaktır'' diyen bir !!{sentence} bulmamız gerekir.

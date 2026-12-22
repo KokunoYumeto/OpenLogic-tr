@@ -7,7 +7,7 @@
 \begin{document}
 
 \begin{editorial}
-  Bu kısım, doğal tümdengelim için türetilebilirlik bağıntısının ve tutarlılığın
+  Bu kısım, doğal tümdengelim için ispatlanabilirlik bağıntısının ve tutarlılığın
   tanımlarını bir araya getirir.
 \end{editorial}
 
@@ -74,7 +74,7 @@ sonlu $\Gamma_0\subseteq\Gamma$ için $\Log{LK}$ içinde $\Gamma_0\Sequent
 \quad$ sekantını !!{derive} mümkün değilse buna \emph{tutarlı} deriz.
 \end{defn}
 
-\begin{prop}[Yansıma]
+\begin{prop}[Yansımalılık]
 \ollabel{prop:reflexivity}
 $!A \in \Gamma$ ise $\Gamma \Proves !A$.
 \end{prop}
@@ -123,8 +123,8 @@ $\Gamma_0\cup\Delta_0\subseteq\Gamma\cup\Delta$ olduğundan bu,
 $\Gamma\cup\Delta\Proves !B$ olduğunu gösterir.
 \end{proof}
 
-Özellikle $\Gamma \Proves !A$ ve $!A \Proves !B$ ise $\Gamma \Proves !B$
-olduğu sonucu çıkar. Ayrıca $!A_1,\dots,!A_n\Proves !B$ ve her $i$ için
+Bunun özellikle şu anlama geldiğine dikkat edin: $\Gamma \Proves !A$ ve $!A \Proves !B$ ise $\Gamma \Proves !B$
+olur. Ayrıca $!A_1,\dots,!A_n\Proves !B$ ve her $i$ için
 $\Gamma\Proves !A_i$ ise $\Gamma\Proves !B$ olduğu da çıkar.
 
 \begin{prop}

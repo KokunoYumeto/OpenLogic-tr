@@ -93,17 +93,17 @@ $\num{n+m}$'ye indirgenir.
 \end{prop}
 
 \begin{proof}
-  $\fn{Mult}$ terimini $\num{n}$ ve $\num{m}$ Church sayılarına uygulayalım.
+  Bunun nasıl çalıştığını görmek için $\fn{Mult}$ terimini $\num{n}$ ve $\num{m}$ Church sayılarına uygulayalım.
   $\fn{Mult}\,\num{n}\,\num{m}$, $\lambd[fx][\num{n}(\num{m}\,f)x]$'e
   indirgenir. $\num{m} f$ terimi, $f$'yi argümanına $m$ kez uygulayan bir
   fonksiyonu tanımlar. Dolayısıyla $\num{n}(\num{m} f)x$, ``$f$'yi $m$ kez
   uygula'' fonksiyonunu $x$'e $n$ kez uygular. Başka bir deyişle $f$, $x$'e
-  $n\cdot m$ kez uygulanır. Ortaya çıkan normal terim $\num{nm}$ Church
+  $n\cdot m$ kez uygulanır. Ortaya çıkan normal terim de tam olarak $\num{nm}$ Church
   sayısıdır.
 \end{proof}
 
 \begin{editorial}
-Bu terimi $\eta$-indirgemeyle daha da sadeleştirebiliriz:
+Aslında bu terimi $\eta$-indirgemeyle daha da sadeleştirebiliriz:
 \[
   \fn{Mult} \ident \lambd[ab][\lambd[f][a (b f)]].
 \]
@@ -137,7 +137,7 @@ $e b$, sezgisel olarak $b^e$'dir. Ancak $\eta$-indirgeme olmadan
 bu tanım $0$ üssü için çalışmaz.
 \end{editorial}
 
-Church sayıları üzerinde öncül ve çıkarma düşündüğümüz kadar basit değildir;
+Church sayıları üzerinde öncülü ve çıkarmayı tanımlamak düşünebileceğimiz kadar kolay değildir;
 çiftlerin kodlanmasını gerektirir.
 
 \end{document}

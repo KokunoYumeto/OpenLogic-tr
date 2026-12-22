@@ -30,12 +30,12 @@ değilse $\Proves/ !A$ yazarız.
 !!^a{sentence}~$!A$, bir !!{sentence}s kümesi~$\Gamma$'dan ancak ve ancak
 sonlu bir $\Gamma_0 \subseteq \Gamma$ altkümesi ile $\Gamma_0$ içindeki
 !!{sentence}s{}in bir $\Gamma_0'$ dizisi bulunup $\Log{LK}$,
-$\Gamma_0' \Sequent !A$ sekantını türetiyorsa \emph{!!{derivable from}};
+$\Gamma_0' \Sequent !A$ sekantını türetiyorsa \emph{!!{derivable}};
 bunu $\Gamma \Proves !A$ ile gösteririz. $!A$, $\Gamma$'dan
 !!{derivable} değilse $\Gamma \Proves/ !A$ yazarız.
 \end{defn}
 
-Büzülme, zayıflatma ve değiştirme kuralları nedeniyle $\Gamma_0'$ içindeki
+Daraltma, zayıflatma ve yer değiştirme kuralları nedeniyle $\Gamma_0'$ içindeki
 !!{sentence}s{}in sırası ve sayısı önemli değildir: $\Gamma_0' \Sequent !A$
 sekantı !!{derivable} ise $\Gamma_0'$ ile aynı !!{sentence}s{}i içeren her
 $\Gamma_0''$ için $\Gamma_0'' \Sequent !A$ da !!{derivable}{}dir. Örneğin
@@ -54,9 +54,9 @@ $\Gamma_0'' = \tuple{!C, !C, !B}$, yalnızca $\Gamma_0$ içindeki
   \UnaryInf$!C, !C, !B \fCenter !A$
 \end{prooftree}
 Bundan sonra $\Gamma_0$ sonlu bir !!{sentence}s kümesiyse
-$\Gamma_0 \Sequent !A$ ile, önbileşeni $\Gamma_0$ içindeki !!{sentence}s{}in
-bir dizisi olan herhangi bir sekantı kastedecek ve gerekirse büzülme,
-değiştirme ve zayıflatmaları örtük olarak katacağız.
+$\Gamma_0 \Sequent !A$ ile, öncülü $\Gamma_0$ içindeki !!{sentence}s{}in
+bir dizisi olan herhangi bir sekantı kastedecek ve gerekirse daraltma,
+yer değiştirme ve zayıflatmaları örtük olarak katacağız.
 
 \begin{defn}[Tutarlılık]
 Bir tümceler kümesi~$\Gamma$, ancak ve ancak $\Log{LK}$'nin

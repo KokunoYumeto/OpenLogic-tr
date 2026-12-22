@@ -13,7 +13,7 @@
 Birinci dereceden mantığın !!{sentence}s{}i titizlikle
 belirlemek ve !!{variable}s kullanımından doğan sorunları ele almak
 için şu yaklaşımı kullanacağız. Önce \emph{farklı} bir ifadeler kümesi
-tanımlarız: !!{formula}s. Bunu yaptıktan sonra !!{variable}s
+tanımlarız: !!{formula}s. Bunu yaptıktan sonra !!{variable}
 ifadelerinin bunlarda oynadığı rolü ele alabilir ve ``serbest'' ile
 ``bağlı'' !!{variable}s fikirlerine dayanarak !!a{sentence} ifadesini
 (yani serbest !!{variable}s içermeyen !!a{formula} ifadesini)
@@ -27,16 +27,16 @@ mantıksal simgelerini içeren basit bir birinci dereceden dil için
 tanımlayalım. Tam tanımlarımız çok daha genel olacaktır: sonsuz sayıda
 !!{predicate}s ve !!{constant}s bulunmasına izin vereceğiz. Hatta
 !!{constant}s ve !!{variable}s ile birleştirilerek ``terimler''
-oluşturabilen !!{function}s ifadelerini de ele alacağız. Şimdilik
+oluşturabilen !!{function} ifadelerini de ele alacağız. Şimdilik
 yalnızca $\Obj a$ ile değişkenler terimimiz olacak. Sonsuz sayıda
 !!{variable}s gerekir. Resmî olarak $\Obj v_0$, $\Obj v_1$, \dots\
 simgelerini değişken olarak kullanacağız.
 
 \begin{defn}
-\emph{!!{formula}s} kümesi~$\Frm$ aşağıdaki gibi tanımlanır:
+\emph{!!^{formula}s} kümesi~$\Frm$ aşağıdaki gibi tanımlanır:
 \begin{enumerate}
 \item\ollabel{fmls-atom} $\Atom{\Obj P}{\Obj a}$ ve
-  $\Atom{\Obj P}{\Obj v_i}$ birer !!{formula}s ifadesidir
+  $\Atom{\Obj P}{\Obj v_i}$ birer !!{formula} ifadesidir
   ($i\in\Nat$).
 
 \tagitem{prvNot}{\ollabel{fmls-not}$!A$ !!a{formula} ise
@@ -57,7 +57,7 @@ simgelerini değişken olarak kullanacağız.
 $\Atom{\Obj P}{\Obj a}$ ile $\Atom{\Obj P}{\Obj v_i}$ ifadelerinin
 !!{formula}s olduğunu söyler. Bunlara \emph{atomik} !!{formula}s
 denir. Başlangıç noktamızı bunlar verir. Öteki maddeler, daha önce
-oluşturduğumuz !!{formula}s ifadelerinden yenilerini oluşturma yolları
+oluşturduğumuz !!{formula} ifadelerinden yenilerini oluşturma yolları
 verir. Örneğin $\Atom{\Obj P}{\Obj v_2}$,~\olref{fmls-atom} uyarınca
 zaten !!a{formula} olduğundan \olref{fmls-not} uyarınca
 $\lnot\Atom{\Obj P}{\Obj v_2}$ bir !!a{formula} ifadesidir. Ardından
@@ -70,13 +70,13 @@ $\lexists[\Obj v_0][\lexists[\Obj v_0][\Atom{\Obj P}{\Obj a}]]$
 !!{formula}s \emph{sayılır}; fakat gereksiz dış parantezler nedeniyle
 $(\lnot\Atom{\Obj P}{\Obj a})$ sayılmaz.
 
-!!^{formula}s ifadelerini bu biçimde tanımlamaya \emph{tümevarımlı
+!!^{formula} ifadelerini bu biçimde tanımlamaya \emph{tümevarımlı
 tanım} denir ve bu tanım, \emph{yapısal tümevarım} denen bir tümevarımla
 ispat biçimini kullanarak !!{formula}s hakkında ispatlar vermemizi
 sağlar. Bunlar \olref[mth][ind][idf]{sec} ve
 \olref[mth][ind][sti]{sec} içinde genel olarak ele alınmıştır; daha
 sonraki ispatlara geçmeden önce bu kısımları gözden geçirmelisiniz.
-Temel fikir şudur: Bir şeyin bütün !!{formula}s ifadeleri için doğru
+Temel fikir şudur: Bir şeyin bütün !!{formula} ifadeleri için doğru
 olduğunu ispatlamak istiyorsanız önce atomik !!{formula}s için doğru
 olduğunu, ardından herhangi bir~$!A$ (ve~$!B$) !!{formula} ifadesi
 için doğru \emph{ise} $\lnot !A$, $(!A\land !B)$ ve
@@ -86,7 +86,7 @@ doğru olduğunu ispatlar: ilk bölümden atomik
 !!{formula}~$\Atom{\Obj P}{\Obj v_2}$ için doğru olduğunu bilirsiniz.
 İkinci bölümle $\lnot\Atom{\Obj P}{\Obj v_2}$ için ve yine aynı
 bölümle $\lexists[\Obj v_2][\lnot\Atom{\Obj P}{\Obj v_2}]$ için doğru
-olduğunu elde edersiniz. Bütün !!{formula}s, atomik !!{formula}s
+olduğunu elde edersiniz. Bütün !!{formula}s, atomik !!{formula}
 ifadelerinden tümevarımlı olarak üretildiğinden yöntem bunların hepsi
 için çalışır.
 

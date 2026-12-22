@@ -11,7 +11,7 @@
 \olsection{Bir Örnek}
 
 İlk örneğimiz, kümelerin birleşimleri ve kesişimleri hakkındaki şu
-basit olgudur. Bu örnek; tanımların açılmasını, bağlaşımların ve tümel
+basit olgudur. Bu örnek; tanımların açılmasını, ve bağlaçları ile tümel
 iddiaların kanıtlanmasını ve durumlara göre kanıtı gösterecektir.
 
 \begin{prop}
@@ -28,11 +28,11 @@ B) \cap (A \cup C)$ olduğunu göstermek istiyoruz.
 Önce önermenin ifadesindeki ``$=$'' tanımını açarız. Kümelerin özdeş
 olduğunu kanıtlamanın, onların !!{element} bakımından aynı olduğunu
 göstermek anlamına geldiğini hatırlayın. Yani $A \cup (B \cap C)$'nin
-bütün !!{element} aynı zamanda $(A \cup B) \cap (A \cup C)$'nin
-!!{element}s olmalı ve bunun tersi de geçerli olmalıdır. ``Bunun
-tersi'', $(A \cup B) \cap (A \cup C)$'deki her !!{element} için $A
-\cup (B \cap C)$'de de bir !!a{element} bulunması gerektiği anlamına
-gelir. Böylece tanımı açınca bir bağlaşımı kanıtlamak zorunda olduğumuzu
+bütün !!{element}s{}ı aynı zamanda $(A \cup B) \cap (A \cup C)$'nin
+!!{element}s{}ı olmalı ve bunun tersi de geçerli olmalıdır. ``Bunun
+tersi'', $(A \cup B) \cap (A \cup C)$'deki her !!{element}{}ın da $A
+\cup (B \cap C)$'nin bir !!{element}{}ı olması gerektiği anlamına
+gelir. Böylece tanımı açınca bir ve bağlacını kanıtlamak zorunda olduğumuzu
 görürüz. Bunu kaydedelim:
 \end{quote}
 Tanım gereği $A \cup (B \cap C) = (A \cup B) \cap (A \cup C)$, ancak
@@ -40,9 +40,9 @@ ve ancak $A \cup (B \cap C)$'deki her !!{element}, $(A \cup B) \cap (A
 \cup C)$'de bir !!a{element} olarak ve $(A \cup B) \cap (A \cup C)$'deki
 her !!{element}, $A \cup (B \cap C)$'de bir !!a{element} olarak bulunursa geçerlidir.
 \begin{quote}
-Bu bir bağlaşım olduğundan her bileşeni ayrı ayrı kanıtlamalıyız.
-İlkiyle başlayalım: $A \cup (B \cap C)$'deki her !!{element} için aynı
-zamanda $(A \cup B) \cap (A \cup C)$'de bir !!a{element} bulunduğunu
+Bu bir ve bağlacı olduğundan her bileşeni ayrı ayrı kanıtlamalıyız.
+İlkiyle başlayalım: $A \cup (B \cap C)$'deki her !!{element}{}ın aynı
+zamanda $(A \cup B) \cap (A \cup C)$'nin bir !!{element}{}ı olduğunu
 kanıtlayalım.
 
 Bu tümel bir iddiadır; dolayısıyla $A \cup (B \cap C)$'den keyfî bir
@@ -51,8 +51,8 @@ C)$'de bir !!a{element} olarak bulunması gerektiğini gösteririz. Bu keyfî
 !!{element} için ad olarak, örneğin~$z$ değişkenini seçelim.
 Kanıtımız şöyle devam eder:
 \end{quote}
-Önce $A \cup (B \cap C)$'deki her !!{element} için aynı zamanda $(A \cup
-B) \cap (A \cup C)$'de bir !!a{element} bulunduğunu kanıtlayalım. $z
+Önce $A \cup (B \cap C)$'deki her !!{element}{}ın aynı zamanda $(A \cup
+B) \cap (A \cup C)$'nin bir !!{element}{}ı olduğunu kanıtlayalım. $z
 \in A \cup (B \cap C)$ olsun. $z \in (A \cup B) \cap (A \cup C)$
 olduğunu göstermeliyiz.
 \begin{quote}
@@ -68,7 +68,7 @@ geçerlidir; yani burada $z \in A$ ya da $z \in B \cap C$.
 \end{quote}
 $\cup$ tanımı gereği ya $z \in A$ ya da $z \in B \cap C$.
 \begin{quote}
-Bu bir ayrışım olduğundan durumlara göre kanıt kullanmak yararlı
+Bu bir veya bağlacı olduğundan durumlara göre kanıt kullanmak yararlı
 olacaktır. İki durumu ele alıp her birinde hedeflediğimiz sonucun (yani
 ``$z \in (A \cup B) \cap (A \cup C)$'') geçerli olduğunu gösteririz.
 \end{quote}
@@ -116,7 +116,7 @@ ileri sürebiliriz.
 Öyleyse $z \in A \cup (B \cap C)$ ise $z \in (A \cup B) \cap (A \cup C)$.
 \begin{quote}
 Şimdi yalnızca öteki yönü, yani $(A \cup B) \cap (A \cup C)$'deki her
-!!{element} için $A \cup (B \cap C)$'de bir !!a{element} bulunduğunu
+!!{element}{}ın $A \cup (B \cap C)$'nin bir !!{element}{}ı olduğunu
 göstermek istiyoruz. Daha önce olduğu gibi, ilk kümede keyfî bir
 !!{element} bulunduğunu varsayıp onun ikinci kümede olması
 gerektiğini göstererek bu tümel iddiayı kanıtlarız. Ne yapmak üzere
@@ -138,13 +138,13 @@ A$ ya da $z \in B$ ve ayrıca ya $z \in A$ ya da $z \in C$. Bu yine
 durumlara göre bir kanıta benziyor---ancak ``ve'' durumu kafa karıştırıcı
 hâle getiriyor. Bunun üç olasılık bulunduğu anlamına geldiğini
 düşünebilirsiniz: $z$ ya $A$'da ya $B$'de ya da $C$'dedir. Fakat bu bir
-hata olur. Dikkatli olmalıyız; öyleyse her ayrışımı sırayla ele alalım.
+hata olur. Dikkatli olmalıyız; öyleyse her veya bağlacını sırayla ele alalım.
 \end{quote}
 $\cap$ tanımı gereği $z \in A \cup B$ ve $z \in A \cup C$. $\cup$
 tanımı gereği $z \in A$ ya da $z \in B$. Durumları ayıralım.
 \begin{quote}
-İlk ayrışıma odaklandığımız için, $A \cup C$'yi açarak elde ettiğimiz
-ikinci ayrışımı henüz kullanmadık. Aslında ona henüz ihtiyacımız yok.
+İlk veya bağlacına odaklandığımız için, $A \cup C$'yi açarak elde ettiğimiz
+ikinci veya bağlacını henüz kullanmadık. Aslında ona henüz ihtiyacımız yok.
 İlk durum $z \in A$'dır ve bir kümede bulunan bir !!a{element}, o kümenin
 herhangi başka bir kümeyle birleşiminde de bir !!a{element} olarak bulunur. Dolayısıyla 1.
 durum kolaydır:

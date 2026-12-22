@@ -15,15 +15,15 @@
 $\Entails !A\lif !B$ ise $\Entails !A\lif !C$ ve
 $\Entails !C\lif !B$ olacak bir !!a{sentence}~$!C$ vardır; ayrıca
 $!C$ içindeki her !!{constant}, !!{function} ve !!{predicate}
-($\eq$ dışında) hem $!A$ hem $!B$ içinde geçer. !!^{sentence}~$!C$
-ifadesine $!A$ ile $!B$'nin bir \emph{aradeğerleyeni} denir.
+($\eq$ dışında) hem $!A$ hem $!B$ içinde geçer. $!C$ !!{sentence}{}sine
+$!A$ ile $!B$'nin bir \emph{aradeğerleyeni} denir.
 \end{thm}
 
 \begin{proof}
 $\Lang{L}_1$, $!A$'nın; $\Lang{L}_2$, $!B$'nin dili olsun ve
 $\Lang{L}_0 = \Lang{L}_1 \cap \Lang{L}_2$ alalım. Her
 $i\in\{0,1,2\}$ için $\Lang{L}'_i$, $\Lang{L}_i$ diline sonsuz sayıda
-yeni !!{constant}s~$\Obj c_0,\Obj c_1,\Obj c_2,\dots$ eklenerek elde
+yeni !!{constant}~$\Obj c_0,\Obj c_1,\Obj c_2,\dots$ eklenerek elde
 edilsin.
 
 $!A$ sağlanamazsa $\lexists[x][\eq/[x][x]]$ bir aradeğerleyendir.
@@ -47,13 +47,13 @@ $\Delta_{n+1}$ şöyle tanımlansın:
 \begin{enumerate}
 \item $\Gamma_n\cup\{!A_n\}$ ile $\Delta_n$, $\Lang{L}'_0$ içinde
   ayrılamazsa $!A_n$'yi $\Gamma_{n+1}$ içine koyun. Ayrıca $!A_n$,
-  varoluşsal !!{formula}~$\lexists[x][!S]$ ise $\Gamma_n$,
+  varlıksal !!{formula}~$\lexists[x][!S]$ ise $\Gamma_n$,
   $\Delta_n$, $!A_n$ veya $!B_n$ içinde geçmeyen yeni bir
   !!{constant}~$c$ seçip $\Subst{!S}{c}{x}$ ifadesini
   $\Gamma_{n+1}$ içine koyun.
 \item $\Gamma_{n+1}$ ile $\Delta_n\cup\{!B_n\}$, $\Lang{L}'_0$
   içinde ayrılamazsa $!B_n$'yi $\Delta_{n+1}$ içine koyun. Ayrıca
-  $!B_n$, varoluşsal !!{formula}~$\lexists[x][!S]$ ise
+  $!B_n$, varlıksal !!{formula}~$\lexists[x][!S]$ ise
   $\Gamma_{n+1}$, $\Delta_n$, $!A_n$ veya $!B_n$ içinde geçmeyen yeni
   bir !!{constant}~$c$ seçip $\Subst{!S}{c}{x}$ ifadesini
   $\Delta_{n+1}$ içine koyun.
@@ -78,7 +78,7 @@ ispatlayabiliriz:
   $\Gamma_1=\Gamma_0$ ve \olref{part-b}, \olref{part-a} ile aynıdır;
 \item $\Gamma_1=\Gamma_0\cup\{!A_0\}$ ise kuruluş gereği
   $\Gamma_1$ ile $\Delta_0$ ayrılamazdır;
-\item $!A_0$ varoluşsal ve
+\item $!A_0$ varlıksal ve
   $\Gamma_1=\Gamma_0\cup\{\lexists[x][!S],\Subst{!S}{c}{x}\}$ ise,
   kuruluş gereği $\Gamma_0\cup\{\lexists[x][!S]\}$ ile $\Delta_0$
   ayrılamazdır. \Olref[sep]{lem:sep2} gereği
@@ -88,12 +88,12 @@ ispatlayabiliriz:
 Bu, yukarıdaki \olref{part-a} ve \olref{part-b} için tümevarım temelini
 tamamlar. Şimdi tümevarım adımına geçelim. \Olref{part-a} için
 $\Delta_{n+1}=\Delta_n\cup\{!B_n\}$ ise $\Gamma_{n+1}$ ile
-$\Delta_{n+1}$ kuruluş gereği ayrılamazdır ($!B_n$ varoluşsal olsa
+$\Delta_{n+1}$ kuruluş gereği ayrılamazdır ($!B_n$ varlıksal olsa
 bile \olref[sep]{lem:sep2} gereği). $\Delta_{n+1}=\Delta_n$ ise
 ($\Gamma_{n+1}$ ile $\Delta_n\cup\{!B_n\}$ ayrılabildiği için)
 \olref{part-b} tümevarım varsayımını kullanırız. \Olref{part-b} için
 $\Gamma_{n+2}=\Gamma_{n+1}\cup\{!A_{n+1}\}$ ise $\Gamma_{n+2}$ ile
-$\Delta_{n+1}$ kuruluş gereği ayrılamazdır ($!A_{n+1}$ varoluşsal
+$\Delta_{n+1}$ kuruluş gereği ayrılamazdır ($!A_{n+1}$ varlıksal
 olsa bile \olref[sep]{lem:sep2} gereği); $\Gamma_{n+2}=\Gamma_{n+1}$
 ise az önce ispatlanan \olref{part-a} tümevarım adımını kullanırız.
 Böylece \olref{part-a} ve \olref{part-b} üzerindeki tümevarım biter.
@@ -109,13 +109,13 @@ $\lforall[x][\eq[x][x]]$ tarafından ayrılırlardı.
 $\Lang{L}'_2$ içinde maksimal tutarlı olduğunu gösterelim. Birincisi
 için bazı $n \ge 0$ bakımından $!A_n\notin\Gamma^*$ ve
 $\lnot !A_n\notin\Gamma^*$ varsayalım. $!A_n\notin\Gamma^*$ ise
-$\Gamma_n\cup\{!A_n\}$ ile $\Delta_n$ ayrılabilir ve
-$!C \in \Lang{L}'_0$ olacak biçimde
+$\Gamma_n\cup\{!A_n\}$ ile $\Delta_n$ ayrılabilir; dolayısıyla aşağıdaki
+iki koşulu da sağlayan bir $!C \in \Lang{L}'_0$ vardır:
 \begin{align*}
   \Gamma^* & \Entails !A_n \lif !C, &
   \Delta^* & \Entails \lnot !C
 \end{align*}
-olur. Benzer biçimde $\lnot !A_n\notin\Gamma^*$ ise
+Benzer biçimde $\lnot !A_n\notin\Gamma^*$ ise
 $!C' \in \Lang{L}'_0$ vardır ve
 \begin{align*}
   \Gamma^* & \Entails \lnot !A_n \lif !C', &
@@ -141,7 +141,7 @@ $\lnot !S\in\Gamma^*\cap\Delta^*$; böylece $\Gamma^* \cap \Delta^*$ maksimaldir
 
 $\Gamma^*$ maksimal tutarlı olduğundan, tamlık teoreminin ispatındaki
 gibi (\olref[fol][com][cth]{thm:completeness}), !!{domain}~$\Domain{M'_1}$
-tam ve yalnızca !!{constant}s yorumlayan $\Assign{c}{M'_1}$
+tam ve yalnızca !!{constant}s{}ı yorumlayan $\Assign{c}{M'_1}$
 elemanlarından oluşan bir $\Struct{M}'_1$ modeli vardır. Benzer biçimde
 $\Delta^*$'ın, !!{domain}~$\Domain{M'_2}$ sabit yorumları
 $\Assign{c}{M'_2}$ ile verilen bir $\Struct{M}'_2$ modeli vardır.

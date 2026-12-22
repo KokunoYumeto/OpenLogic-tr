@@ -51,7 +51,7 @@ Son $\Elim=$ çıkarımında, $\num{n} +
 $\num{n+m}$ terimiyle değiştiririz.
 \end{proof}
 
-\olref[inc][req][min]{lem:less-zero} içinde $\Th{Q} \Proves
+\Olref[inc][req][min]{lem:less-zero} içinde $\Th{Q} \Proves
 \lforall[x][\lnot x < \Obj 0]$ olduğunu gösterdik. Gerçek bir !!{derivation} neye benzer?
 
 \begin{proof}[{\Olref[inc][req][min]{lem:less-zero}} İspatı]
@@ -219,7 +219,7 @@ Her şeyi bir araya getirince tam ispat şöyle görünür:
 \end{prooftree}
 \end{proof}
 
-\olref[inc][inp][ros]{thm:rosser} ispatında
+\Olref[inc][inp][ros]{thm:rosser} ispatında
 $\ORProv(y)$ formülünü şöyle tanımladık: \[\lexists[x][(\OPrf(x, y) \land \lforall[z][(z < x
     \lif \lnot \ORefut(z, y))])].\] $\OPrf(x,y)$,
 $\Th{T}$ kuramının (tutarlı,
@@ -239,7 +239,7 @@ $\Th{T} \Proves \lnot !R$ ise de gösteririz.
 
 \begin{proof}[{\Olref[inc][inp][ros]{thm:rosser}} İspatı]
 Önce~$<$ hakkında bazı şeyler ispatlıyoruz.
-\olref[inc][req][min]{lem:less-nsucc} uyarınca şunu biliyoruz: $\Th{Q} \Proves
+\Olref[inc][req][min]{lem:less-nsucc} uyarınca şunu biliyoruz: $\Th{Q} \Proves
 \lforall[x][(x < \num {n+1} \lif (\eq[x][\Obj 0] \lor \dots \lor
   \eq[x][\num n]))]$ her~$n$ için geçerlidir. Dolayısıyla elbette ($n>1$ ise) şu da geçerlidir:
 $\Th{Q} \Proves \lforall[x][(x < \num {n} \lif (\eq[x][\Obj 0] \lor

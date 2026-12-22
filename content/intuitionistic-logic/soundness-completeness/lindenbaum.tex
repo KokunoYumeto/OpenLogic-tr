@@ -27,7 +27,7 @@ Dolayısıyla $\mModel{M}$ modelini kurarken $!A$ bakımından
 izlememiz gerekecek. Bu nedenle, her tam
 $\Gamma^*\supseteq\Gamma$ kümesinde
 $\Gamma^*\Proves !A\lor\lnot !A$ olduğundan, $\mModel{M}$ modelini kurmak
-için klasik durumda olduğu gibi tam bir $\Gamma^*$ kümesi kullanamayacağız.
+için tam bir $\Gamma^*$ kümesi kullanamayacağız.
 
 Tam bir $\Gamma^*$ kümesi yerine asal formüller kümesi kavramını
 kullanacağız:
@@ -58,7 +58,7 @@ kullanacağız:
   tanımlayacağız. $\Gamma^*$, bütün $\Gamma_n$'lerin birleşimi olacaktır.
   Yeni !!{formula}s, $\Gamma^*$'ın asal kalmasını ve hâlâ
   $\Gamma^*\Proves/ !A$ olmasını sağlayacak biçimde seçilir. Bu, her adımda
-  şu koşulları sağlayan ilk $!B_i\lor !C_i$ ayrımını bulmamız gerektiği
+  şu koşulları sağlayan ilk $!B_i\lor !C_i$ veya bağlacını bulmamız gerektiği
   anlamına gelir:
   \begin{enumerate}
   \item\ollabel{gamma-1} $\Gamma_n \Proves !B_i \lor !C_i$
@@ -101,7 +101,7 @@ kullanacağız:
   $\Gamma_n\Proves !B_i\lor !C_i$ vardır. Hem
   $\Gamma_n\cup\{!B_i\}\Proves !A$ hem de
   $\Gamma_{n+1}=\Gamma_n\cup\{!C_i\}\Proves !A$ vardır. Dolayısıyla
-  durumlara ayırarak $\Gamma_n\Proves !A$ elde edilir; göstermek
+  $\Gamma_n\Proves !A$ elde edilir; göstermek
   istediğimiz buydu.
 
   $\Gamma^*\Proves !A$ olsaydı, $\Gamma'\Proves !A$ olan sonlu bir
@@ -112,9 +112,9 @@ kullanacağız:
   $\Gamma_n\Proves !A$ elde edilir; bu, yukarıda ispatladığımız
   $\Gamma_n\Proves/ !A$ sonucuna aykırıdır.
 
-  Son olarak $\Gamma^*$'ın \olref{defn:prime1}, \olref{defn:prime2} ve
-  \olref{defn:prime3} koşullarını, yani \olref{defn:prime}'ü
-  sağladığını gösteriyoruz.
+  Son olarak $\Gamma^*$'ın asal olduğunu, yani \olref{defn:prime}'ün
+  \olref{defn:prime1}, \olref{defn:prime2} ve \olref{defn:prime3}
+  koşullarını sağladığını gösteriyoruz.
 
   Önce $\Gamma^*\Proves/ !A$ olduğundan $\Gamma^*$ tutarlıdır; böylece
   \olref{defn:prime1} sağlanır.
@@ -125,12 +125,12 @@ kullanacağız:
   $\Gamma^*\Proves !B\lor !C$ olur. O hâlde
   $\Gamma^*\Proves !B\lor !C$ iken $!B\notin\Gamma^*$ ve
   $!C\notin\Gamma^*$ olduğunu varsayın. $\Gamma^*\Proves !B\lor !C$ olduğundan, bir $n$ için
-  $\Gamma_n\Proves !B\lor !C$ olur. $!B\lor !C$, bütün ayrımların
+  $\Gamma_n\Proves !B\lor !C$ olur. $!B\lor !C$, bütün veya bağlaçlarının
   numaralandırmasında, diyelim ki $!B_j\lor !C_j$ olarak geçer.
   $!B_j\lor !C_j$, $i(n)$ tanımındaki özellikleri sağlar: elimizde
   $\Gamma_n\Proves !B_j\lor !C_j$ varken $!B_j\notin\Gamma_n$ ve
   $!C_j\notin\Gamma_n$ olur. Her aşamada koşulları sağlayan en az bir
-  $!B_i\lor !C_i$ ayrımı daha az olur (çünkü her aşamada ya $!B_i$ ya da $!C_i$ eklenir);
+  $!B_i\lor !C_i$ veya bağlacı daha az olur (çünkü her aşamada ya $!B_i$ ya da $!C_i$ eklenir);
   dolayısıyla bir $m$ aşamasında $j=i(m)$ olur. Fakat o zaman ya
   $!B\in\Gamma_{m+1}$ ya da $!C\in\Gamma_{m+1}$ olur; bu da
   $!B\notin\Gamma^*$ ve $!C\notin\Gamma^*$ varsayımına aykırıdır.

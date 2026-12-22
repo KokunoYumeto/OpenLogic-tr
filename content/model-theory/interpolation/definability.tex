@@ -14,7 +14,7 @@ Aradeğerleme teoreminin önemli bir uygulaması Beth tanımlanabilirlik
 teoremidir. $n$ yerli bir $R$ bağıntısını tanımlamak için $R$'yi
 içermeyen ve $n$ serbest !!{variable} içeren !!a{formula}~$!C$
 verebiliriz. Bu, $R$'nin $!C$ cinsinden \emph{açık} bir tanımı olur.
-Ardından, $n$ yerli !!{predicate}~$P$ içeren !!a{language} içindeki
+Ardından ayrıca, $n$ yerli !!{predicate}~$P$ içeren !!a{language} içindeki
 bir $\Sigma(P)$ kuramının $P$'yi açıkça tanımladığını, biçimselleştirilmiş
 bir açık tanımı içeriyorsa (ya da en azından gerektiriyorsa)
 söyleyebiliriz; yani
@@ -61,8 +61,8 @@ Başka bir deyişle her $\Struct{M}$ modeli ve
 $R, R' \subseteq \Domain{M}^n$ için hem
 $\Expan{M}{R} \Entails \Sigma(P)$ hem
 $\Expan{M}{R'} \Entails \Sigma(P')$ ise $R=R'$ olur. Burada
-$\Expan{M}{R}$, $\Lang{L}$ dilinin $\Lang{L} \cup \{P\}$ diline,
-$\Assign{P}{M'} = R$ olacak biçimde genişlemesi olan
+$\Expan{M}{R}$, $\Lang{L}$ dilinin $\Lang{L} \cup \{P\}$ diline
+genişlemesi için $\Assign{P}{M'} = R$ olan
 !!{structure}~$\Struct{M'}$; $\Expan{M}{R'}$ da benzeridir.
 
 \begin{thm}[Beth tanımlanabilirlik teoremi]
@@ -92,8 +92,8 @@ $\Delta_1\subseteq\Sigma(P')$ kümeleri vardır ve
 \Atom{P}{c_1, \dots, c_n} \to \Atom{P'}{c_1, \dots, c_n}.
 \]
 $!D(P)$, ya $!A(P)\in\Delta_0$ ya da $!A(P')\in\Delta_1$ olan bütün
-!!{sentence}s~$!A(P)$ ifadelerinin birleşimi; $!D(P')$ de ya
-$!A(P) \in \Delta_0$ ya da $!A(P') \in \Delta_1$ olan bütün !!{sentence}s~$!A(P')$ ifadelerinin birleşimi olsun.
+$!A(P)$ !!{sentence}s{}inin ve bağlacı; $!D(P')$ de ya
+$!A(P) \in \Delta_0$ ya da $!A(P') \in \Delta_1$ olan bütün $!A(P')$ !!{sentence}s{}inin ve bağlacı olsun.
 O zaman
 $!D(P) \land !D(P') \Entails
 \Atom{P}{c_1, \dots, c_n} \to P'c_1\dots c_n$. Her !!{predicate}

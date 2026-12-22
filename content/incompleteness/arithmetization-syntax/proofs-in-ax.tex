@@ -71,8 +71,8 @@ Aşağıdaki bağıntılar ilkel özyinelemelidir:
 arasındaki karşılık gelen bağıntıların ilkel özyinelemeli olduğunu
 göstermeliyiz.
 \begin{enumerate}
-\item Elimizde verilmiş bir aksiyom şemaları listesi vardır ve $!A$, ancak ve
-  ancak bu şemalardan birinin verdiği biçimdeyse bir aksiyomdur. Şemaların
+\item Elimizde verilmiş bir aksiyom şemaları listesi vardır ve $!A$,
+  bu şemalardan birinin verdiği biçimdeyse bir aksiyomdur. Şemaların
   listesi sonlu olduğundan, her aksiyom şeması için $!A$'nın o biçimde olup
   olmadığını ilkel özyinelemeli olarak sınayabildiğimizi göstermek yeterlidir.
   Örneğin
@@ -94,7 +94,7 @@ göstermeliyiz.
   \Gn{(} \concat b \concat \Gn{\lif} \concat \Gn{(} \concat c \concat
   \Gn{\lif} \concat b \concat \Gn{))}).
   \end{multline*}
-  Her aksiyom şeması için böyle bir tanımımız varsa bunların ayrışımı,
+  Her aksiyom şeması için böyle bir tanımımız varsa bunların veya bağlacı,
   ``$n$ bir aksiyomun Gödel numarasıdır'' biçimindeki $\fn{IsAx}(n)$
   özelliğini tanımlar.
 \item $\delta$'nın $i$'inci satırı, ancak ve ancak $j$'inci
@@ -137,7 +137,7 @@ göstermeliyiz.
     \land \fn{Sent}(\fn{Subst}(a,c,x)) \land {} \bforall{k <
       \len{b}}{(b)_k \neq (c)_0})
   \end{multline*}
-  Burada $x$ ile $c$'nin, ele alınan değişken ile sabitin terim olarak Gödel
+  Burada $c$ ile $x$'in, ele alınan değişken ile sabitin terim olarak Gödel
   numaraları (yani simge kodları değil) olduğunu varsayıyoruz. $x$'in
   $!A(x)$'in tek serbest değişkeni olduğunu $\Subst{!A(x)}{c}{x}$'in
   !!a{sentence} olup olmadığını sınayarak belirleriz; $c$'nin $!B$ içinde
@@ -188,7 +188,7 @@ gerekçelendirilmediğini sınayan ilkel özyinelemeli sınamamızda, $c$ sabiti
 $\Gamma$'da geçmesine izin verilmediği koşulunu da hesaba katmamıştık.
 Tanımımızı $\Gamma$'yı doğrudan hesaba katacak biçimde değiştirmek mümkündür;
 ancak $\fn{Deriv}$'i ve tümdengelim teoremini kullanmak daha kolaydır.
-$\Gamma \Proves !A$ olması, ancak ve ancak $!B_1$, \dots, $!B_n \in
+$\Gamma \Proves !A$ olması, $!B_1$, \dots, $!B_n \in
 \Gamma$ olan sonlu bir !!{sentence}s listesi için
 $\{!B_1, \dots, !B_n\} \Proves !A$ olması demektir. Tümdengelim teoremine
 göre bu, $\Proves (!B_1 \lif (!B_2 \lif
@@ -200,7 +200,7 @@ $x$'i yukarıdaki biçimde iç içe geçmiş bir koşullunun $\emptyset$'tan
 !!a{derivation}{}inin Gödel numarası olarak görürüz.
 
 Önce bir !!{sentence}s dizimiz varsa bütün bu tümceleri önbileşen, verilmiş
-!!{sentence}{}yi da artbileşen yapan koşulluyu ilkel özyinelemeli biçimde
+!!{sentence}{}yi de artbileşen yapan koşulluyu ilkel özyinelemeli biçimde
 kurabiliriz:
 \begin{align*}
   \fn{hCond}(s, y, 0) & = y \\

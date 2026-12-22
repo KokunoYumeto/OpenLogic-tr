@@ -14,8 +14,8 @@
 genişletmelerini vereceğiz.
 
 \begin{defn}
-Bir $\tuple{L,\models_L}$ soyut mantığı, $L(\Lang{L})$-!!{sentence}s
-öğelerinden oluşan her $\Gamma$ kümesinin her sonlu
+Bir $\tuple{L,\models_L}$ soyut mantığı, $L(\Lang{L})$-!!{sentence}s{}inden
+oluşan her $\Gamma$ kümesinin her sonlu
 $\Gamma_0\subseteq\Gamma$ alt kümesi sağlanabilir olduğunda kendisi de
 sağlanabilir oluyorsa \emph{Tıkızlık Özelliği}ne sahiptir.
 \end{defn}
@@ -26,20 +26,20 @@ $\tuple{L,\models_L}$ \emph{Aşağı L\"owenheim--Skolem özelliği}ne sahiptir.
 \end{defn}
 
 \Olref[bas][pis]{defn:partialisom}'teki kısmi izomorfizm kavramı
-tümüyle ``cebirsel''dir: Kavram, dilin !!{sentence}s öğelerine başvurmadan,
+tümüyle ``cebirsel''dir: Kavram, dilin !!{sentence}s{}ine başvurmadan,
 yalnızca !!{language}~$\Lang{L}$ tarafından !!{structure}s için sağlanan
 sabitler kullanılarak verilir. Bu nedenle soyut mantıklara da
 uygulanır. Birinci dereceden mantık için
 \olref[bas][pis]{thm:p-isom2}, kısmen izomorf iki !!{structure}{}nın
-temel eşdeğer olduğunu söyler. Bu ispat soyut mantıklara taşınamaz; çünkü
+elementer eşdeğer olduğunu söyler. Bu ispat soyut mantıklara taşınamaz; çünkü
 keyfî $!E\in L(\Lang{L})$ için !!{formula}s üzerinde tümevarım bulunmayabilir.
 Bununla birlikte L\"owenheim--Skolem özelliği geçerliyse teorem yine doğrudur.
 
 \begin{thm}
 \ollabel{thm:abstract-p-isom}
 $\tuple{L,\models_L}$, L\"owenheim--Skolem özelliğine sahip normal bir
-mantık olsun. O zaman kısmen izomorf olan her iki !!{structure},
-$\tuple{L,\models_L}$ içinde temel eşdeğerdir.
+mantık olsun. O zaman kısmen izomorf olan herhangi iki !!{structure},
+$\tuple{L,\models_L}$ içinde elementer eşdeğerdir.
 \end{thm}
 
 \begin{proof}
@@ -52,7 +52,7 @@ $\mathcal{I}$, $\Struct{M}$ ile $\Struct{N}$ arasındaki kısmi izomorfizmlerden
 oluşan bir küme olsun. Ayrıca genelliği kaybetmeden, $p \in \mathcal{I}$ ve
 $q\subseteq p$ ise $q \in \mathcal{I}$ olduğunu varsayalım.
 
-$\Domain{M}^{<\omega}$, $\Domain{M}$ evreninin !!{element}{}ından oluşan
+$\Domain{M}^{<\omega}$, $\Domain{M}$ evreninin !!{element}s{}ından oluşan
 sonlu diziler kümesidir. $S$, $\Domain{M}^{<\omega}$ üzerinde birleştirmeyi
 temsil eden üçlü bağıntı olsun: $\mathbf{a}, \mathbf{b}, \mathbf{c} \in
 \Domain{M}^{<\omega}$ için $S(\mathbf{a}, \mathbf{b}, \mathbf{c})$ ancak ve ancak
@@ -73,12 +73,12 @@ $\Domain{M}^{<\omega}$ ile $\Domain{N}^{<\omega}$ arasında şöyle bir $I$
 bağıntısı vardır: $I(\mathbf{a}, \mathbf{b})$ ancak ve ancak $\mathbf{a}$ ile
 $\mathbf{b}$ izomorfsa ve \olref[bas][pis]{defn:partialisom}'teki
 ileri-geri koşulunu sağlıyorsa geçerlidir. Şimdi bir $\Struct{M}$
-!!{structure} kuralım. Bu yapının !!{domain}, $\Struct{M}^*$ ile
-$\Struct{N}^*$ yapılarının !!{domain}s birleşimi olsun ve $\Struct{M}^*$ ile $\Struct{N}^*$'yi
+!!{structure}{}sı kuralım. Bu yapının !!{domain}{}i, $\Struct{M}^*$ ile
+$\Struct{N}^*$ yapılarının !!{domain}s{}inin birleşimi olsun ve $\Struct{M}^*$ ile $\Struct{N}^*$'yi
 alt!!{structure}s olarak içersin. !!^{language}{}e, $I$ bağıntısını
 yorumlayan yeni bir ikili !!{predicate}~$R$ ile ayrıca !!{predicate}s
-ekleyelim; bu son yüklemler $\Domain{M}^*$ ve $\Domain{N}*$ !!{domain}s
-öğelerini belirlesin.
+ekleyelim; bu son yüklemler $\Domain{M}^*$ ve $\Domain{N}*$ !!{domain}s{}ini
+belirlesin.
 
 \begin{figure}[h]
   \centering
@@ -100,8 +100,8 @@ ekleyelim; bu son yüklemler $\Domain{M}^*$ ve $\Domain{N}*$ !!{domain}s
   \caption{İçinde kısmi izomorfizmin bulunduğu !!{structure}~$\Struct{M}$.}
 \end{figure}
 
-Temel gözlem şudur: !!{language} içinde, !!{structure}~$\Struct{M}$
-yapısında $\Struct{M}\models_L !E$ ve $\Struct{N}\not\models_L !E$
+Temel gözlem şudur: $\Struct{M}$ !!{structure}{}sının !!{language}{}inde,
+$\Struct{M}\models_L !E$ ve $\Struct{N}\not\models_L !E$
 olduğunu söyleyen ve $\Struct{M}$ içinde doğru olan bir birinci dereceden
 !!{sentence} $!D_1$ vardır; bunun için Göreleleştirme Özelliği kullanılır.
 Ayrıca $\Struct{M}\simeq_p\Struct{N}$ bağıntısının kısmi izomorfizm $I$

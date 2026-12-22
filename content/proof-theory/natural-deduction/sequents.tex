@@ -38,7 +38,7 @@ Kurallar \Log{N1}'in kurallarına tam olarak karşılık gelir ve
 \subfile{rules-N2}
 
 (\Log{N1c} ve \Log{N1i}'de yaptığımız gibi) \Intro{\lif}, \Intro{\lnot},
-\Elim{\lor} ve \Elim{\lexists} kurallarının varsayımları boşaltmasına izin
+\Elim{\lor} ve \Elim{\lexists} kurallarının varsayımları kapatmasına izin
 vermekle birlikte bunu zorunlu tutmadığımızdan, karşılık gelen bağlam
 !!{formula}s{}i $!A$, $!B$ ve $!A(a)$ ilgili öncülün bağlamında bulunmadığında
 da \Log{N2c} ve~\Log{N2i}'deki karşılık gelen kuralların doğru uygulanmasına
@@ -72,7 +72,7 @@ $x:!B$'lerin kümesidir.
   Tümevarım varsayımı gereği \Log{N2c}'de (\Log{N2i}'de) $\Gamma' \Sequent
   !C$'nin bir $\delta_1'$ !!a{proof}{}ı vardır; burada $\Gamma'$, $\delta_1$
   içinde açık olan etiketli varsayımlardır. $!B^x$, $\delta_1$'in açık bir
-  varsayımıysa \Intro{\lif} çıkarımında boşaltılır ve $\delta$'nın açık
+  varsayımıysa \Intro{\lif} çıkarımında kapatılır ve $\delta$'nın açık
   varsayımları $\Gamma = \Gamma' \setminus \{x:!B\}$ olur. Başka bir deyişle
   $\delta_1'$, $x:!B, \Gamma \Sequent !C$'nin bir !!a{proof}{}ıdır ve
   $\delta'$ olarak şunu alabiliriz:
@@ -85,7 +85,7 @@ $x:!B$'lerin kümesidir.
   \DisplayProof
   \]
   $!B^x$, $\delta_1$'in açık bir varsayımı değilse \Intro{\lif} bir varsayımı
-  boşaltmaz ve $\delta$ ile $\delta_1$'in açık varsayımları aynıdır.
+  kapatmaz ve $\delta$ ile $\delta_1$'in açık varsayımları aynıdır.
   \Log{N2c} ve~\Log{N2i}'deki \Intro{\lif} öncülünde $x:!B$ bağlam
   formülünün bulunması gerekmediğinden $\delta'$ olarak şunu alabiliriz:
   \[

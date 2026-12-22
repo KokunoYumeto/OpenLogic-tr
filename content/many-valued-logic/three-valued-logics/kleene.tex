@@ -21,18 +21,18 @@ hesaplar, ardından sonucun karşıtını döndürürsünüz. $!A$'nın hesaplan
 sonlanmazsa yordamın bütünü de sonlanmaz; dolayısıyla $\Undef$'ın
 değillemesi $\Undef$'dır.
 
-Bir $!A \land !B$ tümel evetlemesini hesaplamak için iki seçenek vardır:
+Bir $!A \land !B$ ve bağlacını hesaplamak için iki seçenek vardır:
 Önce $!A$, ardından $!B$ hesaplanabilir; her ikisinin sonucu $\True$ ise
 sonuç $\True$, değilse $\False$ olur. Hesaplamalardan biri durmazsa yordamın
-bütünü de durmaz. Dolayısıyla bu durumda bileşenlerden biri tanımsızsa tümel
-evetleme de tanımsızdır. Aynı durum tikel evetleme için de geçerlidir.
+bütünü de durmaz. Dolayısıyla bu durumda bileşenlerden biri tanımsızsa ve
+bağlacı da tanımsızdır. Aynı durum veya bağlacı için de geçerlidir.
 
 Ancak $!A$ ile $!B$'yi paralel olarak değerlendirebilirsek daha iyisini
 yapabiliriz. İki yordamdan biri durup $\False$ döndürdüğünde durabiliriz;
 çünkü yanıt yanlış olmak zorundadır. Bu durumda bir bileşeni yanlış olan
-tümel evetleme, öteki bileşeni tanımsız olsa bile yanlıştır. Benzer biçimde
-bir tikel evetlemeyi paralel hesaplarken iki bileşenden birinin yordamı doğru
-sonucunu verir vermez durabiliriz; çünkü tikel evetleme doğru olmak
+ve bağlacı, öteki bileşeni tanımsız olsa bile yanlıştır. Benzer biçimde
+bir veya bağlacını paralel hesaplarken iki bileşenden birinin yordamı doğru
+sonucunu verir vermez durabiliriz; çünkü veya bağlacı doğru olmak
 zorundadır. Dolayısıyla bu durumda bileşenlerden biri tanımsız olsa bile
 bileşik önermenin sonucunu bilebiliriz. Bu yorumda $\Undef$'ı “tanımsız”
 yerine “bilinmeyen” diye okuyabiliriz.
@@ -163,7 +163,7 @@ Dmitry Bochvar, $\Undef$'ı “anlamsız” diye yorumladı ve paradoksal tümce
 $\Undef$ değerini aldığını şart koşarak Yalancı paradoksu gibi paradoksları
 çözmek için kullanmaya çalıştı. Esasen ek bağlaçlarla genişletilmiş zayıf
 Kleene mantığı olan bir mantık ortaya koydu; bu bağlaçlardan ikisi “dışsal
-değilleme” ile “tanımsızdır” işlemcisidir:
+değilleme” ile “tanımsızdır” işlecidir:
 \begin{center}
   \begin{tabular}{c|c} 
     $\tf{\sim}$ & \\ 

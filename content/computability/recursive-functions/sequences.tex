@@ -51,9 +51,9 @@ ekleme ve iki diziyi art arda birleştirme işlemlerinin tümünün ilkel
   \[
     s=p_0^{a_0+1}\cdot\dots\cdot p_{k}^{a_{k}+1}
   \]
-  olduğunda $R(i,s)$ ancak ve ancak $p_i$, $p_i\mid s$ olacak en büyük asal,
+  olduğunda $R(i,s)$, $p_i$, $p_i\mid s$ olacak en büyük asal,
   yani $i=k$ olduğunda geçerlidir. Dolayısıyla $s$ dizisinin uzunluğu,
-  $p_i$ sayısının $s$'yi bölen en büyük asal olması ancak ve ancak $i+1$
+  ancak ve ancak $p_i$, $s$'yi bölen en büyük asal ise $i+1$
   olur. Şöyle tanımlayabiliriz:
   \[
     \len{s}=\begin{cases}
@@ -88,7 +88,7 @@ ekleme ve iki diziyi art arda birleştirme işlemlerinin tümünün ilkel
 \end{prop}
 
 \begin{proof}
-  $a$, $s$ dizisinin $i$. elemanıdır ancak ve ancak $p_i^{a+1}$,
+  Şuna dikkat edin: $a$, $s$ dizisinin $i$. elemanıdır ancak ve ancak $p_i^{a+1}$,
   $s$'yi bölen en büyük $p_i$ kuvvetidir; yani $p_i^{a+1}\mid s$ fakat
   $p_i^{a+2}\nmid s$ olur. Dolayısıyla
   \[
@@ -121,7 +121,7 @@ $(s)_0$, \dots,~$(s)_{k-1}$ olduğuna dikkat edin.
   \]
   $t$ dizisinin ilk $n$ simgesini $s$ dizisinin sonuna ekleyen yardımcı bir
   $\fn{hconcat}(s,t,n)$ fonksiyonu kullanalım. Bu fonksiyon ilkel
-  özyinelemeyle şöyle tanımlanır:
+  özyinelemeyle şöyle tanımlanabilir:
   \begin{align*}
     \fn{hconcat}(s,t,0) & = s\\
     \fn{hconcat}(s,t,n+1) & =

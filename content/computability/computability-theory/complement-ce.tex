@@ -7,28 +7,28 @@
 \begin{document}
 
 \olfileid[tr]{cmp}{thy}{cmp}
-\olsection{Hesaplanabilir Biçimde Numaralandırılabilir Kümeler Tümleyen
+\olsection{Hesaplanabilir Biçimde Sayılabilir Kümeler Tümleyen
 Altında Kapalı Değildir}
 
-$A$ hesaplanabilir biçimde numaralandırılabilir olsun. $A$'nın tümleyeni
+$A$ hesaplanabilir biçimde sayılabilir olsun. $A$'nın tümleyeni
 $\Complement{A}=\Nat\setminus A$ da her zaman hesaplanabilir biçimde
-numaralandırılabilir midir? Aşağıdaki teorem ve sonuç yanıtın ``hayır''
+sayılabilir midir? Aşağıdaki teorem ve sonuç yanıtın ``hayır''
 olduğunu gösterir.
 
 \begin{thm}
 \ollabel{thm:ce-comp}
 $A$ herhangi bir doğal sayılar kümesi olsun. $A$ hesaplanabilirdir ancak ve
 ancak hem $A$ hem $\Complement{A}$ hesaplanabilir biçimde
-numaralandırılabilirse.
+sayılabilirse.
 \end{thm}
 
 \begin{proof}
 İleri yön kolaydır: $A$ hesaplanabilirse $\Complement{A}$ da
 hesaplanabilirdir ($\Char{A}=1\tsub\Char{\Complement{A}}$); dolayısıyla ikisi
-de hesaplanabilir biçimde numaralandırılabilir.
+de hesaplanabilir biçimde sayılabilir.
 
 Ters yönde hem $A$ hem $\Complement{A}$ hesaplanabilir biçimde
-numaralandırılabilir olsun. $A$, $\cfind{d}$ fonksiyonunun;
+sayılabilir olsun. $A$, $\cfind{d}$ fonksiyonunun;
 $\Complement{A}$ ise $\cfind{e}$ fonksiyonunun tanım kümesi olsun. $h$'yi
 \[
   h(x)=\umin{s}{(T(d,x,s)\lor T(e,x,s))}
@@ -50,13 +50,13 @@ $x$, $A$ içindedir; aksi durumda $x$, $\Complement{A}$ içindedir.
 
 \begin{cor}
 \ollabel{cor:comp-k}
-$\Complement{K_0}$ hesaplanabilir biçimde numaralandırılabilir değildir.
+$\Complement{K_0}$ hesaplanabilir biçimde sayılabilir değildir.
 \end{cor}
 
 \begin{proof}
-$K_0$'ın hesaplanabilir biçimde numaralandırılabilir, fakat hesaplanabilir
+$K_0$'ın hesaplanabilir biçimde sayılabilir, fakat hesaplanabilir
 olmadığını biliyoruz. $\Complement{K_0}$ da hesaplanabilir biçimde
-numaralandırılabilir olsaydı \olref{thm:ce-comp} uyarınca $K_0$
+sayılabilir olsaydı \olref{thm:ce-comp} uyarınca $K_0$
 hesaplanabilir olurdu; bu \olref[ncp]{thm:K-0} ile çelişir.
 \end{proof}
 

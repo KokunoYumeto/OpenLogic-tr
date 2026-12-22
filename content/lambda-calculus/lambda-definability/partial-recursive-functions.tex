@@ -21,15 +21,15 @@ fonksiyonların da !!{lambda definable} olduğu ispatlanabilir gibi görünür.
 Örneğin $F$ ve~$G$ terimleri sırasıyla $f$ ve~$g$'yi !!{lambda define}.
 Bu durumda $\lambd[x][F(Gx)]$ terimi $f$ ile $g$'nin bileşkesini
 !!{lambda define}. Ancak fonksiyonlar kısmi olduğunda sorun çıkar.
-$g(x)$ tanımsızsa $Gx$'in normal biçimi yoktur. Çoğu durumda $F(Gx)$'in de
-normal biçimi olmaması, istediğimiz sonuçtur. Fakat $F$'nin
+$g(x)$ tanımsızsa $Gx$'in normal biçimi yoktur. Çoğu durumda bu, $F(Gx)$'in de
+normal biçimi olmadığı anlamına gelir; istediğimiz de budur. Fakat $F$'nin
 $\lambd[x][\lambd[y][y]]$ olduğunu düşünün; bu durumda $F(Gx)$'in normal
 biçimi $\lambd[y][y]$ vardır.
 
 Bu sorun aşılmaz değildir. Bütün kısmi özyinelemeli fonksiyonları, tanımsız
 değerleri normal biçimi olmayan terimlerle gösterecek biçimde
 lambda ile tanımlayan yöntemler vardır. Ancak bu yöntemler, genel
-özyinelemeli fonksiyonlar için kullandığımız yaklaşımdan daha karmaşık ve daha
+özyinelemeli fonksiyonlar için kullandığımız yaklaşımdan biraz daha karmaşık ve daha
 az sezgiseldir. Teoremi burada ispatsız kaydediyoruz:
 
 \begin{thm}

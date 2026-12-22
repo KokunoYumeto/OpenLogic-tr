@@ -40,13 +40,13 @@ Bir \emph{sekant},
 \Gamma \Sequent \Delta
 \]
 biçimindeki bir ifadedir; burada $\Gamma$ ile $\Delta$, sonlu (boş da
-olabilen) !!{formula}s çoklukümeleridir. $\Gamma$'ya \emph{önbileşen},
-$\Delta$'ya \emph{artbileşen} denir.
+olabilen) !!{formula}s çoklukümeleridir. $\Gamma$'ya \emph{öncül},
+$\Delta$'ya \emph{ardıl} denir.
 \end{defn}
 
-$!G$, $\Gamma$ içindeki !!{formula}s{}in tümel evetlemesi (boş tümel evetleme
-$\ltrue$ alınır); $!D$ ise $\Delta$ içindeki !!{formula}s{}in ayrışımı (boş
-ayrışım $\lfalse$ alınır) olsun. O zaman $\Gamma \Sequent \Delta$ sekantı,
+$!G$, $\Gamma$ içindeki !!{formula}s{}in ve bağlacı (boş ve bağlacı
+$\ltrue$ alınır); $!D$ ise $\Delta$ içindeki !!{formula}s{}in veya bağlacı (boş
+veya bağlacı $\lfalse$ alınır) olsun. O zaman $\Gamma \Sequent \Delta$ sekantı,
 (bir $\Struct{M}$ yapısında) ancak ve ancak $!G \lif !D$ doğruysa doğrudur.
 Klasik mantıkta bu, $\Gamma$ içindeki !!{formula}s{}den en az birinin yanlış ya
 da $\Delta$ içindeki !!{formula}s{}den en az birinin doğru olmasıyla aynıdır.
@@ -58,7 +58,7 @@ bir !!{formula}s çoklukümesiyse $\Gamma,\Delta$ iki dizinin
 $n$ kopya $!A$) ve $\Delta$, $m$ çokluğuyla içeriyorsa
 $\Gamma,\Delta$, $!A$'yı $n+m$ çokluğuyla içerir. Sekantın bir tarafındaki
 çokluküme boşsa genellikle o tarafı boş bırakırız. Örneğin $\Sequent !A$,
-önbileşeni boş ve artbileşeni $!A$'yı $1$ çokluğuyla içeren sekanttır.
+öncülü boş ve ardılı $!A$'yı $1$ çokluğuyla içeren sekanttır.
 
 Sekant hesabındaki !!a{proof}, sekantlardan oluşan bir ağaçtır. En üstteki
 (ya da başlangıç) sekantlar ele alınan sistemin aksiyomlarıdır; bir sekant

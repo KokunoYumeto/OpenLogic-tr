@@ -15,10 +15,10 @@ ve bunun tersi yönde çevrilebilir. Öncelikle, kesmesiz \Log{2i}
 !!{proof} örnekleri çevrildiğinde normal \Log{N2i}-!!{proof} örnekleri elde edilir.
 
 Sonucu ifade etmek için \Log{N2i} ve \Log{G2i} içindeki sekantların
-önbileşenlerini daha kolay ilişkilendirmemizi sağlayacak biraz
+öncüllerini daha kolay ilişkilendirmemizi sağlayacak biraz
 terminolojiye gereksinimimiz var: Etiketli !!{formula} biçimlerinden oluşan bir
 $\Gamma'$ kümesi, etiketsiz !!{formula} biçimlerinden oluşan $\Gamma$ çoklu
-kümesine şu durumda \emph{karşılık gelir}: Her $!A$ !!{formula} için,
+kümesine şu durumda \emph{karşılık gelir}: Her $!A$ !!{formula}{}ü için,
 $\Gamma'$ içinde $x : !A$ biçimindeki !!{element} sayısı, $!A$'nın
 $\Gamma$ içindeki katlılığından küçük ya da ona eşittir.
 
@@ -26,7 +26,7 @@ $\Gamma$ içindeki katlılığından küçük ya da ona eşittir.
 $\Log{G2i} \Proves \Gamma \Sequent \Delta$ ise $\Gamma' \Sequent !C$
 için normal bir \Log{N2c}-!!{proof}~$\delta$ vardır; burada etiketli
 !!{formula} biçimlerinden oluşan $\Gamma'$ kümesi $\Gamma$ çoklu kümesine
-karşılık gelir. Başka bir deyişle, her $!A$ !!{formula} için,
+karşılık gelir. Başka bir deyişle, her $!A$ !!{formula}{}ü için,
 $\Gamma'$ içinde $x : !A$ biçimindeki !!{element} sayısı $!A$'nın
 $\Gamma$ içindeki katlılığından (yani $!A$ kopyalarının sayısından)
 küçük ya da ona eşittir.
@@ -55,7 +55,7 @@ oluşur.
 de çevrilebilir. \Olref[nat][tni]{prop:N2-to-G2} ispatında
 \Elim{\land}, \Elim{\lif}, \Elim{\lnot}, \Elim{\lforall} çevirisi,
 elde edilen \Log{G2i} !!{proof} içinde \Cut{} çıkarımlarına yol açar.
-Ancak başladığımız \Log{N2i}-!!{proof} normal ise bundan kaçınılabilir.
+Ancak başladığımız \Log{N2i}-!!{proof} ise bundan kaçınılabilir.
 
 Bir \Log{N2i}-!!{proof}~$\delta$ içindeki sekant oluşumlarından
 oluşan $S_1$, \dots,~$S_n$ listesine, $S_1$ bir aksiyomsa ve $S_i$ bir
@@ -107,9 +107,9 @@ $\delta$ bir çıkarım kuralında bitiyorsa durumları ayırırız:
     kuralı içerirdi ve permütasyon dönüştürmesi uygulayabildiğimiz için
     ispat normal olmazdı.)
   \item \Elim{\lor} ve \Elim{\lexists} dışındaki hiçbir
-  !!{elimination} kuralı varsayımları boşa çıkarmaz, yani sekantların
+  !!{elimination} kuralı varsayımları kapatmaz, yani sekantların
   sol bağlamını değiştirmez. \Elim{\lor} ve \Elim{\lexists}
-  yalnızca küçük bir öncülün üzerindeki varsayımları boşa çıkarır; yani
+  yalnızca küçük bir öncülün üzerindeki varsayımları kapatır; yani
   yalnızca küçük öncüllerinin sol bağlamını değiştirir. Başka bir
   deyişle, $\delta$'nın ana dalındaki bir $S_i$ sekantı
   $\Gamma_1$ bağlamına sahipse $S_i$'nin büyük öncül olduğu çıkarımın
@@ -129,9 +129,9 @@ $\delta$ bir çıkarım kuralında bitiyorsa durumları ayırırız:
   \Deduce$x:!D \land !E, \Gamma_1 \fCenter !A$
   \DisplayProof
   \]
-  $x:!D \land !E \Sequent !D$'yi içeren ana dal, \Intro{\lif} ya da
+  Ana dal $x:!D \land !E \Sequent !D$'yi içerir \Intro{\lif} ya da
   \Intro{\lnot} çıkarımının hiçbir büyük öncülünü ve \Elim{\lor} ya da
-  \Elim{\lexists} çıkarımının hiçbir küçük öncülünü içermediğinden,
+  \Elim{\lexists} çıkarımının hiçbir küçük öncülünü içermez,
   $x:!D \land !E$ içindeki bağlamın !!{formula} biçimleri ana dal boyunca
   değişmeden kalır. Bu, son sekantın bağlamının neden $x:!D \land
   !E$'yi içermesi gerektiğini açıklar. Ayrıca \Elim{\land} ile biten
@@ -208,7 +208,7 @@ $\delta$ bir çıkarım kuralında bitiyorsa durumları ayırırız:
   \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter !A$
   \DisplayProof
   \]
-  $\Elim{\lor}$, $y: !D$ ya da $z: !E$'yi boşa çıkarmıyorsa (yani
+  $\Elim{\lor}$, $y: !D$ ya da $z: !E$'yi kapatmıyorsa (yani
   bunlar küçük öncüllerin bağlamında yoksa) ya da $!A$, $\lfalse$ ise
   birkaç \LeftR{\Weakening} ve \RightR{\Weakening} eklememiz gerekir.
   Örneğin:

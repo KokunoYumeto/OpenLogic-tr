@@ -56,10 +56,9 @@ herhangi bir varsayımda ($!A(a)$ varsayımları dışında) geçmez. $a$'ya
 \Elim{\lexists} çıkarımının
 \emph{özdeğişkeni} deriz.
 
-Bir özdeğişkenin, \Intro{\lforall} veya \Elim{\lexists} çıkarımında yukarıda
-belirtilen yasaklı sonuç ya da ana öncül formüllerinde geçmemesi; ayrıca
-!!{undischarged} kalan varsayımlarla öncüllere götüren !!{derivation}s içinde
-yer almaması koşuluna
+Bir özdeğişkenin \Intro{\lforall} veya \Elim{\lexists} çıkarımının öncüllerinde
+geçmemesi ve öncüllere götüren !!{derivation}s içinde !!{undischarged} olan
+hiçbir varsayımda geçmemesi koşuluna
 \emph{özdeğişken koşulu} denir.
 
 \begin{explain}
@@ -86,12 +85,12 @@ doğru biçimde çıkaramazsınız.
 \end{explain}
 
 \begin{explain}
-\Intro{\lexists} ve \Elim{\lforall} kurallarında başka hiçbir kısıtlama yoktur;
-$t$ terimi herhangi bir kapalı terim olabilir, dolayısıyla ek bir koşulu gözetmemiz
+\Intro{\lexists} ve \Elim{\lforall} kurallarında hiçbir kısıtlama yoktur;
+$t$ terimi herhangi bir şey olabilir, dolayısıyla herhangi bir koşulu gözetmemiz
 gerekmez. Buna karşılık \Elim{\lexists} ve \Intro{\lforall} kurallarında
 özdeğişken koşulu, !!{constant}~$a$'nın sonuçta veya herhangi bir
 !!{undischarged} varsayımda hiçbir yerde geçmemesini gerektirir. Bu koşul,
-sistemin sağlam olmasını güvence altına alır: sistemin !!{derive}s
+sistemin sağlam olmasını güvence altına almak için gereklidir: sistemin !!{derive}s
 eylemleriyle ulaştığı !!{sentence}s yalnızca mantıksal olarak çıktıkları
 !!{undischarged} varsayımlara dayanabilir. Bu koşul
 olmasaydı aşağıdaki çıkarıma izin
@@ -107,8 +106,8 @@ verilirdi:
 Oysa $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$.
 
 Niceleyicilerin giderme kuralları, !!{variable}s yerine yalnızca kapalı
-terimlerin konmasına izin verdiği için türetilebilen her !!{formula}, bir
-!!{sentence}s kümesinden çıkıyorsa kendisi de !!a{sentence} olur.
+terimlerin konmasına izin verdiği için bir !!{sentence}s kümesinden
+türetilebilen her !!{formula} kendisi de !!a{sentence} olur.
 \end{explain}
 
 

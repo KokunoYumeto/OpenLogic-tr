@@ -5,12 +5,12 @@
 \olfileid[tr]{sth}{story}{approach}
 \olsection{Birikimli-Yinelemeli Yaklaşım}
 
-Kümeleri evrelere nasıl ayıracağımızı biraz daha ayrıntılı şöyle ifade
+Kümeleri aşamalara nasıl ayıracağımızı biraz daha ayrıntılı şöyle ifade
 edebiliriz:
 \begin{quote}
-  Kümeler \emph{evreler} hâlinde oluşturulur. Her $S$ evresi için $S$'den
-  \emph{önce} gelen belirli evreler vardır. $S$ evresinde, $S$'den önceki
-  evrelerde oluşturulmuş kümelerden meydana gelen her koleksiyon bir küme
+  Kümeler \emph{aşamalar} hâlinde oluşturulur. Her $S$ aşaması için $S$'den
+  \emph{önce} gelen belirli aşamalar vardır. $S$ aşamasında, $S$'den önceki
+  aşamalarda oluşturulmuş kümelerden meydana gelen her koleksiyon bir küme
   hâline getirilir. Evrelerde oluşturulan kümeler dışında hiçbir küme yoktur.
   \citep[s.~323]{Shoenfield:AST}
 \end{quote}
@@ -19,18 +19,18 @@ Bu, \emph{birikimli-yinelemeli küme anlayışının} bir taslağıdır.
 oluşturacaktır.
 
 Bunu biraz daha ayrıntılı inceleyelim. Shoenfield'ın süreci betimleyişine
-göre her evrede, önceki evrelerden elimizde bulunan kümelerden yeni kümeler
-oluştururuz. Dolayısıyla başlangıç evresinde, yani $0$ evresinde daha
-\emph{önceki} hiçbir evre ve bu yüzden önceki evrelerden elimizde bulunan
-hiçbir küme yoktur.\footnote{Neden bir ilk evrenin \emph{var olduğunu}
+göre her aşamada, önceki aşamalardan elimizde bulunan kümelerden yeni kümeler
+oluştururuz. Dolayısıyla başlangıç aşamasında, yani $0$ aşamasında daha
+\emph{önceki} hiçbir aşama ve bu yüzden önceki aşamalardan elimizde bulunan
+hiçbir küme yoktur.\footnote{Neden bir ilk aşamanın \emph{var olduğunu}
 varsayalım? \Olref[z][story]{sec} içindeki \stagesord{} dipnotuna bakın.}
 Bu nedenle yalnızca bir küme oluştururuz: hiç !!{element}{}ı olmayan
-$\emptyset$. $1$ evresinde önceki evrelerden yalnızca bir küme elimizdedir;
-bu nedenle tek yeni küme $\{\emptyset\}$'tir. $2$ evresinde önceki evrelerden
+$\emptyset$. $1$ aşamasında önceki aşamalardan yalnızca bir küme elimizdedir;
+bu nedenle tek yeni küme $\{\emptyset\}$'tir. $2$ aşamasında önceki aşamalardan
 iki küme elimizdedir ve iki yeni küme, $\{\{\emptyset\}\}$ ile
-$\{\emptyset,\{\emptyset\}\}$'i oluştururuz. $3$ evresinde önceki
-evrelerden dört küme vardır; dolayısıyla on iki yeni küme oluştururuz
-\ldots{} Böylece kümelerin birikimli-yinelemeli resmi, sayılar evreleri
+$\{\emptyset,\{\emptyset\}\}$'i oluştururuz. $3$ aşamasında önceki
+aşamalardan dört küme vardır; dolayısıyla on iki yeni küme oluştururuz
+\ldots{} Böylece kümelerin birikimli-yinelemeli resmi, sayılar aşamaları
 göstermek üzere, biraz şöyle görünür:
 \begin{center}
   \begin{tikzpicture}[scale=0.6]
@@ -62,14 +62,14 @@ ihtiyacımız vardır.
 Fakat anlatı \emph{yalnızca} hoş değildir. Buna dayalı her küme teorisinin
 \emph{tutarlı} olacağına inanmak için iyi bir nedenimiz vardır. Şöyle:
 
-Birikimli-yinelemeli küme anlayışında kümeleri evrelerde oluştururuz ve
+Birikimli-yinelemeli küme anlayışında kümeleri aşamalarda oluştururuz ve
 !!{element}s{}ı daha \emph{önceden} mevcut nesneler olmalıdır. Dolayısıyla her
-$S$ evresi için şu kümeyi oluşturabiliriz:
+$S$ aşaması için şu kümeyi oluşturabiliriz:
 \[
   R_S=\Setabs{x}{x\notin x\text{ ve $x$, $S$'den önce mevcuttu}}
 \]
 Russell Paradoksu'nun ispatındaki akıl yürütme şimdi $R_S$'nin kendisinin
-$S$ evresinden önce mevcut olmadığını gösterir. Bu bir çelişki değildir.
+$S$ aşamasından önce mevcut olmadığını gösterir. Bu bir çelişki değildir.
 Üstelik birikimli-yinelemeli küme anlayışını benimsiyorsak Russell kümesinin
 kendisini oluşturabilmeyi zaten \emph{beklememeliyiz}. Çünkü bu, ``ileride
 herhangi bir zamanda mevcut olacak'' ve kendisinin elemanı olmayan bütün

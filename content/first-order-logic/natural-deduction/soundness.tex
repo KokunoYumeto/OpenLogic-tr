@@ -13,7 +13,7 @@
 \olsection{Sağlamlık}
 
 \begin{explain}
-!!^a{derivation} sistemi olan doğal tümdengelim, gerçekte sonuç olarak
+Doğal tümdengelim gibi bir !!a{derivation} sistemi, gerçekte sonuç olarak
 çıkmayan şeyleri !!{derive} mümkün değilse \emph{sağlamdır}. Dolayısıyla
 sağlamlık, !!{derivation} sistemleri için bir tür güvenlik garantisidir. Söz
 konusu ispat kuramsal özelliğe bağlı olarak, örneğin şunları bilmek isteriz:
@@ -26,7 +26,7 @@ konusu ispat kuramsal özelliğe bağlı olarak, örneğin şunları bilmek iste
 \end{enumerate}
 Bunlar !!a{derivation} sisteminin önemli özellikleridir. Bunlardan herhangi
 biri geçerli değilse !!{derivation} sistemi kusurludur: gereğinden fazlasını
-!!{derive} mümkün kılar. Bu nedenle !!{derivation} sisteminin sağlamlığını ortaya
+türetmeyi mümkün kılar. Bu nedenle !!{derivation} sisteminin sağlamlığını ortaya
 koymak son derece önemlidir.
 \end{explain}
 
@@ -71,7 +71,7 @@ olan olası çıkarımları ele alırız.
   \end{prooftree}
   Tümevarım hipotezi uyarınca $\lfalse$, $\delta_1$'in !!{undischarged}
   varsayımları $\Gamma \cup \{!A\}$'dan çıkar.
-  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
+  \iftag{FOL}{Bir !!{structure}~$\Struct{M}$}{Bir !!{valuation}~$\pAssign{v}$}
   ele alalım. $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ ise
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$ olduğunu göstermeliyiz.
   Tersine indirgeme için $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ olduğunu,
@@ -93,7 +93,7 @@ olan olası çıkarımları ele alırız.
   \end{prooftree}
   Tümevarım hipotezi uyarınca $!A \land !B$, $\delta_1$'in
   !!{undischarged} varsayımları~$\Gamma$'dan çıkar.
-  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{bir değerleme~$\pAssign{v}$}
+  Bir !!{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}
   ele alalım. $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ ise
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ olduğunu göstermeliyiz.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ varsayalım. Tümevarım hipotezimiz
@@ -116,7 +116,7 @@ olan olası çıkarımları ele alırız.
   \end{prooftree}
   Tümevarım hipotezi uyarınca $!A$, $\delta_1$'in !!{undischarged}
   varsayımları~$\Gamma$'dan çıkar.
-  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
+  \iftag{FOL}{Bir !!{structure}~$\Struct{M}$}{Bir !!{valuation}~$\pAssign{v}$}
   ele alalım. $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ ise
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$ olduğunu göstermeliyiz.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ varsayalım. $\Gamma \Entails !A$
@@ -136,7 +136,7 @@ olan olası çıkarımları ele alırız.
   \end{prooftree}
   Tümevarım hipotezi uyarınca $!B$, $\delta_1$'in !!{undischarged}
   varsayımlarından çıkar; yani $\Gamma \cup \{!A\} \Entails !B$ olur.
-  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
+  \iftag{FOL}{Bir !!{structure}~$\Struct{M}$}{Bir !!{valuation}~$\pAssign{v}$}
   ele alalım. $!A$ son çıkarımda kapatıldığı için $\delta$'nın
   !!{undischarged} varsayımları yalnızca $\Gamma$'dır. Dolayısıyla
   $\Gamma \Entails !A \lif !B$ olduğunu göstermeliyiz. Tersine indirgeme
@@ -205,7 +205,7 @@ olan olası çıkarımları ele alırız.
 
 Şimdi birden çok öncülü olan olası çıkarımları ele alalım:
 \Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif} ve
-  \Elim{\lexists}}{\Elim{\lif}}.
+  \Elim{\lexists}}{ve \Elim{\lif}}.
 \begin{enumerate}
 
 \item Son çıkarım \Intro{\land} olsun. $!A \land !B$, $!A$ ve $!B$
@@ -225,7 +225,7 @@ olan olası çıkarımları ele alırız.
   varsayımları~$\Gamma_2$'den çıkar. $\delta$'nın !!{undischarged}
   varsayımları $\Gamma_1 \cup \Gamma_2$ olduğundan
   $\Gamma_1 \cup \Gamma_2 \Entails !A \land !B$ olduğunu göstermeliyiz.
-  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
+  \iftag{FOL}{Bir !!{structure}~$\Struct{M}$}{Bir !!{valuation}~$\pAssign{v}$}
   ve $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$ koşulunu ele
   alalım. $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1}$ ve
   $\Gamma_1 \Entails !A$ olduğundan
@@ -251,7 +251,7 @@ olan olası çıkarımları ele alırız.
   Tümevarım hipotezi uyarınca $!A \lif !B$, $\delta_1$'in
   !!{undischarged} varsayımları~$\Gamma_1$'den; $!A$ ise $\delta_2$'nin
   !!{undischarged} varsayımları~$\Gamma_2$'den çıkar.
-  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
+  \iftag{FOL}{Bir !!{structure}~$\Struct{M}$}{Bir !!{valuation}~$\pAssign{v}$}
   ele alalım. $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$ ise
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$ olduğunu göstermeliyiz.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$ varsayalım.

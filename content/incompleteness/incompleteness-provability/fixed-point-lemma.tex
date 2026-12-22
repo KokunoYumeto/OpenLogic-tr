@@ -12,7 +12,7 @@
 
 \begin{explain}
 Sabit nokta lemması, $\Th{T}$ kuramı $\Th{Q}$'yu genişletiyorsa, her
-$!B(x)$ !!{formula} için $\Th{T} \Proves !A \liff !B(\gn{!A})$ olacak
+$!B(x)$ !!{formula}{}ü için $\Th{T} \Proves !A \liff !B(\gn{!A})$ olacak
 biçimde !!a{sentence}~$!A$ bulunduğunu söyler. Yalancı tümcesi durumunda
 $!A$'nın, $\Th{T}$ içinde ispatlanabilir biçimde, ``$\gn{!A}$ yanlıştır''
 önermesine; başka deyişle $\Gn{!A}$'nın yanlış !!{sentence}{}nin G\"odel
@@ -32,7 +32,7 @@ biçimi olduğuna dikkat edin. Öyleyse yalancı tümcesini üretmek için
 köşegenleştirilen özelliğin kendisi de köşegenleştirme içerir!{}
 
 Aritmetik dilinde, bir serbest değişkenli !!a{formula}{}ün tırnaklı biçimini,
-onun G\"odel sayısını hesaplayıp bu sayının standart rakamını serbest
+onun G\"odel sayısını hesaplayıp bu sayının standart sayısalını serbest
 değişkenin yerine koyarak oluştururuz. $!E(x)$'in köşegenleştirilmiş biçimi,
 $n=\Gn{!E(x)}$ olmak üzere $!E(\num{n})$'dir. (Bundan böyle
 $\num{\Gn{!E(x)}}$ ifadesini $\gn{!E(x)}$ diye kısaltalım.) $!B(x)$ ``bir
@@ -54,7 +54,7 @@ Bunu $\Th{T}$ içinde biçimselleştirmek için $\fn{diag}$'ı
 biçimselleştirmenin bir yolunu bulmalıyız. $\fn{diag}(n)$ hesaplanabilir,
 hatta ilkel özyinelemeli bir fonksiyondur: $n$, $!E(x)$ formülünün G\"odel
 sayısıysa $\fn{diag}(n)$, $!E(\gn{!E(x)})$'in G\"odel sayısını verir.
-($\gn{!E(x)}$'in, $!E(x)$'in G\"odel sayısının standart rakamı, yani
+($\gn{!E(x)}$'in, $!E(x)$'in G\"odel sayısının standart sayısalı, yani
 $\num{\Gn{!E(x)}}$ olduğunu anımsayın.) $\Obj{diag}$, $\Th{T}$ içinde
 $\fn{diag}$ fonksiyonunu temsil eden bir fonksiyon simgesi olsaydı, $!A$'yı
 $!B(\Obj{diag}(\gn{!B(\Obj{diag}(x))}))$ formülü olarak alabilirdik. Şuna
@@ -73,7 +73,7 @@ $!B(\Obj{diag}(\gn{!B(\Obj{diag}(x))})) \liff !B(\gn{!A})$ formülünü de
 türetebilir. Fakat tanım gereği sol taraf $!A$'dır.
 
 Elbette $\Obj{diag}$ genel olarak $\Th{T}$'nin bir fonksiyon simgesi değildir;
-özellikle de $\Th{Q}$'nun simgelerinden biri değildir. Ancak $\fn{diag}$
+kesinlikle $\Th{Q}$'nun simgelerinden biri değildir. Ancak $\fn{diag}$
 hesaplanabilir olduğundan, $\Th{Q}$ içinde bir
 $!D_{\fn{diag}}(x,y)$ formülüyle \emph{temsil edilebilir}. Bu nedenle
 $!B(\Obj{diag}(x))$ yazmak yerine
@@ -132,7 +132,7 @@ bu fark bir yana, fikir gerçekten aynıdır.
 \end{digress}
 
 \begin{prob} 
-  !!^a{formula}~$!A(x)$, her $!B$ !!{sentence} için $\Th{Q}
+  !!^a{formula}~$!A(x)$, her $!B$ !!{sentence}{}si için $\Th{Q}
   \Proves !B \liff !A(\gn{!B})$ ise bir \emph{doğruluk tanımı}dır. Sabit nokta
   lemmasını kullanarak hiçbir !!{formula}{}ün doğruluk tanımı olamayacağını
   gösterin.

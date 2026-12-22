@@ -13,16 +13,16 @@
 \begin{explain}
 Bir !!{variable} ataması~$s$, \emph{her} değişkene bir değer verir; bu
 değişkenlerden sonsuz sayıda vardır. Elbette buna gerek yoktur.
-!!^{variable} atamalarının bütün !!{variable}s ifadelerine değer
+!!^{variable} atamalarının bütün !!{variable} ifadelerine değer
 atamasını yalnızca işleri çok kolaylaştırdığı için isteriz. Bir
 terim~$t$'nin değeri ve !!a{formula}~$!A$ ifadesinin !!a{structure}
 içinde~$s$'ye göre sağlanıp sağlanmaması, yalnızca~$s$'nin~$t$ içindeki
-!!{variable}s ifadelerine ve~$!A$'nın serbest !!{variable} ifadelerine
+!!{variable} ifadelerine ve~$!A$'nın serbest !!{variable} ifadelerine
 yaptığı atamalara bağlıdır. Sonraki iki önerme tam olarak bunu söyler.
 ``Bağlıdır'' düşüncesini kesinleştirmek için,~$t$ içindeki bütün
 değişkenler üzerinde uyuşan herhangi iki değişken atamasının aynı değeri
 verdiğini ve~$!A$'nın bütün serbest değişkenleri üzerinde uyuşan iki
-değişken ataması varsa~$!A$'nın birine göre sağlanmasının ancak ve ancak
+değişken ataması varsa~$!A$'nın birine göre sağlanmasının
 ötekine göre sağlanmasıyla eşdeğer olduğunu gösteririz.
 \end{explain}
 
@@ -111,7 +111,7 @@ varsayalım. Tümevarım adımı,~$!A$'nın ana işlecinin belirlediği
 durumlara göre ilerler. Her durumda !!{biconditional} ifadesinin yalnızca
 ileri yönünü gösteririz; ters yönün ispatı simetriktir. Niceleyici
 durumları dışındaki bütün durumlarda tümevarım varsayımını~$!A$'nın
-alt-!!{formula}s ifadeleri~$!B$'ye uygularız. $!B$'nin serbest
+alt-!!{formula} ifadeleri~$!B$'ye uygularız. $!B$'nin serbest
 değişkenleri~$!A$'nın serbest değişkenleri arasındadır. Dolayısıyla
 $s_1$ ile $s_2$,~$!A$'nın serbest değişkenleri üzerinde uyuşuyorsa
 $!B$'ninkiler üzerinde de uyuşur ve tümevarım varsayımı~$!B$'ye
@@ -203,7 +203,7 @@ ederiz.
 \end{proof}
 
 \begin{probtag}{probNot,probOr,probAnd,probIf,probIff,probEx,probAll}
-\olref[fol][syn][ass]{prop:satindep}'ün ispatını tamamlayın.
+\Olref[fol][syn][ass]{prop:satindep}'ün ispatını tamamlayın.
 \end{probtag}
 
 \begin{explain}
@@ -220,7 +220,7 @@ atamasından söz etmeden) haklı çıkarır.
 \begin{cor}
 \ollabel{cor:sat-sentence}
 $!A$ !!a{sentence} ve $s$ bir değişken atamasıysa,
-$\Sat{M}{!A}[s]$ ancak ve ancak her değişken ataması~$s'$ için
+her değişken ataması~$s'$ için $\Sat{M}{!A}[s]$ ancak ve ancak
 $\Sat{M}{!A}[s']$.
 \end{cor}
 
@@ -240,12 +240,12 @@ değişken atamaları~$s$ için $\Sat{M}{!A}[s]$ olduğunda söyleriz.
 \end{defn}
 
 $\Sat{M}{!A}$ ise kısaca \emph{$!A$,~$\Struct{M}$ içinde doğrudur} da
-deriz. Sağlama kavramı, tek tek !!{sentence}s ifadelerinden
+deriz. Sağlama kavramı, tek tek !!{sentence} ifadelerinden
 !!{sentence}s kümelerine doğal olarak genişler.
 
 \begin{defn}
 \ollabel{defn:sat}
-$\Gamma$ bir !!{sentence}s kümesiyse, !!a{structure}~$\Struct M$
+$\Gamma$ bir !!{sentence}s kümesiyse, $\Struct M$
 yapısının~$\Gamma$'yı \emph{sağladığını}, yani $\Sat{M}{\Gamma}$
 olduğunu, ancak ve ancak her $!A \in \Gamma$ için $\Sat{M}{!A}$
 olduğunda söyleriz.
@@ -341,7 +341,7 @@ bağıntısını şöyle tanımlayın:
   $\Struct{M[a/c]} \VDash \Subst{!B}{c}{x}$ olacak bir
   $a \in \Domain M$ vardır.}}{}
 \end{enumerate}
-$x_1$, \dots, $x_n$,~$!A$'daki bütün serbest !!{variable};
+$x_1$, \dots, $x_n$,~$!A$'daki bütün serbest !!{variable}s;
 $c_1$, \dots, $c_n$,~$!A$ içinde bulunmayan sabit simgeleri;
 $a_1$, \dots, $a_n \in \Domain M$ ve $s(x_i) = a_i$ olsun.
 
@@ -356,7 +356,7 @@ atamaları kullanılmadan da verilebileceğini gösterir.)
 \begin{prob}
 $f$'nin~$!A(x,y)$ içinde bulunmayan bir fonksiyon simgesi olduğunu
 varsayın. $\Sat{M}{\lforall[x][\lexists[y][!A(x,y)]]}$ olacak bir
-!!a{structure}~$\Struct{M}$ bulunmasının, ancak ve ancak
+!!a{structure}~$\Struct{M}$ bulunmasının
 $\Sat{M'}{\lforall[x][!A(x,f(x))]}$ olacak bir~$\Struct M'$ bulunmasıyla
 eşdeğer olduğunu gösterin.
 

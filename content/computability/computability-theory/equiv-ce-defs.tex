@@ -8,18 +8,18 @@
 
 \olfileid[tr]{cmp}{thy}{eqc}
 
-\olsection[Hesaplanabilir Biçimde Numaralandırılabilir Kümelerin
-  Tanımları]{Hesaplanabilir Biçimde Numaralandırılabilir Kümelerin Eşdeğer
+\olsection[Hesaplanabilir Biçimde Sayılabilir Kümelerin
+  Tanımları]{Hesaplanabilir Biçimde Sayılabilir Kümelerin Eşdeğer
   Tanımları}
 
-Aşağıdaki teorem, bir kümenin hesaplanabilir biçimde numaralandırılabilir
+Aşağıdaki teorem, bir kümenin hesaplanabilir biçimde sayılabilir
 olmasının ne anlama geldiğine ilişkin birkaç önemli eşdeğer ifade verir.
 
 \begin{thm}
 \ollabel{thm:ce-equiv}
 $S$ bir doğal sayılar kümesi olsun. Aşağıdakiler eşdeğerdir:
 \begin{enumerate}
-\item\ollabel{case:ce} $S$ hesaplanabilir biçimde numaralandırılabilir.
+\item\ollabel{case:ce} $S$ hesaplanabilir biçimde sayılabilir.
 \item\ollabel{case:ran-pc} $S$, \emph{kısmi} hesaplanabilir bir fonksiyonun
   görüntü kümesidir.
 \item\ollabel{case:ran-prim} $S$ boştur ya da ilkel özyinelemeli bir
@@ -31,15 +31,15 @@ $S$ bir doğal sayılar kümesi olsun. Aşağıdakiler eşdeğerdir:
 
 \begin{explain}
 İlk üç madde, boş olmayan herhangi bir hesaplanabilir biçimde
-numaralandırılabilir kümenin hesaplanabilir, kısmi hesaplanabilir ya da ilkel
+sayılabilir kümenin eşdeğer biçimde hesaplanabilir, kısmi hesaplanabilir ya da ilkel
 özyinelemeli bir fonksiyondan herhangi biriyle numaralandırılabileceğini
 söyler. Dördüncü madde ise $S$ hesaplanabilir biçimde
-numaralandırılabilirse bazı $e$ indisi için
+sayılabilirse bazı $e$ indisi için
 \[
   S=\Setabs{x}{\cfind{e}(x)\fdefined}
 \]
 olduğunu söyler. Başka bir deyişle $S$, $\cfind{e}$ hesabının durduğu
-girdiler kümesidir. Bu nedenle hesaplanabilir biçimde numaralandırılabilir
+girdiler kümesidir. Bu nedenle hesaplanabilir biçimde sayılabilir
 kümelere bazen \emph{yarı karar verilebilir} denir: Bir sayı kümedeyse
 sonunda ``evet'' yanıtını alırsınız; değilse hiçbir zaman ``hayır'' yanıtını
 alamazsınız.
@@ -129,21 +129,21 @@ numaralandırın.}{}
 \end{proof}
 
 \Olref{case:ce-domain} maddesi, \olref{thm:ce-equiv}'da
-hesaplanabilir biçimde numaralandırılabilir kümeleri numaralandırmak için
+hesaplanabilir biçimde sayılabilir kümeleri numaralandırmak için
 elverişli bir yol sağlar: Her $e$ için $W_e$, $\cfind{e}$ fonksiyonunun tanım
 kümesini göstersin, yani
 \[
   W_e=\Setabs{x}{\cfind{e}(x)\fdefined}.
 \]
-O zaman $A$ herhangi bir hesaplanabilir biçimde numaralandırılabilir kümeyse
+O zaman $A$ herhangi bir hesaplanabilir biçimde sayılabilir kümeyse
 bazı $e$ için $A=W_e$ olur.
 
-Aşağıdaki sonuç, hesaplanabilir biçimde numaralandırılabilir kümelerin bir
+Aşağıdaki sonuç, hesaplanabilir biçimde sayılabilir kümelerin bir
 başka karakterizasyonunu verir.
 
 \begin{thm}
 \ollabel{thm:exists-char}
-Bir $S$ kümesi hesaplanabilir biçimde numaralandırılabilirdir ancak ve ancak
+Bir $S$ kümesi hesaplanabilir biçimde sayılabilirdir ancak ve ancak
 \[
   S=\Setabs{x}{\lexists[y][R(x,y)]}
 \]
@@ -151,7 +151,7 @@ olacak hesaplanabilir bir $R(x,y)$ bağıntısı vardır.
 \end{thm}
 
 \begin{proof}
-İleri yönde $S$ hesaplanabilir biçimde numaralandırılabilir olsun. O zaman
+İleri yönde $S$ hesaplanabilir biçimde sayılabilir olsun. O zaman
 bazı $e$ için $S=W_e$ olur. Bu $e$ değeriyle $S$'yi
 \[
   S=\Setabs{x}{\lexists[y][T(e,x,y)]}

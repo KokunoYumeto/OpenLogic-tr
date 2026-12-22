@@ -54,7 +54,7 @@ $\Nat$ olsun.
 \end{defn}
 
 `$\times$' ile `$\cdot$' arasındaki ayrıma dikkat edin: $\times$ aritmetik
-dilinin bir simgesidir. Onu çarpmayı anımsatsın diye seçtik; ama $\times$
+dilinin bir simgesidir. Elbette onu çarpmayı anımsatsın diye seçtik; ama $\times$
 çarpma işlemi değil, iki yerli bir fonksiyon simgesidir (resmî olarak
 $\Obj f^2_1$). Buna karşılık $\cdot$, bildiğimiz çarpma fonksiyonunun
 \emph{kendisidir}. $n \cdot m$ gibi bir şey gördüğünüzde $n$ ile $m$
@@ -81,7 +81,7 @@ Bir $\Gamma$ kuramını belirtmenin öteki yolu, onu bir $\Gamma_0$ tümceler
 kümesinin gerektirdiği !!{sentence}s{}in kümesi olarak vermektir. Bu durumda
 $\Gamma$, $\Gamma_0$'ın gerektirme altındaki ``kapanışı''dır. Bir kuramı
 bu yolla belirtmek ancak $\Gamma_0$ açıkça verilmişse, örneğin
-$\Gamma_0$'ın !!{element}{}ı listelenmişse ilginçtir. En azından $\Gamma_0$ karar verilebilir olmalıdır; yani !!a{sentence}{}nin
+$\Gamma_0$'ın !!{element}s{}ı listelenmişse ilginçtir. En azından $\Gamma_0$ karar verilebilir olmalıdır; yani !!a{sentence}{}nin
 $\Gamma_0$'ın bir elemanı sayılıp sayılmadığını belirleyen hesaplanabilir
 bir sınama bulunmalıdır. $\Gamma_0$ içindeki !!{sentence}s{}e $\Gamma$'nın
 \emph{aksiyomları}, $\Gamma$'ya da $\Gamma_0$ tarafından
@@ -140,7 +140,7 @@ sayılarının kümesidir. Tümevarım şemasının karşılık gelen örneği
 ((!A(\Obj 0) \land \lforall[x][(!A(x) \lif !A(x'))]) \lif 
   \lforall[x][!A(x)])
 \]
-olur. Bunun önceli $\Struct{N}$ içinde doğruysa $0 \in X_{!A}$'dır ve
+olur. Bunun önbileşeni $\Struct{N}$ içinde doğruysa $0 \in X_{!A}$'dır ve
 $n \in X_{!A}$ olduğunda $n+1$ de öyledir. $0 \in X_{!A}$
 olduğundan $1 \in X_{!A}$ elde ederiz. $1 \in X_{!A}$ ile $2 \in X_{!A}$
 elde ederiz. Böyle devam eder. Dolayısıyla her $n \in \Nat$ için
@@ -182,8 +182,8 @@ bir !!{sentence}s kümesinin) ne zaman !!{decidable} olduğunu tanımlayarak
 bunu daha kesin kılabiliriz.
 
 \begin{defn}
-Bir $X$ kümesi, $x$ girdisinde $x \in X$ ise $1$, değilse $0$ döndüren
-hesaplamalı bir yordam varsa ancak ve ancak \emph{!!{decidable}} sayılır.
+Bir $X$ kümesi, ancak ve ancak $x$ girdisinde $x \in X$ ise $1$, değilse $0$ döndüren
+hesaplamalı bir yordam varsa \emph{!!{decidable}} sayılır.
 \end{defn}
 
 Öyleyse sorumuz şuna dönüşür: $\Th{TA}$ ($\Th{PA}$, $\Th{Q}$)
@@ -215,12 +215,12 @@ $\Char{X}(!B)=1$'dir. Değilse tümevarım şemasının bir örneği olup olmad�
 sınayın. Bu sistemli biçimde yapılabilir; bu durumda belki en kolay şu yolla
 yapılabildiği görülür: Tümevarım şemasının her örneği birtakım evrensel
 niceleyicilerle, ardından bir koşullu olan alt-!!{formula} ile başlar.
-Bu koşullunun ardılı $\lforall[x][!A(x, y_1, \dots, y_n)]$'dir; burada
+Bu koşullunun artbileşeni $\lforall[x][!A(x, y_1, \dots, y_n)]$'dir; burada
 $x$ ile $y_1$, \dots, $y_n$, $!A$'nın bütün serbest değişkenleridir ve
 $!B$'nin başındaki niceleyiciler $y_1$, \dots, $y_n$ değişkenlerini bağlar.
 Bu $!A$'yı çıkardıktan ve serbest değişkenlerinin baştaki evrensel
 niceleyicilerle ve $\lforall[x]$ ile bağlanan değişkenlere uyduğunu
-denetledikten sonra koşullunun öncelinin
+denetledikten sonra koşullunun önbileşeninin
 \[
 !A(\Obj 0, y_1, \dots, y_n) \land \lforall[x][(!A(x, y_1, \dots, y_n)
 \lif !A(x', y_1, \dots, y_n))]

@@ -15,7 +15,7 @@ model~$\Struct{N}$ özeldir: Üzerinde konuşmak istediğimiz model odur.
 Fakat mantıkta çoğu kez yalnızca yapısal özelliklerle ilgileniriz ve
 izomorf olan herhangi iki !!{structure} bu özellikleri paylaşır.
 Dolayısıyla biraz daha geniş davranıp $\Struct{N}$ ile izomorf her
-!!{structure} ifadesini ``standart'' sayabiliriz.
+!!{structure}{}yı ``standart'' sayabiliriz.
 
 \begin{defn}
 $\Lang{L_A}$ için bir !!{structure}, $\Struct{N}$ ile izomorfsa
@@ -24,7 +24,7 @@ $\Lang{L_A}$ için bir !!{structure}, $\Struct{N}$ ile izomorfsa
 
 \begin{prop}
 \ollabel{prop:standard-domain} !!^a{structure}~$\Struct{M}$ standartsa
-evreni standart sayı terimlerinin değerleri kümesidir; yani
+evreni standart sayısalların değerleri kümesidir; yani
 \[
 \Domain{M}=\Setabs{\Value{\num{n}}{M}}{n\in\Nat}.
 \]
@@ -42,10 +42,10 @@ vardır.
 \end{proof}
 
 \begin{explain}
-$\Lang{L_A}$ için bir $\Struct{M}$ yapısı standartsa !!{domain}
-içindeki bütün elemanlar standart $\num{0}$, $\num{1}$, $\num{2}$, \dots{} sayı
-terimleriyle, yani $\Obj{0}$, $\Obj{0}'$, $\Obj{0}''$, vb. terimleriyle
-adlandırılabilir. Elbette bu, $\Domain{M}$ kümesinin !!{element}
+$\Lang{L_A}$ için bir $\Struct{M}$ yapısı standartsa !!{domain}{}i
+içindeki bütün elemanlar standart $\num{0}$, $\num{1}$, $\num{2}$, \dots{}
+sayısallarıyla, yani $\Obj{0}$, $\Obj{0}'$, $\Obj{0}''$, vb. terimleriyle
+adlandırılabilir. Elbette bu, $\Domain{M}$ kümesinin !!{element}s{}ı
 gerçekten sayılardır demek değildir; yalnızca onları $\Domain{N}$
 içindeki sayıları seçtiğimiz biçimde seçebildiğimiz anlamına gelir.
 \end{explain}
@@ -79,7 +79,7 @@ $g$'nin bir izomorfizma olduğunu da doğrulamalıyız.
   $g(\Assign{\Obj{0}}{N})=g(0)$. $g$ tanımı gereği
   $g(0)=\Value{\num{0}}{M}$. Fakat $\num{0}$, $\Obj{0}$ teriminin
   kendisidir ve !!a{constant} olan bir terimin değeri, !!{structure}
-  tarafından bu !!{constant} ifadesine atanan nesnedir; yani
+  tarafından bu !!{constant}{}e atanan nesnedir; yani
   $\Value{\Obj{0}}{M}=\Assign{\Obj{0}}{M}$. Böylece gerektiği gibi
   $g(\Assign{\Obj{0}}{N})=\Assign{\Obj{0}}{M}$.
 \item $\Struct{N}$ içindeki $\prime$, $\Nat$ üzerindeki ardıl fonksiyonu
@@ -124,7 +124,7 @@ $\num{n}$ terimleri hakkındaki en azından bazı temel önermeleri
 $\Struct{N}$ ile aynı biçimde doğru kılıyorsa ve $g$ de bire bir örtense
 $g$'nin bir izomorfizmaya dönüşmesi şaşırtıcı değildir. Hatta
 $\Domain{M}$, $\num{n}$ terimlerinin adlandırdıkları dışında hiçbir
-!!{element}s içermiyorsa tek izomorfizma odur.
+!!{element} içermiyorsa tek izomorfizma odur.
 \end{explain}
 
 \begin{prop}
@@ -157,7 +157,7 @@ $g(0)=h(0)$.
 \begin{explain}
 Her !!{denumerable} $M$ kümesi için $\Nat$ ile $M$ arasında
 !!a{bijection} bulunduğundan, böyle her $M$ kümesi bir standart
-$\Struct{M}$ modelinin !!{domain} olmaya adaydır. Aslında
+$\Struct{M}$ modelinin !!{domain}{}i olmaya adaydır. Aslında
 $z\in M$ nesnesini ve uygun bir $s$ fonksiyonunu sırasıyla
 $\Assign{\Obj{0}}{M}$ ile $\Assign{\prime}{M}$ olarak seçtiğinizde
 $+$, $\times$ ve $<$ yorumları zaten belirlenir. Standart bir modelde
@@ -172,7 +172,7 @@ içinde doğru !!a{sentence} ile ifade edildiğinden $s$ de !!{injective}
 olmalıdır. Ayrıca !!{surjective} olmalıdır; yoksa
 $s$'nin tanım kümesinde bulunmayan bir $x\in M\setminus\{z\}$
 olur, yani $\lforall[x][(\eq[x][\Obj0]\lor
-\lexists[y][\eq[y'][x]])]$ !!{sentence} ifadesi $\Struct{M}$ içinde
+\lexists[y][\eq[y'][x]])]$ !!{sentence}{}si $\Struct{M}$ içinde
 yanlış olurdu; oysa $\Struct{N}$ içinde doğrudur.
 \end{explain}
 

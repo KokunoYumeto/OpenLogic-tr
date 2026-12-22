@@ -24,10 +24,10 @@ Bir !!a{derivation}, sekant hesabında bir sekant ağacıdır. En üstteki sekan
 ve diğer her sekant, hemen üstündeki sekantlardan bir çıkarım kuralıyla elde
 edilir. Çıkarım kuralları ya sekantlardaki !!{sentence}s üzerinde işlem yapar
 (bunları sol veya sağ tarafta ekler, çıkarır ya da yeniden sıralar) ya da
-kuralın sonucuna karmaşık bir !!{formula} getirir. Örneğin $\LeftR{\land}$
+kuralın sonucuna karmaşık bir !!{formula} getirir. Örneğin herhangi bir $\Gamma$, $\Delta$, $!A$ ve~$!B$ için $\LeftR{\land}$
 kuralı, $!A, \Gamma \Sequent \Delta$ ifadesinden $!A \land !B, \Gamma
-\Sequent \Delta$ ifadesinin çıkarılmasına izin verir. $\RightR{\lif}$ kuralı
-ise herhangi bir $\Gamma$, $\Delta$, $!A$ ve~$!B$ için $!A, \Gamma \Sequent
+\Sequent \Delta$ ifadesinin çıkarılmasına izin verir; $\RightR{\lif}$ kuralı
+ise $!A, \Gamma \Sequent
 \Delta, !B$ ifadesinden $\Gamma \Sequent \Delta, !A \lif !B$ ifadesinin
 çıkarılmasına izin verir. (Özellikle $\Gamma$ ve~$\Delta$ boş olabilir.)
 
@@ -50,11 +50,11 @@ her $!A \in \Gamma_0$, $\Gamma$'nın elemanıdır ve sekantın sağ tarafı
 boştur), $\Gamma$ kümesi sekant hesabında tutarsızdır. Tutarsız bir kümeden
 \RightR{\Weakening} kuralıyla her bir !!{sentence} için onu !!{derive} mümkündür.
 
-Sekant hesabı 1930'larda Gerhard Gentzen tarafından geliştirildi. Sistematik
+Sekant hesabı 1930'larda Gerhard Gentzen tarafından icat edildi. Sistematik
 ve simetrik tasarımı sayesinde, !!{derivation}s kuramı geliştirmek için çok
 yararlı bir biçimciliktir. Sekant hesabında !!{derivation}s bulmak görece
-kolaydır; ancak bunları okumak ve ispatlarla bağlantılarını görmek çoğu zaman
-zordur. Yine de sekant hesabı, !!{derivation}s kullanan çok zarif bir
+kolaydır; ancak bunları okumak çoğu zaman zordur ve ispatlarla bağlantılarını görmek bazen
+kolay değildir. Yine de sekant hesabı, !!{derivation} sistemlerine çok zarif bir
 yaklaşım olduğunu kanıtlamıştır ve birçok mantığın bu tür bir !!{derivation}
 sistemi vardır.
 

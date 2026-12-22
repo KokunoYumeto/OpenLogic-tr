@@ -37,7 +37,7 @@ değildir. Sağ taraftaki $\fn{Fac}$ geçişini $\fn{Fac}$'nin kendi tanımıyla
   ((\lambd[n][\fn{IsZero} \, n \, \num 1\, (\fn{Mult}\, n\, (\fn{Fac}
     (\fn{Pred}\, n)))]) (\fn{Pred}\, n)))
 \end{align*}
-elde edilir ve sağ taraftaki $\fn{Fac}$ hâlâ ortadan kalkmamıştır. Bu işlemi
+elde edilir ve sağ taraftaki $\fn{Fac}$ hâlâ ortadan kalkmamıştır. Açıkça, bu işlemi
 yinelersek tanım sürekli uzar ve hiçbir zaman saf lambda terimine ulaşmaz.
 Dolayısıyla faktöriyeli, daha genel olarak özyinelemeli fonksiyonları bu
 şekilde tanımlamak işe yaramaz.
@@ -52,7 +52,7 @@ teriminin $f$'ye uygulanması, yani $\fn{Fac}'f$, yine faktöriyel
 fonksiyonunu gösterirdi. $\fn{Fac}'$yi bir fonksiyon alıp fonksiyon döndüren
 bir fonksiyon olarak görürsek, $f$ faktöriyel olduğu sürece
 $\fn{Fac'}\, f$'nin değeri yine $f$'dir. $\fn{Fac}'f\equal[\beta]f$ özelliğine
-sahip bir $f$ terimine $\fn{Fac}'$nin \emph{sabit noktası} denir. Demek ki
+sahip bir $f$ fonksiyonuna $\fn{Fac}'$nin \emph{sabit noktası} denir. Demek ki
 faktöriyel $\fn{Fac}'$nin bir sabit noktasıdır.
 
 Lambda hesabında verilen bir terimin sabit noktalarını hesaplayan terimler
@@ -102,7 +102,7 @@ $(g(Yg))N$, $(g(g(Yg)))N$, \dots{} gibi sonsuz sayıda farklı terime
 indirgenir. Yine de \emph{başka} bir indirgeme dizisinin normal biçimde sona
 ermesi mümkündür.
 
-Faktöriyeli ele alalım. $\fn{Fac}$ terimini $Y\,\fn{Fac}'$, yani
+Örneğin faktöriyeli ele alalım. $\fn{Fac}$ terimini $Y\,\fn{Fac}'$, yani
 $\fn{Fac'}$nin bir sabit noktası olarak tanımlayın. O zaman:
 \begin{align*}
   \fn{Fac}\,\num 3
@@ -156,8 +156,8 @@ Church, $Y_C$ diyeceğimiz farklı bir sürüm önermiştir:
 Y_C \ident \lambd[g][(\lambd[x][g(xx)])(\lambd[x][g(xx)])].
 \]
 Church'ün kombinatörü Turing'inkinden biraz daha zayıftır:
-$Y_Cg\equal[\beta]g(Y_Cg)$ geçerlidir, fakat $Y_Cg\bred g(Y_Cg)$ olmak
-zorunda değildir. $V$, $\lambd[x][g(xx)]$ terimi olsun; böylece
+$Y_Cg\equal[\beta]g(Y_Cg)$ geçerlidir, fakat $Y_Cg\bred g(Y_Cg)$ geçerli
+değildir. $V$, $\lambd[x][g(xx)]$ terimi olsun; böylece
 $Y_C\ident\lambd[g][VV]$. O zaman
 \begin{align*}
   VV & \ident (\lambd[x][g(xx)])V \red g(VV)

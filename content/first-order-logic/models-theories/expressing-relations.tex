@@ -12,10 +12,10 @@
   Bağıntıları İfade Etmek}
 
 \begin{explain}
-!!^{formula}s ifadelerinin başlıca kullanım alanlarından biri,
+!!^{formula} ifadelerinin başlıca kullanım alanlarından biri,
 !!a{structure}~$\Struct M$ içindeki özellik ve bağıntıları~$\Struct
 M$ yapısının dili~$\Lang L$ içindeki temel simgeler cinsinden ifade
-etmektir. Bununla şunu kastediyoruz: $\Struct M$ yapısının !!{domain}
+etmektir. Bununla şunu kastediyoruz: $\Struct M$ yapısının !!{domain}{}i
 bir nesneler kümesidir. !!^{constant}s, !!{function}s ve !!{predicate}s
 $\Struct M$ içinde sırasıyla $\Domain M$ içindeki bazı nesneler,
 $\Domain M$ üzerindeki fonksiyonlar ve $\Domain M$ üzerindeki
@@ -30,7 +30,7 @@ Rab \text{\quad ancak ve ancak\quad}
 \Sat{M}{\Atom{\Obj A^2_0}{\Obj v_1, \Obj v_2}}[s].
 \]
 Burada değişken atamalarını kullanmak zorunda olduğumuza dikkat edin:
-``$Rab$ ancak ve ancak $\Sat{M}{\Atom{\Obj A^2_0}{a,b}}$''
+öylece ``$Rab$ ancak ve ancak $\Sat{M}{\Atom{\Obj A^2_0}{a,b}}$''
 diyemeyiz; çünkü $a$ ve $b$ dilimizin simgeleri değil,
 $\Domain{M}$ kümesinin !!{element}s{}ıdır.
 
@@ -58,8 +58,8 @@ olduğunda ve ancak bu durumda $R\subseteq\Domain M^n$ bağıntısını
 
 \begin{ex}
 Aritmetiğin standart modeli~$\Struct N$ içinde $\Obj v_1<\Obj v_2
-\lor\eq[\Obj v_1][\Obj v_2]$ !!{formula}, $\Nat$ üzerindeki $\le$
-bağıntısını ifade eder. $\eq[\Obj v_2][\Obj v_1']$ !!{formula}, ardıl
+\lor\eq[\Obj v_1][\Obj v_2]$ !!{formula}{}ü, $\Nat$ üzerindeki $\le$
+bağıntısını ifade eder. $\eq[\Obj v_2][\Obj v_1']$ !!{formula}{}ü, ardıl
 bağıntısını; yani $m$, $n$'nin ardılı olduğunda $Rnm$ bağıntısının
 geçerli olduğu $R\subseteq\Nat^2$ bağıntısını ifade eder.
 $\eq[\Obj v_1][\Obj v_2']$ formülü öncül bağıntısını ifade eder.
@@ -76,7 +76,7 @@ Bu düşünce yalnızca belirli !!{structure}s içinde değil, bir dili
 amaçlanan bir modeli ya da modelleri betimlemek için kullandığımız;
 yani kuramları ele aldığımız her durumda ilginçtir. Bu kuramlar temel
 simgeler olarak çoğu kez yalnızca birkaç !!{predicate} içerir; fakat
-betimledikleri evrende başka birçok bağıntı önemli rol oynar. Bu başka
+betimledikleri evrende çoğu kez başka birçok bağıntı önemli rol oynar. Bu başka
 bağıntılar, dilin temel !!{predicate}s{}i yorumlayan bağıntılar
 aracılığıyla sistematik biçimde ifade edilebiliyorsa bunların dilde
 \emph{tanımlanabildiğini} söyleriz.
@@ -100,7 +100,7 @@ bağıntıları ifade eden formüller bulun:
 \item $R$ bağıntısının tersi~$R^{-1}$;
 \item bağıntı bileşkesi~$R\mid R$.
 \end{enumerate}
-$R$ bağıntısının geçişli kapanışı~$R^+$ ifadesini belirtmenin bir
+$R$ bağıntısının geçişli kapanışı~$R^+$ bağıntısını ifade etmenin bir
 yolunu bulabilir misiniz?
 \end{prob}
 

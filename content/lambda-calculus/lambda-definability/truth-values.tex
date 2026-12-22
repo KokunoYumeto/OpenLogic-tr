@@ -44,7 +44,7 @@ uygulanır. Sonuç ancak ve ancak adım hiç uygulanmamışsa, yani $n=0$ ise
 $\fn{true}$ olur.
 
 Doğruluk değerlerinin bu gösterimine dayanarak doğruluk fonksiyonlarını da
-tanımlayabiliriz. Değilleme ve tümel evetlemenin gösterimleri şöyledir:
+tanımlayabiliriz. Değilleme ve ve bağlacının gösterimleri şöyledir:
 \begin{align*}
   \fn{Not} & \ident \lambd[x][x\, \fn{false}\, \fn{true}]\\
   \fn{And} & \ident \lambd[x][\lambd[y][xy \,\fn{false}]].
@@ -60,12 +60,12 @@ değeriyse sonuç $x$, $\fn{true}$ olduğunda $y$, $x$, $\fn{false}$ olduğunda
 $\fn{false}$ olur; istediğimiz de tam olarak budur.
 
 Burada $\fn{And}$ fonksiyonuna yalnızca doğruluk değerlerinin argüman olarak
-verildiğini varsayıyoruz. Başka terimler verilirse sonuç, yani varsa normal
+verildiğini varsaydığımıza dikkat edin. Başka terimler verilirse sonuç, yani varsa normal
 biçim, bir doğruluk değeri olmayabilir.
 
 \begin{prob}
   Doğruluk değerlerinin $\lambd$-terimleri olarak kodlanmasını kullanarak
-  kapsayıcı ve dışlayıcı veya doğruluk fonksiyonlarını gösteren $\fn{Or}$ ve
+  kapsayıcı ve dışlayıcı veya bağlacının doğruluk fonksiyonlarını gösteren $\fn{Or}$ ve
   $\fn{Xor}$ fonksiyonlarını tanımlayın.
 \end{prob}
 

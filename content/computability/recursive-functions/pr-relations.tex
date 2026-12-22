@@ -34,7 +34,7 @@ $\fn{IsZero}(x)$ bağıntısı, ilkel özyinelemeyle
 olarak tanımlanan $\Char{\fn{IsZero}}$ fonksiyonuna karşılık gelir.
 
 Bağıntıların başka ilkel özyinelemeli fonksiyonlarla bileşkesinin
-alınabileceği açıktır. Dolayısıyla aşağıdakiler de ilkel özyinelemelidir:
+alınabileceği açık olmalıdır. Dolayısıyla aşağıdakiler de ilkel özyinelemelidir:
 \begin{enumerate}
 \item $\fn{IsZero}(\left|x-y\right|)$ ile tanımlanan eşitlik bağıntısı
   $x=y$.
@@ -99,9 +99,9 @@ alınabileceği açıktır. Dolayısıyla aşağıdakiler de ilkel özyinelemeli
 \end{prop}
 
 \begin{proof}
-  Kararlaştırma gereği $\bforall{z<0}{R(\vec x,z)}$ doğrudur; çünkü $0$'dan
-  küçük hiçbir $z$ yoktur. $\bexists{z<0}{R(\vec x,z)}$ ise yanlıştır.
-  Sınırlı tümel niceleyici sonlu bir çarpım ya da yinelenmiş minimum gibi
+  Kararlaştırma gereği $\bforall{z<0}{R(\vec x,z)}$ doğrudur; bunun önemsiz nedeni, $0$'dan
+  küçük hiçbir $z$ bulunmamasıdır. $\bexists{z<0}{R(\vec x,z)}$ ise yanlıştır.
+  Sınırlı evrensel niceleyici sonlu bir çarpım ya da yinelenmiş minimum gibi
   davranır. Yani
   $P(\vec x,y)\defiff\bforall{z<y}{R(\vec x,z)}$ ise
   $\Char{P}(\vec x,y)$ şöyle tanımlanabilir:
@@ -113,7 +113,7 @@ alınabileceği açıktır. Dolayısıyla aşağıdakiler de ilkel özyinelemeli
   Sınırlı varlıksal niceleme de benzer biçimde $\fn{max}$ kullanılarak
   tanımlanabilir. Alternatif olarak
   $\bexists{z<y}{R(\vec x,z)}\liff
-  \lnot\bforall{z<y}{\lnot R(\vec x,z)}$ eşdeğerliğiyle sınırlı tümel
+  \lnot\bforall{z<y}{\lnot R(\vec x,z)}$ eşdeğerliğiyle sınırlı evrensel
   nicelemeden tanımlanabilir. Örneğin
   $\bexists{x\leq y}{\dots x\dots}$ biçimindeki bir sınırlı niceleyicinin
   $\bexists{x<y+1}{\dots x\dots}$ ile eşdeğer olduğuna dikkat edin.
@@ -124,7 +124,7 @@ alınabileceği açıktır. Dolayısıyla aşağıdakiler de ilkel özyinelemeli
   ilkel özyinelemeli olduğunu gösterin.
 \end{prob}
 
-Bir başka yararlı ilkel özyinelemeli fonksiyon da, yani $\fn{cond}(x,y,z)$,
+Bir başka yararlı ilkel özyinelemeli fonksiyon da $\fn{cond}(x,y,z)$,
 \begin{align*}
   \fn{cond}(x,y,z) & = \begin{cases}
     y & \text{$x=0$ ise}\\
@@ -160,7 +160,7 @@ $R_0(\vec x)$, \dots, $R_{m-1}(\vec x)$ ilkel özyinelemeli bağıntılar olsun.
     f(\vec x)=\fn{cond}(\Char{\lnot R_0}(\vec x),g_0(\vec x),g_1(\vec x))
   \]
   ile tanımlanan fonksiyondur. $1$'den büyük $m$ için bu biçimdeki tanımların bileşkesi
-  alınır.
+  alınabilir.
 \end{proof}
 \end{document}
 

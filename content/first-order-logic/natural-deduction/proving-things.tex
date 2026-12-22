@@ -92,8 +92,8 @@ bileşenden birinden türetilebilir. Böylece ortaya çıkan !!{derivation}
 \UnaryInfC{$(\lnot !A \lor !B) \lif (!A \lif !B)$}
 \end{prooftree}
 
-Sağdaki iki dalın her birinde, en uygun biçimde \Intro{\lif} kullanarak
-$!A \lif !B$ ifadesini !!{derive} istiyoruz.
+Sağdaki iki dalın her birinde $!A \lif !B$ ifadesini !!{derive} istiyoruz;
+bunu yapmanın en iyi yolu \Intro{\lif} kullanmaktır.
 \begin{prooftree}
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
 \AxiomC{$\Discharge{\lnot !A}{2}, \Discharge{!A}{3}$}
@@ -148,7 +148,7 @@ kuralının iki öncülüdür:
 $!B$ varsayımlarından diğerini kullanmadan yalnızca birinden $!B$
 türetebiliyorsak bunda sorun yoktur. $!B$'den $!B$'yi türetmek ise
 çok kolaydır: $!B$ tek başına böyle !!a{derivation} olur ve hiçbir çıkarıma
-gerek yoktur. Dolayısıyla $!A$ varsayımını silebiliriz.
+gerek yoktur. Dolayısıyla $!A$ varsayımını basitçe silebiliriz.
 \begin{prooftree}
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
 \AxiomC{$\Discharge{\lnot !A}{2}$}

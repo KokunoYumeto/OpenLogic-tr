@@ -17,7 +17,7 @@ $M$'nin $w$ girdisinde çalıştırıldığında gerçekten sonunda durduğunu
 göstermeliyiz.
 
 Bunları kanıtlama stratejileri birbirinden çok farklıdır. İlk sonuç için
-birinci dereceden mantığın !!a{sentence}, yani $!T(M,w)\lif !E(M,w)$'nin
+birinci dereceden mantığın bir !!{sentence}{}sinin, yani $!T(M,w)\lif !E(M,w)$'nin
 geçerli olduğunu göstermeliyiz. Bunu yapmanın en kolay yolu !!a{derivation}
 vermektir. Ne var ki kanıtımızın bütün $M$ ve $w$ için işlemesi gerekir;
 dolayısıyla tek bir !!{sentence} yoktur ki onun için !!a{derivation} verelim;
@@ -85,7 +85,7 @@ durumu, $m$ karesi ve $\sigma$ simgesi vardır ki:
 \end{enumerate}
 $!C(M,w,n)$ bu konfigürasyonun betimidir ve
 $\Obj Q_{q}(\num{m},\num{n})$ ile
-$\Obj S_{\sigma}(\num{m},\num{n})$ bağlaçlarını içerir. Bu bağlaçlar birlikte
+$\Obj S_{\sigma}(\num{m},\num{n})$ bileşenlerini içerir. Bu bileşenler birlikte
 $!E(M,w)$'yi gerektirir:
 \[
 \lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
@@ -111,8 +111,8 @@ $!T(M,w)\Entails !C(M,w,n)$.
 \end{lem}
 
 \begin{proof}
-Tümevarım tabanı: $n=0$ ise $!C(M,w,0)$'ın bağlaçları aynı zamanda
-$!T(M,w)$'nin bağlaçlarıdır; dolayısıyla onun tarafından gerektirilirler.
+Tümevarım tabanı: $n=0$ ise $!C(M,w,0)$'ın bileşenleri aynı zamanda
+$!T(M,w)$'nin bileşenleridir; dolayısıyla onun tarafından gerektirilirler.
 
 Tümevarım varsayımı: $M$, $n$. adımdan önce durmamışsa
 $!T(M,w)\Entails !C(M,w,n)$. $!C(M,w,n)$ bir durma konfigürasyonunu
@@ -141,7 +141,7 @@ Bu üç durumu sırayla ele alacağız.
   y) \land \Obj S_\sigma(x, y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x',
   y') \land \Obj S_{\sigma'}(x, y') \land !A(x, y)))  
-\intertext{tümcesinin $!T(M,w)$'nin bir bağlacı olduğu anlamına gelir. Bu,
+\intertext{tümcesinin $!T(M,w)$'nin bir bileşeni olduğu anlamına gelir. Bu,
   şu !!{sentence}{}yi gerektirir (tümel örnekleme; $x$ yerine $\num{m}$ ve
   $y$ yerine $\num{n}$):}
 & (\Obj Q_{q}(\num{m}, \num{n}) \land \Obj S_{\sigma}(\num{m},
@@ -153,7 +153,7 @@ Bu üç durumu sırayla ele alacağız.
 \land \dots \land \Obj S_{\sigma_k}(\num{k}, \num{n}) \land \\
 & \qquad\lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{n}))]\\
 \intertext{$n$ adım sonra $m$. kare $\sigma$ içerdiği için karşılık gelen
-  bağlaç $\Obj S_\sigma(\num{m},\num{n})$'dir; dolayısıyla bu şunu gerektirir:}
+  bileşen $\Obj S_\sigma(\num{m},\num{n})$'dir; dolayısıyla bu şunu gerektirir:}
 & \Obj Q_{q}(\num{m}, \num{n}) \land \Obj S_{\sigma}(\num{m},
    \num{n})
 \intertext{Şimdi şunu elde ederiz:}
@@ -163,25 +163,25 @@ Bu üç durumu sırayla ele alacağız.
   \Obj S_{\sigma_k}(\num{k}, \num{n}') \land {}\\
 & \qquad \lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{n}'))]
 \end{align*}
-Şöyle: İlk satır önceki koşulun art bileşeninden doğrudan modus ponens ile
-çıkar. Orta satırdaki her bağlaç, $\Obj
+Şöyle: İlk satır önceki koşulun artbileşeninden doğrudan modus ponens ile
+çıkar. Orta satırdaki her bileşen, $\Obj
 S_{\sigma_m}(\num{m},\num{n}')$ dışında, $!C(M,w,n)$ içindeki karşılık gelen
-bağlaçla $!A(\num{m},\num{n})$'den çıkar.
+bileşenle $!A(\num{m},\num{n})$'den çıkar.
 
 $m<k$ ise $!T(M,w)\Proves \num{m}<\num{k}$
 (\olref[rep]{prop:mlessk}) ve $<$ bağıntısının geçişliliğinden
 $\lforall[x][(\num{k}<x\lif\num{m}<x)]$ elde ederiz. $m=k$ ise
 $\lforall[x][(\num{k}<x\lif\num{m}<x)]$ yalnızca mantıktan çıkar. Son satır
-da $!C(M,w,n)$ içindeki karşılık gelen bağlaç,
+da $!C(M,w,n)$ içindeki karşılık gelen bileşen,
 $\lforall[x][(\num{k}<x\lif\num{m}<x)]$ ve $!A(\num{m},\num{n})$'den çıkar.
 $m<k$ ise bu zaten $!C(M,w,n+1)$'dir.
 
 Şimdi $m=k$ olduğunu varsayalım. Bu durumda $n+1$ adım sonra şerit kafası,
 artık ziyaret edilmiş en sağdaki kare olan $k+1$. kareyi de ziyaret etmiştir.
 Dolayısıyla $!C(M,w,n+1)$ yeni bir
-$\Obj S_\TMblank(\num{k}',\num{n}')$ bağlacı içerir ve son bağlaç
+$\Obj S_\TMblank(\num{k}',\num{n}')$ bileşeni içerir ve son bileşen
 $\lforall[x][(\num{k}'<x\lif\Obj S_\TMblank(x,\num{n}'))]$ olur. Bu iki
-!!{sentence}s de gerektirildiğini doğrulamalıyız.
+!!{sentence}{}nin de gerektirildiğini doğrulamalıyız.
 
 $\lforall[x][(\num{k}<x\lif\Obj S_\TMblank(x,\num{n}'))]$ zaten elimizdedir.
 Özellikle bundan $\num{k}<\num{k}'\lif
@@ -205,13 +205,13 @@ doğrulanmasını alıştırma olarak bırakıyoruz.)
     y)) \lif {}]\\
 & \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
-\intertext{!!{sentence}, $!T(M,w)$'nin bir bağlacıdır. $m>0$ ise $l=m-1$ (yani
-  $m=l+1$) olsun. Yukarıdaki tümcenin ilk bağlacı şunu gerektirir:}
+\intertext{!!{sentence}, $!T(M,w)$'nin bir bileşenidir. $m>0$ ise $l=m-1$ (yani
+  $m=l+1$) olsun. Yukarıdaki tümcenin ilk bileşeni şunu gerektirir:}
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
 \num{n}') \land !A(\num{l}, \num{n}))
-\intertext{Aksi durumda $l=m=0$ olsun ve ikinci bağlacın gerektirdiği şu
+\intertext{Aksi durumda $l=m=0$ olsun ve ikinci bileşenin gerektirdiği şu
   !!{sentence} ele alınsın:}
 & ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
 & \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
@@ -267,7 +267,7 @@ $M$'nin $k$ adım sonra durduğunu varsayalım. O anda bir $m\in\Nat$ için $m$.
 kareyi tarıyor olacaktır. O zaman $!C(M,w,k)$, $M$'nin bir durma
 konfigürasyonunu betimler; yani $\delta(q,\sigma)$ tanımsızken hem
 $\Obj Q_q(\num{m},\num{k})$ hem de
-$\Obj S_\sigma(\num{m},\num{k})$ ifadelerini bağlaç olarak içerir.
+$\Obj S_\sigma(\num{m},\num{k})$ ifadelerini bileşen olarak içerir.
 Dolayısıyla \olref{lem:halt-config-implies-halt} gereği
 $!C(M,w,k)\Entails !E(M,w)$. Ancak
 $!T(M,w)\Entails !C(M,w,k)$ olduğundan $!T(M,w)\Entails !E(M,w)$ ve böylece

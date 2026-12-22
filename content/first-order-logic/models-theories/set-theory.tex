@@ -20,11 +20,11 @@ kümeler kuramı, yani $\Log{ZFC}$, bunların arasında öne çıkar: Açığa
 şeylerin neredeyse tamamını ispatlamaya yeterli olduğundan, açık ara en
 yaygın kullanılan ve incelenen sistemdir. Fakat bunu gösterebilmeden
 önce matematikçilerin ifade etmek istedikleri şeylerin tümünü nasıl
-\emph{ifade edebileceğimizi} açıklamak gerekir. Başlangıç olarak dil
-hiçbir !!{constant}s ya da !!{function}s içermediğinden, belirli
+\emph{ifade edebileceğimizi} bile açıklamak gerekir. Başlangıç olarak dil
+hiçbir !!{constant} ya da !!{function} içermediğinden, belirli
 kümelerden (örneğin $\emptyset$ veya $\Nat$), kümeler üzerindeki
 işlemlerden (örneğin $X\cup Y$ ve $\Pow{X}$), hatta bağıntı ve fonksiyon
-gibi küme dışındaki şeyleri içeriyor görünen yapılardan nasıl söz
+gibi küme dışındaki şeyleri içeren yapılardan nasıl söz
 edebileceğimiz ilk bakışta açık değildir.
 
 Öncelikle ``elemanı olmak'', ilgilendiğimiz tek bağıntı değildir;
@@ -33,7 +33,7 @@ kümesi olmak'' bağıntısını ``elemanı olmak'' cinsinden
 \emph{tanımlayabiliriz}. Bunun için kümeler kuramı dilinde, $\tuple{X,Y}$
 kümeler çifti tarafından ancak ve ancak $X\subseteq Y$ olduğunda
 sağlanan !!a{formula}~$!A(x,y)$ bulmalıyız. $X$, $Y$'nin alt kümesidir
-ancak ve ancak $X$ kümesinin bütün !!{element} aynı zamanda $Y$
+ancak ve ancak $X$ kümesinin bütün !!{element}s{}ı aynı zamanda $Y$
 kümesinin de !!{element}s{}ıysa. Dolayısıyla $\subseteq$
 bağıntısını
 \[
@@ -76,15 +76,15 @@ fakat $X\cup Y=Z$ ve $\Pow{X}=Y$ fonksiyonel bağıntılarını
 & \lforall[u][((u \in x \lor u \in y) \liff u \in z)]\\
 & \lforall[u][(u \subseteq x \liff u \in y)]
 \end{align*}
-ile ifade edebiliriz. Çünkü $X\cup Y$ kümesinin !!{element} tam olarak
-$X$'in ya da $Y$'nin !!{element}s olan kümelerdir;
-$\Pow{X}$ kümesinin !!{element} ise tam olarak $X$'in alt kümeleridir.
+ile ifade edebiliriz. Çünkü $X\cup Y$ kümesinin !!{element}s{}ı tam olarak
+$X$'in ya da $Y$'nin !!{element}{}ı olan kümelerdir;
+$\Pow{X}$ kümesinin !!{element}s{}ı ise tam olarak $X$'in alt kümeleridir.
 Ne var ki bu, $x\cup y$ veya $\Pow{x}$ ifadelerini birer terimmiş gibi
 kullanmamıza izin vermez; yalnızca $X\cup Y=Z$ ve $\Pow{X}=Y$
 bağıntılarını tanımlayan bütün !!{formula}s{}i kullanabiliriz.
 Hatta bu bağıntıların herhangi bir zaman sağlandığını, yani birleşim ve
-kuvvet kümelerinin her zaman var olduğunu henüz bilmiyoruz. Örneğin
-$\lforall[x][\lexists[y][\Pow{x}=y]]$ !!{sentence}, $\Log{ZFC}$
+kuvvet kümelerinin her zaman var olduğunu bilmiyoruz. Örneğin
+$\lforall[x][\lexists[y][\Pow{x}=y]]$ !!{sentence}{}si, $\Log{ZFC}$
 sisteminin başka bir aksiyomudur (kuvvet kümesi aksiyomu).
 
 Peki sıralı ikililerden veya fonksiyonlardan nasıl söz edeceğiz? Burada
@@ -97,7 +97,7 @@ $\tuple{x,y}=z$, yani $\{\{x\},\{x,y\}\}=z$ bağıntısını tanımlayabiliriz:
 \lforall[u][(u \in z \liff (\lforall[v][(v \in u \liff v = x)] \lor
   \lforall[v][(v \in u \liff (v = x \lor v = y))]))].
 \]
-Bu formül, $z$ kümesinin !!{element} olan $u$ kümelerinin tam olarak
+Bu formül, $z$ kümesinin !!{element}{}ı olan $u$ kümelerinin tam olarak
 ya yalnızca $x$'i ya da yalnızca $x$ ile $y$'yi !!{element}s olarak
 içeren kümeler olduğunu söyler (başka bir deyişle bu kümeler ya
 $\{x\}$ ya da $\{x,y\}$ ile özdeştir). Bunu elde ettikten sonra örneğin
@@ -138,8 +138,8 @@ etmek de artık zor değildir:
 \end{multline*}
 Bir $f\colon X\to Y$ fonksiyonu !!{injective} ancak ve ancak $f$,
 $x,x'\in X$ elemanlarını aynı $y$ elemanına eşlediğinde $x=x'$ ise.
-Bu formülü $\mathrm{inj}(f,X,Y)$ ile kısaltırsak Cantor teoremi kadar
-önemli bir önermeyi kümeler kuramı dilinde şimdiden ifade edebiliriz:
+Bu formülü $\mathrm{inj}(f,X,Y)$ ile kısaltırsak Cantor teoremi gibi hiç de aşikâr olmayan
+bir önermeyi kümeler kuramı dilinde şimdiden ifade edebiliriz:
 $\Pow{X}$ kümesinden $X$ kümesine !!{injective} bir fonksiyon yoktur:
 \[
 \lforall[X][\lforall[Y][(\Pow{X} = Y \lif
@@ -152,7 +152,7 @@ $!A(x)$, $x$ değişkeninin serbest olduğu bir kümeler kuramı formülü ise
 \[
 \lexists[y][\lforall[x][(x \in y \liff !A(x))]]
 \]
-!!{sentence} ifadesini ele alabiliriz. Bu !!{sentence}, !!{element}s
+!!{sentence} ifadesini ele alabiliriz. Bu !!{sentence}, !!{element}s{}ı
 tam ve yalnızca $!A(x)$ özelliğini sağlayan $x$ nesneleri olan bir $y$
 kümesinin bulunduğunu söyler. Bu şemaya ``küme oluşturma ilkesi''
 denir. Çok yararlı görünür; ne yazık ki tutarsızdır. $!A(x)\ident
@@ -160,7 +160,7 @@ denir. Çok yararlı görünür; ne yazık ki tutarsızdır. $!A(x)\ident
 \[
 \lexists[y][\lforall[x][(x \in y \liff x \notin x)]]
 \]
-ifadesini, yani kendi kendisinin !!{element} olmayan bütün kümelerin
+ifadesini, yani kendi kendisinin !!{element}{}ı olmayan bütün kümelerin
 kümesinin var olduğunu söyler. Böyle bir küme var olamaz; bu Russell
 paradoksudur. $\Log{ZFC}$ aslında bu ilkenin kısıtlanmış ve tutarlı bir
 biçimi olan ayırma ilkesini içerir:

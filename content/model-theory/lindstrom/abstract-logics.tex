@@ -14,26 +14,26 @@ Bir \emph{soyut mantık}, $\tuple{L, \models_L}$ ikilisidir. Burada $L$,
 her !!{language}~$\Lang{L}$ için $L(\Lang{L})$ ile gösterilen bir
 !!{sentence}s kümesi belirleyen bir fonksiyondur; $\models_L$ ise
 !!{structure}s ile, söz konusu !!{language}~$\Lang{L}$ için
-$L(\Lang{L})$'nin !!{element}{}ı arasındaki bir bağıntıdır. Özellikle $\tuple{F, \models}$
+$L(\Lang{L})$'nin !!{element}s{}ı arasındaki bir bağıntıdır. Özellikle $\tuple{F, \models}$
 sıradan birinci dereceden mantıktır: $F$, !!{language}~$\Lang{L}$ için
 $\Lang{L}$'deki sabitlerden kurulan birinci dereceden !!{sentence}s
 kümesini belirleyen fonksiyon; $\models$ ise birinci dereceden mantığın
 sağlama bağıntısıdır.
 \end{defn}
 
-Kullandığımız !!{structure} kavramı, belirli bir !!{language} için hâlâ
-birinci dereceden mantıktakiyle aynıdır. Bununla birlikte !!{sentence}s
-öğelerinin $\Lang{L}$'deki temel simgelerden alışılmış biçimde kurulduğunu
+Şuna dikkat edin: kullandığımız !!{structure} kavramı, belirli bir !!{language} için hâlâ
+birinci dereceden mantıktakiyle aynıdır. Bununla birlikte !!{sentence}s{}in
+$\Lang{L}$'deki temel simgelerden alışılmış biçimde kurulduğunu
 ya da $\models_L$ bağıntısının birinci dereceden mantıktaki gibi özyinelemeli
 olarak tanımlandığını varsaymıyoruz. Dolayısıyla bu bütünüyle genel tanım,
-örneğin $\tuple{L,\models_L}$ içindeki !!{sentence}s öğelerinin sonsuz uzun
-birleşimler veya ayrışımlar, $\lexists$ ve $\lforall$ dışında niceleyiciler
+örneğin $\tuple{L,\models_L}$ içindeki !!{sentence}s{}in sonsuz uzun
+ve bağlaçları ya da veya bağlaçları, $\lexists$ ve $\lforall$ dışında niceleyiciler
 (örneğin ``\dots{} özelliğini taşıyan sonsuz sayıda $x$ vardır'') ya da sonsuz
 uzun niceleyici önekleri içerdiği durumları da kapsamak üzere verilmiştir.
-$L(\Lang{L})$ içindeki ``!!{sentence}s'' öğelerinin birinci dereceden
-mantığın sıradan !!{sentence}s öğeleri olması gerekmediğini vurgulamak için
-bu bölümde bunlar üzerinde dolaşan değişkenler olarak $!E$, $!F$,~\dots{}
-!!{variable}s öğelerini kullanıyor; $!A$, $!B$,~\dots{} simgelerini sıradan
+$L(\Lang{L})$ içindeki ``!!{sentence}s''{}in birinci dereceden
+mantığın sıradan !!{sentence}s{}i olması gerekmediğini vurgulamak için
+bu bölümde bunlar üzerinde dolaşan !!{variable}s olarak $!E$, $!F$,~\dots{}
+kullanıyor; $!A$, $!B$,~\dots{} simgelerini sıradan
 birinci dereceden !!{formula}s için ayırıyoruz.
 
 \begin{defn}
@@ -42,7 +42,7 @@ gösterelim. !!^{language} açıkça belirtilmek istenirse $\Mod[L](L){!E}$
 yazarız. $\Lang{L}$ için !!{structure}s sınıfından $\Struct{M}$ ile
 $\Struct{N}$,
 $L(\Lang{L})$ içindeki aynı !!{sentence}s her ikisinde de doğruysa
-$\tuple{L, \models_L}$ içinde \emph{temel eşdeğer}dir; bunu
+$\tuple{L, \models_L}$ içinde \emph{elementer eşdeğer}dir; bunu
 $\Struct{M} \elemequiv[L] \Struct{N}$ biçiminde yazarız.
 \end{defn}
 
@@ -109,8 +109,8 @@ aşağıdaki özellikleri taşıyorsa \emph{normal}dir:
 $\tuple{L_2,\models_{L_2}}$ verilsin. Her !!{language} $\Lang{L}$ ve
 !!{sentence} $!E\in L_1(\Lang{L})$ için
 $\Mod[L](L_1){!E}=\Mod[L](L_2){!F}$ olacak !!a{sentence}
-$!F\in L_2(\Lang{L})$ varsa ikinci mantık birincisi kadar
-\emph{anlatım güçlü}dür; bunu
+$!F\in L_2(\Lang{L})$ varsa ikinci mantık \emph{en az birincisi kadar
+anlatım güçlü}dür; bunu
 $\tuple{L_1,\models_{L_1}}\leq\tuple{L_2,\models_{L_2}}$ biçiminde yazarız.
 Hem $\tuple{L_1,\models_{L_1}}\leq\tuple{L_2,\models_{L_2}}$ hem de
 $\tuple{L_2,\models_{L_2}}\leq\tuple{L_1,\models_{L_1}}$ ise $\tuple{L_1, \models_{L_1}}$ ve $\tuple{L_2, \models_{L_2}}$ mantıkları
@@ -121,14 +121,14 @@ $\tuple{L_2,\models_{L_2}}\leq\tuple{L_1,\models_{L_1}}$ ise $\tuple{L_1, \model
   Birinci dereceden mantık, yani $\tuple{F,\models}$ soyut mantığı normaldir.
   Yukarıdaki özelliklerin birinci dereceden mantık için çoğu doğrudan
   görülür. Yalnızca genişleme özelliğinin kaplamsallığa dayandığını ve
-  !!a{sentence} $!E$ ifadesinin $\Atom{R}{x,c_1,\dots,c_n}$ ifadesine
+  bir $!E$ !!{sentence}{}sinin $\Atom{R}{x,c_1,\dots,c_n}$ ifadesine
   göreleleştirmesinin, her !!{subformula}
   $\lforall[x][!F]$ yerine
   $\lforall[x][(\Atom{R}{x,c_1,\dots,c_n}\lif \ !F)]$ konularak elde
   edildiğini belirtelim. Üstelik $\tuple{L,\models_L}$ normalse,
   $\tuple{F, \models} \leq \tuple{L, \models_{L}}$ olur; bu, birinci dereceden
   !!{formula}s üzerinde tümevarımla gösterilebilir. Dolayısıyla genelliği
-  kaybetmeden her birinci dereceden !!{sentence} öğesinin her normal mantığa
+  kaybetmeden her birinci dereceden !!{sentence}{}nin her normal mantığa
   ait olduğunu varsayabiliriz.
 \end{rem}
 

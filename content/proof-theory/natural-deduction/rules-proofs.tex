@@ -39,7 +39,7 @@ kurallarının öncüllerine de ana öncül denir. Çizginin altındaki !!{formu
 
 \Intro{\lif} kuralının yalnızca bir öncülü vardır ve burada sonuç ana
 formül~$!A \lif !B$'dir. Bütün !!{introduction} kuralları böyledir: sonuç ana
-formüldür; onun ana işlemcisi ``ortaya sokulan'' işlemcidir.
+formüldür; onun ana işleci ``ortaya sokulan'' işleçtir.
 
 $\Discharge{!A}{x}$ gösterimi şu anlama gelir. Bir !!a{proof} içinde
 \Intro{\lif} çıkarımı, öncül olarak bir $!B$ !!a{formula}{}üne uygulanır.
@@ -50,13 +50,13 @@ varsayımdan $!B$'nin bir !!a{proof}{}ı, $!A$'nın $!B$'yi gerektirdiğinin bir
 varırız ve sonuç artık $!A$ varsayımına dayanmaz. Bunu göstermek için,
 \Intro{\lif} çıkarımını içeren !!{proof} içindeki $!A$ biçimindeki varsayımlar
 \emph{boşaltılır} ya da \emph{kapatılır}. Kural, hangi varsayımların
-boşaltılabileceğini belirtir. Sonucu $!A \lif !B$ olan \Intro{\lif} durumunda
-bunlar $!A$ biçimindeki, yani koşullunun ön bileşeniyle örtüşen varsayımlardır.
-Hangi varsayımların hangi kuralda boşaltıldığını belirtmek bazen önemlidir;
-bu, boşaltma etiketi~$x$ ile yapılır. Önemli olarak, varsayımları boşaltan
+kapatılabileceğini belirtir. Sonucu $!A \lif !B$ olan \Intro{\lif} durumunda
+bunlar $!A$ biçimindeki, yani koşullunun önbileşeniyle örtüşen varsayımlardır.
+Hangi varsayımların hangi kuralda kapatıldığını belirtmek bazen önemlidir;
+bu, kapatma etiketi~$x$ ile yapılır. Önemli olarak, varsayımları kapatan
 kurallar gerekli biçimdeki varsayımların \emph{tümünü}, hatta herhangi birini
-boşaltmak \emph{zorunda değildir}. Örneğin birinci \Intro{\lif} hiçbir
-varsayımı boşaltmadığı hâlde aşağıdaki doğrudur:
+kapatmak \emph{zorunda değildir}. Örneğin birinci \Intro{\lif} hiçbir
+varsayımı kapatmadığı hâlde aşağıdaki doğrudur:
 \[
 \AxiomC{$\Discharge{!A}{y}$}
 \DischargeRule{\Intro{\lif}}{x}
@@ -65,7 +65,7 @@ varsayımı boşaltmadığı hâlde aşağıdaki doğrudur:
 \UnaryInfC{$!A \lif (!B \lif !A)$}
 \DisplayProof
 \]
-Bir kural hiçbir varsayımı boşaltmadığında boşaltma etiketini yazmayız
+Bir kural hiçbir varsayımı kapatmadığında kapatma etiketini yazmayız
 (burada yaptığımız gibi).
 
 Şu !!{proof} içinde
@@ -83,9 +83,9 @@ Bir kural hiçbir varsayımı boşaltmadığında boşaltma etiketini yazmayız
 \DisplayProof
 \]
 birinci \Intro{\lif} çıkarımı soldaki $!A^x$ varsayımını, ikincisi sağdaki
-$!A^y$ varsayımını boşaltır. Başka bir deyişle $x$ ile etiketlenmiş bütün
+$!A^y$ varsayımını kapatır. Başka bir deyişle $x$ ile etiketlenmiş bütün
 varsayımlar $x$ etiketli \Intro{\lif} tarafından, $y$ ile etiketlenmiş bütün
-varsayımlar da $y$ etiketli olan tarafından boşaltılır. Bunun işlemesi için
+varsayımlar da $y$ etiketli olan tarafından kapatılır. Bunun işlemesi için
 aynı etikete sahip bütün varsayımların aynı zamanda aynı !!{formula} olması
 önemlidir.
 
@@ -111,26 +111,26 @@ yani değişken içermeyen bir terimdir. Bir çıkarım, bir $!A$ !!{formula}{}�
 bir $x$ değişkeni ve kapalı bir $t$ terimi bulunup sonuç
 $\lexists[x][!A]$, öncül de~$\Subst{!A}{t}{x}$ olduğunda doğrudur---yani
 \Intro{\lexists} şematik kuralına uyar. \Elim{\lexists}, $!A(c)$ biçimindeki
-varsayımları boşaltmamıza izin verir; yani her çıkarım için bir !!{constant}~$c$
-vardır ve $\Subst{!A}{c}{x}$ biçimindeki varsayımlar boşaltılabilir. Tek bir
-çıkarımda boşaltılan varsayımların tümü aynı~$c$'yi kullanmalıdır. Bu sabite
+varsayımları kapatmamıza izin verir; yani her çıkarım için bir !!{constant}~$c$
+vardır ve $\Subst{!A}{c}{x}$ biçimindeki varsayımlar kapatılabilir. Tek bir
+çıkarımda kapatılan varsayımların tümü aynı~$c$'yi kullanmalıdır. Bu sabite
 \Elim{\lexists} çıkarımının \emph{özdeğişkeni} denir. Çıkarım ancak $c$,
-boşaltılan $!A(c)$ dışındaki bir açık varsayımda, $!B$ içinde ve $!A$ içinde
+kapatılan $!A(c)$ dışındaki bir açık varsayımda, $!B$ içinde ve $!A$ içinde
 geçmiyorsa doğrudur. Buna \emph{özdeğişken koşulu} denir.
 
 \Log{N1c} ve~\Log{N1i}'deki !!{proof}s, çıkarım kuralları kullanılarak
 aksiyomlardan tümevarımsal biçimde üretilen sonlu sekant ağaçlarıdır. Her
-yaprak, bir boşaltma etiketiyle etiketlenmiş olabilen bir varsayımdır; diğer
+yaprak, bir kapatma etiketiyle etiketlenmiş olabilen bir varsayımdır; diğer
 her !!{formula}, sistemin çıkarım kurallarından biri aracılığıyla hemen
 üstündeki !!{formula}s{}den çıkar. Bir çıkarımın üstündeki ağaçta varsayım olarak
-geçen bir !!{formula}, onun üstündeki bir çıkarım tarafından boşaltılmamışsa
+geçen bir !!{formula}, onun üstündeki bir çıkarım tarafından kapatılmamışsa
 (o çıkarımda) \emph{açık} denir.
 
 \begin{defn}\ollabel{defn:proof}
 \Log{N1c} ve~\Log{N1i}'deki \emph{!!{proof}s}, tümevarımsal olarak aşağıdaki
 biçimde oluşturulan sonlu !!{formula} ağaçlarıdır:
 \begin{enumerate}
-  \item\ollabel{defn:prf:assumption} $x$ ya da $y$ gibi bir boşaltma etiketiyle
+  \item\ollabel{defn:prf:assumption} $x$ ya da $y$ gibi bir kapatma etiketiyle
   etiketlenmiş her !!{formula}, tek başına bir !!a{proof}{}tır. Bir
   !!a{proof}, tek bir !!{formula}{}den oluşuyorsa bu !!{formula} açık varsayım
   sayılır.
@@ -170,11 +170,11 @@ biçimde oluşturulan sonlu !!{formula} ağaçlarıdır:
   \DisplayProof
   \]
   birer !!a{proof}{}tır; yeter ki bu !!{proof}s içindeki varsayım etiketleri
-  uyumlu olsun (iki farklı !!{formula} aynı boşaltma etiketine sahip olmasın)
+  uyumlu olsun (iki farklı !!{formula} aynı kapatma etiketine sahip olmasın)
   ve çıkarımlar $R$'nin doğru uygulamaları olsun.
   \item En üst !!{formula} geçişleri, yeni !!{proof} içinde $\delta_1$,
   $\delta_2$ ya da~$\delta_3$'ün açık varsayımlarıysa, kural tarafından
-  boşaltılan geçişler dışında, bu !!{proof}{}ın \emph{açık varsayımları} sayılır.
+  kapatılan geçişler dışında, bu !!{proof}{}ın \emph{açık varsayımları} sayılır.
   Kural $x$ (ya da $x\, y$) ile etiketlenmişse \Intro{\lif} ve~\Intro{\lnot}
   için bunlar $\delta_1$ içinde $x$ ile etiketlenmiş bütün açık varsayımlardır;
   \Elim{\lexists} için $\delta_2$ içinde $x$ ile etiketlenmiş bütün açık
@@ -191,7 +191,7 @@ kuralları \olref{tab:N1}'de verilmiştir.
 \subfile{rules-N1}
 
 \begin{defn}
-\emph{!!{height}}~$\pheight{\delta}$ değeri, !!a{proof}~$\delta$ için
+\emph{!!^{height}}~$\pheight{\delta}$ değeri, !!a{proof}~$\delta$ için
 tümevarımsal olarak şöyle tanımlanır.
 \begin{enumerate}
   \item $\delta$ bir varsayımdan oluşuyorsa $\pheight{\delta} = 0$.
@@ -270,7 +270,7 @@ Son olarak $\delta_5$'i elde etmek için \Intro{\lif} uygulayabiliriz:
 \]
 Yüksekliği $\pheight{\delta_4} + 1 = 3$'tür. \Intro{\lif} çıkarımı $x$ ile
 etiketlenmiş $!A \land !B$ biçimindeki bütün varsayım geçişlerini, yani
-doğrudan alt ispatın daha önce açık olan iki varsayımını da boşaltır. Bunlar
+doğrudan alt ispatın daha önce açık olan iki varsayımını da kapatır. Bunlar
 $\delta_5$'in tek varsayımları olduğundan hiçbir açık varsayımı kalmaz;
 dolayısıyla bir !!a{proof}{}tır; ispat ettiği son-!!{formula}, $(!A \land !B)
 \lif (!B \land !A)$'dır.

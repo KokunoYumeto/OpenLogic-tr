@@ -24,9 +24,9 @@ sağlanabilirdir.
 
 \begin{proof}
 $\Gamma$'nın tutarlı olduğunu varsayalım.\iftag{FOL}{
-  \olref[hen]{lem:henkin} uyarınca doygun ve tutarlı bir
+  \Olref[hen]{lem:henkin} uyarınca doygun ve tutarlı bir
   $\Gamma'\supseteq\Gamma$ kümesi vardır.}{}
-\olref[lin]{lem:lindenbaum} uyarınca tutarlı ve !!{complete} bir
+\Olref[lin]{lem:lindenbaum} uyarınca tutarlı ve !!{complete} bir
 $\Gamma^*\supseteq\iftag{FOL}{\Gamma'}{\Gamma}$ kümesi vardır.
 \iftag{FOL}{
   $\Gamma'\subseteq\Gamma^*$ olduğundan her $!A(x)$ !!{formula}
@@ -35,10 +35,10 @@ $\Gamma^*\supseteq\iftag{FOL}{\Gamma'}{\Gamma}$ kümesi vardır.
         {$\lexists[x][!A(x)]\lif !A(c)$}
         {$\lnot\lforall[x][!A(x)]\lif\lnot !A(c)$}
   biçiminde !!a{sentence} içerir ve dolayısıyla $\Gamma^*$ doygundur.
-  $\Gamma$,~$\eq$ içermiyorsa}{ }
-\olref[mod]{lem:truth} uyarınca
+  $\Gamma$,~$\eq$ içermiyorsa \olref[mod]{lem:truth}}{\Olref[mod]{lem:truth}}
+uyarınca
 $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ ancak ve ancak
-$!A\in\Gamma^*$ ise. Özellikle her $!A\in\Gamma$ için
+$!A\in\Gamma^*$ ise. Buradan özellikle her $!A\in\Gamma$ için
 $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ olur;
 dolayısıyla $\Gamma$ sağlanabilirdir.\iftag{FOL}{
   $\Gamma$,~$\eq$ içeriyorsa \olref[ide]{lem:truth} uyarınca bütün

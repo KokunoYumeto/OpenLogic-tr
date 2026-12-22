@@ -95,7 +95,7 @@ $\equivclass{\Trm[L]}{\approx}=\Setabs{\equivrep{t}{\approx}}{t\in\Trm[L]}$.
 \begin{defn}
 \ollabel{defn:term-model-factor}
 $\Struct M=\Struct M(\Gamma^*)$,~\olref[mod]{defn:termmodel}'daki~$\Gamma^*$ için terim modeli olsun. O zaman
-$\Struct{\equivclass{M}{\approx}}$ aşağıdaki !!{structure} ifadesidir:
+$\Struct{\equivclass{M}{\approx}}$ aşağıdaki !!{structure}{}dır:
 \begin{enumerate}
 \item $\Domain{\equivclass{M}{\approx}}=\equivclass{\Trm[L]}{\approx}$.
 \item $\Assign{c}{\equivclass{M}{\approx}}=\equivrep{c}{\approx}$.
@@ -127,7 +127,7 @@ olmasını gerektirirdi. $t\approx t'$ ise
 $\equivrep{t}{\approx}=\equivrep{t'}{\approx}$; fakat
 $\equivrep{t}{\approx}\in\Assign{R}{\equivclass{M}{\approx}}$ ile
 $\equivrep{t}{\approx}\notin\Assign{R}{\equivclass{M}{\approx}}$ birlikte
-geçerli olamaz. \Olref{prop:approx-equiv} bunun
+geçerli olamaz. Ancak \olref{prop:approx-equiv} bunun
 gerçekleşemeyeceğini güvence altına alır.
 \end{explain}
 
@@ -194,14 +194,14 @@ olduğundadır.
 \end{proof}
 
 \begin{digress}
-$\Struct{M(\Gamma^*)}$ her zaman !!{enumerable} ve sonsuz olduğu halde,
+Şuna dikkat edin: $\Struct{M(\Gamma^*)}$ her zaman !!{enumerable} ve sonsuz olduğu halde,
 yalnızca sonlu sayıda $\equivrep{t}{\approx}$ sınıfı bulunabilir ve bu
 nedenle $\Struct{\equivclass{M}{\approx}}$ sonlu olabilir. Bu beklenen
 bir durumdur; çünkü $\Gamma$, !!{sentence}s içerebilir ve bunlar,
-doğru oldukları her !!{structure} ifadesinin sonlu olmasını gerektirebilir.
+doğru oldukları her !!{structure}{}nın sonlu olmasını gerektirebilir.
 Örneğin $\lforall[x][\lforall[y][x=y]]$ tutarlı bir !!{sentence}
 ifadesidir, fakat yalnızca !!{structure}s içinde sağlanır; bu yapıların
-!!a{domain} tam olarak bir !!{element} içerir.
+!!{domain}{}i tam olarak bir !!{element} içerir.
 \end{digress}
 
 \end{document}

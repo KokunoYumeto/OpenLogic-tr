@@ -55,10 +55,10 @@ $\Log{LK}$-!!{derivation} verin.
 Bu son sekantı verebilecek bir mantıksal kural bulmak için son sekanttaki
 mantıksal bağlaçlara bakarız: $\lnot$, $\lor$ ve $\lif$. Şimdilik yalnızca
 $\lor$ ile $\lif$ bizi ilgilendirir; çünkü bunlar son sekanttaki
-!!{main operator}s olup !!{sentence}s içinde yer alır; $\lnot$ ise başka bir bağlacın
+!!{sentence}s{}in !!{main operator}s{}idir; $\lnot$ ise başka bir bağlacın
 kapsamındadır ve onu sonra ele alacağız. Buna göre son çıkarım için mantıksal
 kural seçeneklerimiz \LeftR{\lor} ile \RightR{\lif} kurallarıdır.
-Aslında ikisinden birini seçebiliriz; fakat iki dala ayrılmayı ertelememizi
+Aslında ikisinden birini seçebiliriz; fakat başka bir nedeni olmasa bile iki dala ayrılmayı ertelememizi
 sağladığı için \RightR{\lif} kuralını seçelim. Bu alt sekantı verebilecek
 \RightR{\lif} çıkarımlarının biçimine göre şunu elde etmeliyiz:
 \begin{prooftree}
@@ -82,7 +82,7 @@ uygulayabiliriz. Şemaya göre bunun aşağıdaki iki üst sekanta ayrılması g
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
 \end{prooftree}
 Başlangıç sekantlarına doğru yukarı ilerlemeye çalıştığımızı hatırlayın;
-neredeyse ulaştık!{} Sağ dal, bir başlangıç sekantından yalnızca bir
+oldukça yaklaşmış görünüyoruz!{} Sağ dal, bir başlangıç sekantından yalnızca bir
 zayıflatma ve bir yer değiştirme uzaktadır; bunları uyguladığımızda bu dal
 tamamlanır:
 \begin{prooftree}
@@ -198,7 +198,7 @@ Bu !!{derivation}{}i doldurmaya devam edince bir sorunla karşılaşırız:
 \UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
 \end{prooftree}
 Sağ dalın tepesi daha fazla indirgenemez ve yapısal çıkarımlarla bir başlangıç
-sekantına dönüştürülemez; dolayısıyla izlenecek doğru yol bu değildir. Öyleyse
+sekantına dönüştürülemez; dolayısıyla izlenecek doğru yol bu değildir. Öyleyse açıkça,
 yukarıda \LeftR{\land} kuralını uygulamak hataydı. Bir önceki aşamaya dönüp
 onun yerine \LeftR{\lor} kuralını uygularsak şunu elde ederiz:
 \begin{prooftree}
@@ -244,7 +244,7 @@ yine doğru bir !!{derivation} elde edebilirdik.)
 Şimdiye kadar daraltma kuralını kullanmadık; ancak bu kural bazen gereklidir.
 Bunun gerçekleştiği bir örneğe bakalım. $\quad \Sequent !A \lor \lnot !A$
 sekantını ispatlamak istediğimizi varsayalım. $\RightR{\lor}$ kuralını geriye
-doğru uygulamak bize şu !!{derivation}s arasından birini verir:
+doğru uygulamak bize şu iki !!{derivation}{}den birini verir:
 \begin{prooftree}
 \AxiomC{}
 \UnaryInf$ \fCenter !A$

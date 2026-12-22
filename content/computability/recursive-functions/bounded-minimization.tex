@@ -13,10 +13,10 @@
 Bir fonksiyonu, belirli bir $P$ özelliğini ya da bağıntısını sağlayan en küçük
 sayı olarak tanımlamak çoğu kez yararlıdır. $P$ karar verilebilirse bu
 fonksiyonu, $P$'yi sağlayan ilk sayıyı buluncaya kadar $0$, $1$, $2$, \dots
-sayılarının tümünü deneyerek hesaplayabiliriz. Bu tür sınırsız bir arama bizi
+sayılarının tümünü deneyerek basitçe hesaplayabiliriz. Bu tür sınırsız bir arama bizi
 ilkel özyinelemeli fonksiyonların dışına çıkarır. Fakat yalnızca
 \emph{bağımsız olarak verilmiş bir sınırdan küçük} en küçük sayıyla
-ilgileniyorsak ilkel özyinelemeli alanda kalırız. Biraz daha genel söylersek,
+ilgileniyorsak ilkel özyinelemeli alanda kalırız. Başka bir deyişle ve biraz daha genel söylersek,
 ilkel özyinelemeli bir $R(x,z)$ bağıntımız olsun. $x$ ile $y$'yi,
 $R(x,z)$ koşulunu sağlayan en küçük $z<y$ sayısına götüren fonksiyonu ele
 alalım. Bu da $R(x,0)$, $R(x,1)$, \dots, $R(x,y-1)$ koşullarını sınayarak
@@ -34,7 +34,7 @@ biçiminde yazacağız.
 \end{prop}
 
 \begin{proof}
-Hiçbir $z<0$ bulunmadığından $R(\vec{x},z)$ koşulunu sağlayan bir $z<0$ da
+Şuna dikkat edin: Hiçbir $z<0$ bulunmadığından $R(\vec{x},z)$ koşulunu sağlayan bir $z<0$ da
 bulunamaz. Dolayısıyla $m_R(\vec x,0)=0$ olur.
 
 Sınır $y+1$ biçimindeyse üç durum vardır:
@@ -55,7 +55,7 @@ Böylece $m_R(\vec x,0)$ fonksiyonunu ilkel özyinelemeyle şöyle tanımlayabil
     y+1 & \text{aksi durumda.}
   \end{cases}
 \end{align*}
-$R(\vec x,z)$ koşulunu sağlayan bir $z<y$ bulunması ancak ve ancak
+Şuna dikkat edin: $R(\vec x,z)$ koşulunu sağlayan bir $z<y$ bulunması ancak ve ancak
 $m_R(\vec x,y)\neq y$ olduğunda geçerlidir.
 \end{proof}
 

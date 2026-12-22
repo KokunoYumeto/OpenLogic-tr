@@ -37,16 +37,16 @@ anlamda, yani mümkün fakat zorunlu değil anlamında kullanır.}
 Bu yorumda $\lnot$, $\land$ ve $\lor$ bağlaçlarının doğruluk fonksiyonlarını
 belirlemek kolaydır: geleceğe ilişkin olumsal bir tümcenin değillemesi de
 geleceğe ilişkin olumsal bir tümcedir; dolayısıyla
-$\tf{\lnot}(\Undef) = \Undef$. Bir tümel evetlemenin bir bileşeni
-belirlenmemiş, öteki ise doğruysa tümel evetleme de belirlenmemiştir; sonuçta
+$\tf{\lnot}(\Undef) = \Undef$. Bir ve bağlacının bir bileşeni
+belirlenmemiş, öteki ise doğruysa ve bağlacı da belirlenmemiştir; sonuçta
 geleceğe ilişkin olumsal bileşenin nasıl sonuçlanacağına bağlı olarak
-tümel evetleme doğru da yanlış da çıkabilir. Öyleyse
+ve bağlacı doğru da yanlış da çıkabilir. Öyleyse
 \[
     \tf{\land}(\True, \Undef) =
 \tf{\land}(\Undef, \True) =
 \Undef.
 \]
-Öteki bileşen yanlışsa tümel evetleme doğru çıkamaz; dolayısıyla
+Ancak öteki bileşen yanlışsa ve bağlacı doğru çıkamaz; dolayısıyla
 \[\tf{\land}(\False, \Undef) =
 \tf{\land}(\False, \Undef) = \False.\]
 Öteki değerler (argümanlar belirlenmiş doğruluk değerleri $\True$ ya da

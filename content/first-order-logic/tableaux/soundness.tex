@@ -13,8 +13,8 @@
 \olsection{Sağlamlık}
 
 \begin{explain}
-Tableau ağaçları gibi !!a{derivation} sistemi, öncüllerinden gerçekte
-çıkmayan sonuçları türetemiyorsa \emph{sağlamdır}. Dolayısıyla sağlamlık,
+Tableau ağaçları gibi !!a{derivation} sistemi, gerçekte doğru olmayan
+şeyleri türetemiyorsa \emph{sağlamdır}. Dolayısıyla sağlamlık,
 !!{derivation} sistemleri için bir tür güvence altına alınmış emniyet
 özelliğidir. Söz konusu ispat kuramsal özelliğe bağlı olarak, örneğin şunları
 bilmek isteriz:
@@ -103,7 +103,7 @@ göstermeliyiz.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B \land !C}$ olduğunu varsayın. O zaman
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$ ve
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$. Bu,
-  $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ yapısının hem
+  $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$'nin hem
   $\sFmla{\True}{!B}$ hem de $\sFmla{\True}{!C}$ ifadesini sağladığı
   anlamına gelir.
 \item Dal, $\sFmla{\False}{!B \lor !C} \in \Gamma$ ifadesine
@@ -115,7 +115,7 @@ göstermeliyiz.
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B \lif !C}$ olduğunu varsayın. O zaman
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$ ve
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$. Bu,
-  $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ yapısının hem
+  $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$'nin hem
   $\sFmla{\True}{!B}$ hem de $\sFmla{\False}{!C}$ ifadesini sağladığı
   anlamına gelir.
 

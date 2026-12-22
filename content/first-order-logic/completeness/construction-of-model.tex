@@ -29,7 +29,7 @@
   tutarlı, tam ve doygunsa doğrudur.}{Şimdi bütün $!A\in\Gamma$
   ifadelerini doğru kılan !!a{valuation} tanımlamaya hazırız.
   Bunun için önce Lindenbaum Lemması'nı uygularız ve tam ve tutarlı bir
-  $\Gamma^*\supseteq\Gamma$ elde ederiz. $\Gamma^*$ içindeki !!{propositional variable}s
+  $\Gamma^*\supseteq\Gamma$ elde ederiz. $\Gamma^*$ içindeki !!{propositional variable}
   ifadelerinin~$\pAssign v(\Gamma^*)$ değerlemesini
   belirlemesine izin veririz.}
 \end{explain}
@@ -40,7 +40,7 @@
 $\Gamma^*$, bir~$\Lang L$ dilindeki !!a{complete}, tutarlı ve doygun
 bir !!{sentence}s kümesi olsun. $\Gamma^*$ kümesinin \emph{terim
   modeli}~$\Struct M(\Gamma^*)$ aşağıdaki gibi tanımlanan
-!!{structure} ifadesidir:
+!!{structure}{}dır:
 \begin{enumerate}
 \item !!^{domain}~$\Domain{M(\Gamma^*)}$,~$\Lang L$ dilinin bütün kapalı
   terimleri kümesidir.
@@ -105,7 +105,7 @@ geçerlidir.
   \iftag{prvEx}{!!^a{structure}~$\Struct{M}$, hiçbir doğru
     $!A(t)$ örneği bulunmadığı halde varlıksal niceleyicili bir
     $\lexists[x][!A(x)]$ !!{sentence} ifadesini doğru kılabilir.}{}
-  \iftag{prvAll}{!!^a{structure}~$\Struct{M}$, tümel niceleyicili bir
+  \iftag{prvAll}{!!^a{structure}~$\Struct{M}$, evrensel niceleyicili bir
     $\lforall[x][!A(x)]$ !!{sentence} ifadesinin bütün $!A(t)$
     örneklerini doğru kıldığı halde $\lforall[x][!A(x)]$ ifadesini
     doğru kılmayabilir.}{} Bunun nedeni, genel olarak
@@ -132,7 +132,7 @@ olsun.
 \begin{proof}
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{%
-  \iftag{probEx}{Alıştırma.}{\olref[syn][ass]{prop:sat-quant} uyarınca
+  \iftag{probEx}{Alıştırma.}{\Olref[syn][ass]{prop:sat-quant} uyarınca
     $\Sat{M(\Gamma^*)}{\lexists[x][!A(x)]}$ ancak ve ancak en az bir
     değişken ataması~$s$ için $\Sat{M(\Gamma^*)}{!A(x)}[s]$ ise.
     $\Domain{M(\Gamma^*)}$,~$\Lang{L}$ dilinin kapalı terimlerinden
@@ -145,7 +145,7 @@ olsun.
     tümce olduğundan $\Sat{M(\Gamma^*)}{!A(t)}[s]$ ancak ve ancak
     $\Sat{M(\Gamma^*)}{!A(t)}$ ise.}}{}
 \tagitem{prvAll}{%
-  \iftag{probAll}{Alıştırma.}{\olref[syn][ass]{prop:sat-quant} uyarınca
+  \iftag{probAll}{Alıştırma.}{\Olref[syn][ass]{prop:sat-quant} uyarınca
     $\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$ ancak ve ancak her değişken
     ataması~$s$ için $\Sat{M(\Gamma^*)}{!A(x)}[s]$ ise.
     $\Domain{M(\Gamma^*)}$ kümesinin~$\Lang{L}$ dilinin kapalı

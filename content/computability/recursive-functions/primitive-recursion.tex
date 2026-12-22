@@ -17,7 +17,7 @@ yararlanarak bir $h\colon\Nat\to\Nat$ fonksiyonu belirtmenin bir yolu
 değeri verildiğinde $h(x+1)$ değerinin nasıl hesaplanacağını belirtmek.
 (a), $h(0)$ değerini doğrudan verir; dolayısıyla $h$, $0$ için
 tanımlıdır. Şimdi (b)'deki yönergeyi $x=0$ için kullanarak
-$h(1)=h(0+1)$ değerini $h(0)$'dan hesaplarız. Aynı yönergeyi $x=1$
+$h(1)=h(0+1)$ değerini $h(0)$'dan hesaplayabiliriz. Aynı yönergeyi $x=1$
 için kullanıp $h(2)=h(1+1)$ değerini $h(1)$'den hesaplarız ve böyle
 sürdürürüz. Her doğal sayı~$x$ için sonunda $h(x)$'i $h(x+1)$'den
 tanımladığımız adıma ulaşırız; böylece $h(x)$, bütün $x\in\Nat$ için
@@ -59,7 +59,7 @@ görünür:
 \Add(x,0) & = x\\
 \Add(x,y+1) & = \Add(x,y)+1.
 \end{align*}
-Bu denklemler $\Add$ değerini bütün $x$ ve $y$ için belirtir. Örneğin
+Bu denklemler $\Add$ değerini bütün $x$ \emph{ve} $y$ için belirtir. Örneğin
 $\Add(2,3)$ bulmak için $x=2$ ile tanımlayıcı denklemleri uygularız:
 Birinciyle $\Add(2,0)=2$; ikinciyi art arda kullanarak
 $\Add(2,1)=2+1=3$, $\Add(2,2)=3+1=4$ ve $\Add(2,3)=4+1=5$ buluruz.
@@ -78,7 +78,7 @@ gereklidir. Şunu ele alalım:
 \end{align*}
 Bu, $\Add$ fonksiyonunu hem önceki değer $\Mult(x,y)$'ye hem ilk
 girdi~$x$'e uygulayarak verilen $\Mult$ fonksiyonunun ilkel
-özyinelemeli tanımıdır. $\Mult(x,y)$ değerini bütün $x$ ve $y$ için
+özyinelemeli tanımıdır. Bu tanım da $\Mult(x,y)$ değerini bütün $x$ ve $y$ için
 tanımlar. Örneğin $\Mult(2,3)$, sırasıyla $\Mult(2,0)$,
 $\Mult(2,1)$, $\Mult(2,2)$ ve $\Mult(2,3)$ hesaplanarak belirlenir:
 \begin{align*}

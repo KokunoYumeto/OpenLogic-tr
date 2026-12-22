@@ -15,13 +15,13 @@
   \olref[ver]{lem:valid-if-halt} ile \olref[ver]{lem:halt-if-valid} içinde
   $!T(M,w)\lif !E(M,w)$'nin ancak ve ancak $M$, $w$ girdisinde
   başlatıldığında sonunda durursa geçerli olduğunu gösterdik. Durma Problemi
-  karar verilemez olduğundan bu, birinci dereceden mantığın !!{sentence}s
-  geçerliliğiyle doyurulabilirliğinin karar verilemez olduğunu gerektirir
+  karar verilemez olduğundan bu, birinci dereceden mantığın !!{sentence}s{}inin
+  geçerliliğiyle sağlanabilirliğinin karar verilemez olduğunu gerektirir
   (\zcref{tur:und:uns:thm:decision-prob,tur:und:uns:cor:undecidable-sat}).
 
-  Fakat tümcelerin geçerliliği ve doyurulabilirliği, sonlu ya da sonsuz keyfî
-  !!{structure}s için tanımlanır. !!^a{sentence} sonlu !!{structure} içinde
-  doyurulabilir olup olmadığına (ya da bütün sonlu !!{structure}s içinde
+  Fakat tümcelerin geçerliliği ve sağlanabilirliği, sonlu ya da sonsuz keyfî
+  !!{structure}s için tanımlanır. Bir !!{sentence}{}nin sonlu bir !!{structure} içinde
+  sağlanabilir olup olmadığına (ya da bütün sonlu !!{structure}s içinde
   geçerli olup olmadığına) karar vermenin daha kolay olduğundan
   kuşkulanabilirsiniz. Karar probleminin çözülemezliği kanıtını, bunun böyle
   olmadığını gösterecek biçimde uyarlayabiliriz.
@@ -161,8 +161,8 @@ bütün $\Obj 0$, $\Obj 0'$, \dots{} sayılarından farklı olmasını sağlar.
 %   $T$'nin her $q$, $q'$ durum çifti için.
 % \end{enumerate}
 \end{enumerate}
-Turing makinesi~$M$ ile $w$ girdisi için yukarıdaki bütün !!{sentence}s
-bağlacı $!T'(M,w)$ olsun.
+Turing makinesi~$M$ ile $w$ girdisi için yukarıdaki bütün !!{sentence}s{}in
+ve bağlacı $!T'(M,w)$ olsun.
 
 \begin{lem}\ollabel{lem:halts-sat}
   $M$, $w$ girdisinde başlatıldığında durursa
@@ -226,11 +226,11 @@ bağlacı $!T'(M,w)$ olsun.
 \begin{thm}[Trakhtenbrot Teoremi]
   \ollabel{thm:trakhtenbrodt}
   Birinci dereceden mantığın keyfî bir !!{sentence}{}nin sonlu bir modeli olup
-  olmadığı (yani sonlu olarak doyurulabilir olup olmadığı) karar verilemezdir.
+  olmadığı (yani sonlu olarak sağlanabilir olup olmadığı) karar verilemezdir.
 \end{thm}
 
 \begin{proof}
-  Sonlu doyurulabilirlik problemine karar veren bir $F$ Turing makinesinin
+  Sonlu sağlanabilirlik problemine karar veren bir $F$ Turing makinesinin
   bulunduğunu varsayalım. O zaman herhangi bir $M$ Turing makinesi ve $w$
   girdisi verildiğinde $!T'(M,w)\land !E(M,w)$ tümcesini hesaplayıp sonlu bir
   modeli olup olmadığına $F$ ile karar verebilirdik.
@@ -254,10 +254,10 @@ bağlacı $!T'(M,w)$ olsun.
 \begin{prob}
   \Olref[tur][und][tra]{cor:fproof-incomp}'yi kanıtlayın. $!B$'nin
   her sonlu !!{structure} içinde ancak ve ancak $\lnot !B$ sonlu olarak
-  doyurulabilir değilse sağlandığına dikkat edin. Sonlu doyurulabilirliğin
+  sağlanabilir değilse sağlandığına dikkat edin. Sonlu sağlanabilirliğin
   \olref[tur][und][uns]{thm:valid-ce} anlamında neden yarı karar verilebilir
   olduğunu açıklayın. Bunu, sonlu geçerlilik için !!a{derivation} sistemi
-  bulunsaydı sonlu doyurulabilirliğin karar verilebilir olacağını savunmak
+  bulunsaydı sonlu sağlanabilirliğin karar verilebilir olacağını savunmak
   için kullanın.
 \end{prob}
 

@@ -33,10 +33,10 @@ Yerleşik terminolojimizde bu, denk biçimde şöyle sorulabilir: \Cut{},
 Kesme-giderimi teoremi belki de ispat kuramının en önemli ve en ünlü
 sonucudur. Öncelikle \Log{G1c} ile \Log{G3c}'nin, ilk bakışta açıkça
 gerekli olduğunu düşünebileceğiniz bir kurala ihtiyaç duymadığını gösterir.
-Gerçek ispatları biçimselleştirmeye çalıştığınızda, önermelerin kullanımını
+Gerçek ispatları biçimselleştirmeye çalıştığınızda, lemmaların kullanımını
 ele almanın bir yoluna ihtiyaç duyduğunuzu fark edersiniz. Matematikçiler
 sonuçlar ispatlayıp başka sonuçların ispatlarında bunlara başvurmayı sever.
-Dolayısıyla önce $L$ sonucunun (önermenin) bir ispatını $\Sequent L$
+Dolayısıyla önce $L$ sonucunun (lemmanın) bir ispatını $\Sequent L$
 sekantının !!{proof}{}ı olarak biçimselleştirebilirsiniz. Ardından ispatında
 $L$'yi kullanan ikinci $R$ sonucunun ispatını, $L \Sequent R$ sekantının
 !!{proof}{}ı olarak biçimselleştirirsiniz. Yalnızca $\Sequent R$ sekantının
@@ -60,7 +60,7 @@ kuramsal yoldan ispatlamak gerekir.
 
 Kesme-giderimi, bağımsız olarak ilginç başka sonuçlar elde etmek için de
 uygulanabildiğinden önemlidir. Ele alacağımız iki örnek Craig aradeğerleme
-önermesi ile Herbrand teoremidir.
+lemması ile Herbrand teoremidir.
 
 Kesme-giderimini ispatlamak için kullanılan fikirler genellikle \Cut{}
 kullanan !!a{proof}{}ın, onu kullanmayan bir ispata nasıl dönüştürüleceğini
@@ -70,7 +70,7 @@ yerine aynı sekantın, \Cut{} çıkarımının çıkarıldığı ya da başka �
 değiştirildiği bir alt-!!{proof}{}ını koyarız. Böyle gerekçeler \Cut{} içeren
 !!{proof}s{}ı, içermeyenlere dönüştüren adım adım algoritmalar verir. Bu,
 kesme-giderimi yordamları uygulamalarda kullanıldığında daha fazla bilgi
-sağlar. Örneğin aradeğerleme önermesinin ``$!A \lif !B$ geçerliyse bir
+sağlar. Örneğin aradeğerleme lemmasının ``$!A \lif !B$ geçerliyse bir
 aradeğerleme vardır'' biçiminde model kuramsal ispatları bulunur (şimdilik
 aradeğerlemenin ne olduğunu boş verin). Kesme-giderimini kullanan ispat
 kuramsal bir gerekçe, $!A \lif !B$'nin !!a{proof}{}ını girdi alıp bir

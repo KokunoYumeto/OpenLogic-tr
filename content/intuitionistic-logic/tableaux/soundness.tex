@@ -8,10 +8,10 @@
 
 \olfileid[tr]{int}{tab}{sou}
 
-\olsection{Sezgisel Tableau Ağaçları için Sağlamlık}
+\olsection{Sezgici Tableau Ağaçları için Sağlamlık}
 
 \begin{explain}
-  Sezgisel !!{tableau}s{}nın sağlam olduğunu göstermek için
+  Sezgici !!{tableau}s{}nın sağlam olduğunu göstermek için
   \[
   \sFmla{\True}{!B_1}[1], \dots, \sFmla{\True}{!B_n}[1], \sFmla{\False}{!A}[1]
   \]
@@ -28,7 +28,7 @@
   dal içermelidir.
 
   Bu stratejiyi modal durumda uygulamak için ``sağlanabilir'' tanımımızı
-  bağıntısal modelleri ve önekleri kapsayacak biçimde genişletmeliyiz. Bu
+  bağıntısalları ve önekleri kapsayacak biçimde genişletmeliyiz. Bu
   yapıldıktan sonra ispat doğrudandır.
 \end{explain}
 
@@ -48,7 +48,7 @@
   \end{enumerate}
 \end{defn}
 
-$R$ yansımalı ve geçişli olduğundan ve $\sigma.{*}$ gösterimi $\sigma$,
+Şuna dikkat edin: $R$ yansımalı ve geçişli olduğundan ve $\sigma.{*}$ gösterimi $\sigma$,
 $\sigma.n_1$, $\sigma.n_1.n_2$, \dots{} öneklerinden herhangi birini
 belirttiğinden, ayrıca $Rf(\sigma)f(\sigma.{*})$ elde ederiz.
 
@@ -73,8 +73,7 @@ belirttiğinden, ayrıca $Rf(\sigma)f(\sigma.{*})$ elde ederiz.
   $\sFmla{\True}{\lfalse}$ içeren bir $\Gamma$ sağlanamazdır.
 
   Ayrıca $P(\Gamma)$'nın bir $f$ yorumu ile bir $\mModel{M}$ modelinin
-  kapanma koşulundaki iki önekli formülü birden sağlaması olanaksızdır.
-  Gerçekten,
+  ikisini birden sağlaması olanaksızdır.
   $\mSat{M}{!A}[f(\sigma)]$ ise $Rf(\sigma)(\sigma.{*})$ olduğundan
   \olref[sem][rel]{prop:true-monotonic} gereği
   $\mSat{M}{!A}[f(\sigma)]$ olur. Dolayısıyla hem
@@ -105,7 +104,7 @@ Sağlanabilir bir !!{tableau}, yani en az bir sağlanabilir dalı bulunan
 !!{signed formula}s ekler ya da bir dalı ikiye ayırır. !!^{tableau}{}nun söz
 konusu kural uygulamasıyla genişletilmeyen sağlanabilir bir dalı varsa bu dal
 genişletilmiş !!{tableau}{}da da sağlanabilir kalır; dolayısıyla genişletilmiş
-tablo sağlanabilirdir. Bu nedenle yalnızca kuralın sağlanabilir bir dala
+tableau sağlanabilirdir. Bu nedenle yalnızca kuralın sağlanabilir bir dala
 uygulandığı durumu incelemeliyiz.
 
 $\Gamma$ o daldaki !!{signed formula}s kümesi ve

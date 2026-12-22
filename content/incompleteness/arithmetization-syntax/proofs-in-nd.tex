@@ -124,17 +124,17 @@ numaraları üzerinde ilkel özyinelemeli bir bağıntı olduğunu göstermektir
       \tuple{0, x, n}}
     \]
     olarak tanımlayabiliriz.
-  \item Gödel numarası $d$ olan !!{derivation} içindeki $n$ etiketli bütün
+  \item Şunu göstermek istiyoruz: Gödel numarası $d$ olan !!{derivation} içindeki $n$ etiketli bütün
     varsayımların Gödel numarası $x$ olan !!{formula} olması durumunda geçerli
-    olan $\fn{Discharge}(x, d, n)$ bağıntısının ilkel özyinelemeli olduğunu
-    göstermek istiyoruz. Bu bağıntı, ancak ve ancak
+    olan $\fn{Discharge}(x, d, n)$.
+    Ama bu bağıntı, ancak ve ancak
     $\bforall{y<d}{(\fn{Assum}(y, d, n) \lif y = x)}$ geçerliyse geçerlidir.
   \end{enumerate}
 \end{proof}
 
 \begin{prop}
   \ollabel{prop:followsby}
-  Gödel numarası $d$ olan $\delta$ !!{derivation}{}indeki son çıkarımın doğru
+  Ancak ve ancak Gödel numarası $d$ olan $\delta$ !!{derivation}{}indeki son çıkarımın doğru
   olması durumunda geçerli olan $\fn{Correct}(d)$ özelliği ilkel
   özyinelemelidir.
 \end{prop}
@@ -249,7 +249,7 @@ numaraları üzerinde ilkel özyinelemeli bir bağıntı olduğunu göstermektir
 \end{prop}
 
 \begin{proof}
-  !!^a{derivation}~$\delta$, ancak ve ancak çıkarımlarının her biri bir
+  !!^a{derivation}~$\delta$, çıkarımlarının her biri bir
   kuralın doğru uygulamasıysa, başka bir deyişle alt-!!{derivation}s{}inin her
   biri doğru bir çıkarımla bitiyorsa doğrudur. Dolayısıyla $\fn{Deriv}(d)$
   ancak ve ancak
@@ -269,7 +269,7 @@ numaraları üzerinde ilkel özyinelemeli bir bağıntı olduğunu göstermektir
 \begin{proof}
   Bir varsayım geçişi, $\delta$'nın kapatma etiketi $n$ olan bir kuralla
   biten alt-!!{derivation}{}inde $n$ etiketiyle geçiyorsa !!{discharged}{}tır.
-  Dolayısıyla $!A$, ancak ve ancak geçişlerinden en az biri $\delta$ içinde
+  Dolayısıyla $!A$, geçişlerinden en az biri $\delta$ içinde
   !!{discharged} değilse $\delta$'nın !!a{undischarged} varsayımıdır. Dikkatli
   olmalıyız: $\delta$, $!A$'nın hem !!{discharged} hem de !!{undischarged}
   geçişlerini içerebilir.

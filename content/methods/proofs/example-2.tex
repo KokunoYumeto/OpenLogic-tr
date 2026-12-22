@@ -25,7 +25,7 @@ $A \subseteq C$ ise $A \cup (C \setminus A) = C$.
     varsayıp artbileşeni kanıtlarız.
 
     $A \subseteq C$ varsayımını kullanarak devam ediyoruz. $\subseteq$
-    tanımını açalım: varsayım, $A$ içindeki bütün !!{element} aynı zamanda
+    tanımını açalım: varsayım, $A$ içindeki bütün !!{element}s{}ın aynı zamanda
     $C$ içinde de !!{element}s olarak bulunduğu anlamına gelir. Bunu yazalım---kanıt
     boyunca kullanacağımız önemli bir olgudur.
   \end{quote}
@@ -35,15 +35,15 @@ $A \subseteq C$ ise $A \cup (C \setminus A) = C$.
     Varsayımda bize verilen bütün tanımları açtık. Artık sonuca
     geçebiliriz. $A \cup (C \setminus A) = C$ olduğunu göstermek
     istiyoruz; bu nedenle kanıtı bir önceki örnekteki gibi kurarız: $A
-    \cup (C \setminus A)$'deki her !!{element} için aynı zamanda $C$'de
-    bir !!a{element} bulunduğunu ve tersine, $C$'deki her !!{element} için
-    $A \cup (C \setminus A)$'de bir !!a{element} bulunduğunu gösteririz.
+\cup (C \setminus A)$'deki her !!{element}{}ın aynı zamanda $C$'nin
+bir !!{element}{}ı olduğunu ve tersine, $C$'deki her !!{element}{}ın
+$A \cup (C \setminus A)$'nin bir !!{element}{}ı olduğunu gösteririz.
     Bunu şöyle kısaltabiliriz: $A \cup (C \setminus A) \subseteq C$ ve
     $C \subseteq A \cup (C \setminus A)$. (Burada bir tanımı açmanın
     tersini yapıyoruz ama bu, kanıtı biraz daha kolay okunur kılıyor.)
-    Bu bir bağlaşım olduğundan iki kısmı da kanıtlamalıyız. İlk kısmı,
-    yani $A \cup (C \setminus A)$'deki her !!{element} için aynı zamanda
-    $C$'de bir !!a{element} bulunduğunu göstermek için $z \in A \cup (C
+    Bu bir ve bağlacı olduğundan iki kısmı da kanıtlamalıyız. İlk kısmı,
+yani $A \cup (C \setminus A)$'deki her !!{element}{}ın aynı zamanda
+$C$'nin bir !!{element}{}ı olduğunu göstermek için $z \in A \cup (C
     \setminus A)$ olduğunu varsayarız; burada~$z$ keyfîdir. Sonra $z \in C$ olduğunu
     gösteririz. $\cup$ tanımı gereği $z \in A$ ya da $z \in C \setminus A$
     sonucunu $z \in A \cup (C \setminus A)$'dan çıkarabiliriz. Artık
@@ -55,7 +55,7 @@ $A \subseteq C$ ise $A \cup (C \setminus A) = C$.
   \in A \cup (C \setminus A)$ olsun. Öyleyse ya $z \in A$ ya da $z \in
   (C \setminus A)$.
   \begin{quote}
-    Bir ayrışıma ulaştık ve buradan $z \in C$ olduğunu kanıtlamak
+    Bir veya bağlacına ulaştık ve buradan $z \in C$ olduğunu kanıtlamak
     istiyoruz. Bunu durumlara göre kanıt yöntemiyle yaparız.
   \end{quote}
   Durum 1: $z \in A$. Bütün $z$'ler için $z \in A$ ise $z \in C$
@@ -80,7 +80,7 @@ $A \subseteq C$ ise $A \cup (C \setminus A) = C$.
   Şimdi $z \in C$ olsun. $z \in A$ ya da $z \in C \setminus A$
   olduğunu göstermek istiyoruz.
   \begin{quote}
-    $A$ içindeki bütün !!{element} aynı zamanda $C$ içinde !!{element}s
+    $A$ içindeki bütün !!{element}s aynı zamanda $C$ içinde !!{element}s
     olarak bulunur ve $C \setminus A$, $C$ içinde !!{element}s olarak bulunup $A$'da bulunmayan
     bütün şeylerin kümesi olduğundan, $z$'nin ya $A$'da ya da $C
     \setminus A$'da olduğu çıkar. Sonucun neden doğru olduğunu henüz
@@ -88,8 +88,8 @@ $A \subseteq C$ ise $A \cup (C \setminus A) = C$.
     daha iyi olacaktır. Kanıtsız ifade edebileceğimiz basit bir olguyu
     kullanmak yararlı olur: $z \in A$ ya da $z \notin A$. Buna
     ``üçüncü hâlin olanaksızlığı ilkesi'' denir: herhangi bir $p$
-    ifadesi için ya $p$ ya da olumsuzlaması doğrudur. (Burada $p$, $z
-    \in A$ ifadesidir.) Bu bir ayrışım olduğundan yine durumlara göre
+    ifadesi için ya $p$ ya da değillemesi doğrudur. (Burada $p$, $z
+    \in A$ ifadesidir.) Bu bir veya bağlacı olduğundan yine durumlara göre
     kanıt kullanabiliriz.
   \end{quote}
   Ya $z \in A$ ya da $z \notin A$. İlk durumda $z \in A \cup (C

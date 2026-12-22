@@ -20,8 +20,8 @@ $G$ bir özne simgeleri kümesi olsun. Çok özneli epistemik mantığın temel 
     p_0$, $\Obj p_1$, $\Obj p_2$, \dots
   \item Önerme bağlaçları: \startycommalist
   \iftag{prvNot}{\ycomma $\lnot$ (değilleme)}{}%
-  \iftag{prvAnd}{\ycomma $\land$ (tümel evetleme)}{}%
-  \iftag{prvOr}{\ycomma $\lor$ (tikel evetleme)}{}%
+  \iftag{prvAnd}{\ycomma $\land$ (ve bağlacı)}{}%
+  \iftag{prvOr}{\ycomma $\lor$ (veya bağlacı)}{}%
   \iftag{prvIf}{\ycomma $\lif$ (!!{conditional})}{}%
   \iftag{prvIff}{\ycomma $\liff$ (!!{biconditional})}{}.
   \item Bilgi işleci $\Knows_a$; burada $a \in G$.
@@ -66,7 +66,7 @@ Epistemik dilin \emph{!!{formula}s{}i} tümevarımlı olarak şöyle tanımlanı
 !!^a{formula}~$!A$, $\Knows_a$ içermiyorsa ona \emph{modal içermeyen} deriz.
 
 \begin{defn}
-  $\Knows$ işleci bireysel bilgiyi simgelemek için kullanılırken, çoğu kez
+  $\Knows$ işlecinin bireysel bilgiyi simgelemesi amaçlanırken, çoğu kez
   ``herkes bilir'' diye okunan $\EKnows$ grup bilgisini simgeler. $G' \subseteq
   G$ olduğunda $\EKnows_{G'} !A$ ifadesini
   \[\bigwedge_{b \in G'} \Knows_b !A\]

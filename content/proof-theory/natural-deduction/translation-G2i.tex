@@ -37,8 +37,8 @@ aksi hâlde $\Delta = \{!A\}$'dır ve $\Gamma'$, $\Gamma$'ya karşılık gelir.
   
   $n>0$ ise $\pi$ bir $R$ kuralıyla biter. Tümevarım varsayımı, bu kuralın
   öncüllerine karşılık gelen sekantların \Log{N2c} içindeki !!{proof}s{}ını
-  güvence altına alır. Bu ispatlardaki tüm boşaltma etiketlerinin birbirinden
-  farklı olduğunu ve bir $x$ etiketinin, boşaltılıyorsa yalnızca onu boşaltan
+  güvence altına alır. Bu ispatlardaki tüm kapatma etiketlerinin birbirinden
+  farklı olduğunu ve bir $x$ etiketinin, kapatılıyorsa yalnızca onu kapatan
   çıkarımın üstünde geçtiğini (gerekirse yeniden etiketleyerek) varsayabiliriz.
   Ardından bu !!{proof}s{}ın uygun bir $\Gamma' \Sequent !C$ ispatı sağlayacak
   biçimde nasıl birleştirilebileceğini gösteririz. $R$'ye göre durumları
@@ -87,7 +87,7 @@ aksi hâlde $\Delta = \{!A\}$'dır ve $\Gamma'$, $\Gamma$'ya karşılık gelir.
     $\Pi = \{x : !A, y:!A\}$ ise $\pi_1$ içindeki bütün etiketli
     $y:!A$ !!{formula}s{}ini $x:!A$ ile değiştirin. $x$, $\pi_1$'in son
     sekantının bağlamında geçtiğinden $\pi_1$ içinde hiçbir çıkarımın
-    $x:!B$ biçimindeki bir !!a{formula}{}ü boşaltmadığını, yani $\pi_1$
+    $x:!B$ biçimindeki bir !!a{formula}{}ü kapatmadığını, yani $\pi_1$
     içindeki hiçbir sekantın solundaki $x:!B$'nin etkin olmadığını
     varsayabiliriz. Dolayısıyla sonuç hâlâ \Log{N2i} içinde bir !!a{proof}{}tır.
     \item $R$, $\RightR{\lif}$ ise $\pi$ şöyle biter:
@@ -120,10 +120,10 @@ aksi hâlde $\Delta = \{!A\}$'dır ve $\Gamma'$, $\Gamma$'ya karşılık gelir.
     \Sequent !C$'yi ya da $\Gamma_2' \Sequent !C$'yi ispatlar.
     $\delta_2$ ikinci biçimdeyse $\delta_2$, $\delta$ olarak kullanılabilir.
     Aksi hâlde hiçbir etiketin hem $\delta_1$ hem de $\delta_2$ içinde
-    geçmemesini sağlamak için $\pi_1$ içindeki bütün formülleri ve boşaltma
+    geçmemesini sağlamak için $\pi_1$ içindeki bütün formülleri ve kapatma
     etiketlerini yeniden etiketleyebiliriz. Bu durumda $\Gamma_1' \cup
     \Gamma_2'$, $\Gamma_1 \cup \Gamma_2$'ye karşılık gelir. $x:!B$,
-    $\delta_2$'nin son sekantında geçtiğinden $x:!B$, $\delta_2$ içinde $x$ boşaltma
+    $\delta_2$'nin son sekantında geçtiğinden $x:!B$, $\delta_2$ içinde $x$ kapatma
     etiketli hiçbir çıkarımda etkin olamaz. $\delta_2$ içindeki her
     $x:!B \Sequent !B$ aksiyomunu şu $\delta_3$ !!{proof}{}ıyla değiştirin:
     \[
@@ -153,7 +153,7 @@ aksi hâlde $\Delta = \{!A\}$'dır ve $\Gamma'$, $\Gamma$'ya karşılık gelir.
     Tümevarım varsayımı, $\Gamma_1' \Sequent !A$'nın $\delta_1$ ispatını
     ve $\Gamma_2' \Sequent !A$'nın $\delta_2$ ispatını verir.
     $\delta_1$ ve $\delta_2$ içinde hiçbir etiketin ortak geçmemesini sağlamak
-    için $\pi_2$ içindeki tüm formülleri ve boşaltma etiketlerini yeniden
+    için $\pi_2$ içindeki tüm formülleri ve kapatma etiketlerini yeniden
     etiketleyebiliriz. Bu durumda $\Gamma_1' \cup \Gamma_2'$, $\Gamma_1 \cup
     \Gamma_2$'ye karşılık gelir. $\delta_1$ ile $\delta_2$'nin son sekantlarına
     $\Intro{\land}$ uygulayarak $\delta$ !!a{proof}{}ını elde ederiz.
@@ -170,7 +170,7 @@ aksi hâlde $\Delta = \{!A\}$'dır ve $\Gamma'$, $\Gamma$'ya karşılık gelir.
     $\Gamma' \Sequent !C$'nin bir $\delta_1$ !!a{proof}{}ı vardır; burada
     $\Gamma'$, $\Gamma$'ya karşılık gelir. İkinci durumda $\delta_1$'i
     $\delta$ olarak alabiliriz. Birinci durumda $x:!A$ son sekantta geçtiği
-    için $x:!A$'nın $\delta_1$ içindeki $x$ boşaltma etiketli hiçbir çıkarımda etkin
+    için $x:!A$'nın $\delta_1$ içindeki $x$ kapatma etiketli hiçbir çıkarımda etkin
     olmadığına dikkat edin. Her $x:!A \Sequent !A$ aksiyomunu şu $\delta_2$
     !!{proof}{}ıyla değiştirin:
     \[

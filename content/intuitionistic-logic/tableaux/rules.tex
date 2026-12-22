@@ -8,13 +8,13 @@
 
 \olfileid[tr]{int}{tab}{rul}
 
-\olsection{Sezgisel Mantık için Kurallar}
+\olsection{Sezgici Mantık için Kurallar}
 
 $\land$ ve $\lor$ bağlaçlarının kuralları, yalnızca önekler eklenmiş olmak
 üzere, olağan önermesel işaretli !!{tableau}s kurallarıyla aynıdır. Her
 durumda, işaretli !!{formula}~$\sFmla{S}{!A}[\sigma]$'ya uygulanan kural,
-yine $\sigma$ ile öneklenmiş yeni !!{formula}s üretir. Bu sezgisel olarak
-açıktır: örneğin $!A \land !B$, $\sigma$'nın adlandırdığı dünyada doğruysa
+yine $\sigma$ ile öneklenmiş yeni !!{formula}s üretir. Bu sezgisel olarak açık
+olmalıdır: örneğin $!A \land !B$, $\sigma$'nın adlandırdığı dünyada doğruysa
 $!A$ ile $!B$ de $\sigma$'da (başka bir dünyada değil) doğrudur. $\land$ ve
 $\lor$ kurallarını \olref{tab:prop-rules}'de bir araya getiriyoruz.
 
@@ -56,7 +56,7 @@ $\lor$ kurallarını \olref{tab:prop-rules}'de bir araya getiriyoruz.
 
 Kapanma koşulu olağan !!{tableau}s için olana benzer; ancak yalnızca
 !!{formula}s{}in değil, öneklerin de eşleşmesini isteriz. Aslında biraz daha
-esnek olabiliriz: Sezgisel modellerde !!{formula}s bir kez doğru olduktan
+esnek olabiliriz: Sezgici modellerde !!{formula}s bir kez doğru olduktan
 sonra doğru kalır; dolayısıyla $!A$'nın $\sigma$'da doğru, fakat erişilebilir
 bir $\sigma.{*}$ önekinde yanlış olması olanaksızdır. Bu nedenle bir dal,
 bazı $\sigma$ öneki ve !!{formula}~$!A$ için hem
@@ -64,7 +64,7 @@ bazı $\sigma$ öneki ve !!{formula}~$!A$ için hem
 \sFmla{\True}{!A}[\sigma] \quad\text{hem de}\quad
 \sFmla{\False}{!A}[\sigma.{*}]
 \]
-içeriyorsa kapalıdır. İşaretler ters çevrilmişse, yani dal
+içeriyorsa kapalıdır. Şuna dikkat edin: işaretler ters çevrilmişse, yani dal
 \[
 \sFmla{\False}{!A}[\sigma] \quad\text{ve}\quad
 \sFmla{\True}{!A}[\sigma.{*}]
@@ -80,13 +80,13 @@ değildir.) Örneğin
 \[
 !B_1, \dots, !B_n \Proves !A
 \]
-ancak ve ancak şu varsayımlar için kapalı bir tablo varsa geçerlidir:
+ancak ve ancak şu varsayımlar için kapalı bir tableau varsa geçerlidir:
 \[
 \sFmla{\True}{!B_1}[1], \dots, \sFmla{\True}{!B_n}[1],
 \sFmla{\False}{!A}[1].
 \]
 
-Koşullu $\lif$ için kurallar klasik ve modal durumlardakinden farklıdır.
+Koşul~$\lif$ için kurallar klasik ve modal durumlardakinden farklıdır.
 $\TRule{\lif}{\True}$ kuralı,
 $\sFmla{\True}{!A \lif !B}[\sigma]$ içeren bir dalı farklı iki dal üzerinde
 $\sFmla{\True}{!A}[\sigma.{*}]$ ve
