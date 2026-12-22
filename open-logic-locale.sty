@@ -273,9 +273,11 @@
 
 \renewcommand*{\olremixedby}{Yeniden düzenleyen: \OLPauthor}
 \renewcommand*{\olacknowledgements}
-  {Open Logic Project, Alberta hükûmetinin yatırımıyla gerçekleştirilen
-  University of Calgary Taylor Institute of Teaching and Learning ile Alberta
-  Open Educational Resources (ABOER) girişiminin önemli desteğine teşekkür eder.}
+  {Open Logic Project, University of Calgary Taylor Institute of Teaching and
+  Learning'in ve Alberta hükûmetinin yatırımıyla gerçekleştirilen Alberta
+  Open Educational Resources (ABOER) girişiminin cömert desteğine, ayrıca
+  Natural Sciences and Engineering Research Council of Canada'nın (NSERC)
+  desteğine teşekkür eder.}
 \renewcommand*{\olillustrations}
   {Kapak çizimleri Matthew Leadbeater tarafından hazırlanmış ve Creative
   Commons Atıf--GayriTicari 4.0 Uluslararası Lisansı kapsamında kullanılmıştır.}
@@ -288,40 +290,31 @@
 
 \usetikzlibrary{babel}
 
-% The words of the bibliography, see `open-logic-locale.sty` in the main
-% directory; those not given here are the same as in English.
+% The words of the bibliography, for biblatex
+\DefineBibliographyStrings{turkish}{%
+  correctedreprint = {düzeltilmiş yeniden basım},
+  audiorecording = {ses kaydı},
+  audiobooks = {kamu malı sesli kitaplar koleksiyonu},
+  interview = {söyleşi},
+  motionpicture = {sinema filmi},
+  podcast = {podcast ses kaydı},
+  videointerview = {video söyleşi},
+  videolecture = {video ders},
+  englishtranslationin = {İngilizce çevirisi:},
+  translationin = {çevirisi:},
+  reprintedtranslatedin = {yeniden basımı ve çevirisi:},
+  correctedreprintof = {düzeltilmiş yeniden basımı:},}
 
-\setlocalecaption{turkish}{biband}{ve}
-\setlocalecaption{turkish}{bibcomma}{}
-\setlocalecaption{turkish}{bibetal}{vd.}
-\setlocalecaption{turkish}{bibeditors}{ed.}
-\setlocalecaption{turkish}{bibedby}{ed.}
-\setlocalecaption{turkish}{bibedition}{bs.}
-\setlocalecaption{turkish}{bibvolume}{c.}
-\setlocalecaption{turkish}{bibVolume}{C.}
-\setlocalecaption{turkish}{bibnumber}{sy.}
-\setlocalecaption{turkish}{bibNumber}{Sy.}
-\setlocalecaption{turkish}{bibchapter}{böl.}
-\setlocalecaption{turkish}{bibpages}{s.}
-\setlocalecaption{turkish}{bibof}{\unskip:}
-\setlocalecaption{turkish}{bibin}{\unskip:}
-\setlocalecaption{turkish}{bibIn}{\ignorespaces}
-\setlocalecaption{turkish}{bibtechrep}{Teknik rapor}
-\setlocalecaption{turkish}{bibmthesis}{Yüksek lisans tezi}
-\setlocalecaption{turkish}{bibphdthesis}{Doktora tezi}
-\setlocalecaption{turkish}{bibdissertation}{Doktora tezi}
-\setlocalecaption{turkish}{bibnodate}{t.y.}
-\setlocalecaption{turkish}{bibcorrectedreprint}{Düzeltilmiş yeniden basım}
-\setlocalecaption{turkish}{bibaudiorecording}{Ses kaydı}
-\setlocalecaption{turkish}{bibaudiobooks}{Kamu malı sesli kitaplar koleksiyonu}
-\setlocalecaption{turkish}{bibinterview}{Söyleşi}
-\setlocalecaption{turkish}{bibmotionpicture}{Sinema filmi}
-\setlocalecaption{turkish}{bibpodcast}{Podcast ses kaydı}
-\setlocalecaption{turkish}{bibvideointerview}{Video söyleşi}
-\setlocalecaption{turkish}{bibvideolecture}{Video ders}
+% The imprint of the textbooks is longer here than in English, because it names
+% the models that made the translation. All of it is set in the size of the
+% licence at its foot, so that it stays on one page.
 
-\def\bibtranslationin#1{İngilizce çevirisi: #1}
-\def\bibtranslatedin#1{Çevirisi: #1}
-\def\bibreprintedin#1{Yeniden basımı ve çevirisi: #1}
-\def\bibcorrectedreprintof#1{#1 kitabının düzeltilmiş yeniden basımı}
-\def\bibordinal#1{#1.}
+\makeatletter
+\newcommand{\olp@imprint}[1]{{\fontsize{8.5pt}{11pt}\selectfont#1\par}}
+\AtBeginDocument{%
+  \@for\olp@part:=olacknowledgements,olillustrations,olcolophon,olbookrevision\do{%
+    \expandafter\let\csname olp@full@\olp@part\expandafter\endcsname
+      \csname\olp@part\endcsname
+    \expandafter\edef\csname\olp@part\endcsname{\noexpand\olp@imprint{%
+      \expandafter\noexpand\csname olp@full@\olp@part\endcsname}}}}
+\makeatother
