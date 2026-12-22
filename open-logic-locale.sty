@@ -305,6 +305,22 @@
   reprintedtranslatedin = {yeniden basımı ve çevirisi:},
   correctedreprintof = {düzeltilmiş yeniden basımı:},}
 
+% Works that have been translated into this language: the translation is printed
+% together with the original (bib/open-logic-tr.bib)
+\DeclareSourcemap{\maps[datatype=bibtex]{%
+  \map{
+    \step[fieldsource=entrykey, match=\regexp{\A(Frege1884|Godel1931|Hammack2013|Hodges2014|Hume1740|Russell1905|Russell1919|Velleman2019)\Z}, final]
+    \step[fieldset=related, fieldvalue={$1-tr}]
+    \step[fieldset=relatedtype, fieldvalue={translationas}]}
+  \map{
+    \step[fieldsource=entrykey, match=\regexp{\AFrege1953\Z}, final]
+    \step[fieldset=related, fieldvalue={Frege1884-tr}]
+    \step[fieldset=relatedtype, fieldvalue={translationas}]}
+  \map{\step[fieldsource=publisher, match=\regexp{\AAllen\s+and\s+Unwin\Z}, replace=\regexp{{Allen\x20and\x20Unwin}}]}
+}}
+\DefineBibliographyStrings{turkish}{%
+  translationas = {Türkçe çevirisi:}}
+
 % The imprint of the textbooks is longer here than in English, because it names
 % the models that made the translation. All of it is set in the size of the
 % licence at its foot, so that it stays on one page.
