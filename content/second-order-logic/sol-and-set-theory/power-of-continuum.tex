@@ -62,7 +62,7 @@ $s(x)$'in $s(Z)$'yi $s(R)$ ile kodladığını ifade eder. Şu
   \fn{Pow}(Y, R, X) \ident \\
   \lforall[Z][(Z \subseteq X \lif \lexists[x][(Y(x) \land
     \fn{Codes}(x, R, Z))])] \land {} \\ \lforall[x][(Y(x) \lif
-  \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)]]
+  \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)])]
 \end{multline*}
 $s(Y)$'nin $s(X)$'in kuvvet kümesini $s(R)$ ile kodladığını, yani $s(Y)$'nin
 elemanlarının $s(X)$'in tam olarak bütün alt kümelerini $s(R)$ ile
@@ -94,8 +94,8 @@ büyüktür. $\Pow{\Nat}$'nin büyüklüğüne ``kontinuumun kuvveti'' denir; ç
 bu, gerçel sayı doğrusu $\Real$ üzerindeki noktaların büyüklüğüyle aynıdır.
 !!^{domain}, !!a{denumerable} kümenin kuvvet kümesini kodlayacak kadar
 büyükse, bir kümenin kontinuum büyüklüğünde olduğunu, $\aleph_0$
-büyüklüğündeki bir $X$ kümesinin kuvvet kümesini kodlayan herhangi bir $Y$
-kümesiyle eş güçlü olduğunu söyleyerek ifade edebiliriz. (Evren yeterince
+büyüklüğündeki bir $X$ kümesinin kuvvet kümesini kodlayan ve hiçbir iki !!{element}{}ı aynı kümeyi
+kodlamayan herhangi bir $Y$ kümesiyle eş güçlü olduğunu söyleyerek ifade edebiliriz. (Evren yeterince
 büyük değilse, yani $\Real$ ile eş güçlü hiçbir alt küme içermiyorsa,
 $\Pow{X}$'i kodlayan bir bağıntı da olamaz.)
 \end{explain}
@@ -118,15 +118,15 @@ $\cardeq{s(Y)}{\Real}$ olduğunu ifade eder.
   olduğunu söyler. Dolayısıyla $s(Y)$ en az kontinuumun kuvveti kadar
   büyüktür; gerçi daha da büyük olabilir ($s(Y)$'nin birden çok elemanı
   $X$'in aynı alt kümesini kodlarsa). Son bileşen bunu dışlar: $s(Y)$'nin
-  elemanları ile $s(Z)$'nin alt kümeleri arasında $s(R)$ aracılığıyla kurulan
+  elemanları ile $s(X)$'nin alt kümeleri arasında $s(R)$ aracılığıyla kurulan
   ilişkinin !!{injective} olmasını gerektirir.
 \end{proof}
 
 \begin{prop}
 $\cardeq{\Domain{M}}{\Real}$ ancak ve ancak
 \begin{multline*}
-  \Sat{M}{\lexists[X][\lexists[Y][\lexists[R][(\fn{Aleph}_0(X) \land \fn{Pow}(Y, R, X) \land \\
-          \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land {} \\\lforall[y][(Y(y) \lif \lexists[x][\eq[y][u(x)]])])])]]]}.
+  \Sat{M}{\lexists[Y][(\fn{Cont}(Y) \land {} \\
+          \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land \lforall[x][Y(u(x))])])]}.
         \end{multline*}
   \end{prop}
 
