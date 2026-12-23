@@ -48,13 +48,15 @@ geçerlidir.
 \end{prop}
 
 \begin{proof}
-Önce $\Gamma\Proves !A$ olduğunu varsayalım; yani $\Gamma\Sequent !A$
-sekantının !!a{derivation}{}i $\pi_0$ vardır. Bir $\LeftR{\lnot}$ kuralı ekleyerek
-$\lnot !A,\Gamma\Sequent\quad$ sekantının !!a{derivation}{}ini elde ederiz;
+Önce $\Gamma\Proves !A$ olduğunu varsayalım; yani sonlu bir
+$\Gamma_0 \subseteq \Gamma$ için $\Gamma_0 \Sequent !A$ sekantının
+!!a{derivation}{}i $\pi_0$ vardır. Bir $\LeftR{\lnot}$ kuralı ekleyerek
+$\lnot !A, \Gamma_0 \Sequent \quad$ sekantının !!a{derivation}{}ini elde ederiz;
 yani $\Gamma\cup\{\lnot !A\}$ tutarsızdır.
 
-$\Gamma\cup\{\lnot !A\}$ tutarsızsa $\lnot !A,\Gamma\Sequent\quad$
-sekantının !!a{derivation}{}i $\pi_1$ vardır. Aşağıdaki, $\Gamma\Sequent !A$
+$\Gamma\cup\{\lnot !A\}$ tutarsızsa sonlu bir
+$\Gamma_0 \subseteq \Gamma$ için $\lnot !A, \Gamma_0 \Sequent \quad$
+sekantının !!a{derivation}{}i $\pi_1$ vardır. Aşağıdaki, $\Gamma_0 \Sequent !A$
 sekantının !!a{derivation}{}idir:
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
@@ -62,9 +64,9 @@ sekantının !!a{derivation}{}idir:
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma \fCenter$
+  \Deduce$\lnot !A, \Gamma_0 \fCenter$
   \RightLabel{\Cut}
-  \BinaryInf$\Gamma \fCenter !A$
+  \BinaryInf$\Gamma_0 \fCenter !A$
 \end{prooftree}
 \end{proof}
 

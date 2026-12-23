@@ -28,17 +28,21 @@ yan yana yerleştirmemize izin verir. İkinci durumda dal ikiye ayrılır
 ve eklenen !!{signed formula}s iki yeni dalın ucunu oluşturur.
 
 Karmaşık bir !!{signed formula} için bir kural uygulandığında,
-!!{signed formula}s biçimindeki dolaysız alt-!!{formula}s eklenir.
+!!{signed formula}s biçimindeki dolaysız alt-!!{formula}s\iftag{FOL}{
+(ya da niceleyiciler söz konusu olduğunda bunların yerine koyma
+örnekleri)}{} eklenir.
 Kurallar !!{signed formula}s
 için, iki işaretin her birine birer tane olmak üzere çiftler hâlinde gelir. Örneğin
 $\TRule{\True}{\land}$ kuralı $\sFmla{\True}{!A \land !B}$ ifadesine
 uygulanır ve $\sFmla{\True}{!A \land !B}$ ifadesini içeren herhangi bir dalın ucuna
 $\sFmla{\True}{!A}$ ile~$\sFmla{\True}{!B}$'yi eklememize izin
 verir.
-$\TRule{\False}{!A \land !B}$ kuralıysa $\sFmla{\False}{!A}$ ile
+$\TRule{\False}{\land}$ kuralıysa $\sFmla{\False}{!A}$ ile
 $\sFmla{\False}{!B}$'yi yan yana ekleyerek bir dalı ikiye ayırmamıza izin
 verir. Bir !!a{tableau}, her dalında !!{signed formula}s arasından eşleşen
-$\sFmla{\True}{!A}$ ve $\sFmla{\False}{!A}$ çifti bulunuyorsa kapalıdır.
+$\sFmla{\True}{!A}$ ve $\sFmla{\False}{!A}$ çifti\iftag{prvTrue}{ ya da
+$\sFmla{\False}{\ltrue}$}{}\iftag{prvFalse}{ ya da
+$\sFmla{\True}{\lfalse}$}{} bulunuyorsa kapalıdır.
 
 !!^{tableau}s esas alınarak $\Proves$ bağıntısı şöyle tanımlanır:
 ancak ve ancak sonlu bir $\Gamma_0 = \{!B_1, \dots, !B_n\} \subseteq \Gamma$ kümesi ve
@@ -54,8 +58,8 @@ olduğunu gösterir:
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}}, just = \TAss
     [\sFmla{\True}{\formula{A} \land \formula{B}}, just = {\TRule{\False}{\lif}[1]}
       [\sFmla{\False}{\formula{A}}, just = {\TRule{\False}{\lif}[1]}
-        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\lif}[2]}
-          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\lif}[2]}, close]
+        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\land}[2]}
+          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\land}[2]}, close]
         ]
       ]
     ]
@@ -75,11 +79,11 @@ olduğundan !!{tableau}s kullanımı çok kolaydır. Sistematik yapıları sayes
 bilgisayarda uygulanmaya da elverişlidirler. Ne var ki !!a{tableau} çoğu
 zaman zor okunur ve ispatlarla bağlantısını görmek kolay olmayabilir. Bu
 yaklaşım oldukça geneldir ve birçok farklı mantık için !!{tableau} sistemi
-vardır. !!^{tableau}s !!{structure}s bulmamıza da
+vardır. !!^{tableau}s \iftag{FOL}{!!{structure}s}{!!{valuation}s} bulmamıza da
 yardım eder; bunlar verilen !!{sentence}s{}i (ya da !!{sentence} kümelerini) sağlar. Küme
 sağlanabilirse kapalı bir !!{tableau} bulunmaz; başka bir deyişle her
 !!{tableau} açık bir dal içerir. O dalda uygulanabilecek bütün kurallar
-uygulanmışsa sağlayan !!{structure} açık daldan
+uygulanmışsa sağlayan \iftag{FOL}{!!{structure}}{!!{valuation}} açık daldan
 “okunabilir”. Sekant hesabıyla
 da çok yakın bir bağlantı vardır: kapalı bir !!{tableau}, özünde sekant
 hesabında baş aşağı yazılmış ve sıkıştırılmış bir !!{derivation} biçimidir.

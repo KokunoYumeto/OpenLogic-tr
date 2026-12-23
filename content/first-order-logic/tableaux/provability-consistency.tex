@@ -24,13 +24,18 @@ ispatında rol oynayacaktır.
 \begin{proof}
 Aşağıdaki iki kümenin kapalı !!{tableau}s olacak biçimde sonlu
 $\Gamma_0 = \{!B_1, \dots, !B_n\}$ ve
-$\Gamma_1 =\{!C_1, \dots, !C_n\} \subseteq \Gamma$ kümeleri vardır:
+$\Gamma_1
+  =\{!C_1, \dots, !C_m\} \subseteq \Gamma$ kümeleri vardır:
   \begin{align*}
     \{\sFmla{\False}{!A}, &
     \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}, \\
     \{\sFmla{\True}{!A}, &
     \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_m}\}.
   \end{align*}
+  \iftag{FOL}{\Olref[ptn]{prop:transitivity} için verilen ispatta olduğu
+  gibi, bunlardan birinde özdeğişken olarak kullanılan hiçbir
+  !!{constant}{}in ötekinin varsayımlarında geçmediğini
+  varsayabiliriz.}{}
   $!A$ üzerinde \Cut{} kuralını kullanarak bunları $\Gamma_0
   \cup \Gamma_1$ kümesinin tutarsız olduğunu gösteren tek bir kapalı
   !!{tableau} hâlinde birleştirebiliriz. $\Gamma_0 \subseteq \Gamma$ ve
@@ -57,20 +62,14 @@ kuralı kullanılarak bu,
 \]
 için kapalı bir !!{tableau}'ya dönüştürülebilir.
 
-Tersine, ikinci küme için kapalı bir !!{tableau} varsa, ilk
-varsayım~$\sFmla{\True}{\lnot !A}$ ile ona
-\TRule{\True}{\lnot} uygulanarak elde edilen bütün formülleri kaldırıp
-$\sFmla{\False}{!A}$ varsayımını ekleyerek onu ilk kümenin kapalı bir
-!!{tableau}'suna dönüştürebiliriz. Nitekim bir dal daha önce
-$\sFmla{\True}{\lnot !A}$ ifadesine \TRule{\True}{\lnot} uygulanmasının
-sonucu olan $\sFmla{\False}{!A}$ ifadesini içerdiği için kapalıysa, yeni
-!!{tableau}'daki karşılık gelen dal da kapalıdır. Eski tableau'daki bir dal
-$\sFmla{\True}{\lnot !A}$ varsayımının yanı sıra
-$\sFmla{\False}{\lnot !A}$ ifadesini içerdiği için kapalıysa,
-$\sFmla{\False}{\lnot !A}$ ifadesine $\TRule{\False}{\lnot}$ uygulayıp
-$\sFmla{\True}{!A}$ elde ederek onu kapalı bir dala dönüştürebiliriz.
-$\sFmla{\False}{!A}$ ifadesini varsayım olarak eklediğimizden bu dal
-kapanır.
+Tersine, ikinci küme için kapalı bir !!{tableau} bulunduğunu varsayalım.
+İlk kümenin varsayımlarıyla başlayın ve $\lnot !A$ üzerinde \Cut{} kuralını
+uygulayın. $\sFmla{\True}{\lnot !A}$ içeren dalda kapalı !!{tableau}'nun
+bütün varsayımları bulunduğundan, onun varsayımlarının altında kalan kısmını
+ekleyebiliriz ve her dal kapanır. $\sFmla{\False}{\lnot !A}$ içeren dalda
+$\sFmla{\True}{!A}$ elde etmek için $\TRule{\False}{\lnot}$ kuralını
+uygulayın. $\sFmla{\False}{!A}$ varsayımlardan biri olduğundan bu dal
+kapalıdır.
 \end{proof}
 
 \begin{prob}
@@ -90,10 +89,10 @@ $\Gamma \cup \{!A\}$ kümesinin tutarsız olmasına denk olduğunu ispatlayın.
   \]
   kümesinin kapalı bir tableau'su bulunur. \sFmla{\False}{!A} varsayımını
   \sFmla{\True}{\lnot !A} ile değiştirin ve
-  \sFmla{\False}{!A} ifadesine \TRule{\True}{\lnot} uygulanmasının
+  \sFmla{\True}{\lnot !A} ifadesine \TRule{\True}{\lnot} uygulanmasının
   sonucunu varsayımların arkasına ekleyin. Eski !!{tableau}'da
   $1$.~satıra dayanılarak gerekçelendirilen her !!{sentence}, artık
-  $n+1$.~satıra dayanılarak gerekçelendirilir. Dolayısıyla eski !!{tableau}
+  $n+2$.~satıra dayanılarak gerekçelendirilir. Dolayısıyla eski !!{tableau}
   kapalıysa yenisi de kapalıdır. Tüm varsayımlar~$\Gamma$ içinde olduğundan
   yeni tableau, $\Gamma$'nın tutarsız olduğunu gösterir.
 \end{proof}
@@ -120,29 +119,22 @@ $\Gamma \cup \{!A\}$ kümesinin tutarsız olmasına denk olduğunu ispatlayın.
   $\sFmla{\True}{!A}$, diğeri $\sFmla{\False}{!A}$ ile başlayan iki dal
   elde edilir.
   
+  \iftag{FOL}{\Olref[ptn]{prop:transitivity} için verilen ispatta olduğu
+  gibi, verilen iki !!{tableau}'dan birinde özdeğişken olarak kullanılan
+  hiçbir !!{constant}{}in ötekinin varsayımlarında geçmediğini
+  varsayabiliriz.}{}
   Sol tarafa, ilk !!{tableau}'nun varsayımlarının altında kalan kısmını
   ekleyin. İlk !!{tableau}'nun $\sFmla{\True}{!A}$ dâhil her varsayımı
   bulunduğundan, buradaki bütün kural uygulamaları hâlâ doğrudur. Böylece
   $\sFmla{\True}{!A}$ altındaki her dal kapanır.
-  
-  Sağ tarafa, ikinci !!{tableau}'nun varsayımının altında kalan kısmını;
-  $\sFmla{\True}{\lnot !A}$ ifadesine~$\TRule{\True}{\lnot}$ kuralının
-  uygulanmasıyla elde edilen sonuçları kaldırarak ekleyin.
-  $\sFmla{\True}{\lnot !A}$ ifadesine $\TRule{\True}{\lnot}$ uygulamanın
-  sonucu $\sFmla{\False}{!A}$'dır; bu ifade birleşik !!{tableau}'nun sağ
-  tarafında \Cut{} kuralının sonucu olarak zaten bulunmaktadır.
 
-  İkinci tableau'daki bir dal, birleşik !!{tableau}'da artık varsayım olarak
-  yer almayan $\sFmla{\True}{\lnot !A}$ varsayımının yanı sıra
-  $\sFmla{\False}{\lnot !A}$ ifadesini içerdiği için kapanmışsa,
-  $\sFmla{\False}{\lnot !A}$ ifadesine $\TRule{\False}{\lnot}$ uygulayıp
-  $\sFmla{\True}{!A}$ elde edebiliriz. Birleşik !!{tableau}'daki karşılık
-  gelen dal artık kapanır; çünkü \Cut{} kuralının sağdaki sonucu olan
-  $\sFmla{\False}{!A}$'yı içerir. İkinci !!{tableau}'daki bir dal başka bir
-  nedenle kapanmışsa birleşik !!{tableau}'daki karşılık gelen dal da
-  kapanır; çünkü $\sFmla{\True}{\lnot !A}$ dışındaki her !!{signed formula},
-  eski ikinci !!{tableau}'nun dalında geçtiği gibi birleşik !!{tableau}'nun
-  karşılık gelen dalında da geçer.
+Sağ tarafta \Cut{} kuralını yeniden, bu kez $\lnot !A$ üzerinde
+  uygulayın. $\sFmla{\True}{\lnot !A}$ içeren dalda ikinci !!{tableau}'nun
+  bütün varsayımları bulunduğundan, onun varsayımlarının altında kalan
+  kısmını ekleyebiliriz ve her dal kapanır. $\sFmla{\False}{\lnot !A}$
+  içeren dalda $\sFmla{\True}{!A}$ elde etmek için $\TRule{\False}{\lnot}$
+  kuralını uygulayın. Bu dal $\sFmla{\False}{!A}$ ifadesini de içerdiğinden
+  kapalıdır.
   \end{proof}
-
+  
 \end{document}

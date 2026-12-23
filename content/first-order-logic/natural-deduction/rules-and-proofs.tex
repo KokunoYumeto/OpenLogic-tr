@@ -17,7 +17,7 @@ Doğal tümdengelim sistemleri, matematiksel ispatlarda kullanılan biçimsel
 olmayan akıl yürütmeye yakından koşut olacak şekilde tasarlanmıştır (bu
 nedenle bir ölçüde ``doğal''dır). Doğal tümdengelim ispatları varsayımlarla
 başlar. Ardından çıkarım kuralları uygulanır. Varsayımlar, \Intro{\lnot},
-\Intro{\lif}, \iftag{FOL}{\Elim{\lor} ve \Elim{\lexists}}{ ve
+\Intro{\lif}, \FalseCl\iftag{FOL}{, \Elim{\lor} ve \Elim{\lexists}}{ ve
 \Elim{\lor}} çıkarım kurallarıyla ``!!{discharged}'' sayılır; açıklık sağlamak için
 !!{discharged} varsayımın etiketi çıkarımın yanına yazılır.
 \end{explain}
@@ -29,7 +29,7 @@ Bir \emph{varsayım}, herhangi bir dalın en üst konumundaki herhangi bir
 
 Doğal tümdengelimde !!{derivation}s, !!{sentence}s içeren belirli ağaçlardır;
 en üstteki !!{sentence}s varsayımlardır ve !!a{sentence}, bir, iki veya üç
-başka tümcenin altında duruyorsa bir çıkarım kuralına doğru biçimde dayanmalıdır.
+başka !!{sentence}{}nin altında duruyorsa bir çıkarım kuralına doğru biçimde dayanmalıdır.
 Çıkarımın üstündeki !!{sentence}s \emph{öncüller}, altındaki !!{sentence} ise
 çıkarımın \emph{sonucu} diye adlandırılır. Kurallar çiftler hâlinde gelir: her
 !!{operator} için bir giriş ve bir giderme kuralı vardır. Bunlar sonuçta

@@ -27,12 +27,13 @@ içeren sonlu bir ağaçtır:
 \item Ağacın en üstündeki !!{sentence}s ya $\Gamma$'dadır ya da ağaçtaki bir
   çıkarım tarafından !!{discharged} olarak işaretlenmiştir.
 \item Ağacın en altındaki !!{sentence}, $!A$'dır.
-\item Ağacın en altındaki tümce~$!A$ dışında ağaçtaki her !!{sentence},
-  o !!{sentence} için sonucu doğrudan altında duran doğru bir çıkarım kuralı
-  uygulamasının öncülüdür.
+\item Ağacın en üstündeki !!{sentence}s dışında ağaçtaki her !!{sentence},
+  öncülleri ağaçta doğrudan onun üstünde duran !!{sentence}s olan doğru bir
+  çıkarım kuralı uygulamasının sonucudur.
 \end{enumerate}
-Bu durumda !!{derivation} bakımından $!A$'ya \emph{sonuç}, $\Gamma$'ya da
-!!{undischarged} varsayımlar deriz.
+Bu durumda !!{derivation} bakımından $!A$'ya \emph{sonuç} deriz ve
+!!{derivation}{}in !!{undischarged} varsayımlarının $\Gamma$'ya ait olduğunu
+söyleriz.
 
 $\Gamma$'dan $!A$ için !!a{derivation} varsa $!A$'nın $\Gamma$'dan
 \emph{!!{derivable}} olduğunu söyleriz; simgesel olarak $\Gamma \Proves

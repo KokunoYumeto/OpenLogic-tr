@@ -11,8 +11,8 @@
 \olsection{\usetoken{S}{identity} ile Sağlamlık}
 
 \begin{prop}
-Özdeşlik kuralları içeren !!{tableau}s sağlamdır: hiçbir kapalı !!{tableau}
-sağlanabilir değildir.
+Özdeşlik kuralları içeren !!{tableau}s sağlamdır: bir !!{signed formula}s
+kümesi~$\Gamma$'nın kapalı bir !!{tableau}'su varsa $\Gamma$ sağlanamazdır.
 \end{prop}
 
 \begin{proof}
@@ -27,7 +27,7 @@ Açıkça $\Sat{M}{\eq[t][t]}$ olduğundan $\Struct{M}$,
 $\Gamma \cup \{\sFmla{\True}{\eq[t][t]}\}$ kümesini de sağlar.
 
 Dal $\TRule{\True}{\eq}$ kullanılarak genişletilirse işaretli
-!!{formula}~$\sFmla{S}{!A(t_2)}$ eklenir; $\Gamma$ ise hem
+!!{formula}~$\sFmla{\True}{!A(t_2)}$ eklenir; $\Gamma$ ise hem
 $\sFmla{\True}{\eq[t_1][t_2]}$ hem de $\sFmla{\True}{!A(t_1)}$ içerir.
 Dolayısıyla $\Sat{M}{\eq[t_1][t_2]}$ ve $\Sat{M}{!A(t_1)}$ olur.
 $s(x) = \Value{t_1}{M}$ olan bir $s$ değişken ataması seçin.

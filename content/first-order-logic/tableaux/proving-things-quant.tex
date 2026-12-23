@@ -38,8 +38,8 @@ uygularız:
 ]
 \end{oltableau}
 Sırada ele alınacak satır~$2$'dir. $\TRule{\True}{\lexists}$ kuralını
-kullanırız. Bunun için yeni bir !!{constant} gerekir; henüz hiçbir
-!!{constant} geçmediğinden herhangi birini, örneğin~$a$'yı seçebiliriz.
+kullanırız. Bunun için yeni bir !!{constant} gerekir; $!A(x)$ içinde
+geçmeyen herhangi birini, örneğin~$a$'yı seçebiliriz.
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
     \lforall[x][\formula{A}(x)]}, just=\TAss, checked
@@ -216,7 +216,7 @@ kapanır:
 \begin{ex}
 Şu küme için !!a{tableau} kuruyoruz:
 \[
-\sFmla{\True}{\lforall[x][!A(x)]}, \sFmla{\True}{\lforall[x][!A(x)] 
+\sFmla{\True}{\lforall[x][!A(x)]}, \sFmla{\True}{\lforall[x][!A(x)]
   \lif \lexists[y][!B(y)]}, \sFmla{\True}{\lnot\lexists[y][!B(y)]}.
 \]
 Her zamanki gibi varsayımları yazarak başlarız:
@@ -280,7 +280,7 @@ kurallar gerektirir; bu nedenle sırada bunlar olmalıdır:
     ]
   ]
 \end{oltableau}
-Dalları kapatmak için $1$. ve~$3$. satırlardaki !!{signed formula}
+Dalları kapatmak için $1$. ve~$4$. satırlardaki !!{signed formula}
 ifadelerini kullanmamız gerekir. Karşılık gelen kuralların
 (\TRule{\True}{\lforall} ve \TRule{\False}{\lexists}) özdeğişken koşulları
 yoktur; dolayısıyla uygun terimleri seçmekte özgürüz. Bu durumda sırasıyla

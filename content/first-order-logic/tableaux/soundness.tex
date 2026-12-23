@@ -32,9 +32,11 @@ koymak son derece önemlidir.
 Bu ispat kuramsal özelliklerin tümü şu ya da bu tür kapalı !!{tableau}s
 üzerinden tanımlandığından yukarıdaki (1)--(3) maddelerini ispatlamak, kapalı
 !!{tableau}s{}nın semantik özellikleri hakkında bir şey
-ispatlamamızı gerektirir. Önce !!a{signed formula}{}ün bir yapı
-tarafından sağlanmasının ne anlama geldiğini tanımlayacak, sonra !!{tableau}
-kapalıysa hiçbir yapının bütün varsayımlarını sağlamadığını göstereceğiz. Ardından
+ispatlamamızı gerektirir. Önce !!a{signed formula}{}ün bir
+\iftag{FOL}{!!{structure}}{!!{valuation}} tarafından sağlanmasının ne anlama
+geldiğini tanımlayacak, sonra !!{tableau} kapalıysa hiçbir
+\iftag{FOL}{!!{structure}{}nın}{!!{valuation}{}nin} bütün varsayımlarını
+sağlamadığını göstereceğiz. Ardından
 (1)--(3) bu sonucun doğal sonuçları olarak elde edilecektir.
 \end{explain}
 
@@ -66,8 +68,11 @@ teoremi ispatlayacaktır: Her kapalı !!{tableau}, yalnızca~$\Gamma$'dan gelen
 varsayımlardan oluşan !!{tableau}'ya çıkarım kurallarının uygulanmasıyla elde
 edilir. Dolayısıyla $\Gamma$ sağlanabilir olsaydı onun için her !!{tableau}
 sağlanabilir olurdu. Oysa kapalı bir !!{tableau}'nun sağlanabilir olmadığı
-açıktır: her dal hem $\sFmla{\True}{!A}$ hem de $\sFmla{\False}{!A}$ içerir
-ve hiçbir yapının~$!A$'yı hem sağlaması hem de sağlamaması mümkün değildir.
+açıktır: hiçbir \iftag{FOL}{!!{structure}}{!!{valuation}} hem $\sFmla{\True}{!A}$
+ifadesini hem de $\sFmla{\False}{!A}$ ifadesini sağlayamaz.
+\iftag{prvTrue}{$\sFmla{\False}{\ltrue}$ ifadesini de sağlayamaz.}{}
+\iftag{prvFalse}{$\sFmla{\True}{\lfalse}$ ifadesini de sağlayamaz.}{}
+Dolayısıyla her kapalı dal sağlanamazdır.
 
 Sağlanabilir bir !!{tableau}, yani en az bir sağlanabilir dalı olan
 !!a{tableau} bulunduğunu varsayın. Bir çıkarım kuralının uygulanması ya dala
@@ -77,8 +82,8 @@ genişletilmiş !!{tableau} içinde de sağlanabilir kalır; dolayısıyla
 genişletilmiş tableau sağlanabilirdir. Bu nedenle yalnızca bir kuralın
 sağlanabilir bir dala uygulandığı durumu ele almalıyız.
 
-$\Gamma$ bu daldaki !!{signed formula}s kümesi ve
-$\sFmla{S}{!A} \in \Gamma$, kuralın uygulandığı !!{signed formula} olsun.
+$\Gamma$ bu daldaki !!{signed formula}s kümesi ve \Cut{} dışındaki
+kurallarda $\sFmla{S}{!A} \in \Gamma$, kuralın uygulandığı !!{signed formula} olsun.
 Kural dalı ikiye ayırmıyorsa genişletilmiş dalın, yani kuralın sonuçlarıyla
 birlikte $\Gamma$'nın hâlâ sağlanabilir olduğunu göstermeliyiz. Kural dalı
 ikiye ayırıyorsa ortaya çıkan iki daldan en az birinin sağlanabilir olduğunu
@@ -122,19 +127,19 @@ göstermeliyiz.
 \iftag{FOL}{%
 \item Dal, $\sFmla{\True}{\lforall[x][!B(x)]} \in \Gamma$ ifadesine
   $\TRule{\True}{\lforall}$ uygulanarak genişletilir. Böylece dala yeni bir
-  !!{signed formula}~$\sFmla{\True}{!A(t)}$ eklenir.
-  $\Sat{M}{\Gamma}$, özellikle de $\Sat{M}{\lforall[x][!A(x)]}$ olduğunu
+  !!{signed formula}~$\sFmla{\True}{!B(t)}$ eklenir.
+  $\Sat{M}{\Gamma}$, özellikle de $\Sat{M}{\lforall[x][!B(x)]}$ olduğunu
   varsayın. \Olref[syn][sem]{prop:quant-terms} uyarınca
-  $\Sat{M}{!A(t)}$. Dolayısıyla $\Struct{M}$,
-  $\sFmla{\True}{!A(t)}$ ifadesini sağlar.
+  $\Sat{M}{!B(t)}$. Dolayısıyla $\Struct{M}$,
+  $\sFmla{\True}{!B(t)}$ ifadesini sağlar.
 
 \item Dal, $\sFmla{\False}{\lforall[x][!B(x)]} \in \Gamma$ ifadesine
   $\TRule{\False}{\lforall}$ uygulanarak genişletilir. Böylece dala yeni bir
-  !!{signed formula}~$\sFmla{\False}{!A(a)}$ eklenir; burada $a$,~$\Gamma$
+  !!{signed formula}~$\sFmla{\False}{!B(a)}$ eklenir; burada $a$,~$\Gamma$
   içinde geçmeyen !!a{constant}{}tir. $\Gamma$ sağlanabilir olduğundan
   $\Sat{M}{\Gamma}$, özellikle de
   $\Sat/{M}{\lforall[x][!B(x)]}$ olacak biçimde bir $\Struct{M}$ vardır.
-  $\Gamma \cup \{\sFmla{\False}{!A(a)}\}$ kümesinin sağlanabilir olduğunu
+  $\Gamma \cup \{\sFmla{\False}{!B(a)}\}$ kümesinin sağlanabilir olduğunu
   göstermeliyiz. Bunun için uygun bir~$\Struct{M'}$ yapısını şöyle tanımlarız.
 
   \Olref[syn][ass]{prop:sat-quant} uyarınca
@@ -147,11 +152,11 @@ göstermeliyiz.
   $\sFmla{\False}{!C} \in \Gamma$ için $\Sat/{M'}{!C}$.
 
   \Olref[syn][ext]{prop:extensionality} uyarınca
-  $\Sat/{M'}{!A(x)}[s]$. \Olref[syn][ext]{prop:ext-formulas} uyarınca
-  $\Sat/{M'}{!A(a)}[s]$. $!A(a)$ bir !!a{sentence} olduğundan
+  $\Sat/{M'}{!B(x)}[s]$. \Olref[syn][ext]{prop:ext-formulas} uyarınca
+  $\Sat/{M'}{!B(a)}[s]$. $!B(a)$ bir !!a{sentence} olduğundan
   \olref[syn][ass]{prop:sentence-sat-true} uyarınca
-  $\Sat/{M'}{!A(a)}$; yani $\Struct{M'}$,
-  $\sFmla{\False}{!A(a)}$ ifadesini sağlar.
+  $\Sat/{M'}{!B(a)}$; yani $\Struct{M'}$,
+  $\sFmla{\False}{!B(a)}$ ifadesini sağlar.
 \item Dal, $\sFmla{\True}{\lexists[x][!B(x)]} \in \Gamma$ ifadesine
   $\TRule{\True}{\lexists}$ uygulanarak genişletilir: Alıştırma.
 \item Dal, $\sFmla{\False}{\lexists[x][!B(x)]} \in \Gamma$ ifadesine

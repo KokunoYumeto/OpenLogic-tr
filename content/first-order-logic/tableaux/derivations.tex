@@ -27,11 +27,13 @@ koşulları sağlayan sonlu bir !!{signed formula}s ağacıdır:
 \item Ağacın en üstteki $n$ !!{signed formula}s{}i, alt alta yazılmış
   $\sFmla{S_i}{!A_i}$ ifadeleridir.
 \item Ağaçta varsayımlardan biri olmayan her !!{signed formula}, üstündeki
-  dalda bulunan !!a{signed formula}{}e bir çıkarım kuralının doğru
-  uygulanmasıyla elde edilir.
+  dalda bir çıkarım kuralının doğru uygulanmasıyla elde edilir; kural dalı
+  ikiye ayırıyorsa ağaç ortaya çıkan iki dalı da içerir.
 \end{enumerate}
 !!^a{tableau}'nun bir dalı hem $\sFmla{\True}{!A}$ hem
-de~$\sFmla{\False}{!A}$ içeriyorsa ve ancak o zaman \emph{kapalı}, aksi
+de~$\sFmla{\False}{!A}$ içeriyorsa\iftag{prvTrue}{ ya da
+$\sFmla{\False}{\ltrue}$ içeriyorsa}{}\iftag{prvFalse}{ ya da
+$\sFmla{\True}{\lfalse}$ içeriyorsa}{} ve ancak o zaman \emph{kapalı}, aksi
 hâlde \emph{açık}tır. Her dalı kapalı olan !!a{tableau}, (varsayımlar kümesi
 için) \emph{kapalı bir !!{tableau}}'dur. !!^a{tableau} kapalı değilse, yani
 en az bir açık dal içeriyorsa \emph{açıktır}.
@@ -41,12 +43,14 @@ en az bir açık dal içeriyorsa \emph{açıktır}.
   Her varsayım kümesi tek başına !!a{tableau}'dur, ancak genellikle kapalı
   değildir. (Açıktır ki ancak varsayımlar zaten
   $\sFmla{\True}{!A}$ ile~$\sFmla{\False}{!A}$ biçimindeki bir
-  !!{signed formula}s çiftini içeriyorsa kapalıdır.)
+  !!{signed formula}s çiftini\iftag{prvTrue}{ ya da
+  $\sFmla{\False}{\ltrue}$ ifadesini}{}\iftag{prvFalse}{ ya da
+  $\sFmla{\True}{\lfalse}$ ifadesini}{} içeriyorsa kapalıdır.)
 
   Bir !!a{tableau}'dan (açık ya da kapalı) içindeki
   !!a{signed formula}~$\sFmla{S}{!A}$'ya
   çıkarım kurallarından birini uygulayarak yeni ve daha büyük bir tableau
-  elde edebiliriz. Kural, uygulandığı~$!A$ geçişini içeren her dalın sonuna
+  elde edebiliriz. Kural, uygulandığı~$\sFmla{S}{!A}$ geçişini içeren her dalın sonuna
   bir veya daha fazla !!{signed formula} ekler.
 
   Örneğin $\sFmla{\True}{!A \land \lnot !A}$ varsayımını ele alalım.

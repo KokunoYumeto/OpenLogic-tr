@@ -93,7 +93,7 @@ olan olası çıkarımları ele alırız.
   \end{prooftree}
   Tümevarım hipotezi uyarınca $!A \land !B$, $\delta_1$'in
   !!{undischarged} varsayımları~$\Gamma$'dan çıkar.
-  Bir !!{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}
+  \iftag{FOL}{Bir !!{structure}~$\Struct{M}$}{Bir !!{valuation}~$\pAssign{v}$}
   ele alalım. $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ ise
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ olduğunu göstermeliyiz.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ varsayalım. Tümevarım hipotezimiz
@@ -183,7 +183,8 @@ olan olası çıkarımları ele alırız.
   $\lforall[x][!A(x)]$ !!a{sentence} olduğundan bunun anlamı, her değişken
   ataması~$s$ için $\Sat{M}{!A(x)}[s]$ olduğunu göstermemiz gerektiğidir
   (\olref[syn][ass]{prop:sat-quant}). $\Gamma$ tümüyle tümcelerden oluştuğu
-  için, \olref[syn][sat]{defn:satisfaction} uyarınca her $!B \in \Gamma$
+  için, \olref[syn][ass]{defn:sat} ve \olref[syn][ass]{defn:satisfaction}
+  uyarınca her $!B \in \Gamma$
   için $\Sat{M}{!B}[s]$ olur. $\Struct{M'}$, $\Assign{a}{M'} = s(x)$ olması
   dışında $\Struct{M}$ gibi olsun. $a$, $\Gamma$ içinde geçmediğinden
   \olref[syn][ext]{cor:extensionality-sent} uyarınca $\Sat{M'}{\Gamma}$ olur.
@@ -204,8 +205,8 @@ olan olası çıkarımları ele alırız.
 \end{enumerate}
 
 Şimdi birden çok öncülü olan olası çıkarımları ele alalım:
-\Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif} ve
-  \Elim{\lexists}}{ve \Elim{\lif}}.
+\Elim{\lor}, \Intro{\land}, \Elim{\lnot}\iftag{FOL}{, \Elim{\lif} ve
+  \Elim{\lexists}}{ ve \Elim{\lif}}.
 \begin{enumerate}
 
 \item Son çıkarım \Intro{\land} olsun. $!A \land !B$, $!A$ ve $!B$

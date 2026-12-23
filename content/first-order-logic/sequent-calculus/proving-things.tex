@@ -76,7 +76,7 @@ uygulayabiliriz. Şemaya göre bunun aşağıdaki iki üst sekanta ayrılması g
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$ \lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -95,7 +95,7 @@ tamamlanır:
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -116,7 +116,7 @@ dolayısıyla \LeftR{\lnot} kuralının bir örneğini arıyoruz.
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -138,7 +138,7 @@ zayıflatma ve bir yer değiştirme gerekir.
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -167,8 +167,8 @@ kuralıyla başlarız:
 \end{prooftree}
 Şimdi \LeftR{\land} ya da \LeftR{\lor} kuralına bakabiliriz.
 \LeftR{\land} kuralını uygularsak ne olacağını görelim: $!A,
-\lnot !A \lor !B \Sequent \quad$ veya $!B,\lnot !A \lor !B
-\Sequent \quad$ üst sekantlarından birini seçebiliriz. Bu !!{derivation}, $!A$
+\lnot !A \lor \lnot !B \Sequent \quad$ veya $!B, \lnot !A
+\lor \lnot !B \Sequent \quad$ üst sekantlarından birini seçebiliriz. Bu !!{derivation}, $!A$
 ile $!B$ bakımından simetrik olduğundan ilkini seçelim:
 \begin{prooftree}
 \AxiomC{}
@@ -327,6 +327,7 @@ Aşağıdaki sekantlar için !!{derivation}s verin:
 \item $(!A \lif !B) \lif !A \Sequent !A$.
 \item $\Sequent (!A \lif !B) \lor (!B \lif !C)$.
 \end{enumerate}
-(Bunların tümü $\RightR{\Contraction}$ kuralını gerektirir.)
+(Birincisi, ikincisi ve dördüncüsü dışındakilerin tümü daraltma kuralını
+gerektirir.)
 \end{prob}
 \end{document}

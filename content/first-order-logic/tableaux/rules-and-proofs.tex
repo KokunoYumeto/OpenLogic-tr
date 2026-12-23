@@ -13,7 +13,7 @@
 \olsection{Kurallar ve Tableau Ağaçları}
 
 !!^a{tableau}, !!a{sentence}{}nin
-!!a{structure} içinde doğru ya da yanlış
+\iftag{FOL}{!!a{structure}}{!!a{valuation}} içinde doğru ya da yanlış
 olabileceği yolların sistematik bir incelemesidir. Bir tableau'nun yapı
 taşları !!{signed formula}s, yani bir doğruluk değeri ``işareti'' ($\True$
 ya da~$\False$) taşıyan !!{sentence}s{}dir. Bu işaretli !!{formula}s (aşağıya
@@ -29,7 +29,7 @@ doğru büyüyen) bir ağaçta düzenlenir.
 
 Sezgisel olarak $\sFmla{\True}{!A}$ ifadesini ``$!A$ doğru olabilir'',
 $\sFmla{\False}{!A}$ ifadesiniyse ``$!A$ yanlış olabilir'' (belirli bir
-!!{structure} içinde) diye okuyabiliriz.
+\iftag{FOL}{!!{structure}}{!!{valuation}} içinde) diye okuyabiliriz.
 
 Ağaçtaki her !!{signed formula} ya bir \emph{varsayım}dır (bunlar ağacın en
 üstünde sıralanır) ya da üstündeki !!a{signed formula}{}den çeşitli çıkarım
@@ -42,18 +42,22 @@ ekler. Bir kural, hemen önce gelen !!{signed formula}{}e değil, kökten
 kuralın uygulandığı yere uzanan daldaki herhangi bir !!{signed formula}{}e
 uygulanabilir (ve çoğu zaman uygulanmalıdır).
 
-Bir dal hem $\sFmla{\True}{!A}$ hem de $\sFmla{\False}{!A}$ içerdiğinde
+Bir dal hem $\sFmla{\True}{!A}$ hem de $\sFmla{\False}{!A}$ içerdiğinde\iftag{prvTrue}{ ya da
+$\sFmla{\False}{\ltrue}$ içerdiğinde}{}\iftag{prvFalse}{ ya da
+$\sFmla{\True}{\lfalse}$ içerdiğinde}{}
 \emph{kapalı}dır. Her dalı kapalı olan !!{tableau}, kapalıdır. Sezgisel
 yorum uyarınca her dal ortaklaşa mümkün bir durumu betimler; ancak
-$\sFmla{\True}{!A}$ ile $\sFmla{\False}{!A}$ ortaklaşa mümkün değildir.
+$\sFmla{\True}{!A}$ ile $\sFmla{\False}{!A}$ ortaklaşa mümkün
+değildir\iftag{prvFalse}{ ve $\lfalse$ doğru olamaz}{}\iftag{prvTrue}{ ve
+$\ltrue$ yanlış olamaz}{}.
 Başka bir deyişle, bir dal kapalıysa betimlediği olasılık elenmiştir.
 Özellikle bu, kapalı bir !!{tableau}'nun $\sFmla{\True}{!A}$ biçimindeki her
 varsayımı aynı anda doğru ve~$\sFmla{\False}{!A}$ biçimindeki her varsayımı
 aynı anda yanlış kılmaya yönelik bütün olasılıkları elediği anlamına gelir.
 
-$!A$ \emph{için kapalı bir !!{tableau}}, kökü~$\sFmla{\False}{!A}$ olan
+$!A$ \emph{için kapalı bir !!{tableau}}, tek varsayımı~$\sFmla{\False}{!A}$ olan
 kapalı bir !!{tableau}'dur. Böyle kapalı bir !!{tableau} varsa $!A$'nın
 yanlış olmasına yönelik bütün olasılıklar elenmiştir; yani $!A$ her
-!!{structure} içinde doğru olmalıdır.
+\iftag{FOL}{!!{structure}}{!!{valuation}} içinde doğru olmalıdır.
 
 \end{document}

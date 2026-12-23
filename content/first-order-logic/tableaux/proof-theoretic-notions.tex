@@ -104,11 +104,16 @@ $\{!A\} \cup \Delta \Proves !B$ ise, aşağıdaki kümenin kapalı bir
 \{\sFmla{\False}{!B}, & \sFmla{\True}{!A}, \sFmla{\True}{!C_1},
 \dots, \sFmla{\True}{!C_n}\}.
 \intertext{$\Gamma \Proves !A$ ise, aşağıdaki kümenin kapalı bir
-  !!{tableau}'su olacak biçimde $!D_1$, \dots, $!D_m \subseteq \Gamma$
+  !!{tableau}'su olacak biçimde $!D_1$, \dots, $!D_m \in \Gamma$
   vardır:}
 \{\sFmla{\False}{!A}, & \sFmla{\True}{!D_1},
 \dots, \sFmla{\True}{!D_m}\}.
 \end{align*}
+\iftag{FOL}{Bu !!{tableau}s{}ndan birinde özdeğişken olarak kullanılan
+hiçbir !!{constant}{}in ötekinin varsayımlarında geçmediğini varsayabiliriz.
+(Böyle bir !!{constant} varsa onu, kendi !!{tableau}'sunun her yerinde yeni
+bir !!{constant} ile değiştirin. O !!{tableau}'nun varsayımları değişmez;
+çünkü özdeğişken koşulu uyarınca bu varsayımlar onu içermez.)}{}
 
 Şimdi varsayımları
 \[
