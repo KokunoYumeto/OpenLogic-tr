@@ -79,6 +79,8 @@ Dikkate değer bir sonuç şudur:
   $\TMendtape$ simgesinin numarası $1$ ve $\TMblank$ simgesinin numarası
   $2$'dir). $U$'nun şeridinde $\TMblank$ simgeleriyle ayrılmış bu bloklar
   dizisinin sol ucuna, $\TMendtape$ kodu olan tek bir $\TMstroke$ yazar.
+  Ayrıca başlangıçtaki boş bir kare için dizinin sonuna iki $\TMstroke$
+  simgesinden oluşan bir blok ekler; simüle edilen kafa, temsil edilen şeridin dışına her çıktığında böyle bir blok daha ekler.
 
   Artık $U$'nun şeridinde şunlar bulunur: $e$ indisi, $n$ sayısı, başlangıç
   durumunun kod numarası (``mevcut durum''), ilk kafa konumu~$1$'in sayısı
@@ -111,14 +113,17 @@ Dikkate değer bir sonuç şudur:
 
   \Olref{find-inst} adımında $M_e$ betiminin mevcut ``durum''/``simge'' çifti
   için bir yönerge içermediği ortaya çıkarsa $M_e$ dururdu. Bu olduğunda $U$,
-  şeridinin ``şeridin'' solunda kalan bölümünü siler. $M_e$'nin şeridindeki
+  şeridinin ``şeridin'' solunda kalan bölümünü ve ``şeridin'' başındaki
+  $\TMendtape$ kodunu siler. $M_e$'nin şeridindeki
   bir~$\TMstroke$ simgesini gösteren üçlü $\TMstroke$ bloklarının her biri
   için kendi şeridinin sol ucuna bir $\TMstroke$ yazar ve ``şeridi'' art arda
-  siler. İşlem bittiğinde $U$'nun şeridinde uzunluğu $m$ olan tek bir
+  siler. Geriye yalnızca $\TMblank$ simgesini gösteren ikili $\TMstroke$
+  blokları kalmışsa onları da siler. İşlem bittiğinde $U$'nun şeridinde uzunluğu $m$ olan tek bir
   $\TMstroke$ bloğu bulunur.
   
-  $U$, ``şeritte'' üç $\TMstroke$ simgesinden oluşan bir blok dışında bir
-  şeyle karşılaşırsa hemen durur. Bu durumda $U$'nun şeridi tek bir
+  $U$, ``şeritte'' başka herhangi bir şeyle karşılaşırsa ``şeridin'' geri
+  kalanını siler, o ana kadar yazdığı $\TMstroke$ simgelerinin sağına
+  $\TMblank\TMstroke$ yazar ve durur. Bu durumda $U$'nun şeridi tek bir
   $\TMstroke$ bloğu içermediğinden çıktısı doğal bir sayı değildir; yani bu
   durumda $f(e,n)$ tanımsızdır.
 \end{proof}

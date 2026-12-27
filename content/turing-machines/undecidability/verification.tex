@@ -48,7 +48,7 @@ doğru olduğu her !!{structure} içinde $!E(M,w)$'nin doğru olduğu çıkar.
 Bu yüzden $!T(M,w)$'nin doğru olduğu bir !!a{structure}~$\Struct{M}$ betimleriz:
 Evreni $\Nat$ olacak ve bütün $\Obj Q_q$ ile $\Obj S_\sigma$ yorumları,
 $M$'nin $w$ girdisindeki çalışmasının konfigürasyonlarıyla verilecektir.
-Örneğin $\Sat{M}{\Obj Q_q(\num{m},\num{n})}$ ancak ve ancak $T$, $w$
+Örneğin $\Sat{M}{\Obj Q_q(\num{m},\num{n})}$ ancak ve ancak $M$, $w$
 girdisinde $n$ adım çalıştırıldıktan sonra $m$. kareyi tararken $q$
 durumundaysa geçerli olacaktır. Varsayım gereği
 $!T(M,w)\Entails !E(M,w)$ ve kuruluş gereği $\Sat{M}{!T(M,w)}$ olduğundan
@@ -66,8 +66,9 @@ $!C(M,w,n)$ şu !!{sentence} olsun:
 \] 
 Burada $q$, $n$ anında $M$'nin durumu; $m$, $n$ anında $M$'nin taradığı
 kare; $\sigma_i$, $0\le i\le k$ için $n$ anında $i$. karenin içerdiği simge
-ve $k$ de $0$ anında şeridin en sağdaki boş olmayan karesiyle $n$ adım içinde
-şerit kafasının ziyaret ettiği en sağdaki kareden daha büyük olanıdır.
+ve $k$ de tam girdi sözcüğü~$w$'nin uzunluğu ile şerit kafasının $n$ anına
+kadar (başlangıç konumu~$1$ dâhil) ziyaret ettiği en sağdaki kareden daha
+büyük olanıdır.
 \end{defn}
 
 \begin{lem}\ollabel{lem:halt-config-implies-halt}
@@ -78,7 +79,7 @@ konfigürasyonundaysa $!C(M,w,n)\Entails !E(M,w)$.
 \begin{proof}
 $M$'nin $w$ girdisinde $n$ adım sonra durduğunu varsayalım. Öyle bir $q$
 durumu, $m$ karesi ve $\sigma$ simgesi vardır ki:
-\begin{enumerate} 
+\begin{enumerate}
 \item $n$ adım sonra $M$, üzerinde $\sigma$ bulunan $m$. kareyi tararken
   $q$ durumundadır.
 \item Geçiş fonksiyonu $\delta(q,\sigma)$ tanımsızdır.
@@ -91,11 +92,10 @@ $!E(M,w)$'yi gerektirir:
 \lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]
 \]
-çünkü $\tuple{q',\sigma'}\in X$ olduğundan
-$\Obj Q_{q'}(\num{m},\num{n})\land S_{\sigma'}(\num{m},\num{n})
-\Entails \bigvee_{\tuple{q,\sigma}\in X}
-(\Obj Q_q(\num{m},\num{n})\land
-\Obj S_{\sigma}(\num{m},\num{n}))$.
+çünkü $\tuple{q,\sigma} \in X$ olduğundan
+$\Obj Q_q(\num{m}, \num{n}) \land \Obj S_\sigma(\num{m},
+\num{n}) \Entails \bigvee_{\tuple{q', \sigma'} \in X} (\Obj Q_{q'}(\num{m},
+\num{n}) \land \Obj S_{\sigma'}(\num{m}, \num{n}))$.
 \end{proof}
 
 \begin{explain}
@@ -106,19 +106,26 @@ $!T(M,w)\Entails !C(M,w,n)$ olduğunu göstereceğiz.
 
 \begin{lem}
 \ollabel{lem:config}
-Her $n$ için, $M$ $n$ adım sonunda henüz durmamışsa
+Her $n$ için, $M$ $n$. adımdan önce durmamışsa
 $!T(M,w)\Entails !C(M,w,n)$.
 \end{lem}
 
 \begin{proof}
-Tümevarım tabanı: $n=0$ ise $!C(M,w,0)$'ın bileşenleri aynı zamanda
+Tümevarım tabanı: $n = 0$ ise ve $w$ boş değilse $!C(M,w,0)$'ın bileşenleri aynı zamanda
 $!T(M,w)$'nin bileşenleridir; dolayısıyla onun tarafından gerektirilirler.
+$w$ boşsa $!C(M, w, 0)$, $\Obj S_\TMblank(\num{1}, \num{0})$ ile
+$\lforall[x][(\num{1} < x \lif \Obj S_\TMblank(x, \num{0}))]$
+bileşenlerini, $!T(M, w)$ ise
+$\lforall[x][(\num{0} < x \lif \Obj S_\TMblank(x, \num{0}))]$
+bileşenini içerir. Sonuncusu ilk ikisini gerektirir; çünkü $<$ aksiyomları
+gereği $\num{0} < \num{1}$ olur ve $\num{1} < x$ olduğunda her zaman
+$\num{0} < x$ olur.
 
 Tümevarım varsayımı: $M$, $n$. adımdan önce durmamışsa
 $!T(M,w)\Entails !C(M,w,n)$. $!C(M,w,n)$ bir durma konfigürasyonunu
 betimlemediği sürece $!T(M,w)\Entails !C(M,w,n+1)$ olduğunu göstermeliyiz.
 
-$n > 0$ olduğunu ve $w$ üzerinde başlatılan $M$'nin $n$ adım sonra $m$.
+$w$ üzerinde başlatılan $M$'nin $n$ adım sonra $m$.
 kareyi tararken $q$ durumunda olduğunu varsayalım. $M$, $n$ adım sonra
 durmadığına göre $M$'nin programında şu üç biçimden birinde bir yönerge
 bulunmalıdır:
@@ -196,26 +203,26 @@ doğrulanmasını alıştırma olarak bırakıyoruz.)
 
 \item \Olref{left} biçiminde bir yönerge bulunduğunu varsayalım.
   \Olref[rep]{defn:tm-descr}\olref[rep]{rep-left} gereği
-\begin{align*} 
+\begin{align*}
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x', y) \land \Obj
     S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x, y') \land \Obj
-  S_{\sigma'}(x', y') \land !A(x, y))) \land {}\\
-& \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
+  S_{\sigma'}(x', y') \land !A(x', y))) \land {}\\
+& \lforall[y][((\Obj Q_q(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
-& \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
+& \qquad (\Obj Q_{q'}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
 \intertext{!!{sentence}, $!T(M,w)$'nin bir bileşenidir. $m>0$ ise $l=m-1$ (yani
   $m=l+1$) olsun. Yukarıdaki tümcenin ilk bileşeni şunu gerektirir:}
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
-\num{n}') \land !A(\num{l}, \num{n}))
+\num{n}') \land !A(\num{l}', \num{n}))
 \intertext{Aksi durumda $l=m=0$ olsun ve ikinci bileşenin gerektirdiği şu
   !!{sentence} ele alınsın:}
-& ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
-& \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
-!A(\num{0}, \num{n}))) 
+& ((\Obj Q_q(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
+& \qquad   (\Obj Q_{q'}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
+!A(\num{0}, \num{n})))
 \intertext{Her iki tümce de şunu gerektirir:}
 &  \Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{m},
   \num{n}') \land {}\\
@@ -240,7 +247,8 @@ Her $n$ için $!T(M,w)\Entails !C(M,w,n)$ olduğunu gösterdik.
 \end{prob}
 
 \begin{prob}
-$\Obj S_{\sigma_i}(\num{i},\num{n})$ ile $!A(m,n)$'den
+$\Obj S_{\sigma_i}(\num{i},\num{n})$ ile $!A(\num{m}, \num{n})$'den,
+$!T(M, w)$ içindeki $<$ aksiyomlarını da kullanarak,
 $\Obj S_{\sigma_i}(\num{i},\num{n}')$ için !!a{derivation} verin
 ($i\neq m$, yani $i<m$ ya da $m<i$ olduğunu varsayın).
 \end{prob}

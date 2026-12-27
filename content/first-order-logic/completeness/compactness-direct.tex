@@ -150,6 +150,15 @@ Doğruluk Lemması'nın (\olref[mod]{lem:truth}) ispatı,
 \olref{prop:fsat-ccs}\iftag{FOL}{ ve
 \olref{prop:fsat-instances} göndermeleriyle}{ göndermesiyle}
 değiştirdiğimizde aynen geçerlidir.
+\iftag{FOL}{$\Gamma$,~$\eq$ simgesini içeriyorsa bunların yerine
+  \olref[ide]{defn:term-model-factor} ile verilen
+  $\Struct{\equivclass{M}{\approx}}$ !!{structure}{}sını ve
+  \olref[ide]{lem:truth} sonucunu kullanırız.
+  \Olref[ide]{prop:approx-equiv}, !!{complete} ve sonlu olarak
+  sağlanabilir~$\Gamma^*$ için de geçerlidir: orada sıralanan özelliklerden
+  biri sağlanmasaydı $\Gamma^*$'ın sonlu ve sağlanamaz bir alt kümesi olurdu;
+  örneğin $\approx$ geçişli olmasaydı
+  $\{\eq[t][t'], \eq[t'][t''], \eq/[t][t'']\}$ böyle bir alt küme olurdu.}{}
 \end{proof}
 
 \tagprob{FOL}

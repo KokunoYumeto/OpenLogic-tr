@@ -58,7 +58,7 @@ $S$, kısmi hesaplanabilir $\cfind{e}$ fonksiyonunun görüntü kümesi olsun.
 $S$ boşsa işimiz biter. Değilse $a$, $S$'nin herhangi bir elemanı olsun.
 Kleene normal biçim teoremine göre
 \[
-  \cfind{e}(x)=U(\umin{s}{T(e,x,s)})
+\cfind{e}(x) \simeq U(\umin{s}{T(e, x, s)})
 \]
 yazabiliriz. Özellikle $\cfind{e}(x)\fdefined$ ve $= y$ olur ancak ve
 ancak $T(e,x,s)$ ile $U(s)=y$ koşullarını sağlayan bir $s$ varsa. $f(z)$
@@ -70,10 +70,9 @@ fonksiyonunu şöyle tanımlayalım:
   \end{cases}
 \]
 $T$ ile $U$ ilkel özyinelemeli olduğundan $f$ de ilkel özyinelemelidir.
-\iftag{TMs}{Turing makineleri cinsinden söylersek $z$, $(z)_1$'in $M_e$
-makinesinin $(z)_0$ girdisindeki duran bir hesabı olduğu
-$\tuple{(z)_0,(z)_1}$ çiftini kodluyorsa $f$ hesabın çıktısını; aksi durumda
-$a$'yı döndürür.}{}
+\iftag{TMs}{Turing makineleri cinsinden söylersek $(z)_1$, $M_e$
+makinesinin $(z)_0$ girdisindeki duran bir hesabıysa $f$ hesabın çıktısını; aksi
+durumda $a$'yı döndürür.}{}
 
 $S$'nin $f$'nin görüntü kümesi olduğunu, yani her $y$ doğal sayısı için
 $y\in S$ ancak ve ancak $f$'nin görüntü kümesindeyse geçerli olduğunu
@@ -82,7 +81,8 @@ fonksiyonunun görüntü kümesindedir; dolayısıyla bazı $x$ ile $s$ için
 $T(e,x,s)$ ve $U(s)=y$ olur. Böylece $y=f(\tuple{x,s})$ elde edilir.
 Tersine $y$, $f$'nin görüntü kümesinde olsun. O zaman ya $y=a$ ya da bazı
 $z$ için $T(e,(z)_0,(z)_1)$ ve $U((z)_1)=y$ olur. İkinci durumda
-$\cfind{e}(x)\fdefined=y$ olduğundan her iki durumda da $y$, $S$ içindedir.
+$\cfind{e}((z)_0) \fdefined =
+y$ olduğundan her iki durumda da $y$, $S$ içindedir.
 
 $\cfind{e}(x)\fdefined=y$ gösterimi, ``$\cfind{e}(x)$ tanımlıdır ve $y$'ye
 eşittir'' anlamına gelir. Yalnızca $\cfind{e}(x)=y$ de yazabilirdik; fakat ek

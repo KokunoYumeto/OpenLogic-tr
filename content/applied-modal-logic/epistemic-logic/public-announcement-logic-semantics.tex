@@ -113,13 +113,17 @@ dönüştürmediğini sorabiliriz. Yanıtın hayır olması şaşırtıcı geleb
 Gerçekte duyurulduktan sonra artık doğru olmayacak !!{formula}s{}i doğru bir
 biçimde kamuya duyurmak mümkündür. Örneğin $p \land \lnot \Knows_b p$'nin
 $w_1$'de \olref{fig:announcement-example} içinde duyurulmasının etkilerini
-düşünün. Gerçekte $\mModel M \mid p$ ile
-$\mModel M \mid (p \land \lnot \Knows_b p)$ aynı modeldir. Ancak daha önce
-belirttiğimiz gibi
-$\mSat{M \mid p}{\Knows_b p}[w'_1]$ geçerlidir.
-Dolayısıyla
-$\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot (p \land \lnot \Knows_b
-p)}[w'_1]$ geçerlidir; öyleyse bu, duyurulduğu anda yanlış hâle gelen
+düşünün. $\mSat{M}{\Knows_b p}[w_3]$ olduğundan
+$\mModel M \mid (p \land \lnot \Knows_b p)$, $\mModel M \mid p$ modelinin
+$w'_3$ çıkarılmış hâlidir. Her iki modelde de $w'_1$'den $b$-erişilebilir olan
+tek dünya $w'_1$'in kendisidir; dolayısıyla
+$\mSat{M \mid p}{\Knows_b p}[w'_1]$ geçerli olduğu gibi
+$\mSat{M \mid (p \land \lnot \Knows_b p)}{\Knows_b p}[w'_1]$ de geçerlidir.
+Bu nedenle
+\[
+\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot (p \land \lnot \Knows_b p)}[w'_1]
+\]
+geçerlidir; öyleyse bu, duyurulduğu anda yanlış hâle gelen
 !!a{formula}{}dür.
 
 \end{document}

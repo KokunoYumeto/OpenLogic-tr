@@ -27,15 +27,16 @@
   sağlanabilir bir önekli !!{formula}s kümesinden başlatılmışsa en az bir açık
   dal içermelidir.
 
-  Bu stratejiyi modal durumda uygulamak için ``sağlanabilir'' tanımımızı
-  bağıntısalları ve önekleri kapsayacak biçimde genişletmeliyiz. Bu
+  Bu stratejiyi sezgici durumda uygulamak için ``sağlanabilir'' tanımımızı
+  bağıntısal modelleri ve önekleri kapsayacak biçimde genişletmeliyiz. Bu
   yapıldıktan sonra ispat doğrudandır.
 \end{explain}
 
 \begin{defn}
   $P$ bir önekler kümesi, yani $P \subseteq (\PosInt)^*
   \setminus \{\emptyseq\}$ ve $\mModel{M}$ bir model olsun. $\sigma$ ile
-  $\sigma.n$'nin ikisi de $P$ içinde olduğunda $Rf(\sigma)f(\sigma.n)$
+  $\sigma'$'nin ikisinin de $P$ içinde olduğu ve $\sigma'$'nin $\sigma$'yı
+  genişlettiği her durumda $Rf(\sigma)f(\sigma')$
   geçerli oluyorsa, $f\colon P \to W$ fonksiyonuna $P$'nin $\mModel{M}$
   içindeki bir \emph{yorumu} denir.
 
@@ -48,9 +49,9 @@
   \end{enumerate}
 \end{defn}
 
-Şuna dikkat edin: $R$ yansımalı ve geçişli olduğundan ve $\sigma.{*}$ gösterimi $\sigma$,
-$\sigma.n_1$, $\sigma.n_1.n_2$, \dots{} öneklerinden herhangi birini
-belirttiğinden, ayrıca $Rf(\sigma)f(\sigma.{*})$ elde ederiz.
+Böylece $\sigma$ ile $\sigma.{*}$ önekleri~$P$'ye ait olduğunda
+$Rf(\sigma)f(\sigma.{*})$ elde ederiz; boş genişletme durumu da~$R$'nin
+yansımalı olmasından çıkar.
 
 \begin{defn}
   $\Gamma$ bir önekli !!{formula}s kümesi ve $P(\Gamma)$, onda geçen önekler
@@ -70,13 +71,14 @@ belirttiğinden, ayrıca $Rf(\sigma)f(\sigma.{*})$ elde ederiz.
 
 \begin{proof}
   Her zaman $\mSat/{M}{\lfalse}[f(\sigma)]$ olduğundan
-  $\sFmla{\True}{\lfalse}$ içeren bir $\Gamma$ sağlanamazdır.
+  $\sFmla{\True}{\lfalse}[\sigma]$ içeren bir $\Gamma$ sağlanamazdır.
 
-  Ayrıca $P(\Gamma)$'nın bir $f$ yorumu ile bir $\mModel{M}$ modelinin
-  ikisini birden sağlaması olanaksızdır.
-  $\mSat{M}{!A}[f(\sigma)]$ ise $Rf(\sigma)(\sigma.{*})$ olduğundan
+  Ayrıca hem $\mSat{M}{!A}[f(\sigma)]$ hem de
+  $\mSat/{M}{!A}[f(\sigma.{*})]$ olacak biçimde bir $\mModel{M}$ modeli ile
+  $P(\Gamma)$'nın bir $f$ yorumu da bulunamaz.
+  $\mSat{M}{!A}[f(\sigma)]$ ise $Rf(\sigma)f(\sigma.{*})$ olduğundan
   \olref[sem][rel]{prop:true-monotonic} gereği
-  $\mSat{M}{!A}[f(\sigma)]$ olur. Dolayısıyla hem
+  $\mSat{M}{!A}[f(\sigma.{*})]$ olur. Dolayısıyla hem
   $\mSat{M}{!A}[f(\sigma)]$ hem de
   $\mSat/{M}{!A}[f(\sigma.{*})]$ olamaz.
 \end{proof}
@@ -131,7 +133,7 @@ göstermeliyiz.
   $\mSat{M}{!B}[f(\sigma)]$ ve $\mSat{M}{!C}[f(\sigma)]$. Bu,
   $\mModel{M}$'nin hem $\sFmla{\True}{!B}[\sigma]$'yı hem de
   $\sFmla{\True}{!C}[\sigma]$'yı $f$'ye göre sağladığı anlamına gelir.
-\item Dal, $\sFmla{\False}{!B \lor !C} \in \Gamma$'ya
+\item Dal, $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$'ya
   $\TRule{\False}{\lor}$ uygulanarak genişletilsin: Alıştırma.
 \item Dal, $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$'ya
   $\TRule{\False}{\lif}$ uygulanarak genişletilsin. Bu, dala iki yeni
@@ -141,8 +143,8 @@ göstermeliyiz.
 
   $\Gamma$ sağlanabilir olduğundan, $\mSat{M}{\Gamma}[f]$ olacak biçimde bir
   $\mModel{M}$ modeli ile $P(\Gamma)$'nın bir $f$ yorumu vardır; özellikle
-  $\mSat/{M}{!B \lif !C}[f(\sigma)]$. $\Gamma \cup
-  \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$ kümesinin sağlanabilir olduğunu
+  $\mSat/{M}{!B \lif !C}[f(\sigma)]$. $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n],
+  \sFmla{\False}{!C}[\sigma.n]\}$ kümesinin sağlanabilir olduğunu
   göstermeliyiz. Bunun için $P(\Gamma) \cup \{\sigma.n\}$'nin bir yorumunu
   şöyle tanımlarız:
 
@@ -150,14 +152,20 @@ göstermeliyiz.
   $\mSat{M}{!B}[w]$ ve $\mSat/{M}{!C}[w]$ olacak biçimde bir $w \in W$
   vardır. $f'$, $f'(\sigma.n)=w$ olması dışında $f$ gibi olsun.
   $f'(\sigma)=f(\sigma)$ ve $Rf(\sigma)w$ olduğundan
-  $Rf'(\sigma)f'(\sigma.n)$; dolayısıyla $f'$,
+  $Rf'(\sigma)f'(\sigma.n)$. $\sigma$ bir $\sigma' \in P(\Gamma)$ önekini
+  genişletiyorsa $Rf(\sigma')f(\sigma)$ olur; $R$ geçişli olduğundan
+  $Rf'(\sigma')f'(\sigma.n)$ de geçerlidir. $P(\Gamma)$ içindeki hiçbir
+  önek~$\sigma.n$'yi genişletmez: bütün varsayımların öneki aynı olduğundan bir
+  $\sigma.n.k$ öneki ancak $\sigma.n$'nin zaten geçtiği bir dalda ortaya
+  çıkabilir; oysa $\sigma.n$ yenidir. Dolayısıyla $f'$,
   $P(\Gamma) \cup \{\sigma.n\}$'nin bir yorumudur. Açıkça
   $\mSat{M}{!B}[f'(\sigma.n)]$ ve $\mSat/{M}{!C}[f'(\sigma.n)]$.
   Her $\sigma' \in P(\Gamma)$ için $f(\sigma')=f'(\sigma')$ olduğundan
   $\mSat{M}{\Gamma}[f']$. Böylece $\mModel{M},f'$,
-  $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$ kümesini sağlar.
+  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n], \sFmla{\False}{!C}[\sigma.n]\}$
+  kümesini sağlar.
 \end{enumerate}
-Şimdi iki öncüllü olası çıkarımları ele alalım.
+Şimdi bir dalı ikiye ayıran olası çıkarımları ele alalım.
 \begin{enumerate}
 \item Dal, $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$'ya
   $\TRule{\False}{\land}$ uygulanarak genişletilsin. Bunun sonucunda
@@ -195,7 +203,7 @@ $\Gamma \Proves !A$ ise $\Gamma \Entails !A$.
   $f$, $P(\Delta)$'nın $\mModel{M}$ içindeki bir yorumudur ve $\mModel{M}$,
   $\Delta$'yı $f$'ye göre sağlar. Fakat \olref{thm:tableau-soundness}
   gereğince $\Delta$, kapalı bir !!{tableau}{}ya sahip olduğu için sağlanamazdır;
-  çelişki. Dolayısıyla $\Gamma \Proves !A$ olmalıdır.
+  çelişki. Dolayısıyla $\Gamma \Entails !A$ olmalıdır.
 \end{proof}
 
 \begin{cor}

@@ -31,7 +31,7 @@ sağlandığını ise ana bağlaca ya da niceleyiciye ve dolaysız
 
 Niceleyiciler söz konusu olduğunda durum biraz inceliklidir; çünkü
 niceleyicili bir !!{formula}{}ün dolaysız !!{subformula}{}ünde
-serbest bir !!{variable} bulunur ve !!{structure}s bu değişkenlerin
+serbest bir !!{variable} bulunabilir ve !!{structure}s bu değişkenlerin
 !!{value}s{}ini belirtmez. Bu güçlüğü aşmak için
 \emph{değişken atamaları} da kullanır ve sağlamayı yalnızca
 !!a{structure} bakımından değil, !!a{structure} ile !!a{variable}
@@ -219,8 +219,8 @@ $\Sat{M}{R(b,f(a,b))}[s]$; fakat $\tuple{1, 3} \notin
 \Assign{R}{M}$ olduğundan $\Sat/{M}{R(x, f(a,b))}[s]$.
 
 Atomik olmayan formül~$!A$'nın sağlanıp sağlanmadığını
-belirlemek için tümevarımlı tanımda ana bağlaca karşılık gelen maddeyi
-uygularız. Örneğin $R(a, a) \lif (R(b, x) \lor R(x, b))$ ifadesinin
+belirlemek için tümevarımlı tanımda ana işlece (bağlaca ya da niceleyiciye)
+karşılık gelen maddeyi uygularız. Örneğin $R(a, a) \lif (R(b, x) \lor R(x, b))$ ifadesinin
 ana bağlacı~$\lif$ olduğundan
 \begin{align*}
   & \Sat{M}{R(a, a) \lif (R(b, x) \lor R(x, b))}[s] \text{ ancak ve ancak }\\

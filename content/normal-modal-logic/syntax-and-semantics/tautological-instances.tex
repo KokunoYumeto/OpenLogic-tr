@@ -69,7 +69,7 @@ yine de bunun ispatlanması gerekir.
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{$\pSat{v}{}$ tanımı gereği}.
+        &\qquad \text{$\mSat{M}{}[w]$ tanımı gereği}.
       \end{align*}}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{%
       \begin{align*}
@@ -120,7 +120,7 @@ yine de bunun ispatlanması gerekir.
       \end{align*}}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{%
       \begin{align*}
-        \pSat{v}{!B \lif !C} \Leftrightarrow {} &
+        \pSat{v}{!B \liff !C} \Leftrightarrow {} &
         \text{ya } \pSat{v}{!B} \text{ ve } \pSat{v}{!C}\\
         & \text{ya da } \pSat/{v}{!B} \text{ ve } \pSat/{v}{!C}\\
         &\qquad \text{$\pSat{v}{}$ tanımı gereği}\\
@@ -128,7 +128,7 @@ yine de bunun ispatlanması gerekir.
         \text{ya } \mSat{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
             \subst{!D_n}{p_n}}}[w] \text{ ve }\\
         & \qquad \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
-          \subst{!D_n}{p_n}}}[w]\\ 
+          \subst{!D_n}{p_n}}}[w]\\
         &  \text{ ya da } \mSat/{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
             \subst{!D_n}{p_n}}}[w] \text{ ve }\\
         & \qquad \mSat/{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,

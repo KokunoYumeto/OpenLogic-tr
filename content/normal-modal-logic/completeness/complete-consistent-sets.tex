@@ -110,12 +110,15 @@ tanımladığımızda önemli olacaktır.
       örneği olduğundan $!B\in\Gamma$. $!B\in\Gamma$ ise benzer biçimde
       $!A\in\Gamma$. Böylece ya hem $!A \in \Gamma$ hem $!B \in \Gamma$, ya da ne $!A \in \Gamma$ ne de $!B \in \Gamma$.
 
-      Tersine $!A\lif !B\notin\Gamma$ olsun. $\Gamma$ tam
+      Tersine $!A \liff !B \notin \Gamma$ olsun. $\Gamma$ tam
       $\Sigma$-tutarlı olduğundan $\lnot(!A\liff !B)\in\Gamma$.
       $\lnot(!A\liff !B)\lif(!A\lif\lnot !B)$ bir totoloji örneği
       olduğundan, $!A\in\Gamma$ ise $\lnot!B\in\Gamma$ ve $\Gamma$ $\Sigma$-tutarlı olduğundan
       $!B\notin\Gamma$. Benzer biçimde $!B\in\Gamma$ ise
-      $!A\notin\Gamma$. Dolayısıyla ne $!A\in\Gamma$ ve $!B\in\Gamma$ ne
+      $!A\notin\Gamma$. Ayrıca $!A \notin \Gamma$ ise, $\Gamma$ tam
+      olduğundan $\lnot !A \in \Gamma$;
+      $\lnot(!A \liff !B) \lif (\lnot !A \lif !B)$ bir totoloji örneği
+      olduğundan da $!B \in \Gamma$. Dolayısıyla ne $!A\in\Gamma$ ve $!B\in\Gamma$ ne
       de $!A\notin\Gamma$ ve $!B\notin\Gamma$ olur.}}{}
   \end{enumerate}
 \end{proof}

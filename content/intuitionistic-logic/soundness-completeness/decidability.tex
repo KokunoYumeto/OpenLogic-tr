@@ -21,25 +21,23 @@ $\mSat{M}{!A}$ olduğunu göstermenin yeterli olduğunu ortaya koyar.
 
 \begin{proof}
   $\mModel{M}=\tuple{W, R, V}$, $\mSat/{M}{!A}$ olacak biçimde bir model ve
-  $P$, $!A$ içinde geçen !!{propositional variable}s{}nin kümesi olsun.
-  $[w] = \Setabs{p \in P}{w \in V(p)}$ olmak üzere
+  $\Sigma$, $!A$'nın !!{subformula}s{}inin kümesi olsun.
+  $[w] = \Setabs{!B \in \Sigma}{\mSat{M}{!B}[w]}$ olmak üzere
   $W' = \Setabs{[w]}{w \in W}$, $R'$ altküme bağıntısı ve
   $V'(p) = \Setabs{[w]}{p \in [w]}$ alarak $\mModel{M'}=\tuple{W', R', V'}$
   modelini tanımlayın. $W'$'nün sonlu bir küme ve $\mModel{M'}$'nün
   !!a{relational model} olduğu açık olmalıdır.
 
-  $!A$ üzerine tümevarımla, yalnızca $P$'den !!{propositional variable}s
-  içeren bütün $!A$ !!{formula}s{}i için
+  $!B$ üzerine tümevarımla, bütün $!B \in \Sigma$ için
   \[
-    \mSat{M}{!A}[w] \text{ ancak ve ancak } \mSat{M'}{!A}[{[w]}]
+    \mSat{M}{!B}[w] \text{ ancak ve ancak } \mSat{M'}{!B}[{[w]}]
   \]
   olduğu gösterilebilir. Bu, okura alıştırma olarak bırakılmıştır.
 \end{proof}
 
 \begin{prob}
-\Olref[int][sc][dec]{thm:decidability}'in ispatını, yalnızca
-$P$'den önerme değişkenleri içeren bütün $!A$ !!{formula}s{}i için
-$\mSat{M,w}{!A}$ ancak ve ancak $\mSat{M',[w]}{!A}$ olduğunu göstererek
+\Olref[int][sc][dec]{thm:decidability}'in ispatını, bütün $!B \in \Sigma$ için
+$\mSat{M,w}{!B}$ ancak ve ancak $\mSat{M',[w]}{!B}$ olduğunu göstererek
 tamamlayın.
 \end{prob}
 

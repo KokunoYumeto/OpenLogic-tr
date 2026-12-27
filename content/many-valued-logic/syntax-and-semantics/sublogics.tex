@@ -33,9 +33,11 @@ fonksiyonlarıdır.
     \item\ollabel{prop:lif} $\tf{\lif}[\Log L](x,y)=\tf{\lif}[\LogCL](x,y)$,
     eğer $x,y\in\{\True,\False\}$ ise.
   \end{enumerate}
-  O zaman $\pAssign v(p)\in\{\True,\False\}$ olan, $V$'ye giden her
-  $\pAssign v$ değerlemesi için
-  $\pValue v[\Log L](!A)=\pValue v[\LogCL](!A)$.
+  O zaman her !!{propositional variable}~$p$ için
+  $\pAssign v(p) \in \{\True,\False\}$ olan, $V$'ye giden her
+  $\pAssign v$ değerlemesi ve !!{propositional variable}s{}nden yalnızca bu
+  bağlaçlarla kurulan her !!{formula}~$!A$ için
+  $\pValue v[\Log L](!A) = \pValue v[\LogCL](!A)$.
 \end{prop}
 
 \begin{proof}
@@ -82,8 +84,8 @@ $!A\ident(!B\lor !C)$ ve $!A\ident(!B\lif !C)$ durumları benzerdir.
   $\Log L$ için !!a{valuation} olur. \Olref{prop:mvl-cl} gereği her
   $!A\in\Gamma$ için $\pValue v[\Log L](!A)=\True$ ve
   $\pValue v[\Log L](!B)=\False$. $\True\in V^+$ ve $\False\notin V^+$
-  olduğundan bu, $\pAssign v \Entails[\Log L] \Gamma$ ve
-  $\pAssign v \Entails/[\Log L] !B$, yani
+  olduğundan bu, $\pSat{v}{\Gamma}[\Log L]$ ve
+  $\pSat/{v}{!B}[\Log L]$, yani
   $\Gamma\Entails/[\Log L]!B$ demektir.
 \end{proof}
 \end{document}

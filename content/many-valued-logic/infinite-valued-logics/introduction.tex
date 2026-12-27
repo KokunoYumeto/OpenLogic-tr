@@ -14,10 +14,10 @@ Bir matrisin doğruluk değerlerinin sayısının sonlu olması gerekmez. Sonsuz
 sayıda doğruluk değeri kümesi için doğal bir seçim, $0$ ile $1$ arasındaki
 rasyonel sayılar kümesidir: $V_\infty = [0,1] \cap \Rat$, yani
 \begin{align*}
-    V_\infty & = \Setabs{\frac{n}{m}}{n,m \in \Nat \text{ ve } n\le m}.
-\intertext{Bu sonsuz doğruluk değerleri kümesini incelerken aşağıdaki alt
-kümeleri de ele almak çoğu kez yararlıdır:}
-V_m & = \Setabs{\frac{n}{m-1}}{n \in \Nat \text{ ve } n\le m}
+    V_\infty & = \Setabs{\frac{n}{m}}{n,m \in \Nat,\ 0<m \text{ ve } n\le m}.
+\intertext{Bu sonsuz doğruluk değerleri kümesini incelerken $m \ge 2$ tam
+sayıları için aşağıdaki alt kümeleri de ele almak çoğu kez yararlıdır:}
+V_m & = \Setabs{\frac{n}{m-1}}{n \in \Nat \text{ ve } n<m}
 \intertext{Örneğin $V_5$, eşit aralıklarla dağılmış $5$ doğruluk değerinden
 oluşan kümedir:}
 V_5 & = \{0, \frac{1}{4}, \frac{1}{2}, \frac{3}{4}, 1\}.

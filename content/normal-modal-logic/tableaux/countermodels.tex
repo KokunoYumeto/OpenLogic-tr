@@ -21,8 +21,9 @@
   bir kez uygulanması gerekir. Yeni önekleri yalnızca
   \iftag{prvBox}{$\TRule{\False}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     ve }\iftag{prvDiamond}{$\TRule{\True}{\Diamond}$}{}
-  \iftag{notprvBox,notprvDiamond}{kuralı}{kuralları} üretir; bunların da
-  yalnızca bir kez uygulanması gerekir (ve tek bir yeni önek üretirler).
+  \iftag{notprvBox,notprvDiamond}{kuralı üretir; bu kuralın}{kuralları
+  üretir; bunların her birinin} de yalnızca bir kez uygulanması gerekir (ve bu
+  uygulama tek bir yeni önek üretir).
   \iftag{prvBox}{$\TRule{\True}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     ve }\iftag{prvDiamond}{$\TRule{\False}{\Diamond}$}{}
   \iftag{notprvBox,notprvDiamond}{kuralının}{kurallarının} birden çok kez
@@ -34,8 +35,8 @@
   \olref[cpl]{thm:tableau-completeness}'un ispatı özgün önekli
   !!{formula}s kümesini sağlayan açık bir model verir. Dolayısıyla
   $\Gamma \Entails !A$ ise kapalı bir !!{tableau} bulunması ve
-  $\Gamma \Proves !A$ olması bir yana, kapalı !!{tableau}{}yu doğru biçimde
-  arayıp ``tam'' bir !!{tableau} elde edersek yalnızca
+  $\Gamma \Proves !A$ olması bir yana, sonlu $\Gamma$ için kapalı
+  !!{tableau}{}yu doğru biçimde arayıp açık ve tam bir dal elde edersek yalnızca
   $\Gamma \Entails/ !A$ olduğunu bilmekle kalmaz, gerçekten bir karşı-model de
   kurabiliriz.
 \end{explain}
@@ -48,16 +49,16 @@
     [\pFmla{\False}{\Box(p \lor q) \lif (\Box p \lor \Box q)}{1},
       just = \TAss, checked
       [\pFmla{\True}{\Box(p \lor q)}{1},
-        just = {\TRule{\False}{\lif}[1]}, 
+        just = {\TRule{\False}{\lif}[1]},
         [\pFmla{\False}{\Box p \lor \Box q}{1},
           just = {\TRule{\False}{\lif}[1]}, checked
           [\pFmla{\False}{\Box p}{1},
             just = {\TRule{\False}{\lor}[3]}, checked
             [\pFmla{\False}{\Box q}{1},
               just = {\TRule{\False}{\lor}[3]}, checked
-              [\pFmla{\False}{p}{1.1}, 
+              [\pFmla{\False}{p}{1.1},
                 just = {\TRule{\False}{\Box}[4]}, checked
-                [\pFmla{\False}{q}{1.2}, 
+                [\pFmla{\False}{q}{1.2},
                   just = {\TRule{\False}{\Box}[5]}, checked
                 ]
               ]
@@ -69,27 +70,27 @@
   \end{oltableau}
   !!{tableau} elbette henüz tamamlanmamıştır. Sonraki adımda, onay işareti
   olmayan tek satırı, yani $2$.~satırdaki önekli !!{formula}
-  $\sFmla{\True}{\Box(p \lor q)}[1]$'i ele alırız. Kapalı tablonun kuruluşu,
+  $\sFmla{\True}{\Box(p \lor q)}[1]$'i ele alırız. Tam tablonun kuruluşu,
   dalda kullanılan her önek, yani hem $1.1$ hem $1.2$ için
   $\TRule{\True}{\Box}$ kuralını uygulamamızı söyler:
   \begin{oltableau}
     [\pFmla{\False}{\Box(p \lor q) \lif (\Box p \lor \Box q)}{1},
       just = \TAss, checked
       [\pFmla{\True}{\Box(p \lor q)}{1},
-        just = {\TRule{\False}{\lif}[1]}, 
+        just = {\TRule{\False}{\lif}[1]},
         [\pFmla{\False}{\Box p \lor \Box q}{1},
           just = {\TRule{\False}{\lif}[1]}, checked
           [\pFmla{\False}{\Box p}{1},
             just = {\TRule{\False}{\lor}[3]}, checked
             [\pFmla{\False}{\Box q}{1},
               just = {\TRule{\False}{\lor}[3]}, checked
-              [\pFmla{\False}{p}{1.1}, 
+              [\pFmla{\False}{p}{1.1},
                 just = {\TRule{\False}{\Box}[4]}, checked
-                [\pFmla{\False}{q}{1.2}, 
+                [\pFmla{\False}{q}{1.2},
                   just = {\TRule{\False}{\Box}[5]}, checked
-                  [\pFmla{\True}{p \lor q}{1.1}, 
+                  [\pFmla{\True}{p \lor q}{1.1},
                     just = {\TRule{\True}{\Box}[2]}
-                    [\pFmla{\True}{p \lor q}{1.2}, 
+                    [\pFmla{\True}{p \lor q}{1.2},
                       just = {\TRule{\True}{\Box}[2]}
                     ]
                   ]
@@ -115,13 +116,13 @@
             just = {\TRule{\False}{\lor}[3]}, checked
             [\pFmla{\False}{\Box q}{1},
               just = {\TRule{\False}{\lor}[3]}, checked
-              [\pFmla{\False}{p}{1.1}, 
+              [\pFmla{\False}{p}{1.1},
                 just = {\TRule{\False}{\Box}[4]}, checked
-                [\pFmla{\False}{q}{1.2}, 
+                [\pFmla{\False}{q}{1.2},
                   just = {\TRule{\False}{\Box}[5]}, checked
-                  [\pFmla{\True}{p \lor q}{1.1}, 
+                  [\pFmla{\True}{p \lor q}{1.1},
                     just = {\TRule{\True}{\Box}[2]}, checked
-                    [\pFmla{\True}{p \lor q}{1.2}, 
+                    [\pFmla{\True}{p \lor q}{1.2},
                       just = {\TRule{\True}{\Box}[2]}, checked
                       [\pFmla{\True}{p}{1.1},
                         just = {\TRule{\True}{\lor}[8]}, checked, close
@@ -154,9 +155,9 @@
   \begin{figure}
   \begin{center}
     \begin{tikzpicture}[modal]
-      \node[world] (w1) [label={[align=right]right:\mFalse{p}\\ \mFalse{q}}]{$1$}; 
+      \node[world] (w1) [label={[align=right]right:\mFalse{p}\\ \mFalse{q}}]{$1$};
       \node[world] (w2) [label={[align=right]right:\mFalse{p}\\ \mTrue{q}},
-        above left=of w1]{$1.1$}; 
+        above left=of w1]{$1.1$};
       \node[world] (w3) [label={[align=right]right:\mTrue{p}\\ \mFalse{q}},
         above right=of w1] {$1.2$};
       \draw[->] (w1) to (w2);
@@ -166,7 +167,7 @@
   \caption{$\Box(p \lor q) \lif (\Box p \lor \Box q)$ için bir karşı-model.}
   \ollabel{fig:counter-Box}
 \end{figure}
-\end{ex}          
+\end{ex}
 }
 {
 \begin{ex}
@@ -183,9 +184,9 @@
             just = {\TRule{\True}{\land}[2]}, checked
             [\pFmla{\True}{\Diamond q}{1},
               just = {\TRule{\True}{\land}[2]}, checked
-              [\pFmla{\True}{p}{1.1}, 
+              [\pFmla{\True}{p}{1.1},
                 just = {\TRule{\True}{\Diamond}[4]}, checked
-                [\pFmla{\True}{q}{1.2}, 
+                [\pFmla{\True}{q}{1.2},
                   just = {\TRule{\True}{\Diamond}[5]}, checked
                 ]
               ]
@@ -197,11 +198,11 @@
   \end{oltableau}
   !!{tableau} elbette henüz tamamlanmamıştır. Sonraki adımda, onay işareti
   olmayan tek satırı, yani $3$.~satırdaki önekli !!{formula}
-  $\sFmla{\True}{\Diamond(p \land q)}[1]$'i ele alırız. Kapalı tablonun
+  $\sFmla{\False}{\Diamond(p \land q)}[1]$'i ele alırız. Tam tablonun
   kuruluşu, dalda kullanılan her önek, yani hem $1.1$ hem $1.2$ için
-  $\TRule{\True}{\Diamond}$ kuralını uygulamamızı söyler:
+  $\TRule{\False}{\Diamond}$ kuralını uygulamamızı söyler:
   \begin{oltableau}
-    [\pFmla{\False}{\Diamond(p \land q) \lif (\Diamond p \land \Diamond q)}{1},
+    [\pFmla{\False}{(\Diamond p \land \Diamond q) \lif \Diamond(p \land q)}{1},
       just = \TAss, checked
       [\pFmla{\True}{\Diamond p \land \Diamond q}{1},
         just = {\TRule{\False}{\lif}[1]}, checked
@@ -211,13 +212,13 @@
             just = {\TRule{\True}{\land}[2]}, checked
             [\pFmla{\True}{\Diamond q}{1},
               just = {\TRule{\True}{\land}[2]}, checked
-              [\pFmla{\True}{p}{1.1}, 
+              [\pFmla{\True}{p}{1.1},
                 just = {\TRule{\True}{\Diamond}[4]}, checked
-                [\pFmla{\True}{q}{1.2}, 
+                [\pFmla{\True}{q}{1.2},
                   just = {\TRule{\True}{\Diamond}[5]}, checked
-                  [\pFmla{\False}{p \land q}{1.1}, 
+                  [\pFmla{\False}{p \land q}{1.1},
                     just = {\TRule{\False}{\Diamond}[3]}
-                    [\pFmla{\False}{p \land q}{1.2}, 
+                    [\pFmla{\False}{p \land q}{1.2},
                       just = {\TRule{\False}{\Diamond}[3]}
                     ]
                   ]
@@ -243,13 +244,13 @@
             just = {\TRule{\True}{\land}[2]}, checked
             [\pFmla{\True}{\Diamond q}{1},
               just = {\TRule{\True}{\land}[2]}, checked
-              [\pFmla{\True}{p}{1.1}, 
+              [\pFmla{\True}{p}{1.1},
                 just = {\TRule{\True}{\Diamond}[4]}, checked
-                [\pFmla{\True}{q}{1.2}, 
+                [\pFmla{\True}{q}{1.2},
                   just = {\TRule{\True}{\Diamond}[5]}, checked
-                  [\pFmla{\False}{p \land q}{1.1}, 
+                  [\pFmla{\False}{p \land q}{1.1},
                     just = {\TRule{\False}{\Diamond}[3]}, checked
-                    [\pFmla{\False}{p \land q}{1.2}, 
+                    [\pFmla{\False}{p \land q}{1.2},
                       just = {\TRule{\False}{\Diamond}[3]}, checked
                       [\pFmla{\False}{p}{1.1},
                         just = {\TRule{\False}{\land}[8]}, checked, close
@@ -275,16 +276,16 @@
   $W = \{1, 1.1, 1.2\}$ (açık dalda geçen yegâne önekler), erişilebilirlik
   bağıntısı $R = \{\tuple{1, 1.1}, \tuple{1, 1.2}\}$ ve değerlemesi
   $V(p)=\{1.1\}$ (çünkü 6.~satır $\sFmla{\True}{p}[1.1]$ içerir) ile
-  $V(q)=\{1.2\}$ (çünkü 7.~satır $\sFmla{\True}{q}[1.1]$ içerir) olan modeli
+  $V(q)=\{1.2\}$ (çünkü 7.~satır $\sFmla{\True}{q}[1.2]$ içerir) olan modeli
   tanımlarız. Model \olref{fig:counter-Diamond}'da gösterilmiştir ve bunun
   $(\Diamond p \land \Diamond q) \lif \Diamond (p \land q)$ için bir
   karşı-model olduğunu doğrulayabilirsiniz.
   \begin{figure}
   \begin{center}
     \begin{tikzpicture}[modal]
-      \node[world] (w1) [label={[align=right]right:\mFalse{p}\\ \mFalse{q}}]{$1$}; 
+      \node[world] (w1) [label={[align=right]right:\mFalse{p}\\ \mFalse{q}}]{$1$};
       \node[world] (w2) [label={[align=right]right:\mTrue{p}\\ \mFalse{q}},
-        above left=of w1]{$1.1$}; 
+        above left=of w1]{$1.1$};
       \node[world] (w3) [label={[align=right]right:\mFalse{p}\\ \mTrue{q}},
         above right=of w1] {$1.2$};
       \draw[->] (w1) to (w2);
@@ -295,7 +296,7 @@
     \Diamond (p \land q)$ için bir karşı-model.}
   \ollabel{fig:counter-Diamond}
 \end{figure}
-\end{ex}          
+\end{ex}
 }
 
 \end{document}

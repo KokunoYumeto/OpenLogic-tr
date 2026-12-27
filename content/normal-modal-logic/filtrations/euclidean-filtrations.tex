@@ -12,13 +12,15 @@
 
 \Olref[acc]{sec}'deki yaklaşım, Öklidyen ya da hem seri hem Öklidyen
 modeller için işe yaramaz. \Olref{fig:ser-eucl}'de gösterilen hem
-Öklidyen hem seri modeli ele alalım. $\Gamma=\{p,\Box p\}$ olsun.
+Öklidyen hem seri modeli ele alalım.
+\iftag{prvBox}{$\Gamma = \{p, \Box p \}$}{$\Gamma = \{p, \lnot p, \Diamond\lnot p, \Box p\}$}
+olsun.
 $\Gamma$ üzerinden süzme alındığında $w_1$ ile $w_3$, $\Gamma$ üzerinde
 uyuşan tek farklı dünya çifti olduğundan $[w_1]=[w_3]$ olur. Her süzme,
 $\mModel{M}$ modelinden devralınan ve \olref{fig:ser-eucl2}'te gösterilen
 okları da içerir. Bu model Öklidyen değildir. Üstelik modeli Öklidyen yapmak
 için ona oklar ekleyemeyiz. $[w_2]$ ile $[w_4]$ arasına iki yönlü oklar,
-ardından $w_2$ ile~$w_5$ arasına da iki yönlü oklar eklememiz gerekirdi.
+ardından $[w_2]$ ile~$[w_5]$ arasına da iki yönlü oklar eklememiz gerekirdi.
 Fakat $\Box p$'nin $w_2$'de doğru, $p$'nin ise $w_5$'te yanlış olması
 gerekir.
 
@@ -67,6 +69,7 @@ gerekir.
          [label={right: \mTrue{p}},
            label = {below: $\mSat{{}}{\Box p}$},
            right=of w1, yshift=1.5cm] {$[w_2]$};
+    \draw[reflexive above] (w2) to (w2);
     \draw[->] (w1) to (w2);
     \node[world] (w4)
          [label={right:\mTrue{p}},

@@ -19,8 +19,8 @@ $V^+ = \{\True, \Undef\}$ koşulu konarak bir mantık elde edilir.
 \begin{defn}
 \emph{Paradoks mantığı}~$\LogLP$ şu matrisle tanımlanır:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$ bağlaçlarını içeren standart
-  önerme dili $\Lang L_0$.
+  \item $\Lang L_0$ dilinin yalnızca $\lnot$, $\land$, $\lor$, $\lif$
+  bağlaçlarını içeren alt dili.
   \item Doğruluk değerleri kümesi $V = \{\True, \Undef, \False\}$.
   \item $\True$ ile $\Undef$ belirlenmiştir; yani
   $V^+ = \{\True, \Undef\}$.
@@ -31,8 +31,9 @@ $V^+ = \{\True, \Undef\}$ koşulu konarak bir mantık elde edilir.
 \begin{defn}
 Halld\'en'in \emph{anlamsızlık mantığı}~$\LogHal$ şu matrisle tanımlanır:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$ ve $1$-konumlu $+$ bağlacını
-  içeren standart önerme dili $\Lang L_0$.
+  \item $\Lang L_0$ dilinin yalnızca $\lnot$, $\land$, $\lor$, $\lif$
+  bağlaçlarını içeren alt dilinin $1$-konumlu $+$ bağlacıyla genişletilmiş
+  hâli.
   \item Doğruluk değerleri kümesi $V = \{\True, \Undef, \False\}$.
   \item $\True$ ile $\Undef$ belirlenmiştir; yani
   $V^+ = \{\True, \Undef\}$.
@@ -90,7 +91,10 @@ Doğruluk tablolarını paylaştıkları Kleene mantıklarının tersine bunlar�
   \begin{enumerate}
     \item Tümevarım temeli: $!A \ident p$.
     \Olref[syn][val]{defn:pValue} uyarınca
-    $\pValue v(!A)[\LogKs] = \pAssign v(p) = \pValue {v'}(!A)[\LogCL]$;
+    $\pValue v(!A)[\LogKs] = \pAssign v(p)$ ve
+    $\pValue {v'}(!A)[\LogCL] = \pAssign {v'}(p)$ olur; ayrıca
+    $\pAssign v(p) \in \{\True, \False\}$ ise
+    $\pAssign {v'}(p) = \pAssign v(p)$ olur;
     bu da hem (a) hem de~(b)'yi gerektirir.
     
     Tümevarım adımı için şu durumları ele alın:
@@ -113,14 +117,14 @@ Doğruluk tablolarını paylaştıkları Kleene mantıklarının tersine bunlar�
       \item $\pValue v(!B \land !C)[\LogKs] = \False$ olduğunu varsayın.
       $\tf{\land}[\LogKs]$ tanımı gereği
       $\pValue v(!B)[\LogKs] = \False$ ya da
-      $\pValue v(!B)[\LogKs] = \False$. Tümevarım varsayımının (a)
+      $\pValue v(!C)[\LogKs]  = \False$. Tümevarım varsayımının (a)
       durumundan $\pValue {v'}(!B)[\LogCL] = \False$ ya da
       $\pValue {v'}(!C)[\LogCL] = \False$ elde edilir; dolayısıyla
       $\pValue {v'}(!B \land !C)[\LogCL] = \False$.
       \item $\pValue v(!B \land !C)[\LogKs] = \True$ olduğunu varsayın.
       $\tf{\land}[\LogKs]$ tanımı gereği
       $\pValue v(!B)[\LogKs] = \True$ ve
-      $\pValue v(!B)[\LogKs] = \True$. Tümevarım varsayımının (b)
+      $\pValue v(!C)[\LogKs]  = \True$. Tümevarım varsayımının (b)
       durumundan $\pValue {v'}(!B)[\LogCL] = \True$ ve
       $\pValue {v'}(!C)[\LogCL] = \True$ elde edilir; dolayısıyla
       $\pValue {v'}(!B \land !C)[\LogCL] = \True$.
@@ -165,7 +169,8 @@ $!B$ durumlarında, örneğin $!B$ bir totolojiyse geçerlidir.)
   \end{enumerate}
 \end{prob}
 
-$\LogLuk[3]$ içinde $\Undef$'ı belirlenmiş sayarsanız ne olur?
+$\Undef$'ın belirlenmiş olduğu başka ilginç mantıklar da vardır;
+örneğin~$\LogRM[3]$.
 
 \begin{defn}
   \emph{3-değerli R-Mingle} mantığı~$\LogRM[3]$ şu matrisle tanımlanır:
@@ -175,8 +180,18 @@ $\LogLuk[3]$ içinde $\Undef$'ı belirlenmiş sayarsanız ne olur?
     \item Doğruluk değerleri kümesi $V = \{\True, \Undef, \False\}$.
     \item $\True$ ile $\Undef$ belirlenmiştir; yani
     $V^+ = \{\True, \Undef\}$.
-    \item Doğruluk fonksiyonları \L ukasiewicz mantığı~$\LogLuk[3]$ ile
-    aynıdır.
+    \item $\lif$ için doğruluk fonksiyonu
+    \[
+    \begin{array}{c|ccc}
+      \tf{\lif} & \True & \Undef & \False\\
+      \hline
+      \True & \True & \False & \False\\
+      \Undef & \True & \Undef & \False\\
+      \False & \True & \True & \True
+    \end{array}
+    \]
+    ile verilir; öteki doğruluk fonksiyonları \L ukasiewicz
+    mantığı~$\LogLuk[3]$ ile aynıdır ($\tf{\lfalse} = \False$ olmak üzere).
   \end{enumerate}
 \end{defn}
 

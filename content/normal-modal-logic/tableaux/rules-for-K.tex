@@ -15,8 +15,11 @@ Olağan önerme bağlaçlarının kuralları, yalnızca önekler eklenmiş olmak
 durumda, $\sFmla{S}{!A}[\sigma]$ işaretli !!{formula}{}üne uygulanan kural,
 yine $\sigma$ ile öneklenmiş yeni !!{formula}s üretir. Bu sezgisel olarak
 açıktır: örneğin $!A \land !B$, $\sigma$'nın adlandırdığı dünyada doğruysa
-$!A$ ile $!B$ de $\sigma$'da (başka bir dünyada değil) doğrudur. Önermesel
-kuralları \olref{tab:prop-rules}'de bir araya getiriyoruz.
+$!A$ ile $!B$ de $\sigma$'da doğrudur (kural başka dünyalar hakkında bir şey
+söylemez). Önermesel
+kuralları \olref{tab:prop-rules}'de bir araya getiriyoruz.\iftag{prvIff}{
+($!A \liff !B$ ifadesini $(!A \lif !B) \land (!B \lif !A)$ için bir kısaltma
+sayıyoruz.)}{}
 
 \begin{table}
   \[\def\arraystretch{3}\begin{array}{|c|c|}
@@ -85,7 +88,9 @@ bir $\sigma$ öneki ve bir !!{formula} $!A$ için hem
 \[
 \sFmla{\True}{!A}[\sigma] \quad\text{hem}\quad \sFmla{\False}{!A}[\sigma]
 \]
-içeriyorsa kapalıdır.
+içeriyorsa\iftag{prvFalse}{ ya da $\sFmla{\True}{\lfalse}[\sigma]$
+içeriyorsa}{}\iftag{prvTrue}{ ya da $\sFmla{\False}{\ltrue}[\sigma]$
+içeriyorsa}{} kapalıdır.
 
 Varsayımları yerleştirme kuralları da olağan !!{tableau}s için olanla aynıdır;
 tek fark, varsayımlar için her zaman $1$ önekini kullanmamızdır. (Bütün
@@ -196,7 +201,7 @@ bir !!{tableau} sayardık:
             [\pFmla{\False}{\lnot\formula{A}}{1.1},
               just = {\TRule{\False}{\Diamond}[4]}
               [\pFmla{\True}{\formula{A}}{1.1},
-                  just ={\TRule{\True}{\lnot}[5]}, close]
+                  just ={\TRule{\False}{\lnot}[5]}, close]
             ]
           ]
         ]
@@ -225,7 +230,7 @@ $\Diamond \formula{A} \Entails/ \Box \formula{A}$; ancak
   \begin{oltableau}
     [\pFmla{\True}{\lnot\Box\lnot \formula{A}}{1}, just = \TAss
       [\pFmla{\False}{\Box \formula{A}}{1}, just = \TAss
-        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\True}{\Box}[2]}
+        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\False}{\Box}[2]}
           [\pFmla{\False}{\Box\lnot\formula{A}}{1},
             just ={\TRule{\True}{\lnot}[1]}
             [\pFmla{\False}{\lnot\formula{A}}{1.1},

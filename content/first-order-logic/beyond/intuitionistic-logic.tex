@@ -127,6 +127,8 @@ klasik $!A$ !!{formula}{}ünün ``sezgici'' çevirisi olarak düşünün):
 (!A \land !B)^N & \ident (!A^N \land !B^N) \\
 (!A \lor !B)^N & \ident  \lnot\lnot (!A^N \lor !B^N) \\
 (!A \lif !B)^N & \ident (!A^N \lif !B^N) \\
+(\lnot !A)^N & \ident \lnot !A^N \\
+(!A \liff !B)^N & \ident ((!A^N \lif !B^N) \land (!B^N \lif !A^N)) \\
 (\lforall[x][!A])^N & \ident \lforall[x][!A^N] \\
 (\lexists[x][!A])^N & \ident \lnot\lnot\lexists[x][!A^N]
 \end{align*}
@@ -201,6 +203,9 @@ tanımlanır:
 \item $\mSat{M}{(!A \lif !B)}[w]$ ancak ve ancak $w' \geq w$ ve
   $\mSat{M}{!A}[w']$ olduğunda her zaman $\mSat{M}{!B}[w']$ ise geçerlidir.
 \end{enumerate}
+($\lnot !A$, $\ltrue$ ve $!A \liff !B$ ifadelerini sırasıyla
+$!A \lif \lfalse$, $\lfalse \lif \lfalse$ ve
+$(!A \lif !B) \land (!B \lif !A)$ olarak okuyun.)
 Bir karşı örnek sağlayan Kripke !!{structure}{}sı kurarak $\lnot (p \land q) \lif
 (\lnot p \lor \lnot q)$ ifadesinin sezgici bakımdan geçerli olmadığını
 göstermeye çalışmak iyi bir alıştırmadır.

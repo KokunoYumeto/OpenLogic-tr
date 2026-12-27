@@ -48,10 +48,9 @@ tanımıyla birleştirirsek şunu elde ederiz:
   $\Setabs{!A}{\Box!A\in\Delta}\subseteq\Delta'$ yazabiliriz.}{Sağdan
   sola yönü ele alın: $!A\in\Delta'$ ise, her $!A$ ve
   $R^\Sigma\Delta\Delta'$ olan her $\Delta'$ için
-  $\Diamond!A\in\Delta$ olduğunu söyler. Bütün $!A\in\Delta'$
-  için $\Diamond!A\in\Delta$ olduğunda
-  $R^\Sigma\Delta\Delta'$ geçerli olacak biçimde tanımlarsak bu sonuç
-  geçerli olur. ``Ancak ve ancak''ın sağındaki koşulu daha kısa olarak
+  $\Diamond!A\in\Delta$ olduğunu söyler. $R^\Sigma\Delta\Delta'$'yü, ancak
+  ve ancak bütün $!A\in\Delta'$ için $\Diamond!A\in\Delta$ olduğunda
+  geçerli olacak biçimde tanımlarsak bu sonuç geçerli olur. ``Ancak ve ancak''ın sağındaki koşulu daha kısa olarak
   $\Setabs{\Diamond!A}{!A\in\Delta'}\subseteq\Delta$ yazabiliriz.}
 
 Soru şudur: $R^\Sigma$'nın bu tanımı gerçekten
@@ -93,9 +92,10 @@ yani bu, $\Gamma$ içinde $\Box$ ile başlayan bütün !!{formula}s{}in kümesid
 
 \begin{proof}
   $\Gamma\Proves[\Sigma]!A$ ise $!B_1$, \dots, $!B_k \in \Gamma$ bulunur ve
-  $\Sigma\Proves !B_1\lif(!B_2\lif\cdots(!B_n\lif !A)\cdots)$ olur.
+  $\Sigma \Proves !B_1 \lif (!B_2 \lif \cdots
+  (!B_k \lif !A)\cdots)$ olur.
   $\Sigma$ normal olduğundan \RK{} kuralıyla
-  $\Sigma\Proves\Box!B_1\lif(\Box!B_2\lif\cdots(\Box!B_n\lif
+  $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots (\Box!B_k \lif
   \Box!A)\cdots)$; açıkça $\Box!B_1$, \dots, $\Box!B_k \in \Box\Gamma$.
   Dolayısıyla tanım gereği $\Box\Gamma\Proves[\Sigma]\Box!A$.
 \end{proof}

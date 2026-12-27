@@ -140,7 +140,10 @@ en çok $k$ asal çarpanı vardır; bunların her biri en çok $p_{k-1}$ ve
 $s$'nin asal çarpanlara ayrılışındaki üsleri en çok $x+1$'dir. Başka bir
 deyişle
 \[
-  \fn{sequenceBound}(x,k)=p_{k-1}^{k\cdot(x+1)}
+  \fn{sequenceBound}(x,k) = \begin{cases}
+    1 & \text{$k=0$ ise},\\
+    p_{k-1}^{k \cdot (x+1)} & \text{$k>0$ ise}
+  \end{cases}
 \]
 diye tanımlarsak yukarıdaki $s$ dizisinin sayısal kodu en çok
 $\fn{sequenceBound}(x,k)$ olur.
@@ -151,10 +154,11 @@ tanımlayabiliriz. Aradığımız nesnenin, yani birleştirilmiş dizinin sayıs
 ilkel özyinelemeli bir \emph{belirtimini} ve ne kadar arayacağımıza ilişkin
 bir sınırı yazmamız yeterlidir. Aşağıdaki tanım işe yarar:
 \begin{align*}
-  \fn{concat}(s,t) = {} & \bmin{v<\fn{sequenceBound}(s+t,\len{s}+\len{t})}{}\\
-  & \quad(\len{v}=\len{s}+\len{t}\land{}\\
-  & \qquad\bforall{i<\len{s}}{((v)_i=(s)_i)\land{}\\
-  & \qquad\bforall{j<\len{t}}{((v)_{\len{s}+j}=(t)_j)})}.
+  \fn{concat}(s,t) = {} & \bmin{v < \fn{sequenceBound}(s+t,\len{s} + \len{t})}{} \\
+  & \quad(\len{v} = \len{s} + \len{t} \land {}\\
+  & \qquad \bforall{i < \len{v}}{(p_i \mid v)} \land {} \\
+  & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i)} \land {} \\
+  & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)}).
 \end{align*}
 
 \begin{prob}
@@ -176,8 +180,9 @@ bulunduğunu gösterin.
 
 \begin{prop}
   \ollabel{prop:subseq}
-  $s$ dizisinin $i$. elemanından başlayan ve uzunluğu $n$ olan alt dizisini
-  döndüren $\fn{subseq}(s,i,n)$ fonksiyonu ilkel özyinelemelidir.
+  $s$ dizisinin $i$. elemanından başlayan ve uzunluğu $n$ olan alt dizisini,
+  böyle bir alt dizi yoksa $0$'ı döndüren $\fn{subseq}(s,i,n)$ fonksiyonu ilkel
+  özyinelemelidir.
 \end{prop}
 
 \begin{proof}

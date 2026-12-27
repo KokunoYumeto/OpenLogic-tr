@@ -32,7 +32,7 @@
   modelin evreni $\Nat$, yani sonsuzdu. Ama $M$, $w$ girdisinde gerçekten
   duruyorsa aynı yolla sonlu bir $\Struct M'$ modeli kurabiliriz. $M$'nin
   $w$ girdisinde başlatıldığında $k$ adım sonra durduğunu varsayalım.
-  $n$, $k$ ile $w$'nin uzunluğundan büyük olanı olmak üzere
+  $n$, $k$ ile $w$'nin uzunluğundan büyük olanının $1$ fazlası olmak üzere
   $\Domain{M'}$ evrenini $\{0,\dots,n\}$ kümesi olarak alın ve
   \[
     \Assign{\prime}{M'}(x) = 
@@ -66,9 +66,10 @@
 
   \begin{prob}
     $M$, tek durumu $q_0$ ve tek yönergesi
-    $\delta(q_0,\TMblank)=\tuple{q,\TMblank,\TMstay}$ olan bir Turing
+    $\delta(q_0,\TMblank) = \tuple{q_0,\TMblank,\TMstay}$ olan bir Turing
     makinesi olsun. $\Domain{M''}=\{0,1,2\}$,
-    $\Assign{\prime}{M''}(0)=\Assign{\prime}{M'}(1)=1$ ve
+    $\Assign{\prime}{M''}(0) =
+    \Assign{\prime}{M''}(1) = 1$ ve
     $\Assign{\prime}{M''}(2)=2$; ayrıca
     $\Assign{<}{M''}=\{\tuple{0,1},\tuple{1,1},\tuple{2,2}\}$ olsun.
     $!T(M,\emptyseq)$ ile $!E(M,\emptyseq)$ doğru olacak biçimde
@@ -78,7 +79,7 @@
     olduğuna dikkat edin. Hem
     \begin{align*}
     & \Obj Q_{q_0}(\num{1}, \num{n}) \land \Obj S_{\TMendtape}(\num{0}, \num{n})
-      \land 
+      \land
       \lforall[x][(\num{0} < x \lif \Obj S_\TMblank(x, \num{n}))] \text{\quad bütün $n \in \Nat$ için}\\
     & \lexists[y][(\Obj Q_{q_0}(\num{0}, y) \land \Obj S_{\TMendtape}(\num{0}, y))]
     \end{align*}
@@ -117,7 +118,7 @@ $\delta(q_i,\sigma)=\tuple{q_j,\sigma',\TMleft}$ yönergesi için şu
 & \lforall[x][\lforall[y][
     ((\Obj Q_{q_i}(x', y) \land \Obj S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad   (\Obj Q_{q_j}(x, y') \land \Obj S_{\sigma'}(x', y') \land
-!A(x, y))) \land {}\\
+!A(x', y) \land !B(y'))) \land {}\\
 & \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
 & \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0},
@@ -173,21 +174,21 @@ ve bağlacı $!T'(M,w)$ olsun.
   $\Struct{M'}$, \olref[ver]{lem:halt-if-valid} kanıtındaki gibi, ancak
   \begin{align*}
     \Domain{M'} & = \{0, \dots, n\},\\
-    \Assign{\prime}{M'}(x) & = 
+    \Assign{\prime}{M'}(x) & =
     \begin{cases}
       x + 1 &\text{$x < n$ ise}\\
       n &\text{aksi durumda,}
     \end{cases} \\
     \tuple{x,y} \in \Assign{<}{M'} &\text{ ancak ve ancak $x < y$ ya da $x = y = n$ ise,}
   \end{align*}
-  biçiminde olsun; burada $n=\max(k,\len{w})$ ve $k$, $w$ girdisinde
+  biçiminde olsun; burada $n = \max(k,\len{w}) + 1$ ve $k$, $w$ girdisinde
   başlatılan $M$'nin $k$ adım sonra durduğu en küçük sayıdır.
   $\Sat{M'}{!T'(M,w)\land !E(M,w)}$ olduğunun doğrulanmasını alıştırma olarak
   bırakıyoruz.
 \end{proof}
 
 \begin{prob}
-  $\Sat{M'}{!T(M,w)\land E(M,w)}$ olduğunu kanıtlayarak
+  $\Sat{M'}{!T'(M,w) \land !E(M,w)}$ olduğunu kanıtlayarak
   \olref[tur][und][tra]{lem:halts-sat} kanıtını tamamlayın.
 \end{prob}
 
@@ -199,13 +200,14 @@ ve bağlacı $!T'(M,w)$ olsun.
 \begin{proof}
   Karşıt tersini gösteriyoruz. $w$ girdisinde başlatılan $M$'nin durmadığını
   varsayalım. $!T'(M,w)\land !E(M,w)$'nin hiçbir modeli yoksa işimiz biter.
-  Bu yüzden $\Struct{M}$'nin $!T(M,w)\land !E(M,w)$'nin bir modeli olduğunu
+  Bu yüzden $\Struct{M}$'nin $!T'(M,w) \land !E(M, w)$'nin bir modeli olduğunu
   varsayalım. Onun sonlu olamayacağını göstermeliyiz.
   
   Tıpkı \olref[ver]{lem:config} içindeki gibi, $w$ girdisinde başlatılan $M$,
   $n$ adım sonra henüz durmamışsa
-  $!T'(M,w)\Entails !C(M,w,n)\land !B(\num{n})$ olduğunu kanıtlayabiliriz.
-  $w$ girdisinde başlatılan $M$ durmadığından bütün $n\in\Nat$ için
+  $!T'(M,w) \Entails !C(M, w, n)$, $n > 0$ olduğunda ayrıca
+  $!T'(M,w) \Entails !B(\num{n})$ olduğunu kanıtlayabiliriz.
+  $w$ girdisinde başlatılan $M$ durmadığından bütün $n > 0$ için
   $!T'(M,w)\Entails !C(M,w,n)\land !B(\num{n})$.
   \Olref[rep]{prop:mlessk} gereği bütün $k<n$ için
   $!T'(M,w)\Entails \num{k}<\num{n}$ olduğuna da dikkat edin. Ayrıca
@@ -218,7 +220,7 @@ ve bağlacı $!T'(M,w)$ olsun.
 \end{proof}
 
 \begin{prob}
-  $w$ girdisinde başlatılan $M$, $n$ adım sonra henüz durmamışsa
+  $w$ girdisinde başlatılan $M$, $n$ adım sonra henüz durmamışsa ve $n > 0$ ise
   $!T'(M,w)\Entails !B(\num{n})$ olduğunu kanıtlayarak
   \olref[tur][und][tra]{lem:sat-halts} kanıtını tamamlayın.
 \end{prob}

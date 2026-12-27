@@ -137,8 +137,8 @@ olsun.
     değişken ataması~$s$ için $\Sat{M(\Gamma^*)}{!A(x)}[s]$ ise.
     $\Domain{M(\Gamma^*)}$,~$\Lang{L}$ dilinin kapalı terimlerinden
     oluştuğundan bu, ancak ve ancak $s(x)=t$ ve
-    $\Sat{M(\Gamma^*)}{!A(x)}[s]$ olacak biçimde en az bir kapalı~$t$
-    terimi varsa geçerlidir. \Olref[fol][syn][ext]{prop:ext-formulas}
+    $\Sat{M(\Gamma^*)}{!A(x)}[s]$ olacak biçimde bir değişken
+    ataması~$s$ ile kapalı bir~$t$ terimi varsa geçerlidir. \Olref[fol][syn][ext]{prop:ext-formulas}
     uyarınca, $s(x)=t$ olduğunda $\Sat{M(\Gamma^*)}{!A(x)}[s]$ ancak
     ve ancak $\Sat{M(\Gamma^*)}{!A(t)}[s]$ ise.
     \Olref[fol][syn][ass]{prop:sentence-sat-true} uyarınca $!A(t)$ bir
@@ -150,7 +150,7 @@ olsun.
     ataması~$s$ için $\Sat{M(\Gamma^*)}{!A(x)}[s]$ ise.
     $\Domain{M(\Gamma^*)}$ kümesinin~$\Lang{L}$ dilinin kapalı
     terimlerinden oluştuğunu hatırlayalım. Bu yüzden her kapalı~$t$
-    terimi için $s(x)=t$ olacak bir değişken ataması vardır ve her
+    terimi için $s(x)=t$ olacak bir değişken ataması~$s$ vardır ve her
     değişken atamasında $s(x)$, kapalı bir~$t$ terimidir.
     \Olref[fol][syn][ext]{prop:ext-formulas} uyarınca, $s(x)=t$
     olduğunda $\Sat{M(\Gamma^*)}{!A(x)}[s]$ ancak ve ancak
@@ -254,21 +254,21 @@ $!A\in\Gamma^*$ ise.
   \iftag{probAll}{%
     \indcase!{!A}{\lforall[x][!B(x)]}{}}{%
     \indcase{!A}{\lforall[x][!B(x)]}
-      {$\Sat{M(\Gamma^*)}{\indfrm}$ ancak ve ancak bütün~$t$ terimleri
+      {$\Sat{M(\Gamma^*)}{\indfrm}$ ancak ve ancak bütün kapalı~$t$ terimleri
       için $\Sat{M(\Gamma^*)}{!B(t)}$ ise
       (\olref{prop:quant-termmodel}). Tümevarım varsayımına göre bu,
-      ancak ve ancak bütün~$t$ terimleri için $!B(t)\in\Gamma^*$ ise;
+      ancak ve ancak bütün kapalı~$t$ terimleri için $!B(t)\in\Gamma^*$ ise;
       \olref[hen]{prop:saturated-instances} uyarınca bu da ancak ve
-      ancak $\lforall[x][!A(x)]\in\Gamma^*$ ise geçerlidir.}}}{}
+      ancak $\lforall[x][!B(x)] \in \Gamma^*$ ise geçerlidir.}}}{}
 
 \tagitem{prvEx}{%
   \iftag{probEx}{%
     \indcase!{!A}{\lexists[x][!B(x)]}{}}{%
     \indcase{!A}{\lexists[x][!B(x)]}
-      {$\Sat{M(\Gamma^*)}{\indfrm}$ ancak ve ancak en az bir~$t$ terimi
+      {$\Sat{M(\Gamma^*)}{\indfrm}$ ancak ve ancak en az bir kapalı~$t$ terimi
       için $\Sat{M(\Gamma^*)}{!B(t)}$ ise
       (\olref{prop:quant-termmodel}). Tümevarım varsayımına göre bu,
-      ancak ve ancak en az bir~$t$ terimi için $!B(t)\in\Gamma^*$ ise;
+      ancak ve ancak en az bir kapalı~$t$ terimi için $!B(t)\in\Gamma^*$ ise;
       \olref[hen]{prop:saturated-instances} uyarınca bu da ancak ve
       ancak $\lexists[x][!B(x)]\in\Gamma^*$ ise geçerlidir.}}}{}
 }{}

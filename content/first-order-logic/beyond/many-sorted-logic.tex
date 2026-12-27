@@ -21,7 +21,7 @@ başlanır; bir nesnenin ``sırası'', içinde yer alması öngörülen ``!!{dom
 belirtir. Ardından her sıra için !!{variable}s ve niceleyiciler, ayrıca
 (genellikle) her sıra için bir !!{identity} bulunur. Fonksiyonlar ile
 bağıntılar da argüman olarak alabilecekleri nesnelerin sıralarıyla
-``tiplendirilir.'' Bunun dışında birinci dereceden mantığın olağan kuralları
+``tiplendirilir''; her fonksiyonun ayrıca belirtilmiş bir sonuç sırası vardır. Bunun dışında birinci dereceden mantığın olağan kuralları
 korunur; niceleyici kurallarının bir sürümü her sıra için yinelenir.
 
 Örneğin uluslararası ilişkileri incelemek için iki nesne sırası, Fransız
@@ -54,7 +54,11 @@ Sıraların ayrık olmasını güvence altına alan aksiyomlar---örneğin
 $\lforall[x][\lnot (\Atom{\Obj{German}}{x} \land
   \Atom{\Obj{French}}{x})]$---ve ``şarap içer'' bağıntısının yalnızca
 $\Atom{\Obj{French}}{x}$ yüklemini sağlayan nesneler için geçerli olmasını
-güvence altına alan aksiyomlar vb. eklememiz gerekir. Bu uzlaşımlar ve
+güvence altına alan aksiyomlar vb. eklememiz gerekir. Ayrıca her sıranın boş
+olmadığını (örneğin $\lexists[x][\Atom{\Obj{German}}{x}]$), !!{constant}s{}in
+doğru sıradan nesneleri gösterdiğini ve argümanları doğru sıradan olduğunda
+!!{function}s{}ın değerlerinin de doğru sıradan olduğunu söyleyen aksiyomlar
+gerekir. Bu uzlaşımlar ve
 aksiyomlarla çok sıralı !!{sentence}s{}in birinci dereceden !!{sentence}s{}e,
 çok sıralı !!{derivation}s{}in de birinci dereceden !!{derivation}s{}e çevrildiğini
 göstermek zor değildir. Çok sıralı !!{structure}s da karşılık gelen birinci
