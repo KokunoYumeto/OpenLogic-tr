@@ -65,8 +65,8 @@ $\Gamma \Proves !A \lif !B$.}{} \end{enumerate} \end{prop}
 \item $\Gamma_0 \cup \{!A\} \Proves \lfalse$ olduğunu varsayın.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & varsayım \\
-2. & $\Gamma_1 \Proves !A$ & varsayım\\
+1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & varsayım \\*
+2. & $\Gamma_1 \Proves !A$ & varsayım\\*
 3. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & kesme \\
 \end{derivation}
 
@@ -77,9 +77,9 @@ $\Gamma \Proves \lfalse$.
 \item $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ olduğunu varsayın.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & varsayım \\
+1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & varsayım \\*
 2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & Tümdengelim Teoremi\\
-3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\
+3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\*
 4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\
 \end{derivation}
 
@@ -87,11 +87,11 @@ $\Gamma \Proves \lfalse$.
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ olduğunu varsayın.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & varsayım \\
+1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & varsayım \\*
 2. & $\Gamma_0 \Proves !A \lif \lfalse$ & Tümdengelim Teoremi \\
 3. & $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ & varsayım\\
 4. & $\Gamma_0 \Proves ( !A \lif \lfalse) \lif \lnot !A$ & Ax0\\
-5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4\\
+5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4\\*
 6. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & Kesme 3, 5 \\
 \end{derivation}
 
@@ -107,8 +107,8 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$. Dolayısıyla $\Gamma \Proves \lfalse
 $\Gamma_0 \Proves !A$ olduğunu varsayın.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A$ & varsayım \\
-2. & $\Gamma_0 \Proves !A \lif (!A \lor !B)$ & Ax0\\
+1. & $\Gamma_0 \Proves !A$ & varsayım \\*
+2. & $\Gamma_0 \Proves !A \lif (!A \lor !B)$ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
@@ -120,8 +120,8 @@ benzerdir.}}
 $\Gamma_0 \Proves !A \land !B$ olduğunu varsayın.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A \land !B$ & varsayım \\
-2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\
+1. & $\Gamma_0 \Proves !A \land !B$ & varsayım \\*
+2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
@@ -136,8 +136,8 @@ $\Gamma \Proves !B$ olduğunu gösterir.}}
 $\Gamma_0 \Proves !A$ ve $\Gamma_0 \Proves !A \lif !B$ olsun.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A$ & varsayım \\
-2. & $\Gamma_0 \Proves !A \lif !B $ & varsayım\\
+1. & $\Gamma_0 \Proves !A$ & varsayım \\*
+2. & $\Gamma_0 \Proves !A \lif !B $ & varsayım\\*
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2\\
 \end{derivation}
 
@@ -149,16 +149,16 @@ $\Gamma \Proves !B$.}}
 $\Gamma \Proves \lnot !A$ olsun.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves \lnot !A$ & varsayım \\
-2. & $\Gamma_0 \Proves \lnot !A \lif (!A \lif !B) $ & Ax0\\
+1. & $\Gamma_0 \Proves \lnot !A$ & varsayım \\*
+2. & $\Gamma_0 \Proves \lnot !A \lif (!A \lif !B) $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1, 2\\
 \end{derivation}
 
 $\Gamma \Proves !B$ durumunun ispatı benzerdir:
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !B$ & varsayım \\
-2. & $\Gamma_0 \Proves !B \lif (!A \lif !B) $ & Ax0\\
+1. & $\Gamma_0 \Proves !B$ & varsayım \\*
+2. & $\Gamma_0 \Proves !B \lif (!A \lif !B) $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1, 2\\
 \end{derivation}}}
 
@@ -305,8 +305,8 @@ $\Gamma \Proves !A(t)$.}{}
 \tagitem{prvAll}{$\Gamma_0 \Proves \lforall[x][!A(x)]$ olduğunu varsayın.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & varsayım \\
-2. & $\Gamma_0 \Proves \lforall[x][!A(x)] \lif \Subst{!A}{t}{x}$ & Ax1 \\
+1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & varsayım \\*
+2. & $\Gamma_0 \Proves \lforall[x][!A(x)] \lif \Subst{!A}{t}{x}$ & Ax1 \\*
 3. & $\Gamma_0 \Proves \Subst{!A}{t}{x}$ & MP 1, 2 \\
 \end{derivation}}{}
 
