@@ -98,7 +98,7 @@ son olarak karenin sınırına bağlanır (!!{colorC} çizgilerle).
 Böylece $h_{n+1}$'i $h_n$'den tanımlamanın genel örüntüsünü görürüz.
 Nihayet $h$ eğrisinin \emph{kendisini}, birbirini izleyen $h_1$, $h_2$,
 \dots\@ fonksiyonlarının noktasal limitini ele alarak tanımlarız. Yani her
-$x \in \unitsquare$ için:
+$x \in \unitline$ için:
 \begin{align*}
 	h(x) &= \lim_{n \rightarrow \infty} h_n(x)
 \end{align*} 
@@ -116,8 +116,7 @@ noktanın $h$'ye en büyük uzaklığı şöyledir:
 \[
 \lim_{n \rightarrow \infty} 2^{(\frac{1}{2}-n)} = 0.
 \]
-Yani $\unitsquare$ içindeki her noktanın~$h$'ye uzaklığı $0$'dır. Başka bir
-deyişle $\unitsquare$'in her noktası eğrinin \emph{üzerindedir}. Demek ki $h$
+Yani $\unitsquare$ içindeki her noktanın~$h$'ye uzaklığı $0$'dır. $h$ sürekli olduğundan (bunu az sonra göstereceğiz), $\unitsquare$'in her noktası eğrinin \emph{üzerindedir}.\footnote{$\unitline$ üzerinde sürekli bir fonksiyonun görüntü kümesi kapalı bir kümedir. Kapalı bir kümeye uzaklığı~$0$ olan bir nokta o kümeye aittir.} Demek ki $h$
 uzayı doldurur!{}
 
 Geriye $h$'nin gerçekten bir \emph{eğri} olduğunu göstermek kalır. Bunu
@@ -130,31 +129,22 @@ Bir eğri, $\unitline$'dan $\Real^2$'ye sürekli bir eşlemedir.
 \end{defn}
 
 Bu oldukça sezgiseldir: bir eğri, sezgisel olarak, standart bir doğru
-parçasını $\Real^2$ düzlemine götüren ``pürüzsüz'' bir eşlemedir. $h$
+parçasını $\Real^2$ düzlemine götüren ``kesintisiz'' bir eşlemedir. $h$
 fonksiyonumuz gerçekten $\unitline$'dan $\Real^2$'ye bir eşlemedir. Öyleyse
 yalnızca $h$'nin sürekli olduğunu göstermemiz gerekir. Sürekliliği
 \olref[limits]{sec}'de $\epsilon$/$\delta$ gösterimini kullanarak tanımladık.
-Gündelik dille şunu ortaya koymak istiyoruz: \emph{Bir $p$ noktasını
-$\unitsquare$ içinde, istenen herhangi bir $\epsilon$ kesinlik düzeyiyle
-belirtirseniz $\unitline$'ın öyle bir açık parçasını bulabiliriz ki bu açık
-parçadaki herhangi bir $x$ verildiğinde $h(x)$, $\epsilon$'dan daha kısa bir
-uzaklıkla $p$'ye yakın olsun.
+Gündelik dille şunu ortaya koymak istiyoruz: \emph{$\unitline$ üzerinde bir $x_0$ noktası ve dilediğiniz bir $\epsilon$ kesinlik düzeyi belirtirseniz, $\unitline$'ın $x_0$ çevresindeki öyle bir açık parçasını bulabiliriz ki bu parçadaki her $x$ için $h(x)$ ile $h(x_0)$ arasındaki uzaklık $\epsilon$'dan küçüktür.
 }
 
-Öyleyse $p$ ile $\epsilon$'u belirttiğinizi varsayalım. Bu aslında merkezi
+Öyleyse $x_0$ ile $\epsilon$'u belirttiğinizi varsayalım. $p = h(x_0)$ olsun. Bu aslında merkezi
 $p$, yarıçapı $\epsilon$ olan bir çemberi $\unitsquare$ üzerine çizmektir.
 (Çember $\unitsquare$'in kenarından taşabilir, ama bunun önemi yoktur.) Şimdi
 $h_n$ fonksiyonunu betimlerken $2^n \times 2^n$'lik bir ızgarayı
 $\unitsquare$ üzerine çizdiğimizi anımsayın. Açıktır ki $\epsilon$ ne kadar küçük olursa
-olsun, öyle bir $n$ vardır ki $2^n \times 2^n$ ızgaranın $\unitsquare$
-üzerindeki tek bir gözü, merkezi $p$ ve yarıçapı $\epsilon$ olan çemberin
+olsun, öyle bir $n$ vardır ki $\unitsquare$ üzerindeki $2^n \times 2^n$ ızgaranın $p$'yi içeren her gözü, merkezi $p$ ve yarıçapı $\epsilon$ olan çemberin
 bütünüyle içinde kalır.
 
-O $n$'yi alın ve $I$, $\unitline$'ın $h_n$ tarafından bütünüyle ilgili ızgara
-gözünün içine eşlenen en büyük açık parçası olsun. ($(a,b)$'nin var olduğu
-açıktır; çünkü $h_n$'nin $2^n\times 2^n$ ızgaradaki her gözden geçtiğini daha
-önce belirtmiştik.) Şimdi $x \in I$ olduğunda $h(x)$ noktasının aynı ızgara
-gözünde kaldığını göstermek yeterlidir. \emph{Bunu} göstermek için de herhangi bir
+O $n$'yi alın ve $I$, $\unitline$'ın $x_0$ çevresindeki açık bir parçası olsun. $I$'yı öyle seçin ki $h_n$ onu bütünüyle tek bir ızgara gözüne, tam $x_0$'da bir ızgara gözünden ötekine geçiyorsa da bütünüyle bu iki gözün birleşimine eşlesin. Şimdi $x \in I$ olduğunda $h(x)$ noktasının $h_n(x)$ ile aynı ızgara gözünde kaldığını göstermek yeterlidir. ($x = x_0$ için buradan söz konusu bir ya da iki gözün her birinin $p$'yi içerdiği, dolayısıyla çemberin içinde kaldığı çıkar.) \emph{Bunu} göstermek için de herhangi bir
 $h_m(x)$'in aynı ızgara gözünde bulunduğunu, herhangi bir $m > n$ için
 göstermek yeterlidir. Ama bu açıktır. $h_m$'de ne olduğunu $m > n$ için ele
 alırsak birim aralığın
